@@ -1,0 +1,6 @@
+# YOUR OWN PICKS
+# Put one paper per line: its DOI (like 10.1257/aer.20241561) or its web link.
+# Add the word "flagship" after it to make it the Flagship Paper of the Day.
+# The Bridge writes these up on its next update, even if the AI editor wouldn't have chosen them.
+# Lines starting with # are ignored. Example:
+# 10.1257/aer.20241561 flagship

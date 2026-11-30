@@ -1,0 +1,51 @@
+name: Update The Bridge
+
+on:
+  schedule:
+    # Every 4 hours (times are UTC). The first run after midnight Chicago time
+    # creates the day's edition; later runs add new papers to The Wire.
+    - cron: "20 */4 * * *"
+  workflow_dispatch: {}        # lets you press "Run workflow" on GitHub
+  push:
+    paths:
+      - "picks.txt"            # your own picks get written up right away
+      - "config/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Collect, choose, write and publish
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python pipeline/run.py
+
+      - name: Save the new data
+        run: |
+          git config user.name "the-bridge-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Update $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git pull --rebase
+            git push
+          fi

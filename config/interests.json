@@ -1,0 +1,18 @@
+{
+  "_help": "Tells The Bridge what you find interesting. Higher weight = more likely to be featured. Edit freely: add topics, change numbers, or write a sentence in 'profile' (the AI editor reads it when choosing).",
+
+  "profile": "An economics and mathematics undergraduate interested in development economics, economic growth, spatial and urban economics, infrastructure (especially roads and transport), inequality, and applied econometrics, with a soft spot for big-picture science and math that a curious general reader would enjoy. Prefers papers with a clear real-world question, credible evidence, and lessons for policy.",
+
+  "keywords": {
+    "development": 3, "developing countr": 3, "low-income countr": 3, "poverty": 3, "india": 3, "africa": 2, "village": 3, "rural": 3,
+    "growth": 2, "productivity": 2, "structural transformation": 3, "industrialization": 2,
+    "spatial": 3, "urban": 3, "cities": 3, "city": 2, "agglomeration": 3, "housing": 2, "land": 2, "migration": 3, "commut": 2,
+    "infrastructure": 4, "road": 4, "highway": 3, "railroad": 3, "railway": 3, "transport": 3, "market access": 4, "trade costs": 3,
+    "inequality": 3, "mobility": 2, "intergenerational": 2, "gender": 2, "labor market": 1, "wages": 1,
+    "difference-in-differences": 2, "event study": 1, "regression discontinuity": 2, "instrumental variable": 1, "natural experiment": 2, "randomized": 2, "field experiment": 2,
+    "climate": 1, "electricity": 2, "electrification": 3, "credit": 1, "microfinance": 2, "trade": 1, "firms": 1, "historical": 1
+  },
+
+  "featured_per_day": 5,
+  "candidates_for_ai_editor": 30
+}
