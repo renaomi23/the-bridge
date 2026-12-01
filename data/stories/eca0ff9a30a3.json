@@ -1,0 +1,26 @@
+{
+ "id": "eca0ff9a30a3",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1093/qje/qjag057",
+  "title": "Labor Market Tightness and the Reversal of Inequality Trends in Germany",
+  "authors": [
+   "Christian Dustmann",
+   "Martin Friedrich",
+   "Carl Gergs",
+   "Uta Schönberg"
+  ],
+  "abstract": "Germany experienced a sharp rise in wage inequality over the two decades leading up to the Great Recession. However, a remarkable trend reversal occurred in 2010—well before the introduction of the minimum wage in 2015—when wages at the bottom of the distribution began to grow more rapidly than those higher up. This paper attributes the reversal to an increasingly tight labor market after the Great Recession, supported by strong domestic demand, and operating through several interrelated and mutually reinforcing channels. Consistent with this hypothesis, job-to-job transition rates and between-job wage growth rose markedly after the recession, especially for workers at the lower rungs of the job ladder. Concurrently, workers increasingly moved from low-paying to higher-paying firms, compressing the worker-weighted distribution of firm wage premia. Tighter labor markets also reduced assortative matching between workers and firms, lowered the skill premium, and weakened firms’ monopsony power.",
+  "url": "https://doi.org/10.1093/qje/qjag057",
+  "published": "2026-11-11",
+  "id": "eca0ff9a30a3",
+  "source": "qje",
+  "group": "econ",
+  "first_seen": "2026-11-30"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-01",
+ "written_at": "2026-12-01T16:20:21+00:00"
+}

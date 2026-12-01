@@ -14075,219 +14075,1146 @@
    "source": "quanta",
    "group": "comm",
    "first_seen": "2026-11-30"
+  },
+  "1a778de52b75": {
+   "doi": "10.1257/aer.20230586",
+   "title": "Becoming Legible to the State: The Necessary but Not Sufficient Role of Identification in Taxation",
+   "authors": [
+    "Oyebola Okunogbe"
+   ],
+   "abstract": "Many lower-income countries know little about their citizens and their tax bases, hindering effective taxation. This paper studies the impact of making the tax base more “legible” to the state and signaling this legibility to taxpayers. Leveraging a new digital property database, a randomized experiment in Liberia finds that including identifying information (owners’ names and property photographs) in tax notices quadruples the likelihood of payment from 2 percent to over 8 percent, but only when the notice also details noncompliance penalties. Effects of the intervention persist to the fourth year. Results underscore that both legibility and enforcement are essential for taxation. (JEL H26, H71, K34, O17)",
+   "url": "https://doi.org/10.1257/aer.20230586",
+   "published": "2026-12-01",
+   "id": "1a778de52b75",
+   "source": "aer",
+   "group": "econ",
+   "first_seen": "2026-12-01"
+  },
+  "1e5ce2159af2": {
+   "doi": "10.1257/aer.20231366",
+   "title": "Validating Hospital Quality Indicators and the Causal Effect of Hospital Closures",
+   "authors": [
+    "Amitabh Chandra",
+    "Maurice Dalton",
+    "Douglas O. Staiger"
+   ],
+   "abstract": "We evaluate the validity of commonly used hospital quality indicators using hospital closures that reallocate large numbers of patients to hospitals of different quality. Using over 20 years of Medicare claims for over 30 million patients admitted with five common diagnoses, we find that hospital quality indicators overstate the causal impact of hospitals on mortality and readmission rates by less than 10 percent but overstate hospital impacts on inpatient cost and length of stay by closer to 40 percent. On average, hospital closures reduce patient mortality by shifting patients to higher-quality hospitals, but the effect varies widely. (JEL C43, G33, I11, I12, I18, L15)",
+   "url": "https://doi.org/10.1257/aer.20231366",
+   "published": "2026-12-01",
+   "id": "1e5ce2159af2",
+   "source": "aer",
+   "group": "econ",
+   "first_seen": "2026-12-01"
+  },
+  "5c9e9d3e18d4": {
+   "doi": "10.1257/aer.20231717",
+   "title": "Patient Costs and Physicians’ Information",
+   "authors": [
+    "Michael J. Dickstein",
+    "Jihye Jeon",
+    "Eduardo Morales"
+   ],
+   "abstract": "Health plans in the United States increasingly use cost sharing to steer demand for prescription drugs. However, the effectiveness of these incentives depends both on physicians’ price sensitivity and their knowledge of patient costs. We employ a moment inequality model to identify physician preferences without fully specifying their information. Applying this model to diabetes care, we find that physicians generally lack detailed price information and are more price sensitive than full-information models imply. We also identify substantial heterogeneity in preferences and information by physician training, suggesting a benefit from targeted information interventions. (JEL D83, I11, I12, I18, J44)",
+   "url": "https://doi.org/10.1257/aer.20231717",
+   "published": "2026-12-01",
+   "id": "5c9e9d3e18d4",
+   "source": "aer",
+   "group": "econ",
+   "first_seen": "2026-12-01"
+  },
+  "795aa4fa24b8": {
+   "doi": "10.1257/aer.20240137",
+   "title": "Difference-in-Differences with a Continuous Treatment",
+   "authors": [
+    "Brantly Callaway",
+    "Andrew Goodman-Bacon",
+    "Pedro H. C. Sant’Anna"
+   ],
+   "abstract": "This paper analyzes difference-in-differences designs with a continuous treatment. We show that treatment-on-the-treated parameters are identified under a parallel trends assumption analogous to the binary treatment case. However, comparing these parameters across treatments is challenging because parallel trends does not rule out selection on treated outcomes. We discuss alternative, typically stronger, assumptions that eliminate selection bias. We show that popular two-way fixed effects estimands admit multiple interpretations, depending on the underlying causal building block, all having important limitations as meaningful summaries of treatment effects. Finally, we introduce estimation procedures that avoid these drawbacks and demonstrate them in an empirical application. (JEL C14, C21, C23, D33, I13, I18)",
+   "url": "https://doi.org/10.1257/aer.20240137",
+   "published": "2026-12-01",
+   "id": "795aa4fa24b8",
+   "source": "aer",
+   "group": "econ",
+   "first_seen": "2026-12-01"
+  },
+  "413b488154ed": {
+   "doi": "10.1257/aer.20240168",
+   "title": "Investment, Emissions, and Reliability in Electricity Markets",
+   "authors": [
+    "Jonathan T. Elliott"
+   ],
+   "abstract": "This paper explores how to reduce emissions from electricity generation while preventing blackouts. Wind and solar are zero-emissions but intermittent, which can lead to blackouts if the entry of renewables causes more reliable power plants to retire. I build a structural dynamic oligopoly model of investment in generators of different energy sources. Using data from Western Australia, I show that a combination of carbon taxes and capacity subsidies substantially reduces emissions while keeping reliable generators from retiring, thereby maintaining a low risk of blackouts. I also explore the impact of renewable subsidies and storage. (JEL D43, H23, L94, L98, Q42, Q48, Q54)",
+   "url": "https://doi.org/10.1257/aer.20240168",
+   "published": "2026-12-01",
+   "id": "413b488154ed",
+   "source": "aer",
+   "group": "econ",
+   "first_seen": "2026-12-01"
+  },
+  "2d063126fe58": {
+   "doi": "10.1257/aer.20240338",
+   "title": "Optimal Monetary Policy during a Cost of Living Crisis",
+   "authors": [
+    "Alan Olivi",
+    "Vincent Sterk",
+    "Dajana Xhani"
+   ],
+   "abstract": "How should monetary policy respond to sectoral shocks in a world where consumption baskets vary systematically across households? We present a multisector New Keynesian model with generalized, nonhomothetic preferences and inequality. The output gap is governed by a marginal consumer price index (MCPI) rather than the regular CPI. Policy trade-offs are shaped by a novel wedge in the New Keynesian Phillips curve (NKPC). Analytical results and quantitative simulations show that, following negative shocks to necessity sectors, the NKPC is shifted upward, increasing CPI inflation but decreasing the output gap. We find that the optimal policy response is relatively accommodative. (JEL D31, E12, E21, E23, E31, E52, E58)",
+   "url": "https://doi.org/10.1257/aer.20240338",
+   "published": "2026-12-01",
+   "id": "2d063126fe58",
+   "source": "aer",
+   "group": "econ",
+   "first_seen": "2026-12-01"
+  },
+  "8f63fed52c4f": {
+   "doi": "10.1257/aer.20240699",
+   "title": "Generalized Double Auctions: Maximizing Welfare Guarantees in Bilateral Trade",
+   "authors": [
+    "Wanchang Zhang"
+   ],
+   "abstract": "This paper studies robust mechanism design in bilateral trade under limited information. I introduce a new class of mechanisms in which the buyer and seller submit a bid and an ask, and trade occurs when the bid-ask difference exceeds a random spread drawn from a publicly known distribution. Conditional on trade, the asset is sold at the midpoint price, and each trader pays the same commission, which depends on the bid-ask difference through a function determined by the random spread distribution. I show that these mechanisms, termed generalized double auctions, are strategy proof and include both welfare-guarantee-maximizing and profit-guarantee-maximizing mechanisms. (JEL C72, D44, D82, D83)",
+   "url": "https://doi.org/10.1257/aer.20240699",
+   "published": "2026-12-01",
+   "id": "8f63fed52c4f",
+   "source": "aer",
+   "group": "econ",
+   "first_seen": "2026-12-01"
+  },
+  "05a832df812e": {
+   "doi": "10.1257/aer.20241072",
+   "title": "Default and Interest Rate Shocks: Renegotiation Matters",
+   "authors": [
+    "Victor Almeida",
+    "Carlos Esquivel",
+    "Timothy J. Kehoe",
+    "Juan Pablo Nicolini"
+   ],
+   "abstract": "We develop a sovereign default model with debt renegotiation in which interest rate shocks affect default incentives through two mechanisms. Under the standard mechanism, higher interest rates tighten the government's budget constraint. Under the renegotiation mechanism, higher rates increase lenders’ opportunity cost of holding delinquent debt, which makes lenders accept larger haircuts and makes default more attractive for the government. We argue that our novel renegotiation mechanism reconciles standard sovereign default models with the narrative that the sharp increase in the real interest rate in the United States was a relevant factor in the defaults of the early 1980s. (JEL E43, E44, F34, G21, G28, O16, O19)",
+   "url": "https://doi.org/10.1257/aer.20241072",
+   "published": "2026-12-01",
+   "id": "05a832df812e",
+   "source": "aer",
+   "group": "econ",
+   "first_seen": "2026-12-01"
+  },
+  "787db8fe3976": {
+   "doi": "10.1257/aer.20241283",
+   "title": "Disentangling Exploration from Exploitation",
+   "authors": [
+    "Alessandro Lizzeri",
+    "Eran Shmaya",
+    "Leeat Yariv"
+   ],
+   "abstract": "Starting from Robbins (1952), the literature on experimentation via multi-armed bandits has wed exploration and exploitation. Nonetheless, in many applications, agents’ exploration and exploitation need not be intertwined. A policymaker may assess new policies different from the status quo; an investor may evaluate projects outside her portfolio. We characterize the optimal experimentation policy when exploration and exploitation are disentangled in the case of Poisson bandits with fully revealing news, considering news structures that allow both good and bad news. The optimal policy features complete learning asymptotically, exhibits lots of persistence, but cannot be identified by an index à la Gittins. (JEL C61, D81, D82, D83)",
+   "url": "https://doi.org/10.1257/aer.20241283",
+   "published": "2026-12-01",
+   "id": "787db8fe3976",
+   "source": "aer",
+   "group": "econ",
+   "first_seen": "2026-12-01"
+  },
+  "379043da2ac0": {
+   "doi": "10.1257/aer.20250446",
+   "title": "The Inflation Accelerator",
+   "authors": [
+    "Andres Blanco",
+    "Corina Boar",
+    "Callum Jones",
+    "Virgiliu Midrigan"
+   ],
+   "abstract": "We develop a tractable sticky price model where the fraction of price changes evolves endogenously over time and increases with inflation, consistent with the evidence. Assuming firms sell multiple products and choose how many—but not which—prices to adjust each period, our model admits exact aggregation and reduces to a single-equation extension of the Calvo model. The model features a powerful inflation accelerator—a feedback loop between inflation and the fraction of price changes—which significantly increases the slope of the Phillips curve during periods of high inflation. (JEL E23, E31, E32, E43, E52)",
+   "url": "https://doi.org/10.1257/aer.20250446",
+   "published": "2026-12-01",
+   "id": "379043da2ac0",
+   "source": "aer",
+   "group": "econ",
+   "first_seen": "2026-12-01"
+  },
+  "590895d29cd4": {
+   "doi": "10.1257/aer.20250473",
+   "title": "The Long-Term Effects of Management and Technology Transfers: Comment",
+   "authors": [
+    "Davide Cantoni"
+   ],
+   "abstract": "Giorcelli (2019) studies a management training program in post-WWII Italy, claiming it was limited to five Italian provinces and allowed 1,275 managers to participate in study trips to the United States. Drawing on the secondary literature and the archives cited in the paper, I find no evidence supporting these claims: The program was substantially smaller, with no sign of geographic limitation. The archival records on the participating firms and individuals could not be located. Several images of 1950s documents provided by the author in response to this comment show features of digital typesetting; in one, the letterforms match a computer font. (JEL D24, M11, M53, N34, N64, N74, O33)",
+   "url": "https://doi.org/10.1257/aer.20250473",
+   "published": "2026-12-01",
+   "id": "590895d29cd4",
+   "source": "aer",
+   "group": "econ",
+   "first_seen": "2026-12-01"
+  },
+  "8b58abc68735": {
+   "doi": "10.1257/aer.20251956",
+   "title": "Predictably Unpredictable Inspections",
+   "authors": [
+    "Ashvin Gandhi",
+    "Andrew Olenski",
+    "Maggie Shi"
+   ],
+   "abstract": "Inspections are a common tool for acquiring information and incentivizing compliance. Though typically unannounced, they often follow a predictable schedule. We study how this predictability shapes firm effort and patient outcomes in US nursing homes. Nursing homes “slack” in the low-risk period following an inspection and ramp up effort as their next inspection approaches. Patient survival mirrors this pattern, suggesting meaningful consequences for care quality. We embed these estimates in a dynamic model capturing how inspection regimes incentivize effort and reveal quality. Unpredictability induces as much additional effort as increasing inspection frequency by 10 percent, with minimal loss of informational value. (JEL D82, D83, I11, I18, L84, L88)",
+   "url": "https://doi.org/10.1257/aer.20251956",
+   "published": "2026-12-01",
+   "id": "8b58abc68735",
+   "source": "aer",
+   "group": "econ",
+   "first_seen": "2026-12-01"
+  },
+  "99f21386734d": {
+   "doi": "10.1016/j.jmoneco.2026.104027",
+   "title": "Slackness, openness, and the anatomy of cash transfer multipliers",
+   "authors": [
+    "Minki Kim",
+    "Mitchell VanVuren"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jmoneco.2026.104027",
+   "published": "2026-12-01",
+   "id": "99f21386734d",
+   "source": "jme",
+   "group": "econ",
+   "first_seen": "2026-12-01"
+  },
+  "d2b1fff8462e": {
+   "doi": "",
+   "title": "DP22236 Beyond the Wisdom of the Crowd: Concentrated Informed Trading in Earnings Prediction Markets",
+   "authors": [
+    "Wan Chu CHEONG",
+    "Ane Tamayo"
+   ],
+   "abstract": "This paper examines who makes decentralized prediction markets informative by studying Polymarket earnings prediction markets, which forecast whether firms will beat earnings benchmarks. Using trade-level data, we show that prediction accuracy is concentrated among a small number of large traders, or whales, who substantially outperform other participants. This advantage is not explained by persistent trader skill or by firms’ tendency to beat analyst expectations as whales are equally accurate in earnings miss markets. Their performance does not appear to rely on market-driven public signals either: whales remain accurate even when trading against recent Polymarket order flows and perform similarly across earnings announcements released before the equity market opens and after it closes, despite the greater equity market information contemporaneously available in the latter. Whales build positions in ways consistent with strategic informed trading and are more likely to fund their trades through less traceable channels. Finally, whale order imbalance predicts announcement-day stock returns but this predictability declines for post-close announcements after standardized Polymarket data became available to institutional investors. Overall, the informativeness of earnings prediction markets seems to reflect concentrated informed trading, consistent with the wisdom of the few rather than the wisdom of the crowd.",
+   "url": "https://cepr.org/publications/dp22236",
+   "published": "2026-12-01",
+   "id": "d2b1fff8462e",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-01"
+  },
+  "166ada217c46": {
+   "doi": "",
+   "title": "DP22235 Procurement without Priors: A Simple Mechanism and its Notable Performance",
+   "authors": [
+    "Dirk Bergemann",
+    "Tibor Heumann",
+    "Stephen Morris"
+   ],
+   "abstract": "How should a buyer design procurement mechanisms when suppliers’ costs are unknown, and the buyer does not have a prior? We demonstrate that simple mechanisms – which share a constant fraction of the buyer’s utility with the seller – allow the buyer to realize a guaranteed positive fraction of the efficient social surplus for every convex cost function. Moreover, a judicious choice of the share based on the known demand attains the largest surplus-ratio guarantee achievable by any deterministic mechanism, however complex, across all such cost functions. Similar results hold in related nonlinear pricing and optimal regulation problems.",
+   "url": "https://cepr.org/publications/dp22235",
+   "published": "2026-12-01",
+   "id": "166ada217c46",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-01"
+  },
+  "9588deb0c8e1": {
+   "doi": "",
+   "title": "DP22234 Patent Vouchers as Innovation Incentives: Theory and Evidence from Europe",
+   "authors": [
+    "Pierre Dubois",
+    "Paul-Henri Moisson",
+    "Jean Tirole"
+   ],
+   "abstract": "A patent voucher grants the innovator a transferable right to extend market exclusivity. Although policy interest in such instruments is rising, little is known about their efficiency relative to conventional cash prizes. We develop a theoretical framework to compare the social cost of rewarding innovation with cash versus a voucher. Using comprehensive pharmaceutical sales data from 15 European countries, we provide the first empirical evaluation of voucher schemes. Our results show that in most countries, patent vouchers impose a lower cost in terms of social surplus than the incentive-equivalent cash prizes, largely because post-patent generic competition is imperfect. We also analyze cross-country heterogeneity, the risk of adverse selection, and design considerations such as voucher auctions. Overall, the findings suggest that, if carefully designed, patent vouchers can serve as a valuable complement to existing innovation incentives.",
+   "url": "https://cepr.org/publications/dp22234",
+   "published": "2026-12-01",
+   "id": "9588deb0c8e1",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-01"
+  },
+  "29d9a8e93795": {
+   "doi": "",
+   "title": "The persistent financial development bridge between advanced and developing economies",
+   "authors": [
+    "Erik Feyen",
+    "Davide S. Mare",
+    "Ata Bertay",
+    "Jose Marzluf"
+   ],
+   "abstract": "How has financial development evolved in developing economies over the past two decades? Are developing countries converging toward advanced economies? This column argues that a financial divide persists between advanced and developing economies, especially in financial markets. Drawing on new data and indices from FinData, a new World Bank Group database, the evidence points to persistent gaps in financial market development, depth, and access that continue to limit the financing options available to firms and households in many emerging market and developing economies.",
+   "url": "https://cepr.org/voxeu/columns/persistent-financial-development-bridge-between-advanced-and-developing-economies",
+   "published": "2026-12-01",
+   "id": "29d9a8e93795",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-01"
+  },
+  "548d643a76db": {
+   "doi": "",
+   "title": "Scientific evidence can inform policy debate across political divides",
+   "authors": [
+    "Marco Bertoni",
+    "Paolo Falco",
+    "Luigi Guiso",
+    "Tullio Jappelli",
+    "Roberto Nisticò"
+   ],
+   "abstract": "Debates over immigration, welfare, and pension reform face a shared challenge: citizens often disagree about what policies actually achieve. This column examines whether people in Italy learn from scientific evidence when the media reporting it have an identifiable political orientation. Research-based information changed beliefs even when an ideologically distant newspaper was associated with its reporting. The gains were incomplete, and their persistence remains to be established. They nonetheless suggest that explaining credible findings clearly can improve the factual basis of debate across political divides.",
+   "url": "https://cepr.org/voxeu/columns/scientific-evidence-can-inform-policy-debate-across-political-divides",
+   "published": "2026-12-01",
+   "id": "548d643a76db",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-01"
+  },
+  "d7ac74f95cfd": {
+   "doi": "",
+   "title": "Can school mandates work without enforcement? New evidence says yes",
+   "authors": [
+    "Diego de la Fuente Stevens"
+   ],
+   "abstract": "In Mexico, a 1993 law extending compulsory schooling from six to nine years raised education most among Indigenous and rural children, leading to smaller families, less agricultural work, and more schooling for the next generation.",
+   "url": "https://voxdev.org/topic/education/can-school-mandates-work-without-enforcement-new-evidence-says-yes",
+   "published": "2026-12-01",
+   "id": "d7ac74f95cfd",
+   "source": "voxdev",
+   "group": "comm",
+   "first_seen": "2026-12-01"
+  },
+  "3d0dc33c5a9d": {
+   "doi": "",
+   "title": "Adapt, don’t just cope: How anti-poverty programmes build climate resilience",
+   "authors": [
+    "Clare Balboni",
+    "Oriana Bandiera",
+    "Robin Burgess",
+    "Anton Heil",
+    "Clément Mazet-Sonilhac",
+    "Munshi Sulaiman",
+    "Yifan Wang"
+   ],
+   "abstract": "In rural Bangladesh, ultra-poor women who received a large asset transfer were shielded from unexpected floods and droughts, while similar households cut back on food and sold off productive assets. The intervention worked by moving women out of insecure casual labour before shocks hit, letting them adapt in advance rather than merely cope after the fact.",
+   "url": "https://voxdev.org/topic/energy-environment/adapt-dont-just-cope-how-anti-poverty-programmes-build-climate-resilience",
+   "published": "2026-12-01",
+   "id": "3d0dc33c5a9d",
+   "source": "voxdev",
+   "group": "comm",
+   "first_seen": "2026-12-01"
+  },
+  "4bea85aac5c9": {
+   "doi": "10.1073/pnas.2527001123",
+   "title": "Directed, Brownian, and motor-enhanced random motion: Three facets of intracellular transport",
+   "authors": [
+    "Song Eun Kim",
+    "Alli I. Ysaguirre",
+    "Benjamin J. Hoffman",
+    "Douglas S. Lyles",
+    "Jed C. Macosko"
+   ],
+   "abstract": "Intracellular transport is often described in terms of two familiar mechanisms: thermal Brownian motion and directed, motor-driven motion that occurs along cytoskeletal filaments. Over the past two decades, however, experiments have revealed a third mode of motion. This motion arises when particles in a dynamic cytoskeletal mesh undergo displacements that are random in direction, which are mediated by molecular motors. Although diffusive in form, this motion occurs at amplitudes far exceeding thermal expectations and dominates intracellular transport for particles larger than individual proteins on biologically relevant timescales. This phenomenon has been described under many names, including active diffusion, enhanced Brownian motion, cytoplasmic stirring, and motor-driven hum. Here, we will use a name for this type of motion that captures its essential characteristics: motor-enhanced random motion. We review the historical development of this subset of active diffusion, then summarize the results of a new approach for analysis of the motion of particles that experience trapping by the cytoskeletal mesh developed by our late colleague, George Holzwarth, based on pattern recognition methods. By integrating experimental evidence, theoretical interpretations, and the results from a simple simulation, we argue that intracellular transport is best understood as a balance among Brownian, directed, and motor-enhanced random motion, with additional cellular processes modulating their relative effectiveness. Recognizing motor-enhanced random motion as a distinct and ubiquitous transport mechanism clarifies long-standing ambiguities in the literature and highlights new directions for investigating how cells harness stochastic, energy-dependent fluctuations to achieve efficient intracellular organization.",
+   "url": "https://doi.org/10.1073/pnas.2527001123",
+   "published": "2026-11-30",
+   "id": "4bea85aac5c9",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "bef4220a1c38": {
+   "doi": "10.1073/pnas.2536761123",
+   "title": "Growth plate chondrocytes give rise to osteosarcoma with early dissemination and conserved genomic deletions",
+   "authors": [
+    "Xin Zhou",
+    "Hannah Beird",
+    "Zhaohui Xu",
+    "Yanhua Yi",
+    "Zhongting Zhang",
+    "Caterina Longo",
+    "Wendong Zhang",
+    "Harjeet Singh",
+    "Michael Roth",
+    "Jonathan Gill",
+    "John A. Livingston",
+    "Bang Hoang"
+   ],
+   "abstract": "Osteosarcoma (OS) is an aggressive bone malignancy that peaks during adolescence and predominantly arises in long bones formed through endochondral ossification. However, its developmental origins, mechanisms of early dissemination, and the nature of its genomic alterations remain poorly understood. Here, we used lineage-tracing mouse models to show that growth plate chondrocytes marked by Col10a1 -Cre or Agc1 -CreER can give rise to OS, generating tumors that recapitulate the anatomical, temporal, and histopathological features of the human disease. Notably, chondrocyte-derived mutant precursors disseminate to the lungs before overt tumor formation. Genomic Identification of Significant Targets in Cancer (GISTIC)-based whole-genome profiling identifies a recurrent focal deletion on mouse chromosome 10q that encompasses a cluster of genes syntenic with a segment of human chromosome 6q. This segment lies within a broader 6q region that is recurrently lost across multiple independent osteosarcoma datasets but has not been specifically highlighted as a shared deleted interval. In our mouse models, this alteration was detected in spontaneous primary tumors, a subset of early lung-disseminated cells, lung metastases, and transplant-derived lesions. Transcriptomic and cytokine analyses reveal that early-disseminated cells exhibit immune-evasive signaling, suggesting early adaptation to the lung microenvironment. These findings define the developmental origins and molecular trajectory of OS and may inform future strategies for early detection and treatment.",
+   "url": "https://doi.org/10.1073/pnas.2536761123",
+   "published": "2026-11-30",
+   "id": "bef4220a1c38",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "59f79662f7ad": {
+   "doi": "10.1073/pnas.2611194123",
+   "title": "Nuclear IGF1R promotes tumorigenesis via preventing Smurf2-dependent degradation of EZH2 in hepatocellular carcinoma",
+   "authors": [
+    "Xinfeng Wu",
+    "Siyuan Mu",
+    "Keqin Li",
+    "Yong Hai",
+    "Bo Han",
+    "Zhimeng Sun",
+    "Ming Yang",
+    "Xiaohui Liu",
+    "Shu-Xiang Cui",
+    "Yan-Yan Chu",
+    "Xianjun Qu"
+   ],
+   "abstract": "Insulin-like growth factor 1 receptor (IGF1R), which is implicated in cancer progression, can translocate into nucleus. However, we lack a complete understanding of the mechanism and consequence of IGF1R nuclear translocation. In this study, we describe a novel mechanism by which nuclear IGF1R (nIGF1R) promotes tumorigenesis in hepatocellular carcinoma. Upon ligand binding, IGF1R undergoes SUMOylation and is subsequently translocated into the nucleus. In the nucleus, IGF1R displaces Smad ubiquitin regulatory factor 2 (Smurf2) from enhancer of zeste homolog 2 (EZH2). Displacement occurs by phosphorylation of IGF1R at Tyr 1161/1165/1166 which triggers flipping of the IGF1R A-loop toward the RNA-binding helix of EZH2. This conformational change causes preferential binding of IGF1R with the RNA-binding helix of EZH2 by competition between IGF1R and the HECT C-lobe of Smurf2. Disruption of Smurf2–EZH2 complex prevents degradation of EZH2 and leads to the accumulation of the facultative repressive histone marker H3K27me3, which in turn promotes cancer progression. The suboptimal effectiveness of current EZH2 inhibitors highlights the need for alternative strategies to increase their therapeutic efficacy.",
+   "url": "https://doi.org/10.1073/pnas.2611194123",
+   "published": "2026-11-30",
+   "id": "59f79662f7ad",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "474d83543069": {
+   "doi": "10.1073/pnas.2611401123",
+   "title": "Models and metrics are not enough: How data marketplaces can help close the biodiversity information gap",
+   "authors": [
+    "Neha Hulkund",
+    "Alexandra Swanson",
+    "Owen Dehmler-Buckley",
+    "Karl Burkart",
+    "Melissa Chapman",
+    "Sara Beery"
+   ],
+   "abstract": "Effective biodiversity conservation depends on comprehensive information about species distributions, ecosystem condition, and environmental change. Despite decades of investment through public monitoring programs, citizen science initiatives, and research institutions, the global biodiversity data landscape remains fragmented, geographically biased, and systematically incomplete, with existing infrastructure chronically underfunded relative to monitoring requirements and goals. Data marketplaces, mechanisms facilitating exchange of data products between producers and consumers, represent a potential mechanism to increase biodiversity information. Through careful governance structures, commercially funded data collection could fill critical data gaps. However, market-driven data collection functions effectively only when data quality directly influences financial or reputational outcomes. We characterize the conditions under which a biodiversity data marketplace could effectively drive the quantity and quality of information by analyzing potential data producers and consumers along two axes: economic incentives for improved biodiversity information and financial capacity to purchase data. This framework identifies four distinct market contexts: 1) aligned incentives supporting emerging marketplaces, 2) resource-constrained but motivated actors requiring methods to optimize information gain per unit cost, 3) well-funded actors purchasing data for regulatory compliance, where improved accuracy requires regulatory pressure, 4) actors with neither economic incentives nor financial capacity, who would only contribute if incentive structures change. We discuss the complementary roles of public infrastructure and curiosity-driven research in generating biodiversity information, and emphasize that successfully implementing biodiversity data marketplaces will require development of data governance platforms, standardized valuation frameworks, and regulatory standards that align commercial incentives with conservation objectives.",
+   "url": "https://doi.org/10.1073/pnas.2611401123",
+   "published": "2026-11-30",
+   "id": "474d83543069",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "3e35c99742b6": {
+   "doi": "10.1073/pnas.2613259123",
+   "title": "EF-G can initiate early translocation events independent of GTP hydrolysis",
+   "authors": [
+    "Emily J. Rundlet",
+    "S. Kundhavai Natchiar",
+    "Alexander G. Myasnikov",
+    "Mikael Holm",
+    "Jose L. Alejo",
+    "Jendrik Boothby-Hentschel",
+    "Roger B. Altman",
+    "Scott C. Blanchard"
+   ],
+   "abstract": "The elongation phase of protein synthesis comprises repetitive cycles of rapid and efficient translocation of transfer RNA (tRNA) and messenger RNA (mRNA) cargo through the ribosome, in discrete codon increments, as amino acids are sequentially added to nascent proteins. The translocation mechanism entails coordinated, large-scale conformational changes in the ribosome, tRNAs, and the GTPase translation elongation factor, EF-G. Although guanosine triphosphate (GTP) hydrolysis greatly accelerates translocation, the energetic contributions of hydrolysis to cargo movement have yet to be fully resolved. Here, we employ single-molecule fluorescence resonance energy transfer and cryogenic electron microscopy (cryo-EM) to investigate translocation in the presence of the slowly hydrolyzable GTP analogue, GTPγS. The resulting structures of EF-G-bound intermediates define the conformational transitions accessible without the chemical energy released from GTP hydrolysis. Our findings reveal that EF-G(GTPγS) binding is sufficient to release contacts between the small subunit decoding center of the ribosome and the peptidyl-tRNA anticodon–mRNA codon pair that allow the initiation of mRNA and tRNA movement as well as complete translocation of the peptidyl-tRNA elbow relative to the large ribosomal subunit. We conclude from these data that the energy of EF-G binding in its active, GTP-bound conformation, together with intrinsic dynamic properties of the ribosome, supports early stages of translocation, whereas the chemical energy released from GTP hydrolysis predominantly contributes to transitions downstream in the translocation reaction.",
+   "url": "https://doi.org/10.1073/pnas.2613259123",
+   "published": "2026-11-30",
+   "id": "3e35c99742b6",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "52aba85683d7": {
+   "doi": "10.1073/pnas.2614799123",
+   "title": "Paleomagnetic evidence suggesting atmospheric Hadley Cells at 3.4 Ga",
+   "authors": [
+    "Alec R. Brenner",
+    "Emily J. Stoll",
+    "Hannes Stengel",
+    "Nadja Drabon",
+    "David A. D. Evans",
+    "Aleksey V. Smirnov"
+   ],
+   "abstract": "Present-day atmospheric circulation centers on the Hadley Cells, which are responsible for arid climates at subtropical latitudes due to sinking dry air at their boundaries. Paleomagnetic data from evaporite deposits suggest these arid belts existed at least 2 billion years ago (Ga); older evidence has been lacking. We report paleomagnetic data backed by a suite of robust age constraints (reversal and fold tests) bracketing Earth’s oldest regional-scale coastal carbonate platform with features typically interpreted as evaporites, the 3.4 Ga Strelley Pool Formation (SPF) (East Pilbara Craton, Western Australia). We find a 16.8 ± 3.5° paleolatitude for the SPF, in agreement with the arid latitude belts expected on a faster-rotating early Earth. This is the earliest known example of a craton drifting into the arid belts, so the simultaneous appearance of the earliest likely carbonate platform and possible evaporites may suggest, with caveats, persistence of the Hadley circulation since at least 3.4 Ga.",
+   "url": "https://doi.org/10.1073/pnas.2614799123",
+   "published": "2026-11-30",
+   "id": "52aba85683d7",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "df7c86ab1a58": {
+   "doi": "10.1073/pnas.2616353123",
+   "title": "The Great Atlantic Sargassum Belt’s contribution to deep carbon export",
+   "authors": [
+    "Linda A. Amaral-Zettler",
+    "Erik R. Zettler",
+    "Magalie Baudrimont",
+    "Sam G. van Duivenvoorde",
+    "Mar Fernández-Méndez",
+    "Federico Gigli",
+    "Elizabeth Gower",
+    "Marine Guilbaud",
+    "Debora Héroin",
+    "Chuanmin Hu",
+    "Eden Magaña-Gallegos",
+    "Darshika Manral"
+   ],
+   "abstract": "Increasing amounts of the brown seaweed Sargassum have been found in the Great Atlantic Sargassum Belt (GASB) extending from the western coast of Africa to the Gulf of Mexico since 2011. Attention has focused on stranding impacts, but how much Sargassum reaches the seafloor and its contribution to carbon export and sequestration are relatively unknown. We provide in situ estimates of Sargassum biomass from the surface to the seafloor during an expedition transiting the GASB in 2024. Using simultaneous satellite imagery, shipboard camera surveys, and net tows, we estimated wet biomass on the sea surface of 3.3 to 5.5 metric tons (t) km −2 . In high density regions, subsurface traps estimated up to 4.8 t km −2 d −1 sinking Sargassum and benthic camera surveys showed 17.0 t km −2 Sargassum accumulated on the seafloor. This translates into an average of 380 mg of carbon m −2 , over three times the average for this region based on previous studies. Our study highlights the export of Sargassum to the seafloor below the GASB and its important contribution to carbon export in the tropical Atlantic.",
+   "url": "https://doi.org/10.1073/pnas.2616353123",
+   "published": "2026-11-30",
+   "id": "df7c86ab1a58",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "bc0e102ac2c7": {
+   "doi": "10.1073/pnas.2621346123",
+   "title": "Monarch butterfly Na + /K + -ATPase substitutions match plant chemical defense of their dominant milkweed host species",
+   "authors": [
+    "Xuening Zhang",
+    "Paola Rubiano-Buitrago",
+    "Kelley F. Slimon",
+    "Amy P. Hastings",
+    "Marcello Favela",
+    "Noah K. Whiteman",
+    "Anurag A. Agrawal"
+   ],
+   "abstract": "Convergent evolution at the same molecular positions is often interpreted as evidence of predictable adaptation, yet whether alternative substitutions at these conserved sites indicate local adaptation remains unresolved. Many insect lineages feeding on milkweeds have independently evolved substitutions at the same three amino acid positions in their Na + /K + -ATPases, providing resistance to milkweeds’ toxic cardenolides. Here we investigate whether the monarch butterfly’s particular substitutions (111V, 119S, 122H) reflect specific adaptation to their dominant host plants. We found that the monarch’s amino acid substitutions conferred stronger enzymatic resistance to the chemical defense of their four dominant milkweed hosts relative to minor hosts. Genome-edited Drosophila with VSH also showed rescued survival and growth on diets spiked with extracts of the dominant, but not minor, milkweed hosts. Minor milkweed hosts inhibited sensitive and resistant enzymes equally and decreased organismal performance of sensitive and resistant fly lines equally. The in vitro and in vivo advantage on dominant hosts was explained by cardenolide composition, not by cardenolide concentration or uptake into the body. Both fly lines showed low levels of toxin sequestration, accumulating cardenolides proportional to their concentration in diverse milkweed-spiked diets. In sum, the monarch’s resistance substitutions closely match the defense chemistry of their dominant milkweed hosts, without altering toxin sequestration. Together, cardenolides and other specialized metabolites in host plants have likely created a selective environment that has shaped the specific substitutions in Na + /K + -ATPases across specialized herbivores. Alternative substitutions at convergent positions may allow fine-tuning of molecular adaptation to the ecological agents of natural selection.",
+   "url": "https://doi.org/10.1073/pnas.2621346123",
+   "published": "2026-11-30",
+   "id": "bc0e102ac2c7",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "6b1b64fca6df": {
+   "doi": "10.1073/pnas.2621377123",
+   "title": "Apparent bistability masks resilience in the boreal forest",
+   "authors": [
+    "Lucia S. Layritz",
+    "Carl Boettiger",
+    "Ilya Pavlyukevich",
+    "Christian Kuehn",
+    "Anja Rammig"
+   ],
+   "abstract": "The potential existence of tipping points is a major concern in climate and ecological research. Bimodal distributions of ecological states are widely interpreted as evidence of bistability and a system at risk of tipping irreversibly between alternative stable states, based on mathematical methods assuming small Gaussian noise and quasi-equilibrium dynamics. We show that alternative dynamical models can produce identical observational signatures while reaching fundamentally different conclusions about resilience and tipping risk. Using the boreal forest as an example, we contrast a range of parameterizations of the seminal double-well potential against the process-based vegetation model Lund-Potsdam-Jena General Ecosystem Simulator (LPJ-GUESS): a standard version, and alternatives featuring different types of heavy-tailed noise processes and a ghost attractor to represent large disturbances and slow recovery. All models produce structurally similar bimodal distributions, but the temporal dynamics of LPJ-GUESS more closely resemble the heavy-tailed model with the ghost attractor. Under the same analytical framework, this would imply substantially greater resilience and more distant tipping risk than the standard approach suggests. We thus caution that applying the standard double-well framework without sufficient ecological justification risks systematically mischaracterizing the stability of complex ecosystems. We therefore call for hypothesis-driven, ecologically-informed reassessment of tipping point claims wherever large disturbances and slow recovery dominate system dynamics.",
+   "url": "https://doi.org/10.1073/pnas.2621377123",
+   "published": "2026-11-30",
+   "id": "6b1b64fca6df",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "11007be103f5": {
+   "doi": "10.1073/pnas.2621924123",
+   "title": "Mapping the thermodynamic landscape of Ni-Ga catalysts across alloyed and phase-separated states",
+   "authors": [
+    "Margareth S. Baidun",
+    "Alexander A. Kolganov",
+    "Anastassia N. Alexandrova",
+    "Evgeny A. Pidko"
+   ],
+   "abstract": "Identifying the active state of heterogeneous catalysts under working conditions remains a central challenge in both experimental and computational catalysis. While fluxionality and catalyst restructuring under reaction conditions are now widely accepted, it remains poorly understood how catalytic function should be assigned across the ensemble of thermodynamically accessible structures. In this work, we construct grand-canonical phase diagrams for a series of Ni-Ga catalyst models spanning Ni-rich, Ga-rich, and alloyed compositions. By sampling thousands of structures differing in configurations and stoichiometries, we map the thermodynamically accessible states across the chemical space relevant to catalyst operation. The resulting thermodynamic landscape reveals that while the alloyed Ni 5 Ga 3 phase is favored under activation conditions (600 ° C, 1 atm H 2 , assumed p H 2 O = 10 − 6 atm), the reaction conditions (200 ° C, 1 atm total pressure, 1:3 CO 2 :H 2 , assumed 1% conversion) place the system near a phase boundary where alloyed and phase-separated structural motifs become thermodynamically competitive. Rather than transitioning between two well-defined structural states, the catalyst evolves through a densely populated landscape of intermediate configurations connecting the activated alloyed phase to the phase-separated thermodynamic minimum under reaction conditions. This picture raises a central challenge for catalyst characterization: predicting how catalyst structure evolves across the thermodynamic landscape when multiple structural motifs remain competitive under reaction conditions. Addressing this problem will require computational approaches capable of connecting thermodynamically accessible catalyst states through grand-canonical kinetics under reaction conditions.",
+   "url": "https://doi.org/10.1073/pnas.2621924123",
+   "published": "2026-11-30",
+   "id": "11007be103f5",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "137f19d4c620": {
+   "doi": "10.1073/pnas.2623680123",
+   "title": "Phase-resolved velocimetry reveals turbulence and drag modulation in wall-bounded dense emulsions",
+   "authors": [
+    "Yaning Fan",
+    "Yi-Bao Zhang",
+    "Lu Li",
+    "Chao Sun"
+   ],
+   "abstract": "Turbulent emulsions, a subject of central importance in industrial and natural processes, and in our daily lives, have long remained shrouded in mystery owing to the intricate intra- and interphase interactions, and to optical opacity as a result of the numerous two-phase interfaces. Based on refractive index matching, we here develop a phase-resolved particle tracking velocimetry technique to simultaneously measure the velocities in the dispersed and continuous phases in wall-bounded dense turbulent emulsions. We find that droplets preserve the large-scale pattern and wavelength, while narrowing the high-speed regions and suppressing the superimposed small-scale vortices. Phase-resolved measurements reveal a persistent velocity lag between the two phases in the near-wall region and nearly identical velocity in the bulk region. The lag strengthens and extends farther from the wall with increasing volume fraction, steepening the velocity gradient near the wall and enhancing global drag. These observations motivate a two-region description in which a droplet affected near-wall layer is separated by a virtual wall from a homogeneous bulk emulsion. The resulting phenomenological model predicts the drag across the investigated Reynolds numbers and at dispersed-phase volume fractions up to 40 % . Our study opens the way to explore the coupling dynamics between turbulent flow and droplets, and provides insights into the turbulence and drag modulation mechanism by dispersed phases.",
+   "url": "https://doi.org/10.1073/pnas.2623680123",
+   "published": "2026-11-30",
+   "id": "137f19d4c620",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "43c64c15e65c": {
+   "doi": "10.1073/pnas.2625439123",
+   "title": "Study of the ICOM-dependent lateral regulation of the B cell antigen receptor",
+   "authors": [
+    "Kathrin Kläsener",
+    "Yaneth Ortiz",
+    "Maya Marita Dierig",
+    "Pitter F. Huesgen",
+    "Michael Reth"
+   ],
+   "abstract": "The recently established cryo-electron microscopic structures of the IgM-class B cell antigen receptor (IgM-BCR) show that the membrane-bound immunoglobulin and the Igα/Igβ (CD79a/CD79b) heterodimer form a 1:1 complex that is stabilized by interactions of the four transmembrane domains (TMD) within the membrane [Y. Dong et al. , Nature 612 , 156–161 (2022); Q. Su et al. , Science 377 , 875–880 (2022)]. A closer examination of this asymmetric four-helix bundle structure showed that one of the TMD sequences, specifically that of CD79b, contains an evolutionarily conserved leucine zipper motif that is accessible for lateral interactions. This “immunoreceptor coupling and organization motif” (ICOM) is found within the TMDs of all immunoreceptors and many other receptor classes [M. Reth, Front. Immunol. 14 , 1253412 (2023)]. Here we present a mutational analysis of the CD79b TMD sequence, demonstrating that the CD79b ICOM-interface has an impact on expression and proper regulation of the human IgM-BCR. Our study suggests that the IgM-BCR forms autoinhibited homodimers and signal-amplifying IgM-BCR/CD19 heterodimers via an ICOM-based interaction on resting and activated B cells, respectively. Specifically, we show that an ICOM mutant with defective homodimerization is hyperactive, whereas a mutant with a disulfide-bridge-stabilized homodimer is signaling defective. Thus, BCR activation does not involve a monomer-to-dimer transition as predicted by the prevailing cross-linking model but rather a homodimer dissociation and subsequent heterodimer formation.",
+   "url": "https://doi.org/10.1073/pnas.2625439123",
+   "published": "2026-11-30",
+   "id": "43c64c15e65c",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "73f324ef4d81": {
+   "doi": "10.1073/pnas.2626023123",
+   "title": "Captivity drives major brain expansion in mice",
+   "authors": [
+    "Rémi Giro",
+    "Eli Amson",
+    "Anthony Herrel",
+    "Gabriel S. Ferreira",
+    "Christina Kyriakouli",
+    "Rémi Allio",
+    "François Bonhomme",
+    "Sebastien J. Puechmaille",
+    "Cécile Molinier",
+    "Quentin Martinez"
+   ],
+   "abstract": "Captivity and inbreeding are known to affect both the phenotype and fitness of organisms. In mammals, the brain, central to sensory, cognitive, and motor functions, may be particularly sensitive to such influences. However, the potential effects of captivity and inbreeding on brain morphology remain poorly understood. To address this question, we analyzed a unique dataset comprising a wild-derived mouse strain maintained in captivity for nearly 50 y. Using X-ray micro-Computed Tomography and deep learning segmentation, we compared brain endocasts from these long-term captive mice, wild-caught individuals, and the first captive-born generation. Our results reveal a significant impact of captivity on both the absolute and relative volumes of the brain endocast. Specifically, we observed a progressive and significant increase in relative brain endocast volume along a gradient from wild mice, to first-generation captive mice, to individuals bred in captivity for 50 y. In contrast, a significant difference in absolute brain volume was only detected between wild mice and those from the 50-y captive population. Compared to wild individuals, the 50-y captive group exhibited increases of 8%, 7%, and 13% in absolute brain endocast volume, relative brain endocast volume, and encephalization quotient, respectively. This progressive gradient of brain expansion from wild to long-term captive mice indicates that the process likely reflects both developmental plasticity and heritable change. This study offers one of the few empirical demonstrations that captivity can drive brain expansion, potentially mediated by resource availability.",
+   "url": "https://doi.org/10.1073/pnas.2626023123",
+   "published": "2026-11-30",
+   "id": "73f324ef4d81",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "b19995092150": {
+   "doi": "10.1073/pnas.2626552123",
+   "title": "Silver geochemistry reveals persistent regional differences in Asia during early modern global trade",
+   "authors": [
+    "Tian Liu",
+    "Zhiyan Liu",
+    "Mingmin Zhu",
+    "Agnese Benzonelli",
+    "Suhui Liu",
+    "Yujia Deng",
+    "Keli Gao",
+    "Cheng Zhang",
+    "Yong Peng",
+    "Marcos Martinón-Torres",
+    "Siran Liu"
+   ],
+   "abstract": "Silver played a central role in linking China to early modern global trade, yet the sources of silver circulating in China and the course of their transformation remain contested. Using large-scale compositional data from silver assemblages across East Asia, the Americas, and European maritime networks, this study examines patterns of silver circulation from the late Ming into the early Qing period. Mahalanobis-distance comparisons show that the Chinese silver examined here remained generally closer in composition to the Japanese reference materials across the Ming–Qing transition. Latin American affinities are already evident in some late-Ming coastal objects, whereas most inland assemblages cluster more closely around the Japanese reference field. Latin American affinities are more prominent in the sampled early-Qing coastal group than in the late-Ming assemblage as a whole, although Japanese affinities remain evident. These findings highlight the importance of East Asian maritime networks in sustaining the circulation of Japanese silver in China. Dutch East India Company (VOC) trade and Dutch–Iberian rivalry helped shape access to American bullion, while accumulated stocks and repeated recycling moderated the effects of changing overseas supplies. The growing importance of American silver is therefore best understood as a gradual and regionally differentiated process. Regional trade and circulation provide an important link between global bullion flows and China’s monetary experience during the seventeenth-century.",
+   "url": "https://doi.org/10.1073/pnas.2626552123",
+   "published": "2026-11-30",
+   "id": "b19995092150",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "b54bb70f3a58": {
+   "doi": "10.1073/pnas.2627574123",
+   "title": "Satellite observations and causal inference reveal substantial health toll of oil-induced land contamination",
+   "authors": [
+    "Runmin Dong",
+    "Bin Chen",
+    "Jiafu An",
+    "Chen Lin",
+    "Peng Gong"
+   ],
+   "abstract": "Oil-induced land contamination (OLC) causes severe environmental degradation and poses substantial hazards to health. We study how OLC affects pediatric health by combining a satellite-derived deep-learning inventory of OLC in Nigeria (2016–2023) with geocoded Demographic and Health Surveys. Our study uncovers the spatiotemporal patterns of this widespread pollution, demonstrating that official oil spill records capture only a marginal fraction of the true contamination extent, leaving approximately 96 to 99% of annual satellite-derived OLC areas entirely unrecorded. Environmentally, OLC degraded over 476.79 km 2 of mangroves, exposing ~1.63 million people lived nearby. To assess the health burden associated with waterborne pollution, we introduce a river network model comparing downstream communities with upstream communities. We find that OLC significantly increases the risk of acute diarrhea and infant mortality downstream. Crucially, our results show that these impacts are driven by waterborne transmission and exacerbated by lacking clean water infrastructure, rather than a simple proximity effect. Furthermore, OLC-driven premature mortality introduces a survivor bias that can obscure hematological damage in surviving children. These findings suggest that risk assessments relying solely on spatial distance may underestimate actual environmental health threats if baseline infrastructure and mortality selection are not adequately considered. Interventions should prioritize targeted clean water provisions alongside dynamic hydrology-based public health measures. Our framework offers an objective, satellite-based tool for policymakers to monitor environmental injustice and evaluate the efficacy of regulatory interventions.",
+   "url": "https://doi.org/10.1073/pnas.2627574123",
+   "published": "2026-11-30",
+   "id": "b54bb70f3a58",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "9afc47ea924d": {
+   "doi": "10.1073/pnas.2627760123",
+   "title": "Hydrogen sulfide dynamically up-regulates copper uptake and localization",
+   "authors": [
+    "Jutta Diessl",
+    "Joseph Roman",
+    "Roshan Kumar",
+    "David A. Hanna",
+    "Aaron Sue",
+    "Andrew Crawford",
+    "Romika Shokohi",
+    "Anya Parikh",
+    "Ajith Pattammattel",
+    "Andrew Kiss",
+    "Kewei Zhao",
+    "Ajay Larkin"
+   ],
+   "abstract": "The reactivity of copper, an essential micronutrient that undergoes facile cycling between Cu 1+ and Cu 2+ redox states, is carefully controlled within the confines of protein binding sites and by sequestration in storage vesicles, or harnessed to kill pathogens by active pumping of Cu 1+ into phagosomes. We have found that hydrogen sulfide, a signaling metabolite generated in copious quantities at the host–microbiome interface, up-regulates Cu accumulation in diffusely dispersed puncta across the cell, as visualized by X-ray fluorescence microscopy. The Cu is predominantly in the Cu 2+ state with oxygen/nitrogen ligands. Cu import occurs via the noncanonical ZNT1 (SLC30A1) transporter, while export, following sulfide withdrawal, is ATP7A-dependent. Cu accumulates at the apices of colon crypts in a mouse model of elevated sulfide exposure due to SQOR deficiency in the intestinal epithelium, establishing in vivo relevance. Our study reveals that sulfide is a dynamic regulator of the Cu pool, stimulating Cu 2+ influx into highly concentrated puncta.",
+   "url": "https://doi.org/10.1073/pnas.2627760123",
+   "published": "2026-11-30",
+   "id": "9afc47ea924d",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "7d997f02cd2b": {
+   "doi": "10.1073/pnas.2631231123",
+   "title": "25 years of COMPASS: Histone H3K4 methylation-dependent and -independent functions in gene expression, development, and disease",
+   "authors": [
+    "Zibo Zhao",
+    "Ali Shilatifard"
+   ],
+   "abstract": "Complex of Proteins Associated with Set1 (COMPASS) was first identified in 2001 by our laboratory as the complex responsible for histone H3 lysine 4 (H3K4) methylation in yeast (Figure 1). Since then, the continued discovery and characterization of H3K4 methyltransferases in the highly conserved COMPASS family have transformed our understanding of how chromatin mediates regulation of gene expression across eukaryotes. In this inaugural article, we present the current understanding of human COMPASS biology and H3K4 methylation as the field reaches its 25th year, highlighting the role of COMPASS as an epigenetic regulator in development and disease. We discuss distinct roles that have been identified for the six mammalian COMPASS methyltransferase family complexes and how these have been established as critical regulators of transcription, enhancer activity, and cell identity. We also highlight recent studies that have begun to establish noncanonical, catalytic-independent roles for the COMPASS family in transcriptional scaffolding, genome stability, and metabolic regulation. Importantly, genetic alterations affecting COMPASS components are among the most frequent mutations found in human cancers, and they also drive a range of developmental disorders; we therefore discuss gaps in knowledge regarding roles for COMPASS in these contexts, as well as opportunities for therapeutic development.",
+   "url": "https://doi.org/10.1073/pnas.2631231123",
+   "published": "2026-11-30",
+   "id": "7d997f02cd2b",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "b34e99252653": {
+   "doi": "10.1073/pnas.2631358123",
+   "title": "Errors in AI and human reasoning",
+   "authors": [
+    "Russell E. B. Johnson-Laird",
+    "Philip N. Johnson-Laird"
+   ],
+   "abstract": "AIs based on large language models (LLMs) struggle with spatial and common-sense inferences. We carried out an experiment to examine the deductions of five well-known AIs: Claude Opus 4.6; DeepSeek 3.2; Gemini 3.1; GPT 5.1; and Grok 4.2, in inferences that contrasted differences between contemporary logics and human reasoning. These differences had occurred in experiments corroborating a theory that humans construct mental models of the possibilities that premises describe. Logics cannot draw only sensible conclusions, because a countable infinity of nonsensical ones follow from any premises. But humans can. They draw conclusions that preserve the premises’ possibilities in minimal descriptions of intuitive models, but they may deliberate to construct models that can yield correct conclusions. These results led us to examine the AIs’ deductions in six domains. For three of them, the AIs seldom drew human inferences (2.5%). They accepted conclusions introducing new possibilities. They did not make systematic fallacies that are compelling for humans. And they rejected inferences in which the possibility of an event implies the possibility of its nonoccurrence. For the other three sorts of inference, the AIs quite often (30%) produced human responses. They accepted immediate inferences, not about events, but states, e.g., he likes soup or salad; therefore, he likes soup. They made deductions from counterfactual clauses. And they all accepted human inferences about possibilities. Overall, the AIs output mostly logical deductions, they sometimes output human inferences, and four of them made one or more outright errors in deduction.",
+   "url": "https://doi.org/10.1073/pnas.2631358123",
+   "published": "2026-11-30",
+   "id": "b34e99252653",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "418ec4da69d6": {
+   "doi": "10.1073/pnas.2632495123",
+   "title": "Evolution of protein regulation in the vertebrate glucose sensor",
+   "authors": [
+    "S. Shirin Kamalaldinezabadi",
+    "Joshua I. Santiago",
+    "Johanna E. Papa",
+    "Yu Wang",
+    "Patrick A. Frantom",
+    "Hong Li",
+    "Robert Silvers",
+    "A. Carl Whittington",
+    "Brian G. Miller"
+   ],
+   "abstract": "Protein regulation is essential for cellular function and misregulation commonly causes disease. Despite this fact, we know little about how new regulatory strategies first emerge and how they evolve to act in concert to control complex physiological processes. Glucokinase (GCK), the body’s glucose sensor, lies at the heart of vertebrate glucose homeostasis and its activity is tightly controlled by multiple regulatory mechanisms. In the pancreas and liver, GCK is regulated by a unique form of monomeric allostery originating from the unliganded enzyme’s conformational dynamics. In the liver, GCK and glucokinase regulatory protein (GKRP) form an inhibitory protein–protein interaction that sequesters GCK within the hepatocyte nucleus. Using a vertical, evolutionary approach, we resurrected extinct GCKs and GKRPs along correlated evolutionary trajectories. Using enzyme kinetics, limited proteolysis, hydrogen–deuterium exchange, high resolution NMR, and X-ray crystallography we determined the historical and molecular origins of protein regulation. Prior to the emergence of jawed vertebrates, a nonregulated GCK ancestor underwent a conformational expansion leading to monomeric allostery. This conformation includes an intrinsically disordered substrate binding loop. Paradoxically, the emergence of disorder did not require sequence change in the loop. The unique GCK conformation also exposed a hydrophobic cleft. In the jawed vertebrate GKRP ancestor, a de novo loop insertion enabled exaptation of the preexisting hydrophobic patch in GCK. Our results demonstrate how multiple, distinct regulatory strategies can arise at a central homeostatic control point through evolutionary addition of novel conformations. Additionally, our results provide a general mechanism for the emergence of heteromeric protein–protein interactions.",
+   "url": "https://doi.org/10.1073/pnas.2632495123",
+   "published": "2026-11-30",
+   "id": "418ec4da69d6",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "be71839694df": {
+   "doi": "10.1073/pnas.2634309123",
+   "title": "Neuromuscular resilience in a changing world",
+   "authors": [
+    "William V. Smith",
+    "Stefan R. Pulver"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2634309123",
+   "published": "2026-11-30",
+   "id": "be71839694df",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "1160e9e81036": {
+   "doi": "10.1073/pnas.2636196123",
+   "title": "Crotonate, a new memory enhancer?",
+   "authors": [
+    "Sidney Vafaie-Partin",
+    "Bruce D. Carter"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2636196123",
+   "published": "2026-11-30",
+   "id": "1160e9e81036",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "e43ca90982e8": {
+   "doi": "10.1073/pnas.2636966123",
+   "title": "Quick on the uptake: How eavesdropping plants respond to herbivore-damaged neighbors",
+   "authors": [
+    "Robert A. Raguso"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2636966123",
+   "published": "2026-11-30",
+   "id": "e43ca90982e8",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "bc37a65e43b2": {
+   "doi": "10.1038/s41467-026-80377-z",
+   "title": "Metasurface accelerated neural networks for gaze estimation in AR and VR",
+   "authors": [
+    "Yiying Dong",
+    "Zhuo Liu",
+    "Ruiqi Liang",
+    "Jinze He",
+    "Xinyuan Xue",
+    "Xiaokai Li",
+    "Sheng Liu",
+    "Yuanmu Yang"
+   ],
+   "abstract": "Nature Communications, Published online: 01 December 2026; doi:10.1038/s41467-026-80377-z Efficient gaze estimation is important for augmented and virtual reality. Here, the authors demonstrate MetaGaze, a metasurface-based neural network that performs optical feature extraction to reduce digital computation for eye segmentation and gaze estimation.",
+   "url": "https://www.nature.com/articles/s41467-026-80377-z",
+   "published": "2026-12-01",
+   "id": "bc37a65e43b2",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "9ea94c41111c": {
+   "doi": "10.1038/s41467-026-79769-y",
+   "title": "Mesophotic refugia for reef corals under past climatic changes",
+   "authors": [
+    "Lewis A. Jones",
+    "Danijela Dimitrijević",
+    "Markus Aretz",
+    "Francesca R. Bosellini",
+    "Juan C. Braga",
+    "Clara Diaz",
+    "Elizabeth M. Dowding",
+    "Kenneth Johnson",
+    "Wolfgang Kiessling",
+    "Bernard Lathuilière",
+    "Anna Merkel",
+    "Kyle Morgan"
+   ],
+   "abstract": "Nature Communications, Published online: 01 December 2026; doi:10.1038/s41467-026-79769-y Mesophotic coral ecosystems seem to be faring better against climate change than their euphotic counterparts. Here, authors argue we must look to the geological past to test whether mesophotic environments offer genuine long-term refuge for corals.",
+   "url": "https://www.nature.com/articles/s41467-026-79769-y",
+   "published": "2026-12-01",
+   "id": "9ea94c41111c",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "f404e21ecc30": {
+   "doi": "10.1038/s41467-026-79729-6",
+   "title": "Deciphering the substituent effect on charge transport in solid-state framework lattice",
+   "authors": [
+    "Mingyu Yang",
+    "Xinyi Zhou",
+    "Xiuxiu Zhang",
+    "Junjun Tan",
+    "Lizhou Yang",
+    "Chao Yang",
+    "Weiren Cheng",
+    "Wei Hu",
+    "Zheng Meng"
+   ],
+   "abstract": "Nature Communications, Published online: 01 December 2026; doi:10.1038/s41467-026-79729-6 A series of 2D conductive metal-organic frameworks reveals how substituents control charge transport in solid-state framework lattice, leading to a descriptor that links molecular structure to conductivity and enables more rational materials design.",
+   "url": "https://www.nature.com/articles/s41467-026-79729-6",
+   "published": "2026-12-01",
+   "id": "f404e21ecc30",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "7f344f6df48e": {
+   "doi": "10.1038/s41467-026-79670-8",
+   "title": "Postnatal antibiotic exposure and a NICU outbreak drive nasopharyngeal microbiota development in preterm infants",
+   "authors": [
+    "Polona Rajar",
+    "Achal Dhariwal",
+    "Gabriela Salvadori",
+    "Heidi Aarø Åmdal",
+    "Dag Berild",
+    "Ulf R. Dahle",
+    "Drude Fugelseth",
+    "Gorm Greisen",
+    "Ulrik Lausten-Thomsen",
+    "Ola Didrik Saugstad",
+    "Fernanda Cristina Petersen",
+    "Kirsti Haaland"
+   ],
+   "abstract": "Nature Communications, Published online: 01 December 2026; doi:10.1038/s41467-026-79670-8 Here, by tracking the nasopharyngeal microbiome of preterm infants, the authors capture an unexpected Serratia marcescens outbreak with persistent colonization in over 90% of post-outbreak infants at six months corrected age, while antibiotics reduced microbial diversity and stability.",
+   "url": "https://www.nature.com/articles/s41467-026-79670-8",
+   "published": "2026-12-01",
+   "id": "7f344f6df48e",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "ea7a40e931d0": {
+   "doi": "10.1038/s41467-026-80256-7",
+   "title": "Harnessing endogenous tissue forces for self-powered electrical stimulation-driven maturation and therapeutic enhancement of spinal cord organoids",
+   "authors": [
+    "Xinzhao Jiang",
+    "Wei Wang",
+    "Qiangqiang Guo",
+    "Wenbo Wang",
+    "Jiannan Mao",
+    "Ziang Li",
+    "Liang Zhou",
+    "Jie Wu",
+    "Zhengxia Ni",
+    "Jie Meng",
+    "Changdong Cui",
+    "Yiwei Zhu"
+   ],
+   "abstract": "Nature Communications, Published online: 01 December 2026; doi:10.1038/s41467-026-80256-7 Human spinal cord organoids (hSCOs) have emerged as valuable models for studying spinal cord development and disease, but their translational applicability remains limited by high costs, extended culture times, and inefficient maturation. In this study, the authors introduce size-controllable piezoelectric hydrogel microbeads (PMBs) that convert mechanical forces generated during organoid growth into self-powered bioelectrical stimulation, thereby enhancing hSCO differentiation and maturation. Importantly, PMB-stimulated hSCOs exhibit superior graft integration and improve functional recovery following transplantation in a spinal cord injury model, highlighting their therapeutic potential.",
+   "url": "https://www.nature.com/articles/s41467-026-80256-7",
+   "published": "2026-12-01",
+   "id": "ea7a40e931d0",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "8cf15889907c": {
+   "doi": "10.1038/s41467-026-79801-1",
+   "title": "Protein O -fucosylation mediated by SPINDLY regulates mucilage cellulose synthesis in Arabidopsis",
+   "authors": [
+    "Anming Ding",
+    "Qingyun Li",
+    "Zhijie Li",
+    "Bo Yang",
+    "Ning Yan",
+    "Xianfeng Tang",
+    "Weifeng Wang"
+   ],
+   "abstract": "Nature Communications, Published online: 01 December 2026; doi:10.1038/s41467-026-79801-1 Post-translational modifications can regulate cellulose synthase activity. Here, the authors show that O-fucosylation of the cellulose synthase interactor TRM4 by SPINDLY modulates cellulose deposition in the mucilage of Arabidopsis seeds.",
+   "url": "https://www.nature.com/articles/s41467-026-79801-1",
+   "published": "2026-12-01",
+   "id": "8cf15889907c",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "1bb8578aa166": {
+   "doi": "10.1038/s41467-026-79834-6",
+   "title": "Power scaling of extreme-ultraviolet laser beam via actively controllable multi-spot high-harmonic generation in crystalline solids",
+   "authors": [
+    "Jungyoon Kim",
+    "Seungjai Won",
+    "Yungeun Oh",
+    "San Kim",
+    "Younggeun Lee",
+    "Seunghwoi Han",
+    "Young-Jin Kim"
+   ],
+   "abstract": "Nature Communications, Published online: 01 December 2026; doi:10.1038/s41467-026-79834-6 While characterised by several advantages, high-harmonic generation (HHG) studies in solids are often limited by the material damage threshold. Here, the authors demonstrate HHG within a controllable multi-spot illumination scheme from near infrared driving beams, achieved by means of a spatial light modulator. This provides a remarkable power scaling advantage in the extreme ultraviolet regime.",
+   "url": "https://www.nature.com/articles/s41467-026-79834-6",
+   "published": "2026-12-01",
+   "id": "1bb8578aa166",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-01"
+  },
+  "ba974118fbdf": {
+   "doi": "10.1038/s41467-026-80431-w",
+   "title": "Self-propelled nanoswimmers enrich extracellular vesicles from complex biospecimens",
+   "authors": [
+    "Yongchun Pan",
+    "Lin Li",
+    "Christopher J. Lyon",
+    "Li Yang",
+    "Julian G. Saliba",
+    "Yu Lin",
+    "Zhiyuan Wu",
+    "Minqi Huang",
+    "Mark W. Hurd",
+    "Yue Yang",
+    "Ruixuan Wang",
+    "Xueqin Chen"
+   ],
+   "abstract": "Nature Communications, Published online: 01 December 2026; doi:10.1038/s41467-026-80431-w Extracellular vesicles may aid diagnosis and therapy, but their isolation remains challenging. Here, authors develop reusable enzyme-powered nanoswimmers that rapidly capture and release vesicles from complex samples, supporting cancer biomarker detection and therapeutic vesicle production.",
+   "url": "https://www.nature.com/articles/s41467-026-80431-w",
+   "published": "2026-12-01",
+   "id": "ba974118fbdf",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-01"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-11-30T20:29:50+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-01T16:18:06+00:00",
+   "new": 12,
+   "seen": 12
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-11-30T20:29:54+00:00",
+   "checked": "2026-12-01T16:18:11+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-11-30T20:29:57+00:00",
+   "checked": "2026-12-01T16:18:18+00:00",
    "new": 0,
    "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2026-11-30T20:30:07+00:00",
-   "new": 0,
-   "seen": 2
-  },
-  "restud": {
-   "ok": true,
-   "checked": "2026-11-30T20:30:12+00:00",
+   "checked": "2026-12-01T16:18:23+00:00",
    "new": 0,
    "seen": 1
   },
+  "restud": {
+   "ok": true,
+   "checked": "2026-12-01T16:18:28+00:00",
+   "new": 0,
+   "seen": 0
+  },
   "restat": {
    "ok": true,
-   "checked": "2026-11-30T20:30:17+00:00",
+   "checked": "2026-12-01T16:18:32+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-11-30T20:30:22+00:00",
+   "checked": "2026-12-01T16:18:37+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-11-30T20:30:26+00:00",
+   "checked": "2026-12-01T16:18:41+00:00",
    "new": 0,
-   "seen": 1
+   "seen": 0
   },
   "jep": {
    "ok": true,
-   "checked": "2026-11-30T20:30:30+00:00",
+   "checked": "2026-12-01T16:18:45+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-11-30T20:30:34+00:00",
+   "checked": "2026-12-01T16:18:50+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-11-30T20:30:41+00:00",
+   "checked": "2026-12-01T16:18:55+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-11-30T20:30:46+00:00",
+   "checked": "2026-12-01T16:19:01+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-11-30T20:30:50+00:00",
+   "checked": "2026-12-01T16:19:06+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-11-30T20:30:54+00:00",
-   "new": 0,
-   "seen": 29
+   "checked": "2026-12-01T16:19:11+00:00",
+   "new": 1,
+   "seen": 28
   },
   "jde": {
    "ok": true,
-   "checked": "2026-11-30T20:31:00+00:00",
+   "checked": "2026-12-01T16:19:17+00:00",
    "new": 0,
-   "seen": 78
+   "seen": 79
   },
   "wber": {
    "ok": true,
-   "checked": "2026-11-30T20:31:05+00:00",
+   "checked": "2026-12-01T16:19:21+00:00",
    "new": 0,
    "seen": 0
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-11-30T20:31:09+00:00",
+   "checked": "2026-12-01T16:19:25+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-11-30T20:31:14+00:00",
+   "checked": "2026-12-01T16:19:31+00:00",
    "new": 0,
    "seen": 37
   },
   "jue": {
    "ok": true,
-   "checked": "2026-11-30T20:31:19+00:00",
+   "checked": "2026-12-01T16:19:37+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-11-30T20:31:21+00:00",
+   "checked": "2026-12-01T16:19:38+00:00",
    "new": 0,
    "seen": 25
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-11-30T20:31:21+00:00",
-   "new": 0,
+   "checked": "2026-12-01T16:19:39+00:00",
+   "new": 3,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-11-30T20:31:25+00:00",
+   "checked": "2026-12-01T16:19:43+00:00",
    "new": 0,
    "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-11-30T20:31:26+00:00",
+   "checked": "2026-12-01T16:19:44+00:00",
    "new": 0,
    "seen": 0
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-11-30T20:31:27+00:00",
-   "new": 0,
+   "checked": "2026-12-01T16:19:44+00:00",
+   "new": 2,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-11-30T20:31:27+00:00",
-   "new": 0,
+   "checked": "2026-12-01T16:19:45+00:00",
+   "new": 2,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-11-30T20:31:28+00:00",
+   "checked": "2026-12-01T16:19:45+00:00",
    "new": 0,
-   "seen": 26
+   "seen": 14
   },
   "science": {
    "ok": true,
-   "checked": "2026-11-30T20:31:28+00:00",
+   "checked": "2026-12-01T16:19:46+00:00",
    "new": 0,
    "seen": 35
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-11-30T20:31:31+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-01T16:19:50+00:00",
+   "new": 22,
+   "seen": 22
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-11-30T20:31:33+00:00",
-   "new": 0,
+   "checked": "2026-12-01T16:19:51+00:00",
+   "new": 8,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-11-30T20:31:36+00:00",
+   "checked": "2026-12-01T16:19:55+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-11-30T20:31:41+00:00",
+   "checked": "2026-12-01T16:19:58+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-11-30T20:31:46+00:00",
+   "checked": "2026-12-01T16:20:05+00:00",
    "new": 0,
-   "seen": 4
+   "seen": 1
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-11-30T20:31:50+00:00",
+   "checked": "2026-12-01T16:20:13+00:00",
    "new": 0,
-   "seen": 11
+   "seen": 7
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-11-30T20:31:54+00:00",
+   "checked": "2026-12-01T16:20:18+00:00",
    "new": 0,
    "seen": 2
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-11-30T20:31:56+00:00",
+   "checked": "2026-12-01T16:20:20+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-11-30T20:31:56+00:00"
+ "updated": "2026-12-01T16:20:20+00:00"
 }
