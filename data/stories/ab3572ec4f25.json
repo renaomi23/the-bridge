@@ -1,0 +1,25 @@
+{
+ "id": "ab3572ec4f25",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "",
+  "title": "DP22231 Climate Risk in Dynamic Spatial Equilibrium",
+  "authors": [
+   "Adrien Bilal",
+   "Santiago Franco",
+   "Esteban Rossi-Hansberg"
+  ],
+  "abstract": "We study the economic implications, over time and space, of the aggregate and local risks arising from climate change. We develop a dynamic spatial model of the U.S. economy disaggregated at the county level that features costly forward-looking migration and capital investment decisions, aggregate risk due to uncertain warming trajectories, and local risk due to uncertain exposure to extreme weather. We achieve tractability by leveraging the ‘Master Equation’ representation of the economy. We estimate structural elasticities and county-level damage functions by matching reduced-form estimates linking population, income, and investment to coastal storms and heat waves. We compare two market structures: island capitalists who hold only local capital, and diversified capitalists who hold capital everywhere. Three lessons emerge. Local risk from shifting weather distributions is far larger than aggregate risk from uncertain warming paths in any given year, although the persistence of aggregate risk makes their lifetime costs comparable for exposed investors. Equilibrium responses of capital prices and diversification insure investors against most of this risk. As a result, the welfare cost of climate risk is small relative to the cost of the warming trend itself.",
+  "url": "https://cepr.org/publications/dp22231",
+  "published": "2026-11-29",
+  "id": "ab3572ec4f25",
+  "source": "cepr",
+  "group": "wp",
+  "first_seen": "2026-11-30"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-02",
+ "written_at": "2026-12-02T14:02:00+00:00"
+}

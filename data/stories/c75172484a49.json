@@ -1,0 +1,23 @@
+{
+ "id": "c75172484a49",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1093/wber/lhag040",
+  "title": "Technical Barriers to Trade, Sourcing Decisions, and Innovation: Evidence from India",
+  "authors": [
+   "Mohamed Afifi"
+  ],
+  "abstract": "This paper examines how technical barriers to trade (TBTs) imposed by India affect firms’ sourcing decisions and innovation investments. The analysis focuses on restrictive TBTs identified through WTO Specific Trade Concerns (TBT-STCs). These measures are matched to firm-level panel data on Indian manufacturing firms over the period 1991–2006. Using a staggered difference-in-differences estimator, TBT-STCs trigger an increase in the use of domestic inputs and a weaker decline in reliance on imported intermediates. They also point to a reduction in in-house R&D and an increase in technology-transfer payments. Effects on broader firm performance are limited, with modest declines in exports and no clear response in sales. The effects are heterogeneous: initial importers drive sourcing adjustments, while foreign-owned firms account for the increase in technology-transfer payments. The findings highlight how firms adjust to a restrictive subset of TBTs in a large developing economy.",
+  "url": "https://doi.org/10.1093/wber/lhag040",
+  "published": "2026-11-25",
+  "id": "c75172484a49",
+  "source": "wber",
+  "group": "econ",
+  "first_seen": "2026-11-30"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-02",
+ "written_at": "2026-12-02T14:02:00+00:00"
+}

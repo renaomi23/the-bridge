@@ -3040,7 +3040,7 @@
     "T. Terry Cheung",
     "Han Yang"
    ],
-   "abstract": "",
+   "abstract": "We investigate how transportation networks influence agricultural technology adoption and structural transformation. Our empirical results show that improved transport networks lower non-labor input prices relative to wages and promote the adoption of more productive labor-saving technologies. These changes increase agricultural labor productivity and facilitate structural transformation. In our calibrated model, transportation improvements alone account for a 2.2–2.5 percentage-point decline in India’s agricultural employment share, representing approximately 16–18 percent of the total decline observed in the data. A counterfactual exercise in which farmers cannot choose their technology results in a smaller structural transformation, highlighting the role of farmers’ adoption decision in the process of structural transformation.",
    "url": "https://doi.org/10.1016/j.jinteco.2026.104325",
    "published": "2026-12-01",
    "id": "6a904d5beb5e",
@@ -15002,219 +15002,1100 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-01"
+  },
+  "3f5ba899bc3d": {
+   "doi": "10.1086/744712",
+   "title": "The Impact of Female Teachers on Female Students’ Lifetime Well-Being",
+   "authors": [
+    "David Card",
+    "Ciprian Domnisoru",
+    "Seth Sanders",
+    "Lowell Taylor",
+    "Victoria Udalova"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1086/744712",
+   "published": "2026-12-01",
+   "id": "3f5ba899bc3d",
+   "source": "jpe",
+   "group": "econ",
+   "first_seen": "2026-12-02"
+  },
+  "066ccf9b9f61": {
+   "doi": "10.1086/745133",
+   "title": "Expectation and Wealth Heterogeneity in the Macroeconomy",
+   "authors": [
+    "Tobias Broer",
+    "Alexandre N Kohlhas",
+    "Kurt Mitman",
+    "Kathrin Schlafmann"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1086/745133",
+   "published": "2026-12-01",
+   "id": "066ccf9b9f61",
+   "source": "jpe",
+   "group": "econ",
+   "first_seen": "2026-12-02"
+  },
+  "c7851968848e": {
+   "doi": "10.1093/restud/rdag126",
+   "title": "The Roles of Borrower Private Information and Mortgage Relief Design in Foreclosure Prevention",
+   "authors": [
+    "Lauri Kytömaa"
+   ],
+   "abstract": "I study frictions that prevent financial institutions from granting debt relief to struggling borrowers in the U.S. residential mortgage market. I contribute to a growing literature on selection markets in industrial organization by exploring how asymmetric information, transaction costs, and aid generosity associated with granting debt relief affect mortgage foreclosure outcomes. To disentangle these mechanisms, I introduce a structural model in which banks decide whether to offer debt relief to potentially distressed borrowers when processing relief is costly and borrowers hold private information about their financial well-being. I use my model to estimate the impact of the Federal Home Affordable Modification Program (HAMP) on mortgages originated prior to 2008. I find that HAMP incentive payments decreased foreclosures by 3%, but that information frictions increased total foreclosures by 22% relative to full information. I also find that the level of borrower relief under HAMP was insufficient for preventing 84% of foreclosures.",
+   "url": "https://doi.org/10.1093/restud/rdag126",
+   "published": "2026-12-01",
+   "id": "c7851968848e",
+   "source": "restud",
+   "group": "econ",
+   "first_seen": "2026-12-02"
+  },
+  "bab77f39180e": {
+   "doi": "10.1016/j.jmoneco.2026.104035",
+   "title": "U.S. Monetary policy, macroeconomic news, and the global secular decline of interest rates",
+   "authors": [
+    "Boris Hofmann",
+    "Zehao Li",
+    "Steve Pak Yeung Wu"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jmoneco.2026.104035",
+   "published": "2026-12-01",
+   "id": "bab77f39180e",
+   "source": "jme",
+   "group": "econ",
+   "first_seen": "2026-12-02"
+  },
+  "4d446bbc3ac8": {
+   "doi": "",
+   "title": "DP22238 Strategic Monetary Policy in Open Economies",
+   "authors": [
+    "Louphou Coulibaly",
+    "Charles Engel"
+   ],
+   "abstract": "We examine optimal non-cooperative monetary policy in a two-country New Keynesian setting with complete financial markets and pricing to market for goods. In contrast to the case in which the law of one price holds for goods, currency misalignments are an important consideration even for self-oriented policymakers. Financial markets are critical in the analysis. Under “full” commitment, the optimal policy considers the effects on asset values and hence wealth distribution across countries. Optimal policy under full commitment differs from the “partial” commitment case in which the policy commitment is not made until after asset markets clear. Surprisingly, the optimal targeting rule under strategic policy with full commitment is the same as under cooperative policy. In this setting, changes in state-contingent claim prices offset the wealth a self-oriented policymaker might seek through terms-of-trade manipulation, and we show that there are no gains from cooperation. Although a policy chosen under partial commitment may be desirable from a country’s perspective, the resulting Nash equilibrium yields lower welfare.",
+   "url": "https://cepr.org/publications/dp22238",
+   "published": "2026-12-02",
+   "id": "4d446bbc3ac8",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-02"
+  },
+  "7b3c62b7b1f0": {
+   "doi": "",
+   "title": "DP22237 The Dynamic Effects of Temperature on Human Capital",
+   "authors": [
+    "Yogita Shamdasani",
+    "Kyle Emerick",
+    "Maggie Liu",
+    "Vis Taraz"
+   ],
+   "abstract": "We study how heat exposure across the life cycle affects grade completion using a dynamic framework that considers school enrollment and parental investment. A 10% increase in heat exposure during school years reduces primary, middle and secondary school completion in India by 2.8 to 3.1%. Early-life heat exposure, by contrast, has no detectable effect on grade completion despite reducing school enrollment, consistent with parents compensating for early-life shocks by increasing educational spending. Heat widens the gender gap in human capital: adverse effects on grade completion and enrollment are twice as large for girls, as parents direct compensatory investments towards boys.",
+   "url": "https://cepr.org/publications/dp22237",
+   "published": "2026-12-02",
+   "id": "7b3c62b7b1f0",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-02"
+  },
+  "75bda3af5a04": {
+   "doi": "",
+   "title": "Climate Change and Polarization: Some Inconvenient Evidence from Sub-Saharan Africa",
+   "authors": [],
+   "abstract": "Climate change is widely understood to fall hardest on the poor, yet its distributional footprint is usually summarized by a single inequality or poverty statistic. This paper asks instead whether a warming climate is associated with social and economic polarization—a hollowing out of the middle—in Sub-Saharan Africa. Pooling harmonized consumption surveys from a pre-2010 period and a post-2010 period, the paper treats the region as one continentwide distribution and uses relative distribution methods to isolate changes in shape from median growth. Polarization rises sharply, and far more below the median than above. A Shapley decomposition of the change ranks local temperature exposure second only to asset endowments, with its contribution concentrated in the lower tail and robust to alternative climate indicators and balancing methods.",
+   "url": "http://documents.worldbank.org/curated/en/099024412012623181",
+   "published": "2026-12-01",
+   "id": "75bda3af5a04",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-02"
+  },
+  "1c7b2037bd3f": {
+   "doi": "",
+   "title": "Ebola Misinformation, Trust, and Preparedness in a Large City at the Edge of an Outbreak: A Population-Based Survey in Bukavu, Democratic Republic of Congo",
+   "authors": [],
+   "abstract": "A Bundibugyo virus disease outbreak was declared in eastern Democratic Republic of Congo on May 15, 2026, amid armed conflict and low institutional trust. Successful outbreak control—including contact tracing, isolation, quarantine, safe and dignified burials, and targeted use of therapeutics or vaccination in high-risk groups under research protocols—depends on community participation, making knowledge, trust, and preparedness essential. This study measured these conditions in a major city in the outbreak's path. The study conducted a cross-sectional, face-to-face, population-based household survey in the Nkafu neighborhood of Bukavu using a census-based sampling frame. It assessed Ebola knowledge and misinformation, institutional and information-source trust, and material and economic preparedness. Population-weighted regression examined sociodemographic correlates. The study interviewed 4,460 individuals (June 8–July 28, 2026). Awareness was high as 85·1 percent of the individuals had heard of Ebola. However, knowledge was limited as respondents named 1·8 of six transmission routes, 3·2 of 10 symptoms, and 2·6 of seven protective actions. Misinformation was widespread as 36·8 percent believed that Ebola was fabricated for financial gain. Trust was low as 1·9 percent expressed high trust in city authorities and 4·5 percent in the national government. Health facility staff were the most trusted information source (36·7 percent). Preparedness was limited, and 44·8 percent would struggle enormously or could not manage a 21-day work stoppage. Less education was associated with greater misinformation, lower trust, and worse preparedness. Limited knowledge, widespread misinformation, low trust, and low preparedness should be assessed and addressed to maximize subsequent intervention effectiveness.",
+   "url": "http://documents.worldbank.org/curated/en/099927212012637537",
+   "published": "2026-12-01",
+   "id": "1c7b2037bd3f",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-02"
+  },
+  "60023dfd2f3b": {
+   "doi": "",
+   "title": "Willing but Constrained: Perceptions, Aspirations and Barriers to Agri-Food Employment in the MENA Region",
+   "authors": [],
+   "abstract": "Development policy widely holds that young people in low- and middle-income countries reject agriculture as outdated and low-status, constraining the labor supply needed to transform agri-food systems. The analysis in the paper uses a dedicated module in the nationally representative Arab Barometer surveys conducted in six countries in the Middle East and North Africa, including the Arab Republic of Egypt, Iraq, Jordan, Lebanon, Morocco, and Tunisia (N ≈ 7,100) in 2025. The analysis finds little support for this claim in a region where it is often asserted but rarely measured. Three findings emerge. First, large majorities see both on-farm and off-farm agri-food jobs as offering good earnings and strong prospects for youth, and perceived opportunities are statistically comparable across the two. Second, these perceptions are shaped far more by country context than by individuals' own education, income, or location. Third, separating who is interested in agri-food work, who enters it, and who stays, the analysis finds that interest tracks expected earnings and youth prospects, but the translation of interest into sector participation is shaped by structural constraints, such as gender, land access, and wide country differences, rather than by attitudes. In the Middle East and North Africa, the evidence points less to a generalized deficit of willingness than to differences in people’s ability to realize that willingness, particularly by gender and land access.",
+   "url": "http://documents.worldbank.org/curated/en/099003512012635687",
+   "published": "2026-12-01",
+   "id": "60023dfd2f3b",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-02"
+  },
+  "dd222c77c317": {
+   "doi": "",
+   "title": "Updating our picture of work in the age of AI",
+   "authors": [
+    "Jennifer Wang",
+    "Andreas Haupt",
+    "Isaac Robinson",
+    "Phil Lewis",
+    "Erik Brynjolfsson",
+    "Diyi Yang"
+   ],
+   "abstract": "Understanding how AI is changing jobs requires an up-to-date account of what people do at work. This column introduces a way to build occupational task lists through AI-conducted interviews with workers. In a pilot study of six US occupations, the interviews reveal responsibilities missing from existing lists and provide more detail about others. Using these task lists changes AI exposure estimates, raising it for lawyers and software developers while lowering it for personal care aides. Workers’ accounts can help keep occupational data current and improve the evidence informing workforce policy.",
+   "url": "https://cepr.org/voxeu/columns/updating-our-picture-work-age-ai",
+   "published": "2026-12-02",
+   "id": "dd222c77c317",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-02"
+  },
+  "9d6e9722977c": {
+   "doi": "",
+   "title": "National and local wage setting in monopsonistic labour markets",
+   "authors": [
+    "Emanuele Ciani",
+    "Alberto Dalmazzo",
+    "Guido de Blasio"
+   ],
+   "abstract": "National wage contracts are often criticised for worsening unemployment in low-productivity regions. Drawing on evidence from Italy, this column shows that employer monopsony power is stronger precisely where productivity is lower. A spatial equilibrium model with labour mobility frictions and local monopsony, calibrated to the Italian North–South divide, suggests that while local wage setting may reduce employment gaps, national contracts can deliver smaller regional welfare disparities and higher average worker welfare when monopsony power is sufficiently strong. Thus, the case for wage decentralisation depends not only on productivity differences, but also on the degree of labour market power.",
+   "url": "https://cepr.org/voxeu/columns/national-and-local-wage-setting-monopsonistic-labour-markets",
+   "published": "2026-12-02",
+   "id": "9d6e9722977c",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-02"
+  },
+  "3073386dcf49": {
+   "doi": "",
+   "title": "Why copying Western institutions fails African development",
+   "authors": [
+    "James Robinson"
+   ],
+   "abstract": "Development policy often treats Africa as a problem to be solved by importing European-style states, nationalism, and private land titles. Yet Africa's tradition of \"wealth in people\"– valuing relationships and dependants over material accumulation – has produced deliberative and performance-based institutions that point to a locally rooted route to state capacity.",
+   "url": "https://voxdev.org/topic/institutions-political-economy/why-copying-western-institutions-fails-african-development",
+   "published": "2026-12-02",
+   "id": "3073386dcf49",
+   "source": "voxdev",
+   "group": "comm",
+   "first_seen": "2026-12-02"
+  },
+  "59dbdd5b1b34": {
+   "doi": "10.1038/s41586-026-11486-4",
+   "title": "Hole- and electron-doped infinite-layer cuprate superconductors",
+   "authors": [
+    "Fengzhe Wang",
+    "Yueying Li",
+    "Heng Wang",
+    "Lizhi Xu",
+    "Xianfeng Wu",
+    "Lixiang Xu",
+    "Guangdi Zhou",
+    "Jin-Feng Jia",
+    "Peng Li",
+    "Haoliang Huang",
+    "Qi-Kun Xue",
+    "Zhuoyu Chen"
+   ],
+   "abstract": "Nature, Published online: 01 December 2026; doi:10.1038/s41586-026-11486-4 Hole- and electron-doped infinite-layer cuprate superconductors",
+   "url": "https://www.nature.com/articles/s41586-026-11486-4",
+   "published": "2026-12-01",
+   "id": "59dbdd5b1b34",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "ef719d8b6b86": {
+   "doi": "10.1073/pnas.2529053123",
+   "title": "Common Era temperature variability for two seasons in Tasmania, southern Australia",
+   "authors": [
+    "Kathryn J. Allen",
+    "Mandy B. Freund",
+    "Kevin J. Anchukaitis",
+    "Jonathan G. Palmer",
+    "Nathan B. English",
+    "Rob Evans",
+    "Andrew Adrianaase-Tucker",
+    "Jonathan King",
+    "Edward R. Cook",
+    "Brendan M. Buckley",
+    "Paul J. Krusic",
+    "Patrick J. Baker"
+   ],
+   "abstract": "Millennial-length temperature reconstructions for the Southern Hemisphere are rare. Even rarer are cool season temperature reconstructions. Here we present two independent seasonal reconstructions for the Common Era based on tree-ring predictors from Tasmania, in southeastern Australia. The December–February (DJF) reconstruction explains up to 65% of variance in the most recent centuries, falling to ∼ 30% in the first millennium. The July–October (JASO) reconstruction explains about 45% of the variance over most recent centuries, decreasing to approximately 20% before 1500 CE. Both reconstructions are strongly regional and indicate that increased temperatures over the past half-century in this region are unusual in the context of the Common Era. These tree-ring derived reconstructions, and to a lesser extent, the Palaeo Model Intercomparison Project (PMIP) ensemble data for Tasmania, contribute to evidence that key epochs such as the Medieval Climate Anomaly and Little Ice Age were likely less pronounced, and expressed asynchronously across regions. The longest cold period in the DJF reconstruction extends from ∼ 750-930 CE and is not apparent in the PMIP ensemble. Differences between the PMIP ensemble data and the tree-ring reconstruction ensembles in the expression of warm and cool periods over Tasmania may reflect previously identified disparities between global scale models and local-regional reconstructions. Similarly, the mismatch in the relationship between tree-ring reconstructed temperatures for New Zealand and Tasmanian and the regional PMIP ensembles also points to the need for further research into long-term climate dynamics in the southern Pacific.",
+   "url": "https://doi.org/10.1073/pnas.2529053123",
+   "published": "2026-12-01",
+   "id": "ef719d8b6b86",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "43e7fdc1b5fc": {
+   "doi": "10.1073/pnas.2533746123",
+   "title": "The lac operon in uropathogenic Escherichia coli enhances intracellular growth by enabling host glycan utilization",
+   "authors": [
+    "Jesus Bazan Villicana",
+    "Taylor M. Nye",
+    "Devina Puri",
+    "Rebecca L. Hurto",
+    "Jennie Hazen",
+    "Nathaniel C. Gualberto",
+    "Edward D. B. Lopatto",
+    "Jerome S. Pinkner",
+    "Karen W. Dodson",
+    "Lydia Freddolino",
+    "Scott J. Hultgren"
+   ],
+   "abstract": "The lac operon in Escherichia coli has been used as a model of gene regulation throughout biology since its characterization in the early 1960s. Despite the myriad of fundamental research and biotechnology applications that have arisen from characterization of the lac system, the explanation for the importance of a functional lac operon in normal bladder colonization by uropathogenic E. coli remains unknown, as the prototypical substrate of the lac operon (lactose) is not readily available within the urinary tract. Here, we identified a uropathogenic clinical isolate (5.3r) that has a two codon deletion in the LacY permease, leading to impaired β-galactoside metabolism and attenuation of development of critical intracellular bacterial communities (IBCs), wherein uropathogenic Escherichia coli (UPEC) replicates to high numbers and then disseminates during urinary tract infection. Further, we show that expression of a functional lacY permease gene is sufficient to rescue defects in IBC size and number in 5.3r. We find by way of explanation that UPEC are able to utilize the disaccharide galactose β-1,4 N-acetylglucosamine (LacNAc)—which appears as the terminal glycan in a subset of the glycoproteins that decorate the apical surface of bladder epithelial cells—as a sole carbon source in a lac system–dependent manner. These data raise the possibility that the lac operon is important to the growth and development of intracellular E. coli through metabolism of host bladder cell glycans.",
+   "url": "https://doi.org/10.1073/pnas.2533746123",
+   "published": "2026-12-01",
+   "id": "43e7fdc1b5fc",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "717c54efe362": {
+   "doi": "10.1073/pnas.2604964123",
+   "title": "Measuring developmental information encoded by a dynamical landscape",
+   "authors": [
+    "Meritxell Sáez",
+    "Giorgos Minas",
+    "Elena Camacho-Aguilar",
+    "David A. Rand"
+   ],
+   "abstract": "During embryogenesis, as cells proliferate and assemble into tissues, they undergo a sequence of transitions between distinct molecular states, eventually giving rise to a cellular population consisting of an appropriate distribution of specific functional cell types. Recent progress on understanding the dynamics underlying developmental decision-making by use of landscape models makes it feasible to start analyzing the amount of information involved in constructing such systems. To explore this we introduce the notion of potency of a developmental landscape and attempt to calculate it for two developmental systems of current interest, in vitro differentiation of epiblast-like cells into neural and mesodermal progenitors and the worm vulva patterning system. Our approach integrates concepts from developmental biology, information theory, and dynamical systems to estimate both the number and identity of signaling regimes that give rise to distinguishable temporal response patterns.",
+   "url": "https://doi.org/10.1073/pnas.2604964123",
+   "published": "2026-12-01",
+   "id": "717c54efe362",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "b4bbab81ac71": {
+   "doi": "10.1073/pnas.2605010123",
+   "title": "Quantum spin glass in the two-dimensional disordered Heisenberg model via foundation neural-network quantum states",
+   "authors": [
+    "Luciano Loris Viteritti",
+    "Riccardo Rende",
+    "Giacomo Bracci Testasecca",
+    "Jacopo Niedda",
+    "Roderich Moessner",
+    "Giuseppe Carleo",
+    "Antonello Scardicchio"
+   ],
+   "abstract": "We investigate the two-dimensional frustrated quantum Heisenberg model with bond disorder on nearest-neighbor couplings using the recently introduced Foundation Neural-Network Quantum States framework, which enables accurate and efficient computation of disorder-averaged observables with a single variational optimization. Simulations on large lattices reveal an extended region of the phase diagram where conventional magnetic long-range order vanishes in the thermodynamic limit, while the Edwards-Anderson order parameter remains finite, signaling the emergence of a quantum spin-glass phase. These findings, supported by a semiclassical analysis based on a large-spin expansion, provide compelling evidence that the spin-glass order is stable against quantum fluctuations, in contrast to the instability of such order to thermal fluctuations.",
+   "url": "https://doi.org/10.1073/pnas.2605010123",
+   "published": "2026-12-01",
+   "id": "b4bbab81ac71",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "9e7c2091bb74": {
+   "doi": "10.1073/pnas.2608077123",
+   "title": "Portfolio protection: Transitive value makes antibiotic investment more profitable",
+   "authors": [
+    "Zemer Gitai"
+   ],
+   "abstract": "The pharmaceutical industry invests billions in immunosuppressive therapies while divesting from the antibiotics that protect patients on these regimens. Here, the sales-independent value of antibiotics is quantified using their transitive effect on other drugs. In this framework antibiotics become portfolio protection instruments that secure the revenue and clinical trial success of high-value assets. Analysis of the top 50 oncology and top 50 chronic disease drugs by global revenue reveals that inadequate infection control results in the loss of ~1.1 million patient-years of therapy annually, corresponding to ~$14.1 billion in unrealized therapeutic value. The bacterial, resistance-attributable share is $1.3 to $5.1 billion annually. Because protection scales with portfolio size, this value exceeds development cost for the largest companies, which therefore have the most to gain from developing antibiotics. Chronic disease portfolios account for ~96.5% of the patient-year burden but a less lopsided share of the unrealized value (~59%), because decades-long chronic treatment durations amplify modest per-patient infection mortality into large aggregate losses while oncology therapies command higher annual prices. Infection-related mortality also acts as a competing risk in clinical trials, degrading observed hazard ratios and threatening regulatory approval. These findings establish a quantitative basis for treating antibiotics as proprietary corporate infrastructure alongside their role as public goods, providing an economic rationale for reinvestment beyond government incentives. Because this framework values antibiotics for portfolio protection rather than prescription volume, it also helps reconcile the tension between commercial incentives and antibiotic stewardship, aligning business strategy with the public health imperative to minimize resistance.",
+   "url": "https://doi.org/10.1073/pnas.2608077123",
+   "published": "2026-12-01",
+   "id": "9e7c2091bb74",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "d10631824a85": {
+   "doi": "10.1073/pnas.2610074123",
+   "title": "A green fluorescent protein for live imaging in hyperthermophiles",
+   "authors": [
+    "Yin-Wei Kuo",
+    "Arthur Radoux-Mergault",
+    "Tom Dubois",
+    "Alice Cezanne",
+    "Fan Zhang",
+    "Pier Andrée Penttilä",
+    "Michaela Wagner",
+    "Gautam Dey",
+    "Sonja-Verena Albers",
+    "Buzz Baum"
+   ],
+   "abstract": "Hyperthermophiles, organisms that thrive at temperatures above 60 °C, have played important roles in biotechnology and offer opportunities to uncover new biology. However, the biology of these cells remains poorly understood in part due to the lack of bright, thermostable fluorescent proteins. To investigate how hyperthermophilic archaea closely related to eukaryotes divide using an ESCRT-III-based division machinery, we developed a green fluorescent protein we named “Matcha” by directed evolution in Sulfolobus acidocaldarius cells. Matcha, a relative of Thermal Green Protein (TGP), exhibits an order-of-magnitude increase in effective brightness in vivo and improved protein folding at high temperature in vitro, enabling live cell imaging of cellular proteins at physiological temperatures. We then applied Matcha to study Sulfolobus division ring dynamics. This revealed that the ESCRT-III homolog CdvB2 is primarily disassembled after membrane constriction is completed. Furthermore, while ESCRT-III rings are disassembled as cells complete division, using live and fixed cell imaging we show that the archaeal division protein CdvA forms a polymeric ring that persists and is asymmetrically inherited by one of the two daughter cells following cytokinesis. This study fills key gaps in archaeal cell division and highlights the power of Matcha as a tool to shed light on our understanding of the cell biology of hyperthermophiles.",
+   "url": "https://doi.org/10.1073/pnas.2610074123",
+   "published": "2026-12-01",
+   "id": "d10631824a85",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "a55a44f3e4bf": {
+   "doi": "10.1073/pnas.2612981123",
+   "title": "Sleep timing is associated with lunar gravity",
+   "authors": [
+    "Guadalupe Rodríguez Ferrante",
+    "Leandro P. Casiraghi",
+    "Ignacio Spiousas",
+    "Laura L. Trebucq",
+    "Viridian Klei",
+    "Justin W. Kahn",
+    "Alicia Rice",
+    "David B. Wood",
+    "Eduardo Fernández-Duque",
+    "Karen L. Bales",
+    "Cristiano M. Gallep",
+    "Diego A. Golombek"
+   ],
+   "abstract": "Biological rhythms are fundamental to survival, synchronizing physiological and behavioral processes like the sleep–wake cycle with predictable environmental cycles like the solar day. Whether human sleep is modulated by the Moon remains controversial, with no consensus on the underlying synchronizing cue. Moonlight is the leading candidate, yet it is an unreliable cue in light-polluted environments, and it cannot explain semilunar sleep rhythms. Here, we show that human and nonhuman primate sleep timing is synchronized with the gravimetric cycles exerted by the Moon and Sun. Using longitudinal actigraphy spanning 12,597 nights from 201 participants in the postindustrial environment of Seattle and rural Toba/Qom communities in Argentina, and from captive titi monkeys shielded from moonlight, we found that sleep onset is consistently delayed around periods of maximal lunisolar gravitational deviations. This synchronization aligns with gravimetric peaks regardless of whether they occur at the full or new moon and persists in monkeys lacking social and lighting confounds. Importantly, the synchronization of sleep parameters with lunisolar gravity is stronger in Seattle than in Toba/Qom communities, where light pollution is much lower and moonlight is still associated with shorter sleep durations. These findings suggest that human biological timing is sensitive to subtle nonvisual geophysical cues and that the Moon’s influence on behavior may be broader and more evolutionarily conserved than previously recognized.",
+   "url": "https://doi.org/10.1073/pnas.2612981123",
+   "published": "2026-12-01",
+   "id": "a55a44f3e4bf",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "66a83346b6ab": {
+   "doi": "10.1073/pnas.2613002123",
+   "title": "Spatial dissection of the extracellular matrix identifies DCN and TNXB as conserved organizers of tumor immune-permissive niches",
+   "authors": [
+    "Rui Wu",
+    "Yitong Pan",
+    "Yabo Zhai",
+    "Zhiwen Wang",
+    "Yongjian Lu",
+    "Guoxin Zhang",
+    "Wenmin Tian",
+    "Yang Chen",
+    "Xiongjun Ye",
+    "Chenxi Tian"
+   ],
+   "abstract": "The extracellular matrix (ECM) serves as the fundamental “soil” of the tumor microenvironment (TME), yet how its spatial architecture relates to immune cell localization remains poorly understood. By integrating pan-cancer single-cell RNA-seq and spatial transcriptomics, we established a spatially resolved atlas of tissue-resident ECM “soils,” identifying distinct niches associated with immune cell distribution. To overcome the technical hurdles of profiling highly cross-linked ECM proteins within microscopic regions, we developed spatial micro-punching multi-omics (SMp-Mo), a standardized workflow for spatially matched transcriptomic and proteomic profiling. Applying SMp-Mo to clear cell renal cell carcinoma (ccRCC), we unveiled a specialized ECM soil enriched with proteoglycans (e.g., DCN, BGN, ASPN) that distinguishes immune-active from immune-suppressive regions. Pan-cancer integration identified DCN and TNXB as conserved components of immune-permissive niches spatially aligned with CD8 + T cell infiltration, further validated in ccRCC, bladder cancer, and prostate cancer cohorts. Activation of Dcn or Tnxb suppressed tumor growth in immunocompetent but not T cell–deficient mice and increased CD8 + T cell infiltration in immunocompetent mice, supporting T cell–dependent immunomodulation. Clinically, dual-high expression of DCN and TNXB was associated with longer progression-free survival (PFS) in immunotherapy-treated cohorts across multiple cancer types. Together, our findings establish SMp-Mo as a framework for deciphering the biochemical cues of the TME and reveal DCN and TNXB as conserved ECM components linking spatial matrix organization with local immune dynamics.",
+   "url": "https://doi.org/10.1073/pnas.2613002123",
+   "published": "2026-12-01",
+   "id": "66a83346b6ab",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "bf9a6f59d8a5": {
+   "doi": "10.1073/pnas.2615882123",
+   "title": "Molecular origins of heterogeneous aging and spatial organization in RNA condensates",
+   "authors": [
+    "Dibyajyoti Mohanta",
+    "Heyang Zhang",
+    "D. Thirumalai",
+    "Hung T. Nguyen"
+   ],
+   "abstract": "The molecular origins of aging of biomolecular condensates, which play a central role in cellular organization, is poorly understood. Here, we use coarse-grained molecular simulations to investigate how RNA sequence and chain connectivity govern condensate aging over extended timescales. Condensates formed by CAG-repeat RNA undergo pronounced aging characterized by progressive dynamical slowing, loss of ergodicity, and the emergence of two distinct relaxation timescales. Aging proceeds heterogeneously in space, giving rise to a dynamically arrested, solid-like core surrounded by a more fluid shell. We demonstrate that aging is driven by sequence-encoded base pairing that favors RNA expansion, alignment, and the formation of a dense interchain interaction network. These structural changes lead to increased topological entanglement, stabilizing long-lived conformations and reinforcing dynamic arrest in the condensate interior. Strikingly, a scrambled sequence with identical composition remains largely liquid-like. Our results establish RNA sequence patterning as a key determinant not only of phase separation but also of condensate aging and spatial organization. These findings provide a molecular framework for understanding the persistence and solidification of repeat RNA assemblies observed in diseases and suggest general physical principles by which entangled polymer networks drive aging in biomolecular condensates.",
+   "url": "https://doi.org/10.1073/pnas.2615882123",
+   "published": "2026-12-01",
+   "id": "bf9a6f59d8a5",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "9980ec56cffa": {
+   "doi": "10.1073/pnas.2618491123",
+   "title": "A lipid biosynthesis node coordinates inducible spatial defense and enables metabolic preconditioning against biofilm infections",
+   "authors": [
+    "Yuzhen Zhang",
+    "Yanhong Jing",
+    "Weiting Kong",
+    "Na Zhang",
+    "Bing Zhang",
+    "Yi-Heng P. Job Zhang"
+   ],
+   "abstract": "Bacterial biofilms cause the majority of chronic infections, yet the basis of their antibiotic tolerance remains debated. Beyond passive diffusion barriers, here we demonstrate that structured Escherichia coli communities deploy two distinct, inducible spatial defense programs. Against tetracycline, biofilms initiate a peripheral sequestration program, driven by lipid biosynthesis-dependent morphogenesis—specifically, outer membrane thickening and cellular enlargement—to confine the drug. Against polymyxin B, the same lipid biosynthesis node is redirected to reinforce the outer membrane via lipopolysaccharide modification. Thus, two mechanistically divergent defenses converge on a single metabolic node: lipid biosynthesis. This convergence presents a targetable liability. We exploit it through metabolic preconditioning: A subinhibitory priming dose suppresses this node, abolishing both spatial defenses and enabling uniform drug penetration. This approach achieves ~90% bacterial clearance in a murine wound model. Notably, this strategy is broadly conserved across three major clinically relevant Gram-negative pathogens, and effective against five distinct classes of antibiotics, highlighting its broad-spectrum potential against multidrug-resistant biofilm infections. Our findings complement the traditional passive barrier model by demonstrating that inducible active defenses are a major contributor to biofilm antibiotic tolerance.",
+   "url": "https://doi.org/10.1073/pnas.2618491123",
+   "published": "2026-12-01",
+   "id": "9980ec56cffa",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "cfb28c59967c": {
+   "doi": "10.1073/pnas.2619010123",
+   "title": "Genomic hallmarks of parasexual reproduction in three hybrid groups of the human pathogen Cryptococcus neoformans",
+   "authors": [
+    "Rahul Anand",
+    "Qinxi Ma",
+    "Diana Tamayo",
+    "Grace Paul",
+    "Nicolas Helmstetter",
+    "Sheng Sun",
+    "Zhuyun Bian",
+    "Kyung J. Kwon-Chung",
+    "Joseph Heitman",
+    "Rhys A. Farrer"
+   ],
+   "abstract": "Hybridization is a major driver of fungal evolution, yet knowledge of the molecular mechanisms underpinning hybridization and its genomic impact remains limited. Here, we analyze 197 Cryptococcus neoformans genomic sequences, including 13 strains from our collection, identifying three genetically clustered and distinct hybrid groups (H1, H2, and H3), each with unique parental origins and ecological associations. Using phylogenomics, population structure analyses, and long-read genome assemblies, we identified hybrid genomes with chromosome-wide loss of heterozygosity (LOH), inheritance of large intact parental haplotype blocks and widespread aneuploidy within and across genomes. These patterns are also observed when progeny were generated with spo11 Δ parents, indicating these features are a result of a meiosis-independent process such as parasex. This is further underscored by the identification of haploid and near-haploid recombinants in both spo11 Δ mutant progeny and reanalyzed wild-type hybrid progeny. We hypothesize these haploid and near-haploid recombinants are generated through ploidy reduction via independent chromosome assortment because of concerted chromosomal loss, which is a key feature of the parasexual cycle. Phenotypic assays demonstrated that several hybrid isolates have diverse growth and virulence patterns, underscoring functional consequences of genome plasticity. Together, our work suggests a nonmeiotic reproductive process contributes to shape the genotypic and phenotypic diversity of C. neoformans .",
+   "url": "https://doi.org/10.1073/pnas.2619010123",
+   "published": "2026-12-01",
+   "id": "cfb28c59967c",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "12a6801e0958": {
+   "doi": "10.1073/pnas.2623527123",
+   "title": "A kinetic framework for light-driven autocatalytic deracemization",
+   "authors": [
+    "Nicole A. Fohn",
+    "Robert R. Knowles"
+   ],
+   "abstract": "Light-driven deracemization reactions have emerged as powerful methods for nonequilibrium stereochemical editing. While reported examples rely on exogenous chiral catalysts to control the outcomes of stereoselective events, we provide an analysis here that shows light-driven autocatalytic networks can also amplify an initial enantiomeric imbalance through the action of substrate-derived aggregates. We analyze two distinct mechanisms involving reversible homo- and heterodimer formation: one in which dimers catalyze monomer epimerization, and another in which monomers catalyze stereochemical editing of dimers. Stability analysis identifies conditions under which the racemic steady state becomes unstable, and numerical simulations confirm autocatalytic enantiomeric enrichment can occur from a small initial enantiomeric excess. Microscopic reversibility in the analogous thermal networks eliminates the instability, highlighting the essential role for nonequilibrium photochemical driving. These results establish kinetic requirements for light-driven autocatalytic deracemization and suggest actionable design principles for substrate-controlled chiral self-amplification.",
+   "url": "https://doi.org/10.1073/pnas.2623527123",
+   "published": "2026-12-01",
+   "id": "12a6801e0958",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "2cbd20efae07": {
+   "doi": "10.1073/pnas.2623629123",
+   "title": "Overcoming early lymphatic failure enables modeling of blood vascular malformations after neonatal deletion of Rasa1",
+   "authors": [
+    "Ana Mompeón",
+    "Mariana De Niz",
+    "Sophia Johnston",
+    "Melanie Uebelhoer",
+    "Stuart R. Stock",
+    "Philip E. Lapinski",
+    "Philip D. King",
+    "M. Luisa Iruela-Arispe"
+   ],
+   "abstract": "Loss-of-function mutations in RASA1, a critical negative regulator of RAS signaling, cause capillary malformation–arteriovenous malformation (CM-AVM) syndrome, a rare vascular disorder marked by phenotypic variability and life-threatening complications. Despite strong genetic evidence linking RASA1 deficiency to blood vascular malformations, existing mouse models have largely failed to recapitulate these phenotypes. Instead, these models exhibit lymphatic defects that lead to early lethality from chylothorax. The absence of a blood-vascular malformation phenotype has hindered mechanistic and therapeutic progress in vascular malformations arising from RASA1 deletion. Here, we prevented the lethal lymphatic pathology and observed robust postnatal blood vessel malformations that mimic the clinical presentation of the disease. Topical administration of 4-hydroxytamoxifen at early postnatal stages revealed fully penetrant adult-onset blood vascular malformations and arteriovenous shunts in the liver, lung, and intestine. In contrast, tamoxifen administration reproduces the early lethal lymphatic pathology seen in previous studies, which most likely obscured the identification of blood vascular lesions. Mechanistically, we found that these divergent outcomes arise, at least in part, from the unexpected ability of lymphatic endothelial cells to metabolize tamoxifen, a previously unrecognized metabolic activity with broad implications. Additional experiments using Esm1-Cre, which targets endothelial tip cells, also produced blood vascular malformations, although with reduced severity compared to panendothelial deletion. By separating the lethal lymphatic failure from blood vascular disease, these findings resolve a longstanding discrepancy between human genetics and experimental models and establish a robust platform that faithfully reproduces the blood vascular manifestations of CM-AVM enabling exploration of mechanisms and therapies.",
+   "url": "https://doi.org/10.1073/pnas.2623629123",
+   "published": "2026-12-01",
+   "id": "2cbd20efae07",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "b58026f01f82": {
+   "doi": "10.1073/pnas.2623855123",
+   "title": "USP19 orchestrates environmental cues to suppress mTORC1 signaling via deubiquitination-driven TSC2 stabilization",
+   "authors": [
+    "Jiaxing Feng",
+    "Kaifeng Shang",
+    "Rijin Lin",
+    "Min Liu",
+    "Mingyang Yang",
+    "Xiaoyang Xu",
+    "Xiaoyi Yan",
+    "Yanting Wang",
+    "Hong Zou",
+    "Shanshan Xie",
+    "Yuehong Yang"
+   ],
+   "abstract": "Tuberous sclerosis complex 2 (TSC2), in complex with TSC1, functions as the central regulator of mammalian target of rapamycin complex 1 (mTORC1), the nexus coordinating cell growth with metabolic status. Although ubiquitination drives TSC2 proteasomal degradation, the equilibrium mechanism of TSC2 deubiquitination remains unknown. Here, we identify ubiquitin-specific peptidase 19 (USP19) as a critical TSC2 deubiquitinase. Mechanistically, USP19 removes ubiquitin chains from TSC2 at Lys954, thereby antagonizing HERC1-mediated ubiquitination to increase TSC2 stability, and promotes its enrichment at lysosomal membranes. Notably, AMP-activated protein kinase (AMPK) phosphorylates USP19 at Ser640 under conditions of nutrient deprivation, hypoxia, or energy stress, thereby creating a phosphorylation-deubiquitination cascade that amplifies TSC2-mediated mTORC1 suppression. USP19 ablation causes increased TSC2 ubiquitination and degradation, which activates the mTORC1 pathway and phenocopies TSC2 deficiency. Collectively, USP19 acts as a key component of the mTORC1 signaling pathway by deubiquitinating and stabilizing TSC2 to suppress mTORC1 activity through AMPK-dependent phosphorylation, with potential therapeutic implications for mTORC1-related diseases.",
+   "url": "https://doi.org/10.1073/pnas.2623855123",
+   "published": "2026-12-01",
+   "id": "b58026f01f82",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "f24596815b4e": {
+   "doi": "10.1073/pnas.2624860123",
+   "title": "Attention uncovers distinct neuronal codes of subitizing and large number estimation in the primate prefrontal cortex",
+   "authors": [
+    "Julia Grüb",
+    "Andreas Nieder"
+   ],
+   "abstract": "How the brain represents number is central to cognition. Small numerosities (≤4) are rapidly and precisely perceived via subitizing, whereas larger quantities are estimated more slowly and approximately. The neural basis of subitizing, its limits, and links to cognitive control remain unclear. We hypothesized that directing attention to the numerical stimulus would reveal subitizing-related neural activity. Therefore, we recorded single-neuron responses in the prefrontal cortex while two male rhesus monkeys performed alternating blocks of an attention-demanding numerosity discrimination task and a passive numerosity viewing task. Numerosity-selective neurons exhibited sharper tuning for small than large numerosities during attention. Multivariate analyses revealed a numerosity boundary around 4 under attention that shifted downward without attention. State-space analyses showed that population activity segregated into subitizing and estimation clusters under attention, but merged into a single continuous representation during passive viewing. These results reveal that subitizing is not a separate system in the prefrontal cortex but is induced by attention, sharing capacity limits with working memory.",
+   "url": "https://doi.org/10.1073/pnas.2624860123",
+   "published": "2026-12-01",
+   "id": "f24596815b4e",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "813b547a23ef": {
+   "doi": "10.1073/pnas.2627040123",
+   "title": "Molecular basis of the evolutionary shift in an Hsp70 client-binding preference",
+   "authors": [
+    "Marcin Pitek",
+    "Przemyslaw Domanski",
+    "Michal Majewski",
+    "Brenda A. Schilke",
+    "Tulika Sharan",
+    "Kamila Stanek",
+    "Phil Huss",
+    "Srivatsan Raman",
+    "Michal R. Szymanski",
+    "Jacek Czub",
+    "Elizabeth A. Craig",
+    "Bartlomiej Tomiczek"
+   ],
+   "abstract": "The 70-kDa heat shock proteins (Hsp70s) maintain protein homeostasis and participate in numerous specialized cellular functions through cycles of client binding and release. Although all Hsp70s recognize short peptide segments enriched in nonpolar residues, their peptide-binding clefts exhibit distinct preferences across evolutionary lineages and cellular compartments. This variability suggests that evolutionary shifts in client-binding preferences have contributed to the functional diversification of the Hsp70 family, yet the molecular basis of such shifts remains unclear. Here, we investigated how client-binding preference evolved in the yeast mitochondrial Hsp70 Ssq1, which arose through gene duplication from a broadly binding ancestor and subsequently acquired narrow client specificity. Ancestral sequence reconstruction identified 14 historical substitutions in the subdomain containing the peptide-binding cleft along the evolutionary branch connecting the preduplication ancestor to the Ssq1 ancestor. Functional analyses of combinatorial variants of these substitutions revealed that six were sufficient to shift client-binding preference and that the effects of these substitutions were predominantly additive, with little dependence on the order in which they accumulated. Crystal structures of ancestral substrate-binding domains, together with molecular dynamics simulations, revealed how these six substitutions remodeled the binding interface, extending interactions with the client peptide beyond the canonical binding cleft and stabilizing a distinctive bent peptide conformation. This remodeling strengthened binding to the target peptide while disfavoring alternative peptides. Our findings suggest that limited epistasis allows shifts in client-binding preference to occur through multiple alternative mutational trajectories, helping to explain the high evolvability of the Hsp70 peptide-binding cleft.",
+   "url": "https://doi.org/10.1073/pnas.2627040123",
+   "published": "2026-12-01",
+   "id": "813b547a23ef",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "396e7be676cf": {
+   "doi": "10.1073/pnas.2629183123",
+   "title": "IL-23 licenses pathogenic Th17 transdifferentiation via STAT4-dependent upregulation of IL-12Rβ2",
+   "authors": [
+    "Awalpreet S. Chadha",
+    "Asif Elahi",
+    "Blake F. Frey",
+    "Yoshiko Nagaoka-Kamata",
+    "Carlene L. Zindl",
+    "Trenton R. Schoeb",
+    "Caleb R. Glassman",
+    "K. Christopher Garcia",
+    "Casey T. Weaver"
+   ],
+   "abstract": "Th17 cells exhibit substantial developmental plasticity, transdifferentiating into pathogenic, interferon-γ (IFN-γ)–producing Th1-like effectors during chronic autoimmune inflammation. While both IL-23 and IL-12 are implicated in this process, how these structurally related cytokines coordinate to drive transdifferentiation remains unresolved. Here, we show that IL-23 acts as a developmental licensor rather than a terminal trigger, priming Th17 cells for transdifferentiation upon subsequent IL-12 encounter. IL-23 signals through STAT4 to upregulate the IL-12–specific receptor subunit IL-12Rβ2, lowering the signaling threshold for IL-12. This licensing can be conferred at both early and late stages of Th17 development and produces a temporal logic in which IL-23-mediated STAT4 signaling functionally arms Th17 cells to terminally transdifferentiate in response to IL-12. Using Stat4 conditional knockouts and a structure-based IL-23 mutein that selectively abolishes IL-23–driven STAT4 signaling while preserving STAT3-dependent lineage maintenance, we genetically establish the IL-23–STAT4–IL-12Rβ2 axis as a discrete licensing module. Furthermore, using the adoptive Th17 transfer colitis model, we show that host-derived IL-23 and IL-12 are required for Th17-driven colitis, and the inflamed colonic environment reconstitutes transdifferentiation capacity in classically “nonpathogenic” Th17 cells. These findings reframe the pathogenic dichotomy of Th17 cells as one of cumulative cytokine exposure rather than fixed cellular fate, and reveal a stepwise architecture of Th17 plasticity in which IL-23 licensing and IL-12 triggering operate as functionally distinct events.",
+   "url": "https://doi.org/10.1073/pnas.2629183123",
+   "published": "2026-12-01",
+   "id": "396e7be676cf",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "326a76c342cf": {
+   "doi": "10.1073/pnas.2629240123",
+   "title": "ZFP574–THAP12 complex sustains lymphopoiesis through transcriptional regulation of POLR1H",
+   "authors": [
+    "Xue Zhong",
+    "Yan Yin",
+    "Saher Islam",
+    "Nagesh Peddada",
+    "Chun Hui Bu",
+    "Eva Marie Y. Moresco",
+    "Bruce Beutler",
+    "Jin Huk Choi"
+   ],
+   "abstract": "RNA polymerase I (Pol I)-dependent transcription of ribosomal RNA (rRNA) is the rate-limiting step in ribosome biogenesis, yet it remains unknown whether selective transcriptional control of individual Pol I components contributes to tuning Pol I output. Here, we identify Polr1h , encoding the Pol I subunit POLR1H (RPA12), as a direct transcriptional target of the ZFP574–THAP12 protein complex. Loss of either factor selectively reduced Polr1h expression without affecting other RNA polymerase subunit genes, resulting in impaired pre-rRNA synthesis, protein synthesis, and cell cycle progression. Complementary gain- and loss-of-function studies established POLR1H as the principal downstream effector of the ZFP574–THAP12 complex, responsible for the major biosynthetic and proliferative defects associated with disruption of the complex. This regulatory mechanism sustains hematopoietic stem and progenitor cell fitness, lymphopoiesis, and lymphocyte expansion, whereas Eµ-MYC-driven leukemic cells exhibit heightened sensitivity to partial pathway disruption. Together, our findings establish selective transcriptional regulation of a single Pol I subunit as a mechanism by which cells tune Pol I output.",
+   "url": "https://doi.org/10.1073/pnas.2629240123",
+   "published": "2026-12-01",
+   "id": "326a76c342cf",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "cf2578ba137c": {
+   "doi": "10.1073/pnas.2630429123",
+   "title": "Autonomous assembly of programmable DNA condensates as functional synthetic organelles in living cells",
+   "authors": [
+    "Siqi Li",
+    "Yan Huang",
+    "Mei Dai",
+    "Jingjing Huang",
+    "Cao Fang",
+    "Chunying Chen",
+    "Dayong Yang",
+    "Chi Yao",
+    "Ying Liu"
+   ],
+   "abstract": "Biomolecular condensates enable cells to organize biochemical processes with exquisite spatiotemporal control. While natural membraneless organelles are primarily protein- and RNA-based, here, we advance a programmable DNA nanotechnology platform to achieve sequence-programmed functional network assembly and form synthetic condensates within living eukaryotic cells. By leveraging sequence-defined branched DNA nano-monomers, we transition these materials from in vitro physical models to intracellular regulatory tools with structural and functional programmability. Driven by sequence-specific multivalent hybridization, these DNA condensates undergo sequence-programmed multivalent network assembly and percolation, exhibiting tunable viscoelasticity and rapid molecular exchange. Moreover, we show that programmable sticky-end interactions dictate the internal network density, distinguishing sequence-programmed network assembly from nonspecific intracellular foci. This network organization modulates the molecular accessibility of the DNA scaffold, enabling selective protein sequestration, reducing cyclic GMP–AMP synthase association, and being associated with a lower phosphorylated TANK-binding kinase 1 signal in preliminary immunoblotting. Furthermore, we demonstrate preferential association of Cy5-labeled assemblies with mitochondria and observe time-dependent fluorescence-lifetime changes at the mitochondrial interface. By integrating DNA nanotechnology with cell biology, this work provides a modular and robust strategy for constructing synthetic organelles, offering a versatile approach to programmatically regulate the intracellular environment.",
+   "url": "https://doi.org/10.1073/pnas.2630429123",
+   "published": "2026-12-01",
+   "id": "cf2578ba137c",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "a717f4a336c9": {
+   "doi": "10.1073/pnas.2615690123",
+   "title": "The unpoppable bubble: Suppressing drainage-induced rupture through vibration",
+   "authors": [
+    "Weikang Lin",
+    "Jigang Feng",
+    "Yunfei Liu",
+    "Yi Zheng",
+    "Xiaodan Yang",
+    "Qiqi Pan",
+    "Zhaoye Qin",
+    "Dominic Vella",
+    "Zhengbao Yang"
+   ],
+   "abstract": "Bubbles are ubiquitous yet inherently fragile, typically rupturing within seconds because of gravity-driven drainage, which rapidly thins the bubble film, and capillary instability. Extending bubble lifetime has traditionally relied on chemical stabilization via surfactants or high-viscosity fluids. Here, we report a counterintuitive phenomenon: The stabilization of bare sessile bubbles for at least 72 h through vertical vibration of the substrate. Contrary to the expectation that external forcing might destabilize interfaces, we demonstrate that vibration leads to a hydrodynamic equilibrium, effectively suppressing drainage. Theoretical analysis reveals that this stability arises from a vibration-induced pumping flow that balances gravity-driven flux within the film, holding its thickness quasi-steady and arresting the thinning that normally precedes rupture. Under optimal forcing, these bubbles are also exceptionally robust: Remarkably, objects can be inserted through the film, held inside, and withdrawn without rupturing the bubble or releasing the enclosed gas. Our findings uncover a regime of active fluid mechanics, offering a versatile platform for gas-tight microreactors and soft robotic systems in medicine, biomedical engineering, and industry.",
+   "url": "https://doi.org/10.1073/pnas.2615690123",
+   "published": "2026-12-01",
+   "id": "a717f4a336c9",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "af33cb59f2e0": {
+   "doi": "10.1038/s41467-026-80425-8",
+   "title": "Author Correction: Spotting critical point from atomic sites to heterointerfaces on catalysts by oxygen adsorption energy-regulated luminescence",
+   "authors": [
+    "Yuanyuan Dai",
+    "Kaihang Sun",
+    "Yunxiu Jia",
+    "Longzhou Zhang",
+    "Zhikun Peng",
+    "Zhongyi Liu",
+    "Chao Lu"
+   ],
+   "abstract": "Nature Communications, Published online: 02 December 2026; doi:10.1038/s41467-026-80425-8 Author Correction: Spotting critical point from atomic sites to heterointerfaces on catalysts by oxygen adsorption energy-regulated luminescence",
+   "url": "https://www.nature.com/articles/s41467-026-80425-8",
+   "published": "2026-12-02",
+   "id": "af33cb59f2e0",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "8abe752c494d": {
+   "doi": "10.1038/s41467-026-78881-3",
+   "title": "Publisher Correction: Gating hole back-transfer with molecular spacers programs rapid micropollutant decontamination",
+   "authors": [
+    "Wenyan Zhou",
+    "Chencheng Qin",
+    "Zhiyan Feng",
+    "Keru Yang",
+    "Aoqiang Shu",
+    "Zihan Shu",
+    "Siwei Dai",
+    "Yige Yuan",
+    "Xingzhong Yuan",
+    "Hou Wang",
+    "Yan Wu"
+   ],
+   "abstract": "Nature Communications, Published online: 02 December 2026; doi:10.1038/s41467-026-78881-3 Publisher Correction: Gating hole back-transfer with molecular spacers programs rapid micropollutant decontamination",
+   "url": "https://www.nature.com/articles/s41467-026-78881-3",
+   "published": "2026-12-02",
+   "id": "8abe752c494d",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "7b3130b4c9b5": {
+   "doi": "10.1038/s41467-026-79980-x",
+   "title": "Mind the Gap: Data disparities on antimicrobial resistance in Latin America and the Caribbean Region",
+   "authors": [
+    "Laura Czekster Antochevis",
+    "Dariane Castro Pereira",
+    "Afonso Luís Barth"
+   ],
+   "abstract": "Nature Communications, Published online: 02 December 2026; doi:10.1038/s41467-026-79980-x In this Commentary, the authors critically discuss the challenges that Latin American and the Caribbean region face in antimicrobial resistance research, raising awareness of the fragile healthcare infrastructure and lack of systematized indicators preventing accurate quantification of health and financial impacts.",
+   "url": "https://www.nature.com/articles/s41467-026-79980-x",
+   "published": "2026-12-02",
+   "id": "7b3130b4c9b5",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "ed8c6f090be3": {
+   "doi": "10.1038/s41467-026-80189-1",
+   "title": "Author Correction: A dual-attribution framework reveals how foreign investment and trade redistribute cobalt availability",
+   "authors": [
+    "Lei Liu",
+    "Ling Zhang",
+    "Songyan Jiang",
+    "Yu Li",
+    "Ruishi Li",
+    "Zhu Mei",
+    "Zengwei Yuan",
+    "Jun Chen"
+   ],
+   "abstract": "Nature Communications, Published online: 02 December 2026; doi:10.1038/s41467-026-80189-1 Author Correction: A dual-attribution framework reveals how foreign investment and trade redistribute cobalt availability",
+   "url": "https://www.nature.com/articles/s41467-026-80189-1",
+   "published": "2026-12-02",
+   "id": "ed8c6f090be3",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "9b0d90939d74": {
+   "doi": "10.1038/s41467-026-79696-y",
+   "title": "Mapping disease critical spatially variable gene programs by integrating spatial transcriptomics with human genetics",
+   "authors": [
+    "Hanbyul Lee",
+    "Haochen Sun",
+    "Xuewei Cao",
+    "Berke Karaahmet",
+    "Zhijian Li",
+    "Hans-Ulrich Klein",
+    "Mariko Taga",
+    "Gao Wang",
+    "Philip L. De Jager",
+    "David A. Bennett",
+    "Luca Pinello",
+    "Xin Jin"
+   ],
+   "abstract": "Nature Communications, Published online: 02 December 2026; doi:10.1038/s41467-026-79696-y A method called Spacelink reveals how the spatial patterns of gene activity in tissues relate to genetic disease risk, uncovering biology behind development and Alzheimer’s disease that standard analyses overlook.",
+   "url": "https://www.nature.com/articles/s41467-026-79696-y",
+   "published": "2026-12-02",
+   "id": "9b0d90939d74",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "d4ab6fb3ecd0": {
+   "doi": "10.1038/s41467-026-80401-2",
+   "title": "Germline stem cell isolation, lineage tracing, and aging in a protochordate",
+   "authors": [
+    "Tom Levy",
+    "Chiara Anselmi",
+    "Katherine J. Ishizuka",
+    "Tal Gordon",
+    "Yotam Voskoboynik",
+    "Erin McGeever",
+    "Angela M. Detweiler",
+    "Liron Levin",
+    "Karla J. Palmeri",
+    "Daniel Dan Liu",
+    "Rahul Sinha",
+    "Benjamin F. Ohene-Gambill"
+   ],
+   "abstract": "Nature Communications, Published online: 02 December 2026; doi:10.1038/s41467-026-80401-2 The authors isolate germline stem cells from a colonial sea squirt and find that aging alters their gene profile more than in mature sperm. Similar changes in mammals suggest shared molecular features of reproductive aging across chordate evolution.",
+   "url": "https://www.nature.com/articles/s41467-026-80401-2",
+   "published": "2026-12-02",
+   "id": "d4ab6fb3ecd0",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "a722498b5e84": {
+   "doi": "10.1038/s41467-026-79352-5",
+   "title": "Large photo-induced valley Hall conductivity in twisted double bilayer graphene",
+   "authors": [
+    "Junchen Zhou",
+    "Shihao Zhang",
+    "Xiangyu Cao",
+    "Chang Jiang",
+    "Jingwen Guo",
+    "Wenjun Dai",
+    "Haoran Huang",
+    "Faxian Xiu"
+   ],
+   "abstract": "Nature Communications, Published online: 02 December 2026; doi:10.1038/s41467-026-79352-5 Valley-polarized electrons in 2D materials can generate transverse currents, but harnessing 2 this effect optically requires careful band-structure engineering. Here, the authors show that 3 twisted double bilayer graphene enables a large photoinduced valley Hall effect, 4 demonstrating mid-infrared circular-polarization-resolved imaging in a single device. 5",
+   "url": "https://www.nature.com/articles/s41467-026-79352-5",
+   "published": "2026-12-02",
+   "id": "a722498b5e84",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "3d6372d881a5": {
+   "doi": "10.1038/s41467-026-79968-7",
+   "title": "Repurposing viral entry machinery for potent and selective protein degradation",
+   "authors": [
+    "Xiaoming Zhong",
+    "Linhan Zhang",
+    "Sicong Du",
+    "Tao Chen",
+    "Nenghao Shen",
+    "Song Tang",
+    "Tao Huang",
+    "Pengfei Yi",
+    "Zhenghao Wu"
+   ],
+   "abstract": "Nature Communications, Published online: 02 December 2026; doi:10.1038/s41467-026-79968-7 Targeted protein degradation is limited by lack of tissue-specific endocytic receptors. Here, the authors develop VirusTACs, which repurpose viral entry proteins and AI-guided optimization to drive efficient and selective protein degradation in cancer and inflammatory disease.",
+   "url": "https://www.nature.com/articles/s41467-026-79968-7",
+   "published": "2026-12-02",
+   "id": "3d6372d881a5",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-02"
+  },
+  "ad2a002273d8": {
+   "doi": "10.1287/opre.2024.1240",
+   "title": "Controlling Tail Risk In Online Ski-Rental",
+   "authors": [
+    "Michael Dinitz",
+    "Sungjin Im",
+    "Thomas Lavastida",
+    "Benjamin Moseley",
+    "Sergei Vassilvitskii"
+   ],
+   "abstract": "The classical ski-rental problem admits a textbook 2-competitive deterministic algorithm, and a simple randomized algorithm that is e / (e-1) -competitive in expectation. The randomized algorithm, while optimal in expectation, has a large variance in its performance: it has more than a 37% chance of the competitive ratio exceeding 2, and the chance of the competitive ratio exceeding n is Θ(1/n)! We ask what happens to the optimal solution if we insist that the tail risk, i.e., the chance of the competitive ratio exceeding a specific value, is bounded by some constant δ. We find that this additional modification significantly changes the structure of the optimal solution. The probability of purchasing skis on a given day becomes non-monotone, discontinuous, and arbitrarily large (for sufficiently small tail risk δ and large purchase cost n).",
+   "url": "https://doi.org/10.1287/opre.2024.1240",
+   "published": "2026-12-02",
+   "id": "ad2a002273d8",
+   "source": "opre",
+   "group": "math",
+   "first_seen": "2026-12-02"
+  },
+  "19219982d8be": {
+   "doi": "10.1287/opre.2024.1192",
+   "title": "Optimization Under Rare Events: Scaling Laws for Linear Chance-Constrained Programs",
+   "authors": [
+    "Jose Blanchet",
+    "Joost Jorritsma",
+    "Bert Zwart"
+   ],
+   "abstract": "We consider a class of chance-constrained programs in which profit needs to be maximized while enforcing that a given adverse event remains rare. Using large deviations and extreme-value theory, we show how the optimal value scales as the prescribed bound on the violation probability becomes small and how convex programs emerge in the limit. We show that the popular CVaR and sample approximations have optimality properties under light-tailed assumptions on the randomness, while they behave sub-optimal in a heavy-tailed setting.",
+   "url": "https://doi.org/10.1287/opre.2024.1192",
+   "published": "2026-12-02",
+   "id": "19219982d8be",
+   "source": "opre",
+   "group": "math",
+   "first_seen": "2026-12-02"
+  },
+  "074517a48aeb": {
+   "doi": "10.1287/mnsc.2025.03138",
+   "title": "Bonuses, Buy-Outs, and Worker Sorting in the Public Sector: Evidence from the U.S. Military",
+   "authors": [
+    "Christina Patterson",
+    "Jonathan B. Petkun",
+    "William Skimmyhorn"
+   ],
+   "abstract": "Constrained in their flexibility to hire and fire personnel, public sector organizations must pay close attention to employee retention. With few other options at their disposal, managers frequently use cash bonuses to incentivize retention or buy-out offers to incentivize exit. Both policies are known to be effective at achieving quantitative staffing goals, but how do such policies affect worker sorting? We develop a model of public employee retention to show that the marginal effect of cash retention incentives is theoretically nonmonotone in ability and that predicting which workers are likely to be most responsive requires empirical investigation. We then leverage administrative data and quasi-random exposure to both lump-sum bonuses and early retirement buy-outs in the U.S. Army to estimate their effects on the quality of retained workers. We find that low-ability soldiers are relatively more responsive to both lump-sum bonuses and early retirement offers, and both effects are large enough to meaningfully alter the organization’s average ability profile. We provide suggestive evidence that differences in financial liquidity, time preferences, and individual taste for service may help explain the observed patterns of selection. This paper was accepted by Marie Claire Villeval, behavioral economics and decision analysis. Funding: C. Patterson acknowledges financial support from the Alfred P. Sloan Foundation Pre-doctoral Fellowship on the Economics of an Aging Workforce. All views, opinions, and interpretations are those of the authors and do not represent the views or official positions of the United States Military Academy, the United States Army, or the Department of War. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.03138 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.03138",
+   "published": "2026-12-01",
+   "id": "074517a48aeb",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-02"
+  },
+  "e8bb014ccc5c": {
+   "doi": "10.1287/mnsc.2024.08402",
+   "title": "Regulating Adaptive New Products: Can Less Oversight Lead to Better Development Practices?",
+   "authors": [
+    "Jiayi Lai",
+    "Liang Xu",
+    "Xin Fang",
+    "Tinglong Dai"
+   ],
+   "abstract": "Artificial intelligence (AI) enables products that keep improving after market entry and whose performance remains difficult for users and regulators to verify even in use. This combination poses a regulatory problem: how should regulators govern postapproval changes when additional review can impede improvement, yet relaxed oversight may invite misreporting or noncompliance? Motivated by the U.S. Food and Drug Administration’s Predetermined Change Control Plan for AI-enabled medical devices, we develop a two-stage game-theoretic model that compares a conventional pathway, under which postlaunch updates require reclearance, with a streamlined pathway, under which prespecified updates can proceed without additional review. Our analysis focuses on products that are both adaptive (capable of postlaunch improvement) and credence-like (whose true performance is difficult to observe). We identify a counterintuitive “Goldilocks zone” in which streamlined oversight yields higher user welfare: when improvement potential is moderate, or when it is high and regulatory detection capability is moderate. The mechanism is dynamic: allowing prespecified updates to proceed without reclearance raises the return to postlaunch improvement and, because initial approval controls access to that update opportunity, can also strengthen the incentives for truthful reporting at launch. In contrast, when improvement potential is high and detection capability is strong, reclearance remains the preferred approach because it deters and detects postlaunch noncompliance without unduly slowing beneficial updates. The analysis identifies when regulatory flexibility complements rather than compromises oversight and provides a framework for designing approval pathways for adaptive, credence-like products such as those enabled by AI. This paper was accepted by Stylianos Kavadias, entrepreneurship and innovation. Funding: T. Dai acknowledges partial financial support from a Johns Hopkins University Discovery Award (2022–2025), “Purposeful Design for AI-Augmented Healthcare: Harnessing Physician-in-the-Loop Systems to Improve the Patient Journey.” X. Fang acknowledges support from the Maritime and Port Authority Research Fellowship at the Lee Kong Chian School of Business, Singapore Management University. J. Lai acknowledges support from the Presidential Doctoral Fellowship and Impact Doctoral Fellowship awarded by the College of Graduate Research Studies at Singapore Management University. Supplemental Material: The online appendix is available at https://doi.org/10.1287/mnsc.2024.08402 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.08402",
+   "published": "2026-12-01",
+   "id": "e8bb014ccc5c",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-02"
+  },
+  "efb7c5bc92bd": {
+   "doi": "10.1287/mnsc.2024.08816",
+   "title": "Strategic Uncertainty and Probabilistic Sophistication",
+   "authors": [
+    "Masaki Aoyagi",
+    "Takehito Masuda",
+    "Naoko Nishimura"
+   ],
+   "abstract": "This paper uses novel laboratory experiments to study subjects’ assessment of uncertainty resulting from the play of stag hunt and prisoners’ dilemma games by other subjects. We find that the mean reported likelihood of each coordination profile of the games is roughly the same as that of the individual action choice constituting that profile. Furthermore, nearly half of the subjects violate the monotonicity of probability by reporting a strictly higher likelihood for the profile than for the constituent individual action choice. The result contrasts sharply with the individuals’ reported likelihood for the similar events defined by the colors of balls taken from Ellsberg urns, and suggests the impact of preferences over the payoff outcomes on the assessment of uncertainty. This paper was accepted by Yuval Rottenstreich, behavioral economics and decision analysis. Funding: This work was supported by the International Joint Research Promotion Program of Osaka University, the Japan Society for the Promotion of Science [Grants 15H03328, 15H05728, 15K13006, 16H03597, 17K13701, 20H05631, 22H00830, 23K22102, 23530216, 24330064, 21K18429, and 24K04782], and the Joint Usage/Research Center at Institute of Social and Economic Research (ISER), Osaka University Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.08816 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.08816",
+   "published": "2026-12-01",
+   "id": "efb7c5bc92bd",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-02"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-01T16:18:06+00:00",
-   "new": 12,
+   "checked": "2026-12-02T13:59:22+00:00",
+   "new": 0,
    "seen": 12
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-01T16:18:11+00:00",
+   "checked": "2026-12-02T13:59:26+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-01T16:18:18+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-02T13:59:31+00:00",
+   "new": 2,
+   "seen": 2
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-01T16:18:23+00:00",
+   "checked": "2026-12-02T13:59:35+00:00",
    "new": 0,
    "seen": 1
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-01T16:18:28+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-02T13:59:39+00:00",
+   "new": 1,
+   "seen": 1
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-01T16:18:32+00:00",
+   "checked": "2026-12-02T13:59:44+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-01T16:18:37+00:00",
+   "checked": "2026-12-02T13:59:50+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-01T16:18:41+00:00",
+   "checked": "2026-12-02T13:59:56+00:00",
    "new": 0,
    "seen": 0
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-01T16:18:45+00:00",
+   "checked": "2026-12-02T14:00:01+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-01T16:18:50+00:00",
+   "checked": "2026-12-02T14:00:09+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-01T16:18:55+00:00",
+   "checked": "2026-12-02T14:00:14+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-01T16:19:01+00:00",
+   "checked": "2026-12-02T14:00:21+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-01T16:19:06+00:00",
+   "checked": "2026-12-02T14:00:27+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-01T16:19:11+00:00",
+   "checked": "2026-12-02T14:00:34+00:00",
    "new": 1,
    "seen": 28
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-01T16:19:17+00:00",
+   "checked": "2026-12-02T14:00:41+00:00",
    "new": 0,
    "seen": 79
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-01T16:19:21+00:00",
+   "checked": "2026-12-02T14:00:48+00:00",
    "new": 0,
    "seen": 0
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-01T16:19:25+00:00",
+   "checked": "2026-12-02T14:00:55+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-01T16:19:31+00:00",
+   "checked": "2026-12-02T14:01:02+00:00",
    "new": 0,
    "seen": 37
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-01T16:19:37+00:00",
+   "checked": "2026-12-02T14:01:08+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-01T16:19:38+00:00",
+   "checked": "2026-12-02T14:01:10+00:00",
    "new": 0,
    "seen": 25
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-01T16:19:39+00:00",
-   "new": 3,
+   "checked": "2026-12-02T14:01:11+00:00",
+   "new": 2,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-01T16:19:43+00:00",
+   "checked": "2026-12-02T14:01:16+00:00",
    "new": 0,
    "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-01T16:19:44+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-02T14:01:17+00:00",
+   "new": 3,
+   "seen": 3
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-01T16:19:44+00:00",
+   "checked": "2026-12-02T14:01:17+00:00",
    "new": 2,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-01T16:19:45+00:00",
-   "new": 2,
+   "checked": "2026-12-02T14:01:18+00:00",
+   "new": 1,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-01T16:19:45+00:00",
-   "new": 0,
-   "seen": 14
+   "checked": "2026-12-02T14:01:18+00:00",
+   "new": 1,
+   "seen": 9
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-01T16:19:46+00:00",
+   "checked": "2026-12-02T14:01:19+00:00",
    "new": 0,
    "seen": 35
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-01T16:19:50+00:00",
-   "new": 22,
-   "seen": 22
+   "checked": "2026-12-02T14:01:26+00:00",
+   "new": 20,
+   "seen": 42
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-01T16:19:51+00:00",
+   "checked": "2026-12-02T14:01:27+00:00",
    "new": 8,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-01T16:19:55+00:00",
+   "checked": "2026-12-02T14:01:33+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-01T16:19:58+00:00",
+   "checked": "2026-12-02T14:01:38+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-01T16:20:05+00:00",
-   "new": 0,
-   "seen": 1
+   "checked": "2026-12-02T14:01:45+00:00",
+   "new": 2,
+   "seen": 3
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-01T16:20:13+00:00",
-   "new": 0,
-   "seen": 7
+   "checked": "2026-12-02T14:01:51+00:00",
+   "new": 3,
+   "seen": 8
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-01T16:20:18+00:00",
+   "checked": "2026-12-02T14:01:58+00:00",
    "new": 0,
-   "seen": 2
+   "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-01T16:20:20+00:00",
+   "checked": "2026-12-02T14:01:59+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-01T16:20:20+00:00"
+ "updated": "2026-12-02T14:01:59+00:00"
 }
