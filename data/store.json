@@ -15883,219 +15883,1772 @@
    "source": "mnsc",
    "group": "math",
    "first_seen": "2026-12-02"
+  },
+  "ba1d8750f1e7": {
+   "doi": "10.1093/ej/ueag151",
+   "title": "Getting Rich in China: an Empirical and Structural Investigation of Wealth Mobility",
+   "authors": [
+    "Vincenzo Quadrini",
+    "Qi Sun",
+    "Junjie Xia",
+    "Ting Zeng"
+   ],
+   "abstract": "Using data from the China Household Finance Survey (CHFS), we document that (i) capital gains are the most important factor in generating wealth mobility in China; (ii) housing plays an important role in wealth mobility due to large portfolio shares of housing assets and high dispersion of housing capital gains; and (iii) households’ debt is positively correlated with individual wealth mobility. We construct a general equilibrium model that captures these empirical features to quantify the implications of financial development and the privatisation of State-Owned Enterprises (SOEs) on wealth concentration and mobility.",
+   "url": "https://doi.org/10.1093/ej/ueag151",
+   "published": "2026-12-02",
+   "id": "ba1d8750f1e7",
+   "source": "ej",
+   "group": "econ",
+   "first_seen": "2026-12-03"
+  },
+  "c0f6dc3bd00e": {
+   "doi": "10.1057/s41308-026-00336-y",
+   "title": "The Impact of Rising Oil Price on Remittances and Migrant Workers in a Small Developing Economy",
+   "authors": [
+    "Sokchea Lim",
+    "A. K. M. Mahbub Morshed",
+    "Stephen J. Turnovsky"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1057/s41308-026-00336-y",
+   "published": "2026-12-02",
+   "id": "c0f6dc3bd00e",
+   "source": "imfer",
+   "group": "econ",
+   "first_seen": "2026-12-03"
+  },
+  "8094a57ec9fb": {
+   "doi": "",
+   "title": "DP22240 Reducing mental-health stigma and encouraging help-seeking: A randomized online intervention in Spain",
+   "authors": [
+    "Antonio Cabrales",
+    "Mengjia CHEN",
+    "Maria Cubel",
+    "Santiago Sancehz-Pages",
+    "Christiane Schwieren",
+    "Judit Vall-Castello"
+   ],
+   "abstract": "In this paper we study the potential of simple norm-based interventions to encourage help-seeking for mental health problems. The target outcomes are mental-health stigma and help-seeking among young adults in Spain. Participants were randomly assigned to either a control group, an information treatment, a testimonial treatment, or a treatment combining information and testimonials. We find that testimonials from individuals with similar characteristics are the most effective intervention. Immediately after the intervention, the testimonial arm reduced self-stigma. At the one-month follow-up, the testimonial arm was associated with increased self-reported contact with psychologists and primary-care providers. By contrast, the effect of information alone is weak. The combined treatment does not yield clearly better outcomes than testimonials. Exploratory heterogeneity analyses suggest that some effects may be larger among female participants. The findings suggest that narratives from socially similar people are more effective than abstract norm information for changing attitudes and behavior.",
+   "url": "https://cepr.org/publications/dp22240",
+   "published": "2026-12-03",
+   "id": "8094a57ec9fb",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-03"
+  },
+  "992fb6b76f85": {
+   "doi": "",
+   "title": "DP22241 The Intrinsic Valuation of Biodiversity Loss",
+   "authors": [
+    "Adrien Bilal",
+    "Noemie Pinardon-Touati",
+    "Conor Walsh"
+   ],
+   "abstract": "We explore the costs of the loss of animal life in a total utilitarian framework that incorporates the intrinsic value of living beings through their sentience, which is linked to brain architecture. Observable performance on cognitive tests represents a conservative lower bound on sentience under plausible neuroscientific assumptions. We relate cognitive performance to neuron counts to cardinalize sentience across a wide range of species. Across a broad range of parameters, the aggregate sentience losses of animals in the past half century outstrip the sentience gains to humans from population growth by at least 100-fold. Breaking even in welfare requires assigning a correspondingly small welfare weight to animal relative to human sentience, an order of magnitude below revealed preferences from surveys. Even with such a small welfare weight, each square kilometer of regions such as the Amazon holds several million dollars’ worth of biodiversity. Including the benefits of economic growth for human welfare does not alter these conclusions.",
+   "url": "https://cepr.org/publications/dp22241",
+   "published": "2026-12-03",
+   "id": "992fb6b76f85",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-03"
+  },
+  "2089cc77e013": {
+   "doi": "",
+   "title": "DP22239 The Limits of Capital: Grant and Loan Experiments with an Anti-Poverty Program in Uganda",
+   "authors": [
+    "Lasse Brune",
+    "Kim Cramer",
+    "Dean Karlan",
+    "Natalia Seimel",
+    "Christopher Udry"
+   ],
+   "abstract": "We study the shape of returns to capital by randomly varying lump-sum grant size within a Ugandan multi-faceted anti-poverty program. The small grants program substantially raises consumption, productive assets, and well-being, but a threefold larger grant adds little beyond modest asset accumulation. This is true whether granted to individuals or to a community loan fund designed to generate more efficient capital allocation. Groups allocate loans to members with higher program returns, but not with higher marginal returns to capital. A cross-randomized market-development intervention raises program returns and thus supports an interpretation that complementary inputs, not capital, bind at the margin.",
+   "url": "https://cepr.org/publications/dp22239",
+   "published": "2026-12-03",
+   "id": "2089cc77e013",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-03"
+  },
+  "8e1077860ae9": {
+   "doi": "",
+   "title": "Economy-wide Benefits of Improved Hydrometeorological Forecasts and Services in Cambodia",
+   "authors": [],
+   "abstract": "This paper estimates the macroeconomic benefits of improved hydrometeorological forecast services in Cambodia using the World Bank's MFMod macro-fiscal model. Three impact channels (disaster risk reduction for flood damages, agricultural productivity increase, and electricity cost reduction) are considered under optimistic and pessimistic climate change projections until the year 2050. Benefits under current forecast skill and continued investment in forecast improvements are compared to a control scenario without any forecast benefits. When all channels operate jointly, gross domestic product is estimated to be 2.50–4.30 percent above the no-forecast control by 2050. Continued improvement of forecast services yields a 1.3–1.4 percent increase in gross domestic product, compared to the status quo scenario with constant forecast skill. Agricultural productivity is the dominant channel for economic benefits, while disaster risk reduction contributions grow with climate severity and become increasingly important under the pessimistic scenario. Electricity cost reduction (through improved hydropower production) contributes positively across all scenarios, although at a lower order of magnitude. Aggregate benefits are larger under the pessimistic climate scenario, because disaster risk reduction channel returns amplify with increasing flood exposure. Back-of-the-envelope estimates suggest that benefits outweigh the costs by more than two orders of magnitude, making an economic case for improved hydrometeorological forecasts and services. The simulated increase in tax revenues alone more than offsets the additional public spending on hydromet infrastructure. These findings underscore the role of hydrometeorological services as a high-return public investment in climate-vulnerable developing economies.",
+   "url": "http://documents.worldbank.org/curated/en/099138412022642345",
+   "published": "2026-12-02",
+   "id": "8e1077860ae9",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-03"
+  },
+  "95eb814f5f49": {
+   "doi": "",
+   "title": "Emerging markets in the AI economy: The gains lie downstream",
+   "authors": [
+    "Cevat Giray Aksoy",
+    "Aleks Bendaj",
+    "Tim Deisemann",
+    "Pablo García Guzmán",
+    "Helena Schweiger"
+   ],
+   "abstract": "Advanced AI relies on a capital-intensive supply chain of chips, data centres, electricity and specialised research, all concentrated in a handful of economies. Drawing on new analysis in the EBRD Transition Report 2026–27, this column shows that economies in the EBRD regions play almost no role in these upstream segments: they account for just 0.8% of exports of AI-related hardware, and nearly half of their power systems could not absorb a single frontier data centre. Their opportunities lie instead mostly downstream, in developing AI-enabled applications and using AI to boost productivity.",
+   "url": "https://cepr.org/voxeu/columns/emerging-markets-ai-economy-gains-lie-downstream",
+   "published": "2026-12-03",
+   "id": "95eb814f5f49",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-03"
+  },
+  "2717560d20ce": {
+   "doi": "",
+   "title": "Microeconomic foundations of macroeconomic stabilisation: Robert Hall, Nobel laureate",
+   "authors": [
+    "Valerie Ramey"
+   ],
+   "abstract": "When the predictions of the traditional Keynesian models broke down during the 1960s and 1970s, macroeconomists realised that their assumptions that households and firms followed simple, myopic decision rules were leading to faulty policy recommendations. This column reviews the contributions of Robert Hall, the co-recipient of the 2026 Nobel Prize in Economics with Michael Woodford, to efforts to build new macroeconomic models on better microeconomic foundations.",
+   "url": "https://cepr.org/voxeu/columns/microeconomic-foundations-macroeconomic-stabilisation-robert-hall-nobel-laureate",
+   "published": "2026-12-03",
+   "id": "2717560d20ce",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-03"
+  },
+  "d1ad16e81b67": {
+   "doi": "10.1038/s41586-026-11500-9",
+   "title": "Photochemical isomerization of alkyl pyridines",
+   "authors": [
+    "Colin C. Regli",
+    "Camille Pinard",
+    "Enrique Arpa",
+    "Joyce A. A. Grimm",
+    "Daniele Leonori"
+   ],
+   "abstract": "Nature, Published online: 03 December 2026; doi:10.1038/s41586-026-11500-9 Photochemical isomerization of alkyl pyridines",
+   "url": "https://www.nature.com/articles/s41586-026-11500-9",
+   "published": "2026-12-03",
+   "id": "d1ad16e81b67",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "621547343e36": {
+   "doi": "10.1038/s41586-026-11447-x",
+   "title": "Author Correction: Virus reactivation in acute and long COVID-19",
+   "authors": [
+    "Cole Maguire",
+    "Jing Chen",
+    "Nadine Rouphael",
+    "Brinkley A. Morse",
+    "Annmarie Hoch",
+    "Harry Pickering",
+    "Hoang Van Phan",
+    "Abigail Glascock",
+    "Victoria Chu",
+    "Ravi Dandekar",
+    "David Corry",
+    "Farrah Kheradmand"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11447-x Author Correction: Virus reactivation in acute and long COVID-19",
+   "url": "https://www.nature.com/articles/s41586-026-11447-x",
+   "published": "2026-12-02",
+   "id": "621547343e36",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "60068e1b8ee1": {
+   "doi": "10.1038/s41586-026-11261-5",
+   "title": "Pangenome filtering and Asgard contributions to eukaryotes",
+   "authors": [
+    "James O. McInerney",
+    "William F. Martin"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11261-5 Pangenome filtering and Asgard contributions to eukaryotes",
+   "url": "https://www.nature.com/articles/s41586-026-11261-5",
+   "published": "2026-12-02",
+   "id": "60068e1b8ee1",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "263fc837e63c": {
+   "doi": "10.1038/s41586-026-11260-6",
+   "title": "Reply to: Pangenome filtering and Asgard contributions to eukaryotes",
+   "authors": [
+    "Victor Tobiasson",
+    "Jacob Luo",
+    "Yuri I. Wolf",
+    "Eugene V. Koonin"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11260-6 Reply to: Pangenome filtering and Asgard contributions to eukaryotes",
+   "url": "https://www.nature.com/articles/s41586-026-11260-6",
+   "published": "2026-12-02",
+   "id": "263fc837e63c",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "80593ec89a76": {
+   "doi": "10.1038/s41586-026-11392-9",
+   "title": "Prion strain evolution across a species barrier viewed at molecular scale",
+   "authors": [
+    "Adam Wenborn",
+    "Szymon W. Manka",
+    "Jacqueline M. Linehan",
+    "Susan Joiner",
+    "Tamsin Nazari",
+    "George Thirlway",
+    "Parvin Ahmed",
+    "Huda Al-Doujaily",
+    "Malin K. Sandberg",
+    "Andrew F. Hill",
+    "Sebastian Brandner",
+    "Helen R. Saibil"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11392-9 Prions constitute an ensemble and novel folds can be generated on crossing a species transmission barrier.",
+   "url": "https://www.nature.com/articles/s41586-026-11392-9",
+   "published": "2026-12-02",
+   "id": "80593ec89a76",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "8a49711724c7": {
+   "doi": "10.1038/s41586-026-11355-0",
+   "title": "Wafer-scale III–V-on-silicon nitride quantum photonic platform",
+   "authors": [
+    "Lillian Thiel",
+    "Boqiang Shen",
+    "Jasper R. Venneberg",
+    "Melissa A. Guidry",
+    "Nic Arnaud",
+    "Adam Slater",
+    "Lucas Wang",
+    "Xuefeng Li",
+    "Joshua E. Castro",
+    "Yiming Pang",
+    "Max Meunier",
+    "Sahil D. Patel"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11355-0 A wafer-scale III–V-on-SiN quantum photonic platform that integrates III–V materials with foundry-fabricated ultralow-optical-loss SiN circuits addresses longstanding challenges to realizing wafer-scale fabrication, low interlayer coupling loss, and high nonlinear and gain performance.",
+   "url": "https://www.nature.com/articles/s41586-026-11355-0",
+   "published": "2026-12-02",
+   "id": "8a49711724c7",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "cee95dc8172c": {
+   "doi": "10.1038/s41586-026-11343-4",
+   "title": "Topologically selective deconstruction of polymers",
+   "authors": [
+    "Anna G. Davis",
+    "Juan A. Cintron-Cruz",
+    "Sullivan Fitz",
+    "Myounguk Kim",
+    "Kwangwook Ko",
+    "Eduard O. Bobylev",
+    "Steven Worthington",
+    "Monica Olvera de la Cruz",
+    "Stephen L. Craig",
+    "Jeremiah A. Johnson"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11343-4 An analysis of polymer topology shows that polymer networks are disassembled by enzymes in a topology-dependent manner; their mechanism informs mimicry in synthetically catalysed systems.",
+   "url": "https://www.nature.com/articles/s41586-026-11343-4",
+   "published": "2026-12-02",
+   "id": "cee95dc8172c",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "65c2f47ab897": {
+   "doi": "10.1038/s41586-026-11291-z",
+   "title": "Autonomous liquid-cell electron tomography for 4D nanoparticle reactions",
+   "authors": [
+    "Zhiheng Lyu",
+    "Lehan Yao",
+    "Carlos L. Bassani",
+    "Xingzhi Wang",
+    "Junseo Lee",
+    "Sohini Mandal",
+    "Proloy Nandi",
+    "Shengsong Yang",
+    "Binyu Wu",
+    "John R. Crockett",
+    "Jiahui Li",
+    "Sindy Liu"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11291-z A new autonomous method combining closed-loop acquisition with liquid-cell transmission electron microscopy is described for generating 4D datasets of nanoparticle transformations at subnanometre voxel resolution, allowing tracking of their shape evolution and transformation.",
+   "url": "https://www.nature.com/articles/s41586-026-11291-z",
+   "published": "2026-12-02",
+   "id": "65c2f47ab897",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "992dd43ed1d9": {
+   "doi": "10.1038/s41586-026-11346-1",
+   "title": "Quantum simulation of the Dicke model in a two-dimensional ion crystal",
+   "authors": [
+    "Bryce Bullock",
+    "Sean R. Muleady",
+    "Jennifer F. Lilieholm",
+    "Yicheng Zhang",
+    "Arghavan Safavi-Naini",
+    "Robert J. Lewis-Swan",
+    "John J. Bollinger",
+    "Ana Maria Rey",
+    "Allison L. Carter"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11346-1 A two-dimensional crystal of approximately 100 trapped ions realizes the Dicke model, providing a scalable platform to study nearly unitary, non-equilibrium light–matter dynamics and explore entangled states for next-generation quantum sensors.",
+   "url": "https://www.nature.com/articles/s41586-026-11346-1",
+   "published": "2026-12-02",
+   "id": "992dd43ed1d9",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "cc86d5df5a8d": {
+   "doi": "10.1038/s41586-026-11379-6",
+   "title": "PARP inhibitors induce centromeric DNA rearrangements",
+   "authors": [
+    "Ilirjana Bajrami",
+    "Denitsa Yaneva",
+    "Marie Sebald",
+    "Sarah Darling",
+    "Marcel Tuppi",
+    "Clara Lopes Novo",
+    "Anaid Benitez",
+    "Chih-Chao Liang",
+    "Probir Chakravarty",
+    "Daniel Snell",
+    "Sam Jones",
+    "Graeme Hewitt"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11379-6 PARP inhibitors induce centromeric DNA rearrangements, with implications for haematological toxicity, while the MHF1–MHF2–FANCM complex protects centromeric replication forks and its loss selectively kills homologous recombination deficient cancer cells.",
+   "url": "https://www.nature.com/articles/s41586-026-11379-6",
+   "published": "2026-12-02",
+   "id": "cc86d5df5a8d",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "628a5fcc5d3f": {
+   "doi": "10.1038/s41586-026-11310-z",
+   "title": "Generation and measurement of rarefaction shock waves in dense vapours",
+   "authors": [
+    "Piero Colonna",
+    "Chandrasekhar Medipati",
+    "Bertrand Mercier"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11310-z Experiments with dense siloxane vapour provide direct evidence of rarefaction shock waves, validating nonclassical gas dynamics theory and opening possibilities for innovative energy and industrial technologies.",
+   "url": "https://www.nature.com/articles/s41586-026-11310-z",
+   "published": "2026-12-02",
+   "id": "628a5fcc5d3f",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "62f80e253eb8": {
+   "doi": "10.1038/s41586-026-11334-5",
+   "title": "Global inequalities in clinical trial participation",
+   "authors": [
+    "Wen Lou",
+    "Adrian A. Diaz-Faes",
+    "Jiangen He",
+    "Zhihao Liu",
+    "Vincent Larivière"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11334-5 An analysis of randomized clinical trials worldwide shows that disparities in research participation stem primarily from national differences in research capacity and infrastructure, highlighting the need for broader investments to improve equitable representation.",
+   "url": "https://www.nature.com/articles/s41586-026-11334-5",
+   "published": "2026-12-02",
+   "id": "62f80e253eb8",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "3faf93b4ac75": {
+   "doi": "10.1038/s41586-026-11193-0",
+   "title": "The dynamic genomic prehistory of glacial western Europe",
+   "authors": [
+    "Emily M. Breslin",
+    "Valeria Mattiangeli",
+    "Emilia Huerta-Sanchez",
+    "Mathieu Langlais",
+    "Sylvain Ducasse",
+    "Francesco d’Errico",
+    "Linda Ongaro",
+    "Lara M. Cassidy",
+    "William E. Banks",
+    "Andrea Manica",
+    "Daniel G. Bradley"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11193-0 Genome sequencing of ancient human material from the late Upper Palaeolithic of southwestern France reveals a dynamic demographic and cultural landscape, with transient influxes of various ancestries and long-distance connections between different groups.",
+   "url": "https://www.nature.com/articles/s41586-026-11193-0",
+   "published": "2026-12-02",
+   "id": "3faf93b4ac75",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "b707a2d1cb0e": {
+   "doi": "10.1038/s41586-026-11358-x",
+   "title": "Fungal–bacterial cooperation secures plant growth under nitrogen limitation",
+   "authors": [
+    "Tan Anh Nhi Nguyen",
+    "Takuya Wada",
+    "Masami Nakamura",
+    "Yuniar Devi Utami",
+    "Salvatore Cosentino",
+    "Norio Takeshita",
+    "Momoko Takagi",
+    "Kenta Ikazaki",
+    "Yasuhiro Tsujimoto",
+    "Takatoshi Kiba",
+    "Kei Hiruma"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11358-x Field observations and mechanistic studies in vitro and in soil pots reveal a plant–fungus–bacteria symbiosis strategy coordinated by root endophytic fungus Colletotrichum tofieldiae, with implications for the development of sustainable microbial approaches to promote plant growth.",
+   "url": "https://www.nature.com/articles/s41586-026-11358-x",
+   "published": "2026-12-02",
+   "id": "b707a2d1cb0e",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "9319321740b4": {
+   "doi": "10.1038/s41586-026-11360-3",
+   "title": "Enabling CRISPR-mediated homology-directed repair in somatic cells in vivo",
+   "authors": [
+    "Wei Ting C. Lee",
+    "Gregg Warshaw",
+    "Huan Jin",
+    "Haizi Zheng",
+    "Liang Zhang",
+    "Ammar Tareen",
+    "Yiqing Wang",
+    "Artur Rego-Costa",
+    "Heather Brown",
+    "Ana Vardoshvili",
+    "Clare Melley",
+    "John Vlahos"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11360-3 A transiently delivered homology-directed repair booster that recruits CtIP to Cas9 cut sites and inhibits 53BP1 enables precise gene insertion in quiescent hepatocytes in vivo, restoring coagulation in haemophilia B mice at reduced AAV doses.",
+   "url": "https://www.nature.com/articles/s41586-026-11360-3",
+   "published": "2026-12-02",
+   "id": "9319321740b4",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "e4e09570cb71": {
+   "doi": "10.1038/s41586-026-11393-8",
+   "title": "Evidence for a charged vortex lattice in an exciton superfluid",
+   "authors": [
+    "Ryan L. Lee",
+    "Jungwoo Lee",
+    "Viliam Vaňo",
+    "Bo Zou",
+    "Cheng-Li Chiu",
+    "Kenji Watanabe",
+    "Takashi Taniguchi",
+    "Allan H. MacDonald",
+    "Ali Yazdani"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11393-8 Scanning tunnelling microscopy imaging of charged vortices in a bilayer exciton condensate shows that the vortex lattice periodicity scales with total excess charge, providing evidence for phase coherence in an exciton superfluid system.",
+   "url": "https://www.nature.com/articles/s41586-026-11393-8",
+   "published": "2026-12-02",
+   "id": "e4e09570cb71",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "2b888e096e74": {
+   "doi": "10.1038/s41586-026-11365-y",
+   "title": "Pre-adapted translation-inert cytoplasm underlies tardigrade anhydrobiosis",
+   "authors": [
+    "Adrià Nogales Moral",
+    "Christian E. Zimmerli",
+    "John Reinhard",
+    "Iskander Khusainov",
+    "David Hollenstein",
+    "Abin Biswas",
+    "Desislava Glushkova",
+    "Maren Schneider",
+    "Takekazu Kunieda",
+    "Markus Hartl",
+    "Simone Reber",
+    "Khanh Huy Bui"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11365-y The capacity of tardigrades to survive extreme dehydration is characterized by a pre-existing ultrastructure of the storage cell cytoplasm, which is densely packed with hibernating ribosomes, lipid droplets and ribosome-sized granules.",
+   "url": "https://www.nature.com/articles/s41586-026-11365-y",
+   "published": "2026-12-02",
+   "id": "2b888e096e74",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "433526d24cf9": {
+   "doi": "10.1038/s41586-026-11306-9",
+   "title": "Towards large-scale genome editing",
+   "authors": [
+    "Hojun Jung",
+    "Hyeon Woo Im",
+    "Yong-Woo Kim",
+    "Sangsu Bae"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11306-9 Advances in genome editing are enabling kilobase-scale DNA insertion, deletion, replacement and reconstruction without double-strand breaks, expanding mutation-agnostic therapies, structural gene restoration and virus-independent cell engineering.",
+   "url": "https://www.nature.com/articles/s41586-026-11306-9",
+   "published": "2026-12-02",
+   "id": "433526d24cf9",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "fcd0f60fae75": {
+   "doi": "10.1038/s41586-026-11363-0",
+   "title": "Activation of sleep’s ultradian oscillator by melatonin",
+   "authors": [
+    "Emma L. Morris",
+    "Juan Luis Riquelme",
+    "Takehito Tomita",
+    "Lorenz A. Fenk",
+    "Michaela Klinkmann",
+    "Julian D. Langer",
+    "Gilles Laurent"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11363-0 Experiments in bearded dragons demonstrate that melatonin activates neural circuits responsible for the sleep-related ultradian brain rhythm, independently of behavioural sleep, showing a distinction between electrophysiological and behavioural sleep regulation.",
+   "url": "https://www.nature.com/articles/s41586-026-11363-0",
+   "published": "2026-12-02",
+   "id": "fcd0f60fae75",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "40d0082e3380": {
+   "doi": "10.1038/s41586-026-11396-5",
+   "title": "Artificial intelligence and the future of public opinion research",
+   "authors": [
+    "D. Sunshine Hillygus",
+    "David M. Rothschild",
+    "Joshua D. Clinton",
+    "Soubhik Barari",
+    "Trent D. Buskirk",
+    "Frauke Kreuter",
+    "Jenny Marlar",
+    "Steve Rathje",
+    "Aaron Shaw"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11396-5 Generative artificial intelligence is reshaping survey research by creating both risks and opportunities across survey design, implementation and analysis, and its responsible integration depends on transparency and disclosure standards that support credibility, evaluation and methodological innovation.",
+   "url": "https://www.nature.com/articles/s41586-026-11396-5",
+   "published": "2026-12-02",
+   "id": "40d0082e3380",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "ede6a81db425": {
+   "doi": "10.1038/s41586-026-11370-1",
+   "title": "A general framework for modelling realistic protein evolution in time",
+   "authors": [
+    "Antoine Koehl",
+    "Sebastian Prillo",
+    "Yufan Cao",
+    "Matthew Liu",
+    "Junhao Xiong",
+    "Lillian Weng",
+    "David F. Savage",
+    "Yun S. Song"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11370-1 PEINT (protein evolution in time)—a flexible and generalizable deep learning framework for modelling how the entire protein sequence evolves—represents a powerful new tool for advancing both phylogenetic inference and protein engineering.",
+   "url": "https://www.nature.com/articles/s41586-026-11370-1",
+   "published": "2026-12-02",
+   "id": "ede6a81db425",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "cfb65531cde2": {
+   "doi": "10.1038/s41586-026-11356-z",
+   "title": "Expanding the lexicon of composite elements in the gene regulatory code",
+   "authors": [
+    "Jingyu Fan",
+    "Virendra K. Chaudhri",
+    "Deepa Bisht",
+    "Nicholas A. Pease",
+    "Swapnil Keshari",
+    "Peter Gerges",
+    "David Reed Hall",
+    "Vivian Fang Yi",
+    "Susan Kales",
+    "Ching-Huang Ho",
+    "Jishnu Das",
+    "John P. Ray"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11356-z Genome-wide identification and functional validation of composite transcription factor elements, combined with deep learning, reveal a cell-type-specific higher-order regulatory lexicon that improves interpretation of gene regulatory grammar and disease-associated non-coding variants.",
+   "url": "https://www.nature.com/articles/s41586-026-11356-z",
+   "published": "2026-12-02",
+   "id": "cfb65531cde2",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "fa69c8b2dd2a": {
+   "doi": "10.1038/s41586-026-11347-0",
+   "title": "Biotic facilitation drives forest expansion in a Congo Basin rainforest–savanna mosaic",
+   "authors": [
+    "Evan G. Hockridge",
+    "Beatrice H. Youd",
+    "Vincent Deblauwe",
+    "Nicholas J. Russo",
+    "Castella B. S. V. Loubassou",
+    "Abel B. Mouyabi Ntoyo",
+    "Chun-Yu Su",
+    "Julia K. O’Donnell",
+    "Sylvain Y. Ngouma",
+    "Gwili E. M. Gibbon",
+    "Andrew B. Davies"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11347-0 Quantification of fine-scale and large-scale biotic and abiotic factors reveals how their interactions drive rainforest expansion into savannas in a Congo Basin national park.",
+   "url": "https://www.nature.com/articles/s41586-026-11347-0",
+   "published": "2026-12-02",
+   "id": "fa69c8b2dd2a",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "a2522e99ee7f": {
+   "doi": "10.1038/s41586-026-11316-7",
+   "title": "Consequences of molecularly induced reactive astrogliosis in vivo",
+   "authors": [
+    "Anna Yu-Szu Huang",
+    "Pengxiang Chen",
+    "Weihong Ge",
+    "Matthias Ollivier",
+    "Marta Alonso-Gardón",
+    "Ling Wu",
+    "Vijaya Pandey",
+    "Meifan Chen",
+    "James A. Wohlschlegel",
+    "Riki Kawaguchi",
+    "Aparna Bhaduri",
+    "Baljit S. Khakh"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11316-7 Molecularly induced reactive astrogliosis (MIRA) in mouse brains provides an experimental system with which to study reactive astrogliosis, and demonstrates that this process is sufficient to cause molecular, cellular and behavioural changes commonly observed in brain disorders.",
+   "url": "https://www.nature.com/articles/s41586-026-11316-7",
+   "published": "2026-12-02",
+   "id": "a2522e99ee7f",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "01c848efaad0": {
+   "doi": "10.1038/s41586-026-11323-8",
+   "title": "The strong but breakable biomechanical design of the avian eggshell",
+   "authors": [
+    "Mary Caswell Stoddard",
+    "Zhifei Deng",
+    "Zian Jia",
+    "David Ocampo",
+    "Thilina N. De Silva",
+    "Yang Geng",
+    "Jack Alvarenga",
+    "Dylan Wainwright",
+    "Pavel D. Shevchenko",
+    "Francesco De Carlo",
+    "Admir Masic",
+    "Shahrouz Amini"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11323-8 Experiments using emu eggs demonstrate that the architecture of the avian eggshell balances structural integrity and controlled fracture through coordinated interactions between the calcified shell and the shell membrane, thereby resisting external failure while facilitating hatching through preferential weakening from within.",
+   "url": "https://www.nature.com/articles/s41586-026-11323-8",
+   "published": "2026-12-02",
+   "id": "01c848efaad0",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "5de0975a8245": {
+   "doi": "10.1038/s41586-026-11359-w",
+   "title": "Stable microbial states in an unstable Arctic landscape",
+   "authors": [
+    "Dylan R. Cronin",
+    "Hannah Holland-Moritz",
+    "Derek A. Smith",
+    "Samuel T. N. Aroney",
+    "Suzanne B. Hodgkins",
+    "Mikayla Borton",
+    "Yueh-Fen Li",
+    "Ahmed Zayed",
+    "Kieran Healy",
+    "Andreas Persson",
+    "Malak M. Tfaily",
+    "Patrick Crill"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11359-w Seven years of multi-omics analysis across thawing permafrost peatland habitats revealed strong microbiome stability under warming, maintained by dispersal and functional redundancy, highlighting habitat transitions as key future research priorities.",
+   "url": "https://www.nature.com/articles/s41586-026-11359-w",
+   "published": "2026-12-02",
+   "id": "5de0975a8245",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "0812b43eba0d": {
+   "doi": "10.1038/s41586-026-11286-w",
+   "title": "Dopamine reward transients calibrate movement timing via next-trial updates",
+   "authors": [
+    "Allison E. Hamilos",
+    "Isabella C. Wijsman",
+    "Qinxin Ding",
+    "Pichamon Assawaphadungsit",
+    "Zeynep Ozcan",
+    "Elias Norri",
+    "Kimberly Reinhold",
+    "Bernardo L. Sabatini",
+    "John A. Assad"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11286-w The functions of dopamine in reward, motivation and movement in mice are causally linked by a process in which phasic striatal dopamine rapidly and persistently recalibrates the propensity to move.",
+   "url": "https://www.nature.com/articles/s41586-026-11286-w",
+   "published": "2026-12-02",
+   "id": "0812b43eba0d",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "75b369ed8f6b": {
+   "doi": "10.1038/s41586-026-11329-2",
+   "title": "Evidence of abiotic phosphorylation in samples from asteroid Bennu",
+   "authors": [
+    "Yuta Hirakawa",
+    "Yoshinori Takano",
+    "Toshiki Koga",
+    "Yoshihiro Furukawa",
+    "Yasuhiro Oba",
+    "Hiroshi Naraoka",
+    "Daniel P. Glavin",
+    "Jason P. Dworkin",
+    "Naohiko Ohkouchi",
+    "Harold C. Connolly Jr.",
+    "Dante S. Lauretta"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11329-2 Analysis of asteroid Bennu samples reveals methyl and ethyl phosphoesters, providing the first evidence of naturally occurring abiotic phosphorylation and supporting possible prebiotic pathways for the origins of life.",
+   "url": "https://www.nature.com/articles/s41586-026-11329-2",
+   "published": "2026-12-02",
+   "id": "75b369ed8f6b",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "c3e5b21c68e1": {
+   "doi": "10.1038/s41586-026-11357-y",
+   "title": "Condensate dynamics drive adaptive METTL3 inhibitor resistance",
+   "authors": [
+    "Xuejing Yang",
+    "Maria Eleftheriou",
+    "Eliza Yankova",
+    "Isaac Wakiro",
+    "Theodore M. Nelson",
+    "Shino Murakami",
+    "Siân Evans",
+    "Emily Batchelor",
+    "Kathryn Chang",
+    "Joao M. L. Dias",
+    "Aspen Pierson",
+    "Genevieve Girard"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11357-y Condensates of the nuclear m6A reader YTHDC1 are key determinants of METTL3 inhibitor response.",
+   "url": "https://www.nature.com/articles/s41586-026-11357-y",
+   "published": "2026-12-02",
+   "id": "c3e5b21c68e1",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "3f446d2e739f": {
+   "doi": "10.1038/s41586-026-11340-7",
+   "title": "A cortical basis for perception of internal gut sensations",
+   "authors": [
+    "Omer Rafael",
+    "Stav Shtiglitz",
+    "Juliet Miller",
+    "Yael Prilutski",
+    "Itay Talpir",
+    "Ayal Lavi",
+    "Yoav Livneh"
+   ],
+   "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11340-7 A quantitative framework for studying internal perception establishes a neural basis for perception of internal sensation.",
+   "url": "https://www.nature.com/articles/s41586-026-11340-7",
+   "published": "2026-12-02",
+   "id": "3f446d2e739f",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "3dea85b92064": {
+   "doi": "10.1073/pnas.2530869123",
+   "title": "Excitable dynamics of ParA during bacterial cell division",
+   "authors": [
+    "Jerome Rech",
+    "Oliver Valera",
+    "Longhua Hu",
+    "Celine Mathieu-Demaziere",
+    "Tanya Nesterova",
+    "Jean-Yves Bouet",
+    "Jian Liu"
+   ],
+   "abstract": "The ParAB S system is a conserved machinery that drives the partitioning of chromosomes and other large intracellular cargos in bacteria. It functions as a ParA concentration gradient-based Brownian ratchet, ensuring partition fidelity by operating near a critical point in parameter space and by locally buffering ParA to mitigate large fluctuations in intracellular ParA concentration. Despite substantial progress, the ParAB S -driven partitioning mechanism remains incompletely understood. In particular, it is unclear what gives rise to the large cell-to-cell variation in intracellular ParA concentration and why bacteria do not suppress this noise to better control partition fidelity. Using low-copy-number F-plasmids in Escherichia coli , we provide experimental evidence that ParA exhibits excitable dynamics in the form of a robust oscillatory wave along the nucleoid, generating a see-saw pattern that underlies the observed fluctuations in intracellular ParA concentration. Our combined theoretical modeling and experiments show that ParA oscillation depends on nucleoid geometry and on ParB-mediated negative feedback coupled to ParA-dependent DNA binding. We propose that ParA oscillation and partition complex (PC) partitioning are governed by the same feedback architecture, in which ParB-mediated removal of nucleoid-bound ParA helps sustain the concentration gradient required for partitioning. ParA oscillation reflects this biochemical control mechanism that limits excessive ParA accumulation constantly everywhere on the nucleoid and thereby promotes faithful PC partitioning under conditions of elevated ParA in the cell. Together, our work provides a potential overarching framework for intracellular partitioning in bacteria.",
+   "url": "https://doi.org/10.1073/pnas.2530869123",
+   "published": "2026-12-02",
+   "id": "3dea85b92064",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "86128bb7fae0": {
+   "doi": "10.1073/pnas.2601370123",
+   "title": "Species introduction is reshaping global biogeographical regions of plants",
+   "authors": [
+    "Lirong Cai",
+    "Patrick Weigelt",
+    "Holger Kreft",
+    "Helge Bruelheide",
+    "Amy J. S. Davis",
+    "Wayne Dawson",
+    "Franz Essl",
+    "Mark van Kleunen",
+    "Ingolf Kühn",
+    "Bernd Lenzner",
+    "Jan Pergl",
+    "Petr Pyšek"
+   ],
+   "abstract": "Biogeographical regions reflect differences in biotic composition resulting from geological-scale isolation and biogeographical processes, but how non-native species have altered these biogeographical patterns remains unclear. Using global distribution data of 279,441 native and 10,067 non-native seed plant species, we analyzed the reorganization of biogeographical regions driven by plant introduction. We show that species introductions are reshaping plant biogeography, leading to the loss of naturally distinct floristic realms and subrealms and to the erosion of historic biogeographical patterns. Due to the impact of non-native species, geographic proximity and dispersal barriers are less important in structuring floristic regions, particularly as trade-facilitated species exchange drives floristic homogenization. In contrast, environmental factors, especially major climatic gradients such as those between tropical and temperate regions, remain critical. Our findings reveal that biogeographical distinctness is rapidly eroding in the Anthropocene, leading to the emergence of new plant biogeographical patterns.",
+   "url": "https://doi.org/10.1073/pnas.2601370123",
+   "published": "2026-12-02",
+   "id": "86128bb7fae0",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "ac2a27168fc3": {
+   "doi": "10.1073/pnas.2606283123",
+   "title": "Gut microbiota depletion impairs meningeal lymphatic drainage and is associated with neuroimmune and behavioral alterations",
+   "authors": [
+    "Celia Salazar",
+    "Enzo Bonacic-Doric",
+    "Alexandra Olate-Briones",
+    "Sofía Albornoz-Muñoz",
+    "Víctor Rojas-Henríquez",
+    "Sebastián Elgueta",
+    "Javiera Agurto-Retamal",
+    "Mateo Burgos-Cid",
+    "Yarey Muñoz",
+    "Stefanny S. Rojas",
+    "Carolina Prado",
+    "Noelia Escobedo"
+   ],
+   "abstract": "The gut microbiota maintains host homeostasis through bidirectional communication with the central nervous system (CNS), termed the gut-brain axis. Under homeostatic conditions, microbial metabolites such as short-chain fatty acids support brain function. However, gut dysbiosis disrupts brain homeostasis, contributing to neuroinflammation, altered behavior, and susceptibility to neurological disease. The meningeal lymphatic vasculature (mLV) is a system involved in cerebrospinal fluid drainage, immune surveillance, and CNS health, with dysfunction linked to neuropathologies. Although gut dysbiosis and mLV dysfunction have independently been linked to neurological disorders, it remains unknown whether alterations in gut microbiota accompany changes in mLV integrity and drainage capacity. Here, we investigated the association between antibiotic-associated gut microbiota depletion and mLV structure and function. Following antibiotic treatment, mice exhibited reduced mLV coverage and impaired drainage to the deep cervical lymph nodes. This alteration was associated with changes in meningeal T cell, B cell, and macrophage populations, as well as a systemic reduction in lymphoid and myeloid populations in lymph nodes and spleen, and reduced brain levels of pro-inflammatory cytokines. Microbiota-depleted mice displayed increased anxiety-like behavior without cognitive impairment, alongside a transient delay in sucrose preference that normalized over testing. Among the metabolites examined, propionate showed the most consistent effects, restoring mLV coverage and partially normalizing immune-cell and anxiety-related behavioral alterations during antibiotic treatment. These findings support an association between antibiotic-associated gut microbiota depletion and the meningeal lymphatic-neuroimmune system, in which microbiota depletion is accompanied by impaired mLV structure and drainage, broad remodeling of immune-cell populations, and selective anxiety-related behavioral alterations.",
+   "url": "https://doi.org/10.1073/pnas.2606283123",
+   "published": "2026-12-02",
+   "id": "ac2a27168fc3",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "7e28593d9936": {
+   "doi": "10.1073/pnas.2608142123",
+   "title": "Data-driven, non-Markovian modeling of weather in the presence of nonstationary, non-Gaussian, and heteroskedastic climate dynamics",
+   "authors": [
+    "Thomas Sayer",
+    "Andrés Montoya-Castillo"
+   ],
+   "abstract": "While the generalized Langevin equation (GLE) is a powerful tool to understand the behavior of complex dissipative systems, driving by external fields renders standard GLE construction workflows invalid. Filtering approaches that separate fluctuations from the nonequilibrium response can sometimes circumvent the need for a nonequilibrium formalism when the residual fluctuations are generated by a single stationary process, and preferably Gaussian. Here, we introduce the temperature time series from Boulder, Colorado, as representative of the more general and complex case where the filtered time series remains non-Gaussian, nonstationary, and with time-dependent variance. With this example, we develop a protocol to build an accurate and efficient low-dimensional description of the weather fluctuations. Our protocol classifies the weather data based on the position in the annual cycle, and introduces a local measure of the variance as a metric to identify seasons of likely stationarity. Within these seasons, we build pseudoequilibrium models. Leveraging state-based generalized master equation modeling as an alternative to the GLE, we resolve difficulties like non-Gaussianity and position dependence of the memory (friction) kernel. Our data-driven approach accurately reproduces the evolving fluctuations of the Boulder temperature time series, illustrating the feasibility of our method as a general tool to describe driven, dissipative systems.",
+   "url": "https://doi.org/10.1073/pnas.2608142123",
+   "published": "2026-12-02",
+   "id": "7e28593d9936",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "8118a7316bd3": {
+   "doi": "10.1073/pnas.2609068123",
+   "title": "A missense mutation in LTBP2 remodels extracellular matrix to augment BMP2 bioavailability and drive skeletal overgrowth",
+   "authors": [
+    "Liqiang Jiang",
+    "Chao Mu",
+    "Xinyu Wu",
+    "Ruonan Liu",
+    "Zecai Zhang",
+    "Gerong Wang",
+    "Liangxue Lai",
+    "Zhanjun Li",
+    "Yuning Song"
+   ],
+   "abstract": "Genetic variants in latent transforming growth factor-β binding protein 2 (LTBP2) are associated with vertebral number and height across multiple species. The LTBP2 p.T911M mutation has recently been implicated in the distinctive miniature trait of Xiang pigs, yet its causal role and underlying mechanism in somatic growth regulation remain unclear. To investigate this, we generated rabbits carrying the orthologous LTBP2 p.T908M mutation. The mutant animals exhibited increased body length, elongated long bones, accompanied by widened growth plates, enhanced chondrocyte proliferation, and elevated bone mass/mineral density. RNA-seq revealed broad dysregulation of extracellular matrix (ECM)-related programs, consistent with increased matrix deposition and remodeling in mutant growth plate cartilage. Mechanistically, the p.T908M mutation weakened LTBP2 binding to fibulin-5 (FBLN5), driving ECM structural and functional remodeling that increased ECM-bound BMP2 sequestration and bioavailability, thereby activating BMP signaling and promoting chondrocyte proliferation. Importantly, decellularized mutant ECM alone was sufficient to induce proliferation of wild-type chondrocytes, establishing ECM remodeling as a causal driver rather than a passive consequence. These findings establish an LTBP2–FBLN5–ECM–BMP2 regulatory axis that governs skeletal growth, providing mechanistic insights into body size determination and potential therapeutic targets for LTBP2-related skeletal disorders.",
+   "url": "https://doi.org/10.1073/pnas.2609068123",
+   "published": "2026-12-02",
+   "id": "8118a7316bd3",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "c0a39df90175": {
+   "doi": "10.1073/pnas.2609991123",
+   "title": "Intrinsic fluctuations constrain mechanical information in active cytoskeletal networks",
+   "authors": [
+    "Xilai Xiao",
+    "Sheng Chen",
+    "Vikrant Yadav",
+    "Ian Linsmeier",
+    "Michael P. Murrell"
+   ],
+   "abstract": "Active materials are driven out of equilibrium to generate structure, yet the limits on how reliably that structure can encode mechanical states remain unknown. Here we demonstrate that a reconstituted actomyosin cortex operates at a fluctuation-limited mechanical information bound set by the ratio of mechanical susceptibility to noise. When myosin-based contractility is activated with light, repeated applications of the same input produce substantial variation in strain and network organization. This within-state variability is comparable to the separation between neighboring input-defined states and therefore limits how reliably those states can be distinguished. Thus, increasing active driving alone does not guarantee increased mechanical resolution. Instead, resolution is determined by the response generated relative to the fluctuations that accompany it. Further, patterned activation reveals that mechanical states can be multiplexed and decoded up to this limit, while coupling between sites generates mutual information through collective filament bundling. Our results establish a hierarchy in which fluctuations limit local resolution, force propagation limits parallel encoding, and collective organization determines statistical coupling between mechanical states.",
+   "url": "https://doi.org/10.1073/pnas.2609991123",
+   "published": "2026-12-02",
+   "id": "c0a39df90175",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "8106aeb5330d": {
+   "doi": "10.1073/pnas.2611309123",
+   "title": "Emergent mechanisms of proton-coupled transport from molecular simulations",
+   "authors": [
+    "Jonathan D. Colburn",
+    "Nithishwer M. Anand",
+    "Philip C. Biggin"
+   ],
+   "abstract": "Cystinosin is a proton-coupled transporter that exports cystine from the lysosome, and its dysfunction causes the disease cystinosis. Importantly, how and when protons actually drive this transport is not well understood. Here we build a molecular-level description of cystinosin from classical and quantum-mechanical (QM/MM) molecular dynamics simulations, constructing a thermodynamic map of its key functional states and use it to parameterize a kinetic model of the transporter under different external driving conditions. With this model we predict which transport mechanisms dominate under which conditions, determine whether proton-coupled concentrative uptake is possible, estimate a binding-affinity window for substrate transport and inhibition, and identify the thermodynamic features of the transporter that confer these properties. More broadly, this establishes a framework for connecting the molecular structure of proton-coupled transporters to their macroscopic behavior.",
+   "url": "https://doi.org/10.1073/pnas.2611309123",
+   "published": "2026-12-02",
+   "id": "8106aeb5330d",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "57e2e344c1b7": {
+   "doi": "10.1073/pnas.2615620123",
+   "title": "Integrative catalytic pairs enable solar-driven C–C coupling of alcohols to vicinal diols via α-C–H activation",
+   "authors": [
+    "Lingyue Liu",
+    "Qixin Zhou",
+    "Jie Ding",
+    "Weijue Wang",
+    "Shuai Fu",
+    "Lei Gao",
+    "Yuhang Liu",
+    "Tian Qin",
+    "Xiaozhi Su",
+    "Xu Zhang",
+    "Li Li",
+    "Hao Xu"
+   ],
+   "abstract": "Vicinal diols are fundamental building blocks, yet direct synthesis from simple alcohols is difficult because C–C coupling competes with overoxidation. Here, we report a photocatalytic route that couples alcohol-derived α-hydroxy carbon radicals generated by selective α-C–H activation, producing symmetric and asymmetric vicinal diols. The key is integrative catalytic pairs (ICPs) that integrate two electronically distinct sites within one photocatalyst to coordinate complementary redox steps. Using Ir–P ICPs on In 2 O 3 , we show that light excitation induces charge separation, with electrons preferentially accumulating at the Ir sites and holes localizing at the neighboring P sites. In situ infrared spectroscopy and near-ambient-pressure X-ray photoelectron spectroscopy measurements reveal that this asymmetric charge landscape selectively anchors H 2 O at electron-rich Ir centers and alcohols at hole-accumulating P sites, thereby promoting efficient α-C–H activation and suppressing overoxidation. Consequently, α-hydroxy carbon-centered radicals are generated in high yields that directly undergo C–C coupling. Electron paramagnetic resonance spectroscopy and mass spectrometry measurements confirm radical formation from alcohols, while photocatalytic experiments demonstrate efficient radical homo- and cross-coupling to afford a diverse set of vicinal diols, including ethylene glycol, higher aliphatic diols and asymmetrical diols that are difficult to access by conventional two-electron chemistry. The chemistry translates to continuous flow and gram-scale ethylene glycol under natural sunlight. This work establishes alcohols as versatile radical precursors for C–C bond construction and position ICPs as a general framework for steering heterogeneous photocatalysis beyond vicinal diols.",
+   "url": "https://doi.org/10.1073/pnas.2615620123",
+   "published": "2026-12-02",
+   "id": "57e2e344c1b7",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "ba3f27b39fc6": {
+   "doi": "10.1073/pnas.2615960123",
+   "title": "Flow–polarity decoupling and overall mobility enhancement in dense bacterial active fluids with mesoscale order",
+   "authors": [
+    "Yuhao Wang",
+    "Premkumar Leishangthem",
+    "Yiming Ding",
+    "Xinliang Xu",
+    "Yilin Wu"
+   ],
+   "abstract": "Active fluids consisting of living cells or synthetic microswimmers display rich emergent behavior and nonequilibrium mechanical properties, which not only shed light on various biological processes but also inform the engineering of autonomous fluidics and self-driven materials. The individual behavior of microswimmers and their interaction with self-generated mesoscale solvent flows underlie the emergent properties of active fluids. Here we studied the microscopic dynamics in dense 3D bacterial active fluids by simultaneous imaging of cell body, flagella, and flow field. A surprising finding is that the polarity of cells was randomly distributed in mesoscale flow regimes, and yet the system displays mesoscale order in the self-generated solvent flows. Despite the apparent flow–polarity decoupling, the motion of cells relative to local solvent flows predominantly navigated upstream, with the self-advection speed overall enhanced by a flow-controlled constant. Numerical modeling with full hydrodynamic interactions reveals that the observed flow–polarity decoupling arises from the breakdown of the commonly held force-dipole assumption for anisotropic microswimmers: in the presence of flow gradient and near-field hydrodynamic interactions, the direction of total active forcing exerted by a swimming bacterium to the surrounding fluid no longer aligns with its polarity. The simulations suggest that near-field interactions serve as a new type of emergent, configuration-dependent active forcing, which profoundly impact self-organization and transport in dense bacterial suspensions. Taken together, our work establishes fundamental knowledge for faithfully understanding the collective behavior of dense polar active fluids.",
+   "url": "https://doi.org/10.1073/pnas.2615960123",
+   "published": "2026-12-02",
+   "id": "ba3f27b39fc6",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "1872da6bba2d": {
+   "doi": "10.1073/pnas.2617988123",
+   "title": "Topological kinetic arrest in frustrated active nematics",
+   "authors": [
+    "Shengzhu Yi",
+    "Pouya Nosratkhah",
+    "Xiao Wei",
+    "Ke Xu",
+    "Giorgio Manzoni",
+    "Le Zhou",
+    "Kristiaan Neyts"
+   ],
+   "abstract": "Geometric frustration arises when local interactions cannot be satisfied globally, leading to extensive degenerate states. Here we construct a macroscopic nonequilibrium dimer model by confining an active nematic liquid crystal in a patterned cell. Confinement localizes flow-vortices that behave as antiferromagnetically coupled macrospins on a triangular lattice, with frustrated configurations mapping onto variable-length dimers on the dual honeycomb lattice. In the passive limit, the system is trapped in a disordered topological state with charged excitations. We show numerically that activity initially relaxes this state by enabling dimer rearrangements, transitions between topological sectors and partial charge annihilation. But the same activity that opens these pathways ultimately arrests the dynamics: once the flows self-organize, the system enters a flow-vortex spin-ice state with a finite residual charge density. We attribute this arrest to a coupled topological and elasto-hydrodynamic bottleneck, because isolated charges cannot annihilate locally and their migration requires both dimer reconnection and reversal of a local flow-vortex spin. Active driving thus both promotes and frustrates topological relaxation in geometrically frustrated matter.",
+   "url": "https://doi.org/10.1073/pnas.2617988123",
+   "published": "2026-12-02",
+   "id": "1872da6bba2d",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "72e339a52b20": {
+   "doi": "10.1073/pnas.2619430123",
+   "title": "Mass balance constraints on magmatic production rates at convergent margins",
+   "authors": [
+    "Siyu Zhao",
+    "Charles H. Langmuir",
+    "Alexandra Yang Yang",
+    "Stephen J. Turner"
+   ],
+   "abstract": "Quantifying magma generation at convergent margins is essential for understanding crustal growth and mantle heterogeneity, yet existing estimates span nearly an order of magnitude. We present a global mass-balance approach in which modern arc output fluxes are constrained by subducting slab inputs, providing upper limits on magma production that avoid uncertainties associated with erosion and crustal delamination. Sediment and oceanic crust contributions to arc magmas are quantified for 19 arcs by fitting nine trace element ratios and Nd isotopes using the Slab melts, Wedge HEterogeneity and Thermal Structure (SWHETS) framework for arc petrogenesis [S. J. Turner, C. H. Langmuir, Earth Planet. Sci. Lett. 584 , 117411 (2022)]. The framework can successfully account for the global geochemistry of arc magmas. Both framework and model results are supported by systematic correlations between sediment thickness and sediment melt contribution, and between slab thermal parameter and oceanic crust melt contribution. The mean global arc production rate ( Q arc ) is ~47 ± 27 km 3 /km/Myr, consistent with earlier geophysical constraints but significantly lower than some recent estimates. Mass balance is a powerful tool for arc production constraints.",
+   "url": "https://doi.org/10.1073/pnas.2619430123",
+   "published": "2026-12-02",
+   "id": "72e339a52b20",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "d1d5502c6d16": {
+   "doi": "10.1073/pnas.2621292123",
+   "title": "A dual-layer regulatory paradigm for stochastic sDscam expression in Chelicerata",
+   "authors": [
+    "Guo Li",
+    "Huiru Qu",
+    "Lili Wu",
+    "Zhechao Wang",
+    "Junzhe Guo",
+    "Yizhou Jin",
+    "Nengcheng Bao",
+    "Shouqing Hou",
+    "Haiyang Dong",
+    "Ru Yan",
+    "Yongfeng Jin"
+   ],
+   "abstract": "Drosophila Down syndrome cell adhesion molecule 1 ( Dscam1 ) generates tens of thousands of isoforms through mutually exclusive splicing. In contrast, chelicerates produce ~100 shortened Dscam (sDscam) isoforms via alternative promoter selection, a mechanism analogous to that of mammalian clustered Protocadherins (cPcdhs). Nevertheless, unlike in Drosophila Dscam1 and mammalian cPcdh s, the mechanisms governing sDscam expression in chelicerates remain poorly understood. This study reveals a dual-layer regulatory paradigm underlying the stochastic expression of sDscam . Through comparative genomic and mutational analyses, a conserved cis -element adjacent to most variable cassettes was identified, which functions as both a transcriptional silencer and a posttranscriptional splicing regulator. At the DNA level, this element recruits the Brinker (Brk) protein via a GGCGYY motif, thereby suppressing alternative promoter activity. Unlike mammalian cPcdh s, chelicerates exhibit lower levels of DNA methylation and thus rely on Brk rather than CpG methylation to achieve this suppression. At the RNA level, the same cis -element competitively pairs with a downstream docking site, thereby directing the inclusion of alternative cassettes. Furthermore, the study uncovered long-range chromatin looping that connects enhancers to specific promoters, a structure that facilitates the stochastic activation of sDscam . Overall, this study proposes a framework model where a common cis -element couples alternative promoter choice with alternative RNA splicing to jointly drive stochastic sDscam expression. Collectively, these findings deepen our understanding of how cis -regulatory elements have evolved to drive single-cell isoform diversity in neural self-avoidance systems.",
+   "url": "https://doi.org/10.1073/pnas.2621292123",
+   "published": "2026-12-02",
+   "id": "d1d5502c6d16",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "38aefa05f1b6": {
+   "doi": "10.1073/pnas.2622485123",
+   "title": "Unique neurochemical and electrophysiological correlates of visual working memory",
+   "authors": [
+    "Alvin P. H. Wong",
+    "Shane E. Ehrhardt",
+    "Reuben Rideaux",
+    "Małgorzata Marjańska",
+    "Dinesh K. Deelchand",
+    "Amaya J. Fox",
+    "Natasha Matthews",
+    "Hannah L. Filmer",
+    "Paul E. Dux"
+   ],
+   "abstract": "Visual working memory—critical for the maintenance and manipulation of fleeting perceptual information—is capacity limited, associated with numerous cognitive functions and, its impairment, with a range of neuropsychiatric conditions. Individual differences in working memory performance may be linked to concentrations of the inhibitory neurochemical γ-aminobutyric acid (GABA) in the human brain. However, definitive evidence for this, across the brain, is lacking. Here, we present a high-powered ( N = 84), preregistered, 7 T magnetic resonance spectroscopy and electroencephalogram (EEG) study examining relationships between individual differences in working memory and intrinsic GABA+ levels across the brain in healthy young adults. GABA+ concentrations within the right intraparietal sulcus predicted working memory performance, near capacity, across multiple distinct tasks beyond that accounted for by the negative slow wave EEG correlate. These findings implicate parietal neural inhibition in working memory processes, demonstrating a unique association between regional GABA+ and working memory capacity in humans.",
+   "url": "https://doi.org/10.1073/pnas.2622485123",
+   "published": "2026-12-02",
+   "id": "38aefa05f1b6",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "74b54e387aed": {
+   "doi": "10.1073/pnas.2623056123",
+   "title": "Primary transcriptome reveals ncRNA-mediated transcriptional acclimation to iron limitation in the marine diazotroph Trichodesmium",
+   "authors": [
+    "Meng Chen",
+    "Guangming Mai",
+    "Shengwei Hou",
+    "Ran Duan",
+    "Wolfgang R. Hess",
+    "David A. Hutchins",
+    "Tuo Shi"
+   ],
+   "abstract": "Iron (Fe) availability is a key factor shaping the distribution and abundance of marine diazotrophic cyanobacteria, particularly the globally important Trichodesmium . Only 63.8% of the Trichodesmium genome encodes proteins, whereas 86% of the noncoding space is transcribed and enriched with noncoding RNAs (ncRNAs). However, despite the transcriptomic and proteomic data supporting Trichodesmium ’s acclimation to Fe limitation, the role of ncRNAs in mediating these responses remains largely unexplored. Here, using a technique for detecting transcription start sites (TSSs), we identified differentially transcribed TSSs and 20 ncRNAs potentially involved in regulating the expression of Fe homeostasis genes in Trichodesmium erythraeum IMS101 under laboratory Fe deprivation. Comparative analysis with transcriptomic data from CO 2 enrichment and Fe and/or phosphorus (P) limitation experiments suggests roles of these ncRNAs in modulating transcriptional acclimation to multiple stresses. Modules of highly coordinated ncRNAs/genes can be further classified to indicate Fe and/or P stress in situ, thus serving as diagnostic biomarkers to map Trichodesmium ’s global distributions and nutrient limitations. Transcript abundances across Tara Oceans stations unveil higher sensitivity of the marker ncRNAs to Fe or P stress than the traditional genes such as isiA or sphX . These systems-level insights into ncRNA-mediated transcriptional acclimation are critical for understanding the adaptive resilience of marine diazotrophs in the changing marine ecosystem.",
+   "url": "https://doi.org/10.1073/pnas.2623056123",
+   "published": "2026-12-02",
+   "id": "74b54e387aed",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "ffe9ee0275b7": {
+   "doi": "10.1073/pnas.2624262123",
+   "title": "Global experimental warming reveals divergent reorganization of soil organic carbon fractions driven by magnitude and duration",
+   "authors": [
+    "Bangjing Ding",
+    "Mingzhu Lu",
+    "Di Xu",
+    "Wenzhi Liu",
+    "Quanfa Zhang"
+   ],
+   "abstract": "Climate warming is reshaping the global soil organic carbon (SOC) pool, yet the responses of distinct SOC fractions remain poorly quantified at global scale. In particular, it is unclear how warming magnitude and duration jointly regulate mineral-associated organic carbon (MAOC) and particulate organic carbon (POC), the two major SOC pools with contrasting stability and turnover. Here, we synthesize a global dataset from field warming experiments to quantify SOC fraction responses, identify key controls, and project future trajectories under warming scenarios. We find that experimental warming has small net effects on SOC (−2.5%), but induces divergent responses among carbon fractions, with slight increases in MAOC (+3.2%) and decreases in POC (−4.1%). These changes are associated with a dual-control mechanism in which warming magnitude primarily determines SOC pool responses and contributes to initial compositional shifts, whereas warming duration regulates time-dependent reorganization of carbon allocation. Scenario analyses under 2 °C and 4.8 °C warming further reveal that prolonged warming amplifies POC responses while inducing partial recovery of MAOC following initial declines, indicating nonlinear and time-dependent reorganization of SOC fractions. These findings demonstrate that climate warming not only alters SOC stocks but also reshapes the internal structure of SOC pools. Incorporating this dual-control framework into Earth system models may improve predictions of long-term soil carbon–climate feedbacks.",
+   "url": "https://doi.org/10.1073/pnas.2624262123",
+   "published": "2026-12-02",
+   "id": "ffe9ee0275b7",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "78c42b26a036": {
+   "doi": "10.1073/pnas.2624533123",
+   "title": "Competing magnetic states in a non-coplanar Kagome magnet",
+   "authors": [
+    "Xiaodong Hu",
+    "Amar Fakhredine",
+    "Roger Guzman",
+    "Martin Frentrup",
+    "Jinan Shi",
+    "Giulio I. Lampronti",
+    "Sami El-Khatib",
+    "Wai Chuen Tse",
+    "Laura Gorzawski",
+    "Angelo Di Bernardo",
+    "Nadia Stelmashenko",
+    "Wu Zhou"
+   ],
+   "abstract": "Understanding and controlling Berry-curvature-driven electronic transport is a central challenge in the field of spin-electronics. Antiferromagnetic (AFM) materials have potential applications in spin-electronic devices for memory, logic, and data transfer. While the majority of spin-electronic devices are based on ferromagnets, AFMs can offer greater magnetic robustness and faster dynamics without unwanted stray magnetic fields. However, conventional AFMs do not show large electrical signals for readout operation, which limits their applications. AFMs with a non-collinear Kagome lattice such as the Mn 3 X family (X = Sn, Ga, Ge, Ir, Pt) show a switchable anomalous Hall effect which could be exploited for both readout and writing operations within a device [B. H. Rimmler, B. Pal, S. S. P. Parkin, Nat. Rev. Mater. 10 , 109–127 (2025)]. However, their relatively strong in-plane anisotropy means it is hard to generate a non-coplanar spin structure which should lift the spin degrees of freedom for Berry curvature tuning. Here, we report an unconventional cubic phase of Mn 3 Ge with much lower in-plane anisotropy, enabling access to a non-coplanar spin structure. In the non-coplanar state, anomalous Hall measurements reveal magnetic-field-driven sign reversal and hump-like features consistent with competing magnetic states. Our findings establish a platform for non-coplanar magnetism in AFM spin-electronics.",
+   "url": "https://doi.org/10.1073/pnas.2624533123",
+   "published": "2026-12-02",
+   "id": "78c42b26a036",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "91d95c6db563": {
+   "doi": "10.1073/pnas.2625994123",
+   "title": "Facile porphyrin and metalla-aromatic coupling toward NIR absorption materials with a superior photothermal effect",
+   "authors": [
+    "Bula Cao",
+    "Anyi Dao",
+    "Shiyan Chen",
+    "Yukang Zhang",
+    "Wenjuan Zhou",
+    "Xianyang Deng",
+    "Shaokuan Gong",
+    "Xihan Chen",
+    "Pingyu Zhang",
+    "Dafa Chen",
+    "Huaiyi Huang",
+    "Jonathan L. Sessler"
+   ],
+   "abstract": "Porphyrins have played a time-honored role in chemistry and they continue to attract attention because of their widespread applications. Expanding the range of wavelengths absorbed into the near-infrared (NIR) and increasing the absorption intensity is crucial to improve the photochemical properties of porphyrins. Conventional strategies require dedicated syntheses and are typically characterized by low yields. Additionally, the characteristic energy absorption bands of the resulting porphyrin derivatives exhibit low molar absorption coefficients ( ε ), especially in the NIR-II region. Here we report a series of osmapentalyne-functionalized porphyrins, in which aromatic osmapentalyne moieties are covalently coupled to a central porphyrin core, exhibiting ultra-strong characteristic absorption bands in the NIR region ( ε > 10 5 M −1 cm −1 ). The approach relies on a reaction between porphyrin alkynyl groups and metal carbynes and enjoys the advantage of facile experimental operation, short synthetic procedures, and broad substrate scope. It also allows the lowest energy absorption band, ascribed to a d π – p π transition, to be tuned to a maximum of 1,032 nm with a corresponding narrow optical bandgap of 1.13 eV. These materials display high thermal- and photo-stability, as well as good solubility in dichloromethane. Under 1,060 nm irradiation a lead system displays a photothermal conversion efficiency (PCE) value of 97%. To our knowledge this represents the highest reported PCE value for a NIR-absorbing dye. It and the other porphyrin metalla-aromatic hybrids of this study were found to be promising photothermal therapy agents as inferred from in vivo studies involving tumor-bearing mouse models.",
+   "url": "https://doi.org/10.1073/pnas.2625994123",
+   "published": "2026-12-02",
+   "id": "91d95c6db563",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "0c0a1a2f0a02": {
+   "doi": "10.1073/pnas.2613736123",
+   "title": "Zinc isotopic similarity between the Earth and Moon: Implications for giant impact models",
+   "authors": [
+    "Josh Wimpenny",
+    "Lars Borg",
+    "Jan Render",
+    "Corliss Kin I Sio",
+    "Matthew Sanborn",
+    "Magdalena Huyskens",
+    "Qing-Zhu Yin"
+   ],
+   "abstract": "The timing and extent of volatile element depletion on the Moon are important constraints on the formation of the Earth–Moon system. The average isotopic compositions of moderately volatile elements (MVEs) in lunar rocks are enriched in heavy isotopes compared to rocks on Earth, leading to the hypothesis that the Moon lost volatiles during its formation following a giant impact event between the proto-Earth and a planetary-size body known as Theia. However, this interpretation rests on the assumption that the current isotopic compositions of mare basalts are representative of the bulk Moon. Here, we test this assumption using a combination of trace element concentrations and Zn isotopic data from lunar rocks returned by the Apollo missions. Bulk rock Zn isotope ratios positively correlate with La/Sm ratios in lunar samples, demonstrating that their Zn isotopic compositions are controlled by the addition of urKREEP, which is the incompatible element rich residual liquid produced during solidification of the lunar magma ocean. Mass balance calculations indicate that the addition of small fractions of urKREEP to basaltic magmas can increase the Zn isotope ratio of mare basalts at the permil level. If the Zn isotopic compositions of “KREEP-free” mare basalt sources are representative of the bulk Moon, then the Moon and Earth have a more similar Zn isotopic composition than previously thought. It follows that the giant impact is unlikely to have caused significant isotopic fractionation of Zn and other MVEs on the Moon.",
+   "url": "https://doi.org/10.1073/pnas.2613736123",
+   "published": "2026-12-03",
+   "id": "0c0a1a2f0a02",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "a284e4a8d08e": {
+   "doi": "10.1073/pnas.2614754123",
+   "title": "Electromechanically coupled topological polarization texture regulation in moiré ferroelectrics",
+   "authors": [
+    "Qihao Liang",
+    "Er Pan",
+    "Huasong Qin",
+    "Fucai Liu",
+    "Yilun Liu"
+   ],
+   "abstract": "Two-dimensional moiré ferroelectrics offer an exceptional playground for reconfigurable topological functionalities, yet a mechanics-based decoding of how topological polarization textures evolve under electromechanically coupled deformation remains elusive. Here, we show that a vertical electric field in h -BN moiré ferroelectrics concurrently renormalizes the intrinsic interfacial polarization and breaks the AB-BA stacking energy degeneracy, thereby regulating topological polarization textures through two coupled pathways: direct modulation of the local polarization field and indirect moiré superlattice reconstruction by field-driven domain-wall (DW) motion. By combining in-plane piezoresponse force microscopy and 10-million-atom fully atomistic molecular dynamics simulations, we directly uncover topological polarization evolution together with moiré wavelength-dependent DW reconstruction and develop a theoretical framework that quantitatively captures electromechanically driven DW dynamics, revealing a linear scaling relation linking wall deflection to AB-BA area redistribution within a field-independent rigidity regime. Further computing the local topological charge density and winding number demonstrates that the winding topology is mechanically invariant to geometric deformation, yet can be deterministically reprogrammed by a vertical field via direct modulation of the intrinsic interfacial polarization, enabling meron-to-skyrmion-like transitions and meron annihilation. Our work establishes electromechanically coupled topology as a framework for understanding and controlling reconfigurable topological states, moving the field beyond phenomenological observation toward predictive topological engineering.",
+   "url": "https://doi.org/10.1073/pnas.2614754123",
+   "published": "2026-12-03",
+   "id": "a284e4a8d08e",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "7a83f7daa135": {
+   "doi": "10.1073/pnas.2617075123",
+   "title": "hnRNPK cooperates with hnRNPA2B1 to regulate alternative splicing during pachytene progression in male meiosis",
+   "authors": [
+    "Shiyu Yang",
+    "Yi Li",
+    "Kuan Liu",
+    "Huihui Gao",
+    "Yidan Fan",
+    "Lisha Yin",
+    "Chenchen Ye",
+    "Yiqian Gui",
+    "Xiaoli Wang",
+    "Fengli Wang",
+    "Shuiqiao Yuan"
+   ],
+   "abstract": "Alternative splicing (AS) acts as a pervasive mechanism of gene regulation that is fundamental to mammalian spermatogenesis; however, its regulatory circuits during meiotic progression remain elusive. Here, using an inducible germ cell-specific knockout model, we uncover an important role for hnRNPK in regulating AS during pachytene progression. Inducible ablation of Hnrnpk in spermatocytes leads to extensive apoptosis at the pachytene stage of spermatogenesis, accompanied by severe defects in homologous recombination and chromosomal synapsis. Multi-omics profiling of mutant spermatocytes reveals widespread alterations, characterized by aberrant splicing events that preferentially affect genes crucial for DNA repair, synaptonemal complex assembly, and chromatin remodeling. Mechanistically, we found that hnRNPK could physically associate with hnRNPA2B1 to regulate the splicing of selected meiotic transcripts, including Tex14 and Ccdc66 . Furthermore, we identified SRRM1 as a potential downstream factor contributing to splicing abnormalities in a subset of meiotic genes affected by hnRNPK depletion. Collectively, our findings identify hnRNPK as an important regulator of meiotic splicing that cooperates with hnRNPA2B1 to support late pachytene progression.",
+   "url": "https://doi.org/10.1073/pnas.2617075123",
+   "published": "2026-12-03",
+   "id": "7a83f7daa135",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "b3290db3a49a": {
+   "doi": "10.1073/pnas.2619066123",
+   "title": "Rewiring V-type and K-type enzyme allostery through subunit interface mutations",
+   "authors": [
+    "Apala Chaudhuri",
+    "Federica Maschietto",
+    "Olivia Enny",
+    "Victor S. Batista",
+    "J. Patrick Loria"
+   ],
+   "abstract": "Allosteric regulation in the heterodimeric enzyme imidazole glycerol phosphate synthase (IGPS) depends on long-range communication between the effector-binding HisF subunit and the catalytic HisH subunit. This signaling occurs through a densely packed interdomain interface enriched in conserved noncovalent contacts. Here, we use targeted interface mutations to determine how specific interfacial contacts tune the structural and dynamic features that govern allosteric control. The hK181A variant, which disrupts a critical salt bridge with fD98, converts IGPS into a constitutively more active enzyme, increasing basal glutaminase activity and substrate affinity. The prefix “h” and “f” denote a mutation in the HisH and HisF subunit, respectively. By contrast, hR18A, which disrupts a secondary salt bridge with fE71, weakens effector-induced activation, revealing functional asymmetry among interfacial interactions. NMR chemical shift perturbation and CPMG relaxation dispersion experiments show that hK181A remodels millisecond-timescale dynamics throughout HisF, consistent with molecular dynamics simulations indicating enhanced sampling of catalytically competent conformations. Network traffic analysis and interaction-energy decomposition further indicate redistribution of the structural and energetic responses associated with long-range allosteric communication. Together, these results identify specific interfacial residues as molecular gates that shape the conformational ensemble accessible to IGPS and show how interface reengineering can be used to rationally reprogram allosteric output.",
+   "url": "https://doi.org/10.1073/pnas.2619066123",
+   "published": "2026-12-03",
+   "id": "b3290db3a49a",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "5488dc344912": {
+   "doi": "10.1073/pnas.2621339123",
+   "title": "ATP-driven client transfer from BiP to Grp94 reveals a mechanism that can mitigate a proteostasis capacity/stability trade-off",
+   "authors": [
+    "Bin Huang",
+    "Mia T. Nydam",
+    "Timothy O. Street"
+   ],
+   "abstract": "Hsp70 and Hsp90 are among the most abundant chaperones in cells and provide a high-capacity reservoir that safeguards proteostasis during stress. Yet, high Hsp70 concentrations can destabilize clients by excessive binding to nonnative states, resulting in a capacity/stability trade-off. We examined the ER paralogs BiP and Grp94 with the proIGF2 client in a minimal reconstituted system lacking cochaperones that regulate the BiP ATPase cycle, such as J-domain proteins and nucleotide-exchange factors. We find that ATP consumption by this chaperone pair actively redistributes the client away from higher-affinity BiP to lower-affinity Grp94. By dissecting the mechanism of client transfer, we identify how ATP-powered steps by BiP and Grp94 achieve this nonequilibrium outcome. Modeling shows this client redistribution mechanism can limit client destabilization at high chaperone concentrations. This is achieved by ATPase-coupled steps of BiP and Grp94 imposing kinetic control over the BiP-bound and Grp94-bound client populations, rather than allowing the distribution to be dominated by the higher affinity BiP. While client transfer from Hsp70 to Hsp90 serves many functions, we propose that actively driven transfer to a lower affinity chaperone reservoir can mitigate the proteostasis capacity/stability trade-off.",
+   "url": "https://doi.org/10.1073/pnas.2621339123",
+   "published": "2026-12-03",
+   "id": "5488dc344912",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "63d156f943ca": {
+   "doi": "10.1073/pnas.2624567123",
+   "title": "Accelerating long-ranged collective tissue healing with local electrotaxis and optimal control",
+   "authors": [
+    "Jeremy S. Yodh",
+    "Yubin Lin",
+    "Sumit Sinha",
+    "Vishaal Krishnan",
+    "L. Mahadevan",
+    "Daniel J. Cohen"
+   ],
+   "abstract": "Healing a skin wound requires thousands of mechanically coupled cells to collectively migrate into the breach, suggesting that stimuli that guide collective cell migration could improve healing. Electric fields can direct and accelerate cell migration through electrotaxis, but when and where to stimulate a collective for a desired response is an open question. In the body, natural spatial patterns of electrical, chemical, and mechanical cues develop around an injury, yet nearly all approaches to modulate healing apply a uniform command to all cells simultaneously. We build a new spatial electrotaxis tool for skin monolayers and show that the same electrotactic command can worsen or accelerate healing depending on where it is applied. Inducing global, collective electrotaxis paradoxically opens wounds, which we trace to a force imbalance at the wound edge using an active-viscoelastic model. Instead, locally stimulating a small part of the healing tissue avoids damage, accelerating migration over a region 1.7X wider than the stimulus, but polarizing cell direction over a region nearly 5.5X wider. This transmission range is a tunable material property that we link to E-cadherin cell–cell adhesion. However, continuous local stimulation only transiently improves healing before triggering cellular jamming and freezing migration. Finally, we use physics-informed optimal control to find a pulse sequence that allows tissue relaxation while repositioning the stimulus to track the moving wound edge, ultimately shrinking the wound ∼5X smaller than the unaided control. This demonstrates that leveraging a tissue’s native length- and timescales improves its controllability.",
+   "url": "https://doi.org/10.1073/pnas.2624567123",
+   "published": "2026-12-03",
+   "id": "63d156f943ca",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "a21e44b98b70": {
+   "doi": "10.1073/pnas.2626796123",
+   "title": "Ultralow oxygen tension during in vitro fertilization improves embryonic development and adult health in mice",
+   "authors": [
+    "Cassidy N. Hemphill",
+    "Eric A. Rhon-Calderon",
+    "Alexandra J. Savage",
+    "Ana Domingo-Muelas",
+    "Christopher J. Krapp",
+    "Nicolas Plachta",
+    "Richard M. Schultz",
+    "Marisa S. Bartolomei"
+   ],
+   "abstract": "Embryo culture, a required step during in vitro fertilization (IVF), exposes developing embryos to altered environmental conditions not normally experienced in vivo, including altered oxygen (O 2 ) tension. Importantly, O 2 influences gene expression, metabolism, and the activity of enzymes that sculpt the epigenetic landscape. The lowest O 2 tension currently used in clinics during embryo culture is 5%, despite evidence that sections of the mammalian female reproductive tract have O 2 levels as low as 2%. Lower O 2 may therefore better mimic the in vivo environment and thus lead to improved pre- and postnatal outcomes in IVF-conceived offspring. Using our validated IVF mouse model, we show embryo culture at 2% O 2 compared to culture under 5% O 2 significantly improves embryo cell number, the epigenetic landscape in preimplantation embryos, fetal and placental development during gestation, and metabolic and reproductive function in adulthood. We further uncover mechanisms, including improvement in epigenetic remodeling and reduction in oxidative damage, by which culture under ultralow O 2 mediates these improvements. Overall, these results suggest embryo culture with 2% O 2 ameliorates adverse outcomes after IVF and provide evidence that IVF could be further improved by adjusting culture conditions to model the in vivo environment.",
+   "url": "https://doi.org/10.1073/pnas.2626796123",
+   "published": "2026-12-03",
+   "id": "a21e44b98b70",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "33790d11fb15": {
+   "doi": "10.1073/pnas.2628638123",
+   "title": "Transcriptomic rewiring rather than acute plasticity underlies long-term heat adaptation in a zooplankton system",
+   "authors": [
+    "Jie Xiao",
+    "Wen-Xiong Wang"
+   ],
+   "abstract": "Whether acute phenotypic plasticity constrains or facilitates long-term adaptation remains a central question in predicting species responses to climate warming. To elucidate the molecular basis of these alternative outcomes, we tracked the phenotypic and transcriptomic trajectories of Daphnia sinensis under acute and multigenerational heat exposure. Phenotypically, acute heat stress imposed substantial fitness costs without significantly improving heat tolerance. By contrast, multigenerational selection increased heat tolerance, although trade-offs in somatic growth and reproduction persisted. Comparative transcriptomic analyses showed that the long-term heat-adapted expression state was not a simple extension of the initial plastic response but was characterized primarily by novel transcriptional divergence and reversion toward ancestral expression levels. These expression trajectories were further associated with differences in predicted promoter regulatory complexity, suggesting that ancestral regulatory architecture helps shape the transition from ancestral to adaptive expression states. Together, these findings link increased heat tolerance and persistent life-history trade-offs with transcriptional reorganization during multigenerational warming, and identify regulatory complexity as a correlate of how genes maintain or modify their initial responses in a freshwater zooplankton system.",
+   "url": "https://doi.org/10.1073/pnas.2628638123",
+   "published": "2026-12-03",
+   "id": "33790d11fb15",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "398e959c02db": {
+   "doi": "10.1073/pnas.2633835123",
+   "title": "Cave deposits reveal an unprecedented July 2021 Henan flood in a 7,200-y context",
+   "authors": [
+    "Liangcheng Tan",
+    "Xiang Mi",
+    "Jianghu Lan",
+    "Ashish Sinha"
+   ],
+   "abstract": "The July 2021 Henan rainstorm produced one of the most severe flood disasters observed in central China during the instrumental era. Whether such an extreme event is exceptional over millennial timescales, however, remains difficult to assess from instrumental records alone. Here, we place the July 2021 Henan flood in a 7,200-y context using modern flood deposits, cave geometry, and a U–Th-dated stalagmite from Gaozhuang Cave. The event raised the cave water level by more than 3 m, inundated an elevated chamber, and deposited a ~7-cm layer of poorly sorted clayey silt directly over the stalagmite. The vertical uniformity of this deposit, together with field observations and its stratigraphic setting, indicates deposition during the 2021 inundation. U–Th dating indicates that the stalagmite formed approximately 7,200 y ago, while the elevation of the chamber provides a physical threshold for inundation. No comparable older flood deposits were identified on GZ4 or in the surrounding upper passage. These observations suggest that the 2021 event produced the largest preserved flood deposit documented in the cave over the past 7,200 y, although erosion or reworking of earlier deposits cannot be excluded. The findings provide a rare geological benchmark for placing an instrumental-era flood in a millennial-scale context and underscore the value of cave archives for assessing hydrological extremes.",
+   "url": "https://doi.org/10.1073/pnas.2633835123",
+   "published": "2026-12-03",
+   "id": "398e959c02db",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "411dcf467774": {
+   "doi": "10.1073/pnas.2634696123",
+   "title": "The placenta is a stringent bottleneck on parasite population diversity during vertical transmission",
+   "authors": [
+    "Paula Faral-Tello",
+    "Luisa Berná",
+    "Alejandra Valentin-Decuadro",
+    "Leandro Tana-Hernandez",
+    "Sarah Ewald",
+    "Matthew Child",
+    "María E. Francia"
+   ],
+   "abstract": "Within-host pathogen population dynamics are driven by both selective pressures and stochastic forces. Defining how these host–pathogen interactions shape populations is critical for understanding and preventing transmission. Toxoplasma gondii is an obligate intracellular apicomplexan parasite whose congenital transmission severely impacts human perinatal health, including impaired neurodevelopment and vision loss. Here, using a pooled library of fitness-neutral barcodes, we track how parasite populations are reshaped during vertical transmission following acute infection in pregnant mice. We identify the placenta as a major bottleneck that sharply restricts T. gondii diversity prior to fetal colonization. This barrier consistently imposes a stringent filter, independent of gestational stage or host genetic background, indicating that it reflects an intrinsic property of the placental interface rather than differences in transmission probability or systemic susceptibility. In contrast, the uterus represents a permissive niche, retaining broad barcode repertoires comparable to those observed in the splenic compartment. Analysis of paired fetus–placenta samples further reveal reduced clonal continuity between placenta and fetus, suggesting that fetal colonization arises from dynamic or repeated seeding events rather than a single linear transmission step. This study provides a population-genetic dissection of how the placenta constrains pathogen diversity during vertical transmission. By showing that the placenta acts as a stringent and conserved filter of parasite populations, our findings have broad implications for understanding congenital infections, their epidemiological consequences, and their impact on maternal and fetal health.",
+   "url": "https://doi.org/10.1073/pnas.2634696123",
+   "published": "2026-12-03",
+   "id": "411dcf467774",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "7e05d1ef030f": {
+   "doi": "10.1038/s41467-026-80079-6",
+   "title": "The cost of efficiency in flexible neural representations",
+   "authors": [
+    "Wenhao Dang",
+    "Peiyu Chen",
+    "Christos Constantinidis"
+   ],
+   "abstract": "Nature Communications, Published online: 03 December 2026; doi:10.1038/s41467-026-80079-6 Neural mechanisms underlying working memory updating are not fully understood. The authors show that the monkey prefrontal cortex reuses one neural subspace to flexibly update working memory. This efficient code is more error-prone, and nucleus basalis stimulation improves performance by expanding its dimensionality.",
+   "url": "https://www.nature.com/articles/s41467-026-80079-6",
+   "published": "2026-12-03",
+   "id": "7e05d1ef030f",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "02c53fb7d8d4": {
+   "doi": "10.1038/s41467-026-80161-z",
+   "title": "Rational design of resistance-suppressing phage-antibiotic cocktails via receptor tradeoffs",
+   "authors": [
+    "Xukang Shen",
+    "Zemer Gitai"
+   ],
+   "abstract": "Nature Communications, Published online: 03 December 2026; doi:10.1038/s41467-026-80161-z The usefulness of phage therapy can be limited by the rapid evolution of bacterial resistance to phage infection. Here, Shen & Gitai establish a framework for rationally designing phage–antibiotic cotreatments that suppress resistance by leveraging receptor-associated evolutionary tradeoffs.",
+   "url": "https://www.nature.com/articles/s41467-026-80161-z",
+   "published": "2026-12-03",
+   "id": "02c53fb7d8d4",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "0f2f639e9dbf": {
+   "doi": "10.1038/s41467-026-80180-w",
+   "title": "Author Correction: Hexokinase 2-mediated histone H3K18la promotes PAI-1-dependent thrombosis in acute myeloid leukemia via tumor-endothelial crosstalk",
+   "authors": [
+    "Qin Bai",
+    "Yu-Xiang Qiu",
+    "Huan Zeng",
+    "Li-Hua Yao",
+    "Fang-Min Zhong",
+    "Yan-Mei Xu",
+    "Jing Zhang",
+    "Bo Huang",
+    "Jing Liu",
+    "Hang Shi",
+    "Xuan Hou",
+    "Zi-Hao Wang"
+   ],
+   "abstract": "Nature Communications, Published online: 03 December 2026; doi:10.1038/s41467-026-80180-w Author Correction: Hexokinase 2-mediated histone H3K18la promotes PAI-1-dependent thrombosis in acute myeloid leukemia via tumor-endothelial crosstalk",
+   "url": "https://www.nature.com/articles/s41467-026-80180-w",
+   "published": "2026-12-03",
+   "id": "0f2f639e9dbf",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "65a3608b5ed6": {
+   "doi": "10.1038/s41467-026-80022-9",
+   "title": "Persistent morbidity after Mpox: a framework for long Mpox",
+   "authors": [
+    "Dimie Ogoina",
+    "Jean B. Nachega",
+    "Placide Mbala Kingebeni"
+   ],
+   "abstract": "Nature Communications, Published online: 03 December 2026; doi:10.1038/s41467-026-80022-9 Mpox is not always a short illness. Many survivors live with scars, prolonged disease, or psychological harm long after infection. We propose a framework to define this burden and argue that research in Africa is urgently needed.",
+   "url": "https://www.nature.com/articles/s41467-026-80022-9",
+   "published": "2026-12-03",
+   "id": "65a3608b5ed6",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "f4cf106b3401": {
+   "doi": "10.1038/s41467-026-80423-w",
+   "title": "Author Correction: Spectral sensing at a glance",
+   "authors": [
+    "Andreas Tittl"
+   ],
+   "abstract": "Nature Communications, Published online: 03 December 2026; doi:10.1038/s41467-026-80423-w Author Correction: Spectral sensing at a glance",
+   "url": "https://www.nature.com/articles/s41467-026-80423-w",
+   "published": "2026-12-03",
+   "id": "f4cf106b3401",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "073a0e130d6c": {
+   "doi": "10.1038/s41467-026-80004-x",
+   "title": "Author Correction: Topological rejection of noise by quantum skyrmions",
+   "authors": [
+    "Pedro Ornelas",
+    "Isaac Nape",
+    "Robert de Mello Koch",
+    "Andrew Forbes"
+   ],
+   "abstract": "Nature Communications, Published online: 03 December 2026; doi:10.1038/s41467-026-80004-x Author Correction: Topological rejection of noise by quantum skyrmions",
+   "url": "https://www.nature.com/articles/s41467-026-80004-x",
+   "published": "2026-12-03",
+   "id": "073a0e130d6c",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "034c6695025c": {
+   "doi": "10.1038/s41467-026-80002-z",
+   "title": "Author Correction: Ultraflexible photoelectrical impedance tomography-based imager for 3-axis robotic tactile sensing",
+   "authors": [
+    "Kun Qiao",
+    "Xuyang Feng",
+    "Linyu Dong",
+    "Limei Liu",
+    "Qing Ma",
+    "Dechun Zhao",
+    "Shang Lu",
+    "Haoyang Wang",
+    "Cunjiang Yu",
+    "Lijia Pan",
+    "Binghao Wang"
+   ],
+   "abstract": "Nature Communications, Published online: 03 December 2026; doi:10.1038/s41467-026-80002-z Author Correction: Ultraflexible photoelectrical impedance tomography-based imager for 3-axis robotic tactile sensing",
+   "url": "https://www.nature.com/articles/s41467-026-80002-z",
+   "published": "2026-12-03",
+   "id": "034c6695025c",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "a6ddb34dfb2b": {
+   "doi": "10.1038/s41467-026-80238-9",
+   "title": "Author Correction: Nuclear receptor NR4A1 promotes breast cancer invasion and metastasis by activating TGF-β signalling",
+   "authors": [
+    "FangFang Zhou",
+    "Yvette Drabsch",
+    "Tim J. A. Dekker",
+    "Amaya Garcia de Vinuesa",
+    "Yihao Li",
+    "Lukas J. A. C. Hawinkels",
+    "Kelly-Ann Sheppard",
+    "Marie-José Goumans",
+    "Rodney B. Luwor",
+    "Carlie J. de Vries",
+    "Wilma E. Mesker",
+    "Rob A. E. M. Tollenaar"
+   ],
+   "abstract": "Nature Communications, Published online: 03 December 2026; doi:10.1038/s41467-026-80238-9 Author Correction: Nuclear receptor NR4A1 promotes breast cancer invasion and metastasis by activating TGF-β signalling",
+   "url": "https://www.nature.com/articles/s41467-026-80238-9",
+   "published": "2026-12-03",
+   "id": "a6ddb34dfb2b",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-03"
+  },
+  "1620317600a7": {
+   "doi": "10.1287/mnsc.2024.07404",
+   "title": "Invitation to Search or Purchase? Optimal Multiattribute Advertising",
+   "authors": [
+    "Yunfei (Jesse) Yao"
+   ],
+   "abstract": "When considering whether to buy a product, consumers often evaluate different attributes of it. This learning process requires time and effort, incurring costs for the consumer. To encourage consumers to either purchase the product or continue seeking information instead of abandoning their search, firms may provide information through advertising. This paper studies the firm’s optimal choice of advertising content and the role of advertising for a two-attribute product. If the firm advertises one attribute, the consumer faces a one-dimensional search problem because she is uncertain about only the other attribute. If the firm does not advertise, the consumer faces a two-dimensional search problem because she is uncertain about both attributes. Given the consumer’s search strategy under different advertising strategies, we characterize the optimal advertising strategy. The firm does not advertise if the consumer’s prior beliefs about both attributes are extreme. No advertising serves as an invitation to search when the belief is high and as an invitation to purchase when the belief is very high. Otherwise, it advertises the better attribute if the consumer is optimistic enough about the worse attribute and advertises the worse attribute if the consumer is less optimistic about it. In such cases, the role of advertising is nonmonotonic in the belief because of different binding incentives of the firm in different belief regions. This paper was accepted by Dmitri Kuksov, marketing. Supplemental Material: The online appendix is available at https://doi.org/10.1287/mnsc.2024.07404 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.07404",
+   "published": "2026-12-02",
+   "id": "1620317600a7",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-03"
+  },
+  "88fdc72fff6b": {
+   "doi": "10.1287/mnsc.2023.04262",
+   "title": "Telemedicine for Inclusive Care: Remedy for Socioeconomic Health Disparities?",
+   "authors": [
+    "Nur Sunar",
+    "Bradley R. Staats"
+   ],
+   "abstract": "In the United States, telemedicine use increased dramatically, primarily because of regulatory flexibilities introduced during the COVID-19 pandemic. However, these flexibilities were temporary, and many have either expired or are set to expire in the near future. Policymakers must therefore decide whether to keep telemedicine as a viable healthcare delivery channel for millions of Americans. Our paper develops important guidelines on this pressing issue. Reducing health disparities across socioeconomic backgrounds, thereby enhancing health equity, is the main objective of any public health policy. Telemedicine is generally seen as an important tool to reduce health disparities because it improves access to care by eliminating transportation barriers. This benefit is believed to be prominent especially when technology access disparities are minimal. However, we find that even in the absence of such digital disparities, introducing telemedicine can exacerbate health disparities between high- and low-income patients for certain population structures. We show that this unintended consequence holds in stronger sense (in a larger parameter set) when digital disparities are present, and it does not disappear even if the policymaker uses telemedicine-related payment levers to minimize health disparities. We find that while improving telemedicine quality can be a remedy for some population structures, it, interestingly, backfires for some others by worsening health disparities. Our analysis establishes that allowing providers to accept or reject insurance based on the healthcare delivery channel could help reduce telemedicine-driven health disparities. Using detailed U.S. data, our numerical study demonstrates that our results emerge across a wide range of practical scenarios. This paper was accepted by Jeannette Song, operations management. Supplemental Material: The electronic companion and data files are available at https://doi.org/10.1287/mnsc.2023.04262 .",
+   "url": "https://doi.org/10.1287/mnsc.2023.04262",
+   "published": "2026-12-02",
+   "id": "88fdc72fff6b",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-03"
+  },
+  "99313fd68393": {
+   "doi": "10.1287/mnsc.2025.02581",
+   "title": "Central Bank Digital Currency and Banking Choices",
+   "authors": [
+    "Jiaqi Li",
+    "Andrew Usher",
+    "Yu Zhu"
+   ],
+   "abstract": "How would households allocate their liquid assets between a central bank digital currency (CBDC) and bank deposits, and to what extent would a CBDC crowd out bank deposits? By developing and estimating a structural model, we find that two non-price design attributes are important determinants of CBDC adoption and deposit crowding out: interoperability with banks, which allows CBDC holders to manage financial products offered by participating banks through a unified interface, and access to a network of service locations. CBDC design also has distributional consequences; service locations raise adoption and surplus more for rural households, whereas remuneration matters more for high-income households. Finally, a relatively high CBDC holding limit can substantially reduce deposit crowding out while only modestly reducing depositor welfare. This paper was accepted by Will Cong, finance. Funding: Y. Zhu acknowledges support from the Natural Science Foundation of China [Grant 72192801]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02581 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.02581",
+   "published": "2026-12-03",
+   "id": "99313fd68393",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-03"
+  },
+  "1f9d98a39a04": {
+   "doi": "",
+   "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+   "authors": [
+    "Erica Klarreich"
+   ],
+   "abstract": "A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know. The post With a Counterexample, Mathematicians Show That It’s an Unfair World first appeared on Quanta Magazine",
+   "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+   "published": "2026-12-02",
+   "id": "1f9d98a39a04",
+   "source": "quanta",
+   "group": "comm",
+   "first_seen": "2026-12-03"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-02T13:59:22+00:00",
+   "checked": "2026-12-03T18:20:09+00:00",
    "new": 0,
    "seen": 12
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-02T13:59:26+00:00",
+   "checked": "2026-12-03T18:20:14+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-02T13:59:31+00:00",
-   "new": 2,
+   "checked": "2026-12-03T18:20:19+00:00",
+   "new": 0,
    "seen": 2
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-02T13:59:35+00:00",
+   "checked": "2026-12-03T18:20:24+00:00",
    "new": 0,
    "seen": 1
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-02T13:59:39+00:00",
-   "new": 1,
+   "checked": "2026-12-03T18:20:29+00:00",
+   "new": 0,
    "seen": 1
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-02T13:59:44+00:00",
+   "checked": "2026-12-03T18:20:33+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-02T13:59:50+00:00",
+   "checked": "2026-12-03T18:20:38+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-02T13:59:56+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-03T18:20:44+00:00",
+   "new": 1,
+   "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-02T14:00:01+00:00",
+   "checked": "2026-12-03T18:20:48+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-02T14:00:09+00:00",
+   "checked": "2026-12-03T18:20:53+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-02T14:00:14+00:00",
+   "checked": "2026-12-03T18:20:58+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-02T14:00:21+00:00",
+   "checked": "2026-12-03T18:21:04+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-02T14:00:27+00:00",
+   "checked": "2026-12-03T18:21:09+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-02T14:00:34+00:00",
-   "new": 1,
-   "seen": 28
+   "checked": "2026-12-03T18:21:14+00:00",
+   "new": 0,
+   "seen": 29
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-02T14:00:41+00:00",
+   "checked": "2026-12-03T18:21:20+00:00",
    "new": 0,
    "seen": 79
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-02T14:00:48+00:00",
+   "checked": "2026-12-03T18:21:24+00:00",
    "new": 0,
    "seen": 0
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-02T14:00:55+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-03T18:21:29+00:00",
+   "new": 1,
+   "seen": 1
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-02T14:01:02+00:00",
+   "checked": "2026-12-03T18:21:34+00:00",
    "new": 0,
    "seen": 37
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-02T14:01:08+00:00",
+   "checked": "2026-12-03T18:21:38+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-02T14:01:10+00:00",
+   "checked": "2026-12-03T18:21:39+00:00",
    "new": 0,
    "seen": 25
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-02T14:01:11+00:00",
-   "new": 2,
+   "checked": "2026-12-03T18:21:40+00:00",
+   "new": 3,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-02T14:01:16+00:00",
+   "checked": "2026-12-03T18:21:43+00:00",
    "new": 0,
    "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-02T14:01:17+00:00",
-   "new": 3,
-   "seen": 3
+   "checked": "2026-12-03T18:21:45+00:00",
+   "new": 1,
+   "seen": 4
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-02T14:01:17+00:00",
+   "checked": "2026-12-03T18:21:45+00:00",
    "new": 2,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-02T14:01:18+00:00",
-   "new": 1,
+   "checked": "2026-12-03T18:21:46+00:00",
+   "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-02T14:01:18+00:00",
-   "new": 1,
-   "seen": 9
+   "checked": "2026-12-03T18:21:47+00:00",
+   "new": 30,
+   "seen": 33
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-02T14:01:19+00:00",
+   "checked": "2026-12-03T18:21:48+00:00",
    "new": 0,
    "seen": 35
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-02T14:01:26+00:00",
-   "new": 20,
-   "seen": 42
+   "checked": "2026-12-03T18:21:52+00:00",
+   "new": 27,
+   "seen": 69
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-02T14:01:27+00:00",
+   "checked": "2026-12-03T18:21:54+00:00",
    "new": 8,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-02T14:01:33+00:00",
+   "checked": "2026-12-03T18:21:57+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-02T14:01:38+00:00",
+   "checked": "2026-12-03T18:22:01+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-02T14:01:45+00:00",
-   "new": 2,
+   "checked": "2026-12-03T18:22:07+00:00",
+   "new": 0,
    "seen": 3
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-02T14:01:51+00:00",
+   "checked": "2026-12-03T18:22:11+00:00",
    "new": 3,
-   "seen": 8
+   "seen": 11
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-02T14:01:58+00:00",
+   "checked": "2026-12-03T18:22:16+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-02T14:01:59+00:00",
-   "new": 0,
+   "checked": "2026-12-03T18:22:17+00:00",
+   "new": 1,
    "seen": 5
   }
  },
- "updated": "2026-12-02T14:01:59+00:00"
+ "updated": "2026-12-03T18:22:18+00:00"
 }

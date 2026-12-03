@@ -1,0 +1,34 @@
+{
+ "id": "4991c2db8780",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1073/pnas.2617588123",
+  "title": "Endosomal mRNA transport coordinates local mitochondrial bioenergetics during polar fungal growth",
+  "authors": [
+   "Johannes Postma",
+   "Pascal Künzel",
+   "Simon Wegmann",
+   "Kira Müntjes",
+   "Senthil-Kumar Devan",
+   "Srimeenakshi Sankaranarayanan",
+   "Stephan Krueger",
+   "Sebastian Hänsch",
+   "Philipp Westhoff",
+   "Stefanie Weidtkamp-Peters",
+   "Nick Wierckx",
+   "Lasse van Wijlick"
+  ],
+  "abstract": "Mitochondrial function relies on the precise spatial coordination of protein synthesis and import. Most mitochondrial proteins are nuclear-encoded and must be supplied across varying intracellular distances. In highly polarized cells such as fungal hyphae and neurons, active long-distance mRNA transport is thought to sustain distal mitochondrial function, but its mechanistic coupling to protein import and organelle physiology is unclear. Here, we demonstrate that endosomal transport of mRNAs encoding mitochondrial proteins orchestrates local bioenergetics in infectious hyphae of Ustilago maydis . Using the subunit Atp3 of electron transport chain Complex V as a model, we uncover that the endosomal mRNA transporter Rrm4 is required for efficient mitochondrial protein import, particularly at growth poles. Loss of Rrm4 leads to defects in mitochondrial import, resulting in altered physiology. We propose that endosome-coupled mRNA transport constitutes a fundamental layer of subcellular mitochondrial homeostasis, with implications extending from fungal pathogenicity to neuronal disease.",
+  "url": "https://doi.org/10.1073/pnas.2617588123",
+  "published": "2026-11-17",
+  "id": "4991c2db8780",
+  "source": "pnas",
+  "group": "sci",
+  "first_seen": "2026-11-30"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-03",
+ "written_at": "2026-12-03T18:22:19+00:00"
+}

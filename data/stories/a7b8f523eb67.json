@@ -1,0 +1,26 @@
+{
+ "id": "a7b8f523eb67",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1093/wber/lhag037",
+  "title": "When Work Displaces the Cradle: Foreign Direct Investment, Labor Demand, and Fertility in China",
+  "authors": [
+   "Bilge Erten",
+   "Jessica Leight",
+   "Huihua Xie",
+   "Lianming Zhu"
+  ],
+  "abstract": "China’s integration into the global market is widely viewed as central to its economic development, yet evidence on its demographic effects remains limited. We leverage a novel dataset tracking industry-specific foreign direct investment (FDI) regulation in China from 1997–2011 to examine whether FDI liberalization shifts marriage and fertility. Using a shift-share policy shock at the county level linked to census data, we find that counties more exposed to liberalization experience substantial relative declines in marriage and birth rates, set against already low fertility, and a disproportionate decline in male versus female births. These effects are concentrated in rural areas and driven by symmetric transitions of men and women out of agriculture into manufacturing and services. We find no evidence that differential labor-market gains for women or rising education explain the fertility decline. The results show that broad, gender-neutral globalization shocks can alter demographic patterns even in low-fertility contexts.",
+  "url": "https://doi.org/10.1093/wber/lhag037",
+  "published": "2026-11-19",
+  "id": "a7b8f523eb67",
+  "source": "wber",
+  "group": "econ",
+  "first_seen": "2026-11-30"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-03",
+ "written_at": "2026-12-03T18:22:19+00:00"
+}
