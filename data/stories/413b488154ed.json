@@ -1,0 +1,23 @@
+{
+ "id": "413b488154ed",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1257/aer.20240168",
+  "title": "Investment, Emissions, and Reliability in Electricity Markets",
+  "authors": [
+   "Jonathan T. Elliott"
+  ],
+  "abstract": "This paper explores how to reduce emissions from electricity generation while preventing blackouts. Wind and solar are zero-emissions but intermittent, which can lead to blackouts if the entry of renewables causes more reliable power plants to retire. I build a structural dynamic oligopoly model of investment in generators of different energy sources. Using data from Western Australia, I show that a combination of carbon taxes and capacity subsidies substantially reduces emissions while keeping reliable generators from retiring, thereby maintaining a low risk of blackouts. I also explore the impact of renewable subsidies and storage. (JEL D43, H23, L94, L98, Q42, Q48, Q54)",
+  "url": "https://doi.org/10.1257/aer.20240168",
+  "published": "2026-12-01",
+  "id": "413b488154ed",
+  "source": "aer",
+  "group": "econ",
+  "first_seen": "2026-12-01"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-04",
+ "written_at": "2026-12-04T10:24:52+00:00"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "ba1d8750f1e7",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1093/ej/ueag151",
+  "title": "Getting Rich in China: an Empirical and Structural Investigation of Wealth Mobility",
+  "authors": [
+   "Vincenzo Quadrini",
+   "Qi Sun",
+   "Junjie Xia",
+   "Ting Zeng"
+  ],
+  "abstract": "Using data from the China Household Finance Survey (CHFS), we document that (i) capital gains are the most important factor in generating wealth mobility in China; (ii) housing plays an important role in wealth mobility due to large portfolio shares of housing assets and high dispersion of housing capital gains; and (iii) households’ debt is positively correlated with individual wealth mobility. We construct a general equilibrium model that captures these empirical features to quantify the implications of financial development and the privatisation of State-Owned Enterprises (SOEs) on wealth concentration and mobility.",
+  "url": "https://doi.org/10.1093/ej/ueag151",
+  "published": "2026-12-02",
+  "id": "ba1d8750f1e7",
+  "source": "ej",
+  "group": "econ",
+  "first_seen": "2026-12-03"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-04",
+ "written_at": "2026-12-04T10:24:52+00:00"
+}

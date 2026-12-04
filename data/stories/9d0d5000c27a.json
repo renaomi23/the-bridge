@@ -1,0 +1,25 @@
+{
+ "id": "9d0d5000c27a",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "",
+  "title": "DP22244 Farms, Forests and Cities: Structural Transformation of Land and the Carbon Balance",
+  "authors": [
+   "Nicolas Coeurdacier",
+   "Cecile Gaubert",
+   "Emeric Henry"
+  ],
+  "abstract": "Structural transformation reallocates not only labor but also land, across agriculture, cities, and forests. This reshapes the carbon balance of the economy. We develop a quantitative spatial model in which agriculture, cities, and forestry compete for land, and calibrate it to newly assembled data for France covering 1950–2020 and approximately 1,500 regions. In the model, higher agricultural productivity raises a location’s farmland in the cross-section, but lowers it economy-wide once prices adjust. As agricultural productivity increases in the aggregate, land leaves farming, forests expand in rural areas, and cities sprawl. The quantification reveals that on its own, this structural change would have reallocated even more land out of agriculture, but agricultural subsidies, tilted toward less productive regions, hold some of it back. The carbon implications are ambiguous as reforestation stores carbon while sprawling cities emit more. In our empirical setting the latter dominates, making the reallocation of land that followed structural change a net source of emissions.",
+  "url": "https://cepr.org/publications/dp22244",
+  "published": "2026-12-04",
+  "id": "9d0d5000c27a",
+  "source": "cepr",
+  "group": "wp",
+  "first_seen": "2026-12-04"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-04",
+ "written_at": "2026-12-04T10:24:52+00:00"
+}

@@ -17436,219 +17436,1830 @@
    "source": "quanta",
    "group": "comm",
    "first_seen": "2026-12-03"
+  },
+  "3c6256fd6ef0": {
+   "doi": "10.1016/j.jmoneco.2026.104031",
+   "title": "Living in a ghost town: The geography of depopulation and aging",
+   "authors": [
+    "Elisa Giannone",
+    "Yuhei Miyauchi",
+    "Nuno Paixão",
+    "Xinle Pang",
+    "Yuta Suzuki"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jmoneco.2026.104031",
+   "published": "2026-12-01",
+   "id": "3c6256fd6ef0",
+   "source": "jme",
+   "group": "econ",
+   "first_seen": "2026-12-04"
+  },
+  "47b328841318": {
+   "doi": "10.1016/j.jdeveco.2026.103964",
+   "title": "Gender differences in firm performance: Selection and misallocation in Mexico",
+   "authors": [
+    "Jose Joaquin Lopez",
+    "Ashantha Ranasinghe"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.103964",
+   "published": "2026-12-01",
+   "id": "47b328841318",
+   "source": "jde",
+   "group": "econ",
+   "first_seen": "2026-12-04"
+  },
+  "cc39a9871ad8": {
+   "doi": "10.1016/j.jdeveco.2026.103973",
+   "title": "Click, Code, Earn: The returns to digital skills in middle-income countries",
+   "authors": [
+    "Antonio Martins-Neto",
+    "Yan Liu",
+    "Saloni Khurana",
+    "Juan Porras"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.103973",
+   "published": "2026-12-01",
+   "id": "cc39a9871ad8",
+   "source": "jde",
+   "group": "econ",
+   "first_seen": "2026-12-04"
+  },
+  "86dde70448f1": {
+   "doi": "10.1016/j.jinteco.2026.104355",
+   "title": "Shock transmission, global supply chains, and development: Assessing responses to trade shocks",
+   "authors": [
+    "Akanksha Burman",
+    "Peter H. Egger",
+    "Rebecca Freeman",
+    "Oliver Krebs",
+    "Jean-Christophe Maur",
+    "Nadia Rocha",
+    "Angelos Theodorakopoulos"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jinteco.2026.104355",
+   "published": "2026-12-01",
+   "id": "86dde70448f1",
+   "source": "jie",
+   "group": "econ",
+   "first_seen": "2026-12-04"
+  },
+  "9d0d5000c27a": {
+   "doi": "",
+   "title": "DP22244 Farms, Forests and Cities: Structural Transformation of Land and the Carbon Balance",
+   "authors": [
+    "Nicolas Coeurdacier",
+    "Cecile Gaubert",
+    "Emeric Henry"
+   ],
+   "abstract": "Structural transformation reallocates not only labor but also land, across agriculture, cities, and forests. This reshapes the carbon balance of the economy. We develop a quantitative spatial model in which agriculture, cities, and forestry compete for land, and calibrate it to newly assembled data for France covering 1950–2020 and approximately 1,500 regions. In the model, higher agricultural productivity raises a location’s farmland in the cross-section, but lowers it economy-wide once prices adjust. As agricultural productivity increases in the aggregate, land leaves farming, forests expand in rural areas, and cities sprawl. The quantification reveals that on its own, this structural change would have reallocated even more land out of agriculture, but agricultural subsidies, tilted toward less productive regions, hold some of it back. The carbon implications are ambiguous as reforestation stores carbon while sprawling cities emit more. In our empirical setting the latter dominates, making the reallocation of land that followed structural change a net source of emissions.",
+   "url": "https://cepr.org/publications/dp22244",
+   "published": "2026-12-04",
+   "id": "9d0d5000c27a",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-04"
+  },
+  "b4f67e77f67e": {
+   "doi": "",
+   "title": "DP22242 Tickets as Gifts: Rationing, Resale, and Welfare",
+   "authors": [
+    "Pascal Courty"
+   ],
+   "abstract": "Fans complain that tickets to the most popular concerts sell out in minutes and resell at several times face value. Regulators respond by investigating undisclosed price increases and by considering non-transferable tickets and resale caps. These policies often miss the core problem. Underpricing is the artist's deliberate gift, valuable only if the ticket reaches a fan at face value, so the question is what a policy does to the gift. In our welfare model, the second best can mix face-value tickets, which carry the gift, with market tickets, which go to the fans with the highest valuations. Left alone, the artist sells too many market tickets, because it values the markup at twice its social worth. Banning the artist's market sale helps only when valuations are moderately dispersed; a quota does better than either. Broker entry lowers welfare, since brokers intercept the gift, but under a proportional cap the threat of entry can raise it.",
+   "url": "https://cepr.org/publications/dp22242",
+   "published": "2026-12-04",
+   "id": "b4f67e77f67e",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-04"
+  },
+  "c8aa80f47520": {
+   "doi": "",
+   "title": "DP22243 Too Big to Bind? China’s Rise and the Fragility of Trade Cooperation",
+   "authors": [
+    "Ahmad Lashkaripour"
+   ],
+   "abstract": "We develop a scalable and tractable framework to measure the fragility of trade cooperation through its weakest link: the country whose strategic gains from deviation are largest relative to potential losses from retaliation. To recover these gains and losses, we derive exact and empirically implementable optimal policy formulas that hold under arbitrary foreign policy, scale economies, imperfect labor mobility, and spillovers across industries. These formulas reduce the task of computing a global trade war, involving hundreds of thousands of policy variables, to a system of equations in observable shares and elasticities, bypassing high-dimensional optimization. Applying this framework to 84 economies from 1995 to 2024, we find that trade cooperation becomes substantially more fragile. The weakest link shifts to China, whose potential losses from retaliation fall by almost an order of magnitude after 2004. Prevailing restrictions on industrial subsidies contribute to this fragility, with little effect on cross-border externalities.",
+   "url": "https://cepr.org/publications/dp22243",
+   "published": "2026-12-04",
+   "id": "c8aa80f47520",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-04"
+  },
+  "25f8f6ef936e": {
+   "doi": "",
+   "title": "DP22245 Relationships and Responsibility",
+   "authors": [
+    "Laura Boudreau",
+    "Julia Cajal-Grossi",
+    "Canyon Keanu Can",
+    "Rocco Macchiavello"
+   ],
+   "abstract": "Do long-term sourcing relationships in global supply chains protect workers from economic shocks? Studying order cancellations during Covid-19 in Bangladesh’s garment industry, we find that buyers relying on long-term supplier relationships cut purchases as much as other buyers but provided more support and preserved more relationships. Employment remained stable at their suppliers but fell by 7-8% elsewhere. Their workers experienced better employment, income, savings, and health during and after the shock. A model clarifies how sourcing and employment relationships sustain each other and rationalizes these facts; this suggests that relational sourcing provides informal insurance to workers in global supply chains.",
+   "url": "https://cepr.org/publications/dp22245",
+   "published": "2026-12-04",
+   "id": "25f8f6ef936e",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-04"
+  },
+  "668552181da2": {
+   "doi": "",
+   "title": "DP22246 The Shape of Beliefs: Forecast Skewness and Treasury Bonds",
+   "authors": [
+    "Adem Atmaz",
+    "Michael Bauer",
+    "Mikhail Chernov"
+   ],
+   "abstract": "We study how asymmetry in the cross-section of investor beliefs affects Treasury prices and risk premia. Survey forecasts reveal substantial variation in skewness, largely independent of consensus and disagreement. We develop a dynamic equilibrium model in which the mean, variance, and skewness of expected consumption growth are distinct state variables. In equilibrium, belief skewness translates into skewness of interest-rate forecasts and captures information distinct from the time-series skewness of interest rates. The model predicts that higher cross-sectional skewness lowers short rates and bond risk premia. New evidence based on a survey of professional forecasters supports these predictions.",
+   "url": "https://cepr.org/publications/dp22246",
+   "published": "2026-12-04",
+   "id": "668552181da2",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-04"
+  },
+  "7c52c7b78107": {
+   "doi": "",
+   "title": "The Pink Tax: Gender Norms and Rental Housing for Single Women in India",
+   "authors": [],
+   "abstract": "This paper documents a novel gender \"pink tax\" in the housing market for singles in India. Using detailed data from India's two largest online property listing portals, covering more than 230 cities, the findings show that rent for shared housing listed for women is 6–8 percent higher than rent for shared housing listed for men. This holds after controlling for an extensive set of housing arrangements, amenities and granular neighborhood fixed effects. Property listings data from Bangladesh and Sri Lanka show similar gendered housing premiums, and so does household survey data on actual rents in India. A decomposition analysis finds that about half the gap comes from the supply-side costs of renting to women. The other half comes from demand-side sorting. Within the same building, the gap is large among small, locally rooted operators, who carry a greater reputational burden because of gender norms. Among large professional providers, the gap disappears. On the demand side, the sorting pattern and the higher rental premium that students pay also point to the role of conservative gender norms. Using measures of ancestral and contemporary norms, the paper finds a larger gap where gender norms are more restrictive.",
+   "url": "http://documents.worldbank.org/curated/en/099252112032640083",
+   "published": "2026-12-03",
+   "id": "7c52c7b78107",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-04"
+  },
+  "a069155502aa": {
+   "doi": "",
+   "title": "Trapped in Inequality: Structural Transformation, Distribution and Redistribution in Sub-Saharan Africa",
+   "authors": [],
+   "abstract": "For decades, the dominant development paradigm in Sub-Saharan Africa has prioritized poverty reduction through growth, largely overlooking inequality because it was considered relatively low. This paper challenges the diagnosis and introduces a new analytical framework that explicitly links structural transformation and inequality through the joint dynamics of distribution and redistribution. Many of Sub-Saharan Africa’s economies are caught in a slow-transformation, high-inequality trap. Large shares of workers remain in low-productivity agriculture and informal services, while productive employment and high-value activities remain limited and concentrated. This structure sustains large productivity and income gaps and, through informality and a narrow tax base, constrains the state’s capacity to redistribute. The resulting equilibrium is self-reinforcing as slow structural transformation sustains inequality, while inequality weakens the conditions for transformation. Breaking this trap requires reversing development priorities. Rather than expecting growth and structural transformation eventually to become inclusive, reducing inequality must become a central objective of the development process itself, placing distribution and redistribution at the core of structural transformation.",
+   "url": "http://documents.worldbank.org/curated/en/099159312032631569",
+   "published": "2026-12-03",
+   "id": "a069155502aa",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-04"
+  },
+  "c19c97ec16a8": {
+   "doi": "",
+   "title": "Do Banks Overestimate Green Credit Risk? Evidence from SME Lending",
+   "authors": [],
+   "abstract": "This paper studies a novel 10-year panel of more than 43,000 small and medium-sized enterprises rated under the same risk model across 11 countries. The study finds that banks systematically overestimate the default risk of green small and medium-sized enterprise borrowers. This credit risk misperception arises because credit models assign identical expected default probabilities to green and non-green borrowers, yet green small and medium-sized enterprises exhibit a 13.7 percent lower default hazard than non-green peers at the same risk rating. Exploiting granular use-of-proceeds data absent from prior work, the paper shows that this effect is driven by energy-related investments. Renewable energy (52 percent) and energy efficiency (16 percent) are associated with substantially lower default hazard, while other green investment categories show no significant effect. This pattern is consistent with a hedging mechanism against energy cost volatility and survives within-firm identification, matching on observables, and country-level subsamples. Incorporating green investment types into bank credit risk models would improve market efficiency, reduce the cost of capital for energy-related green small and medium-sized enterprise borrowers, and thereby accelerate the decarbonization of the small and medium-sized enterprises segment.",
+   "url": "http://documents.worldbank.org/curated/en/099230512032625389",
+   "published": "2026-12-03",
+   "id": "c19c97ec16a8",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-04"
+  },
+  "f7fbec69cd38": {
+   "doi": "",
+   "title": "Undiversified entrepreneurs and the hidden cost of playing it safe",
+   "authors": [
+    "Steffen Andersen",
+    "Damiano Argan",
+    "Luigi Guiso",
+    "Fabiano Schivardi"
+   ],
+   "abstract": "Owners of private firms typically keep a large share of their overall wealth in their own business. This column uses Danish registry data and an unusual source of variation in owners' wealth concentration – the divorce of a minority shareholder – to show that when owners become more exposed to their firm's risk, they steer it towards safer, lower-return and slower-growing strategies. Because this concentration reflects limited access to outside equity, policies that make it easier for owners to share risk could bring sizeable gains in returns, employment and output.",
+   "url": "https://cepr.org/voxeu/columns/undiversified-entrepreneurs-and-hidden-cost-playing-it-safe",
+   "published": "2026-12-04",
+   "id": "f7fbec69cd38",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-04"
+  },
+  "8baecb080dcd": {
+   "doi": "",
+   "title": "Elastic in cash, inelastic in repo: Hedge funds in Europe’s sovereign bond and repo markets",
+   "authors": [
+    "Andrea Poinelli",
+    "Loriana Pelizzon",
+    "Davide Tomio",
+    "Benoit Nguyen",
+    "Tobias Linzert"
+   ],
+   "abstract": "Hedge funds are dominant in Europe’s government bond and repo markets. Using new regulatory data, this column argues that their arbitrage strategies are a key driver of repo rates. Hedge funds are elastic in the cash bond market but inelastic in repo, pushing repo rates on German government bonds away from the ECB’s policy rate – by a record 60 basis points in 2022. Money market rates – which are crucial for monetary policy transmission – increasingly depend on offshore, non-bank investors. Yet the public sector’s dominant role on the other side of the market leaves policymakers a lever.",
+   "url": "https://cepr.org/voxeu/columns/elastic-cash-inelastic-repo-hedge-funds-europes-sovereign-bond-and-repo-markets",
+   "published": "2026-12-04",
+   "id": "8baecb080dcd",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-04"
+  },
+  "147f52bf5376": {
+   "doi": "10.1126/science.aem2610",
+   "title": "Science must resist casting the public as passive",
+   "authors": [
+    "Elsa Poupardin",
+    "Nicolas Brard"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aem2610?af=R",
+   "published": "2026-12-03",
+   "id": "147f52bf5376",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "15502e5d2f01": {
+   "doi": "10.1126/science.adz8341",
+   "title": "A trove of antiviral TRIM family E3 ligases in reptiles",
+   "authors": [
+    "Ian N. Boys",
+    "Meghan R. Quinlan",
+    "Nels C. Elde"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.adz8341?af=R",
+   "published": "2026-12-03",
+   "id": "15502e5d2f01",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "b6ab1b182493": {
+   "doi": "10.1126/science.aeb5120",
+   "title": "Genomic insights into population dynamics at the agropastoral crossroads of East Eurasia",
+   "authors": [
+    "Xiaolu Mao",
+    "Xiaomin Yang",
+    "Hongwei Hou",
+    "Yun Liang",
+    "Ruilin Mao",
+    "Liang Chen",
+    "Yan Xie",
+    "Hong Wu",
+    "Jianlong Pei",
+    "Yu Xu",
+    "Rui Wang",
+    "Kongyang Zhu"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeb5120?af=R",
+   "published": "2026-12-03",
+   "id": "b6ab1b182493",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "bc396a5c5fdb": {
+   "doi": "10.1126/science.aec6049",
+   "title": "A universal platform for semiconducting hydrogels and circuits",
+   "authors": [
+    "Xiran Pan",
+    "Yiheng Chen",
+    "Mo Yang",
+    "Yuying Wu",
+    "Wenxi Sun",
+    "Yuting Zheng",
+    "Zhibo Ren",
+    "Peiyun Li",
+    "Xinyue Wang",
+    "Chengyu Wang",
+    "Simin Liang",
+    "Biqin Yang"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aec6049?af=R",
+   "published": "2026-12-03",
+   "id": "bc396a5c5fdb",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "6727bcd9c4ef": {
+   "doi": "10.1126/science.aee5904",
+   "title": "Opposing regulation of emotional versus physical pain by oxytocin in the mouse insular cortex",
+   "authors": [],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aee5904?af=R",
+   "published": "2026-12-03",
+   "id": "6727bcd9c4ef",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "5ef1c62f6d75": {
+   "doi": "10.1126/science.aee8374",
+   "title": "Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system",
+   "authors": [
+    "Jessica Stock",
+    "Alyson M. Hally",
+    "Chaichontat Sriworarat",
+    "Ryan Palaganas",
+    "Julia Lucey",
+    "Gul Dolen",
+    "Genevieve Stein-O’Brien",
+    "Caroline B. Albertin",
+    "Loyal A. Goff"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aee8374?af=R",
+   "published": "2026-12-03",
+   "id": "5ef1c62f6d75",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "0b57f5ca9451": {
+   "doi": "10.1126/science.aef6372",
+   "title": "Electronic DNA functions in electrochemical transistors",
+   "authors": [
+    "Lin Gao",
+    "Rui Wang",
+    "Yongjoon Cho",
+    "Yao Yao",
+    "Dayong Zhang",
+    "Yujie Peng",
+    "Yifan Wang",
+    "Changjian Liu",
+    "Yongfa Cheng",
+    "Yuyang Wang",
+    "Mengge Wu",
+    "Hong Wang"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aef6372?af=R",
+   "published": "2026-12-03",
+   "id": "0b57f5ca9451",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "a0f8bfc47ca3": {
+   "doi": "10.1126/science.aeh1762",
+   "title": "A corticostriatal circuit updates subjective beliefs about latent task states",
+   "authors": [
+    "Margaret L. DeMaegd",
+    "David Hocker",
+    "Harsha Gurnani",
+    "Mitzi Adler-Wachter",
+    "Jonathan Schindler",
+    "Shannon S. Schiereck",
+    "Cristina Savin",
+    "Christine M. Constantinople"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeh1762?af=R",
+   "published": "2026-12-03",
+   "id": "a0f8bfc47ca3",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "346ca47a73aa": {
+   "doi": "10.1126/science.aeh5214",
+   "title": "Deliberate translocation of two wallaby species to Wallacea 42,000 years ago",
+   "authors": [
+    "Hendri A. F. Kaharudin",
+    "Shimona Kealy",
+    "Kristofer M. Helgen",
+    "Ceri Shipton",
+    "Marlon N. R. Ririmasse",
+    "Sue O’Connor"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeh5214?af=R",
+   "published": "2026-12-03",
+   "id": "346ca47a73aa",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "439d1c9be1f2": {
+   "doi": "10.1126/science.aeh7574",
+   "title": "Chiral tertiary alcohols and epoxides from asymmetric C–H activation of α-oxy amides",
+   "authors": [
+    "Peng Lu",
+    "Zihan Li",
+    "Yuxin Ouyang",
+    "Xinglong Zhang",
+    "Jin-Quan Yu"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeh7574?af=R",
+   "published": "2026-12-03",
+   "id": "439d1c9be1f2",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "382a645b07fe": {
+   "doi": "10.1126/science.aei0263",
+   "title": "A structure-selective endonuclease drives uniparental mitochondrial DNA inheritance",
+   "authors": [
+    "Mayu Shimomura",
+    "Hwa Young Yun",
+    "Philip C. Zuzarte",
+    "Jared T. Simpson",
+    "Haley D. M. Wyatt",
+    "Thomas R. Hurd"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aei0263?af=R",
+   "published": "2026-12-03",
+   "id": "382a645b07fe",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "d9900249787f": {
+   "doi": "10.1126/science.aei2385",
+   "title": "Practical synthesis of chetomin-type alkaloids",
+   "authors": [
+    "Jian Liu",
+    "Robin Ekberg",
+    "Hugo Talbot",
+    "Mattias Belting",
+    "Daniel Strand"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aei2385?af=R",
+   "published": "2026-12-03",
+   "id": "d9900249787f",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "fd62629173de": {
+   "doi": "10.1126/science.aek2102",
+   "title": "Surface-code logical operations on a superconducting quantum processor",
+   "authors": [
+    "Weiping Lin",
+    "Shaojun Guo",
+    "Yuwei Ma",
+    "Zhengzhong Yi",
+    "Kai Zhang",
+    "Jiahao Bei",
+    "Jianbin Cai",
+    "Sirui Cao",
+    "Danning Chen",
+    "Guoben Chen",
+    "Jianguo Chen",
+    "Kefu Chen"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aek2102?af=R",
+   "published": "2026-12-03",
+   "id": "fd62629173de",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "e075193a9068": {
+   "doi": "10.1126/science.aei8355",
+   "title": "A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries",
+   "authors": [
+    "Xudong Wang",
+    "Byungwook Kang",
+    "Chanwoong Park",
+    "Diancheng Chen",
+    "Zhiwei Fang",
+    "Zhe Huang",
+    "Shiqi Liu",
+    "Sheng Xu",
+    "Hanjun Wang",
+    "Xu Chen",
+    "Mingdeng Wei",
+    "Yuxin Tang"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aei8355?af=R",
+   "published": "2026-12-03",
+   "id": "e075193a9068",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "f5b2b8fdba4a": {
+   "doi": "10.1126/science.aed3341",
+   "title": "Snowball refrigeration of Earth’s crust mimics glacial erosion",
+   "authors": [
+    "R. M. Flowers",
+    "F. A. Macdonald",
+    "R. S. Anderson"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aed3341?af=R",
+   "published": "2026-10-01",
+   "id": "f5b2b8fdba4a",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "918f327ccbc1": {
+   "doi": "10.1126/science.aec3435",
+   "title": "Compute-in-physics with a memristor dynamic system for combinatorial optimization",
+   "authors": [
+    "Mingrui Jiang",
+    "Keyi Shan",
+    "Zhiyuan Du",
+    "Bofan Yang",
+    "Rui Qiu",
+    "Yunwei Tong",
+    "Chengping He",
+    "Zefan Li",
+    "Yu Xiao",
+    "Ruibin Mao",
+    "Peiyi He",
+    "Peng Lin"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aec3435?af=R",
+   "published": "2026-12-03",
+   "id": "918f327ccbc1",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "584abcbe86b2": {
+   "doi": "10.1126/science.adp0865",
+   "title": "Mars’ dynamic habitability, past and present",
+   "authors": [
+    "B. L. Ehlmann",
+    "R. D. Wordsworth"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.adp0865?af=R",
+   "published": "2026-12-03",
+   "id": "584abcbe86b2",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "969969303de0": {
+   "doi": "10.1126/science.aeo6345",
+   "title": "Changing horses",
+   "authors": [
+    "Mark Hebblewhite"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeo6345?af=R",
+   "published": "2026-12-03",
+   "id": "969969303de0",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "312087a7b04e": {
+   "doi": "10.1126/science.aem9861",
+   "title": "Did CAR T cell therapies for blood cancer teach the wrong lesson?",
+   "authors": [
+    "Malcolm K. Brenner"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aem9861?af=R",
+   "published": "2026-12-03",
+   "id": "312087a7b04e",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "42ae02b11fc9": {
+   "doi": "10.1126/science.aen0404",
+   "title": "The curious cargo of Pleistocene mariners",
+   "authors": [
+    "Adam Brumm"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aen0404?af=R",
+   "published": "2026-12-03",
+   "id": "42ae02b11fc9",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "92e04dfddbbf": {
+   "doi": "10.1126/science.aen3035",
+   "title": "How cephalopods build big brains",
+   "authors": [
+    "Simon G. Sprecher"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aen3035?af=R",
+   "published": "2026-12-03",
+   "id": "92e04dfddbbf",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "c9226a2811f3": {
+   "doi": "10.1126/science.aej3494",
+   "title": "Built with earth",
+   "authors": [
+    "Jean-Emmanuel Aubert",
+    "Samuel Auger"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aej3494?af=R",
+   "published": "2026-12-03",
+   "id": "c9226a2811f3",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "8327b9f7e00d": {
+   "doi": "10.1126/science.aem7193",
+   "title": "Maintain Canada’s environmental safeguards",
+   "authors": [
+    "Miao Li",
+    "Marie Auger-Méthé",
+    "Julia K. Baum"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aem7193?af=R",
+   "published": "2026-12-03",
+   "id": "8327b9f7e00d",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "d5c84b7e14e7": {
+   "doi": "10.1126/science.aen0271",
+   "title": "Mexico’s megadiversity under a megathreat",
+   "authors": [
+    "Rodrigo Beas-Luna",
+    "Jonas A. Aguirre-Liguori",
+    "Lorenzo Alvarez-Filip",
+    "Julio Campo",
+    "Gabriela Castaño-Meneses",
+    "Angela P. Cuervo-Robayo",
+    "Wesley Dattilo",
+    "Juan Manuel Dupuy-Rada",
+    "Pilar A. Gomez-Ruiz",
+    "J. Luis Hernandez-Stefanoni",
+    "Rafael A. Lara-Resendiz",
+    "Gabriela Mendoza-Gonzalez"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aen0271?af=R",
+   "published": "2026-12-03",
+   "id": "d5c84b7e14e7",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "5ce4e4961172": {
+   "doi": "10.1126/science.aen5612",
+   "title": "Southeast Asia must tackle the roots of haze",
+   "authors": [
+    "Tharaka S. Priyadarshana",
+    "Carlos Martínez-Núñez"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aen5612?af=R",
+   "published": "2026-12-03",
+   "id": "5ce4e4961172",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "dcce8d4d1f9e": {
+   "doi": "10.1126/science.aeo6775",
+   "title": "Inside the global, crowdsourced effort to make sense of AI’s massive Riemann proof",
+   "authors": [
+    "Zack Savitsky"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeo6775?af=R",
+   "published": "2026-12-03",
+   "id": "dcce8d4d1f9e",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "535751d423e4": {
+   "doi": "10.1126/science.aeo6776",
+   "title": "One in five Rohingya refugees infected with hepatitis C",
+   "authors": [
+    "Piyas Biswas"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeo6776?af=R",
+   "published": "2026-12-03",
+   "id": "535751d423e4",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "2636fb9d2a46": {
+   "doi": "10.1126/science.aeo6777",
+   "title": "More than 20,000 journals boast dubious ‘impact factors’",
+   "authors": [
+    "Alicia Gallegos"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeo6777?af=R",
+   "published": "2026-12-03",
+   "id": "2636fb9d2a46",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "201d94d7c74d": {
+   "doi": "10.1126/science.aeo6778",
+   "title": "Superconducting qubits pass quantum computing milestone",
+   "authors": [
+    "Adrian Cho"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeo6778?af=R",
+   "published": "2026-12-03",
+   "id": "201d94d7c74d",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "e27639171097": {
+   "doi": "10.1126/science.aeo6779",
+   "title": "Gaia poised to reveal a trove of giant planets",
+   "authors": [
+    "Daniel Clery"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeo6779?af=R",
+   "published": "2026-12-03",
+   "id": "e27639171097",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "250035591556": {
+   "doi": "10.1126/science.aeo6780",
+   "title": "A little ignorance can make AIs more creative",
+   "authors": [
+    "Celina Zhao"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeo6780?af=R",
+   "published": "2026-12-03",
+   "id": "250035591556",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "fde728a4a8b7": {
+   "doi": "10.1126/science.aeo6781",
+   "title": "University uncertainty",
+   "authors": [
+    "Sara Reardon"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeo6781?af=R",
+   "published": "2026-12-03",
+   "id": "fde728a4a8b7",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "9e5b6570b88d": {
+   "doi": "10.1126/science.aen4327",
+   "title": "From continental exploration to global prediction: Why the future of Antarctic science relies on sustained observations and international collaboration",
+   "authors": [
+    "Patricia Miloslavich"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aen4327?af=R",
+   "published": "2026-12-03",
+   "id": "9e5b6570b88d",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "b78d0e3c0476": {
+   "doi": "10.1126/science.aen8880",
+   "title": "Unmet desire for science in policy",
+   "authors": [
+    "Adam Seth Levine",
+    "Henry Farrell"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aen8880?af=R",
+   "published": "2026-12-03",
+   "id": "b78d0e3c0476",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "deb3c819f70a": {
+   "doi": "10.1126/science.aeo6344",
+   "title": "New Products",
+   "authors": [],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeo6344?af=R",
+   "published": "2026-12-03",
+   "id": "deb3c819f70a",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "f377bdf45486": {
+   "doi": "10.1126/science.aeh7972",
+   "title": "The persistence of memory in health AI",
+   "authors": [
+    "Kenneth D. Mandl"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeh7972?af=R",
+   "published": "2026-12-03",
+   "id": "f377bdf45486",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "bcbe29c32560": {
+   "doi": "10.1126/science.aeo6342",
+   "title": "In Science Journals",
+   "authors": [
+    "Michael Funk",
+    "Stella M. Hurtley",
+    "Corinne Simonti",
+    "Angela Hessler",
+    "Marc S. Lavine",
+    "Leslie Ferrarelli",
+    "Ian S. Osborne",
+    "Claire Olingy",
+    "Jack Huang",
+    "Keith T. Smith",
+    "Mattia Maroso",
+    "Yury Suleymanov"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeo6342?af=R",
+   "published": "2026-12-03",
+   "id": "bcbe29c32560",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "b70891e82484": {
+   "doi": "10.1038/s41467-026-79545-y",
+   "title": "First-order polarization process as an alternative to antiferroelectricity",
+   "authors": [
+    "Louis Bastogne",
+    "Lukas Korosec",
+    "Yuchuan Wang",
+    "Evgenios Stylianidis",
+    "Daniel G. Porter",
+    "Gareth Nisbet",
+    "Clémentine Thibault",
+    "Jean-Marc Triscone",
+    "Marios Hadjimichael",
+    "Philippe Ghosez"
+   ],
+   "abstract": "Nature Communications, Published online: 04 December 2026; doi:10.1038/s41467-026-79545-y Using strained CaTiO3 films as proof of concept, the authors show that field-induced first-order polarization process in ferroelectrics with competing polar states is a valuable alternative to antiferroelectricity to achieve double-hysteresis loops.",
+   "url": "https://www.nature.com/articles/s41467-026-79545-y",
+   "published": "2026-12-04",
+   "id": "b70891e82484",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "28c30ab265ca": {
+   "doi": "10.1287/mnsc.2026.servawards.v72.n12",
+   "title": "2026 Management Science Service Awards",
+   "authors": [],
+   "abstract": "",
+   "url": "https://doi.org/10.1287/mnsc.2026.servawards.v72.n12",
+   "published": "2026-12-01",
+   "id": "28c30ab265ca",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "6992b3efea7a": {
+   "doi": "10.1287/mnsc.2024.05902",
+   "title": "Executive Cooperativeness: Evidence from Conference Calls",
+   "authors": [
+    "Wei Cai",
+    "Kunlu Ju",
+    "Ethan Rouen",
+    "Yuan Zou"
+   ],
+   "abstract": "Cooperativeness is essential to individual and organizational success. We exploit a unique feature of conference calls to study individual executives’ cooperativeness, indicated by their directly inviting colleagues to respond to analysts’ questions, and its relation with their career outcomes and firm performance. After validating our measure, we find that cooperativeness is associated with relevant executive characteristics. Older, more senior, and more experienced executives are more likely to display cooperativeness. We also find that cooperativeness persists but can be influenced by colleagues. Turning to the relation with career and firm outcomes, we find robust evidence of a positive association between cooperativeness and the likelihood of being promoted to chief executive officer (CEO). Appointing CEOs who are more cooperative than their predecessors is associated with an average three-day abnormal return of 0.6% around the announcement of the appointment. This paper was accepted by Ranjani Krishnan, accounting. Funding: W. Cai gratefully acknowledges financial support from the Bernstein Center for Leadership and Ethics of Columbia Business School. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05902 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.05902",
+   "published": "2026-12-01",
+   "id": "6992b3efea7a",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "b4762f0656a5": {
+   "doi": "10.1287/mnsc.2023.04003",
+   "title": "A Meta-Analysis of Quasi-Hyperbolic Discounting",
+   "authors": [
+    "Stephen L. Cheung",
+    "Agnieszka Tymula",
+    "Xueting Wang"
+   ],
+   "abstract": "This paper reports a meta-analysis of 86 studies of the two parameters of quasi-hyperbolic ([Formula: see text]) discounting, the dominant model of self-control failures in behavioral economics. The central tenet of the model is that decision makers have a “present bias,” [Formula: see text], for immediate rewards, on top of standard exponential discounting of the future, [Formula: see text]. After correcting for selective reporting, we obtain a meta-analytic estimate of [Formula: see text] for money of 0.938, with 95% confidence interval [0.905, 0.972]. For nonmonetary rewards, our estimate of [Formula: see text] is 0.750, with 95% confidence interval [0.643, 0.857], and there is no evidence of selective reporting. We find that present bias for real effort, although stronger than for money, is weaker than for other rewards such as real consumption. This paper was accepted by Manel Baucells, behavioral economics and decision analysis. Funding: This research was partly supported by the Australian Government through the Australian Research Council’s Centre of Excellence for Children and Families over the Life Course [Project IDs CE140100027 and CE200100025]. S. L. Cheung received financial support from the Australian Research Council [Grant DP160101794]. A. Tymula received financial support from the University of Sydney [Bridging Grant G199763]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.04003 .",
+   "url": "https://doi.org/10.1287/mnsc.2023.04003",
+   "published": "2026-12-01",
+   "id": "b4762f0656a5",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "aec09466dc1b": {
+   "doi": "10.1287/mnsc.2024.05423",
+   "title": "Third-Party Quality Certification in the Market for Financial Advice",
+   "authors": [
+    "William C. Gerken",
+    "Morteza Momeni"
+   ],
+   "abstract": "We study third-party quality certification in the market for financial advice. Using Barron’s Top Financial Advisors rankings and multiple identification strategies, we find evidence that being named a top advisor increases both assets under management and accounts for individuals and their firms. The effects increase sharply around state-level thresholds for certification, suggesting that clients value the certification itself and not solely the underlying quality. Contrary to industry folklore about a “Barron’s curse,” we find that after certification, advisors are less likely to engage in misconduct, consistent with reputational models. The certification effect is robust to controlling for increased media attention and operates primarily through certification value rather than visibility, with larger effects for advisors from smaller firms and those with less experience. This paper was accepted by Camelia Kuhnen, finance. Funding: The authors acknowledge the support of the Institute for the Study of Free Enterprise. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05423 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.05423",
+   "published": "2026-12-01",
+   "id": "aec09466dc1b",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "b8139c48b8ef": {
+   "doi": "10.1287/mnsc.2024.07420",
+   "title": "“Glossy Green” Banks: The Disconnect Between Environmental Disclosures and Lending Activities",
+   "authors": [
+    "Mariassunta Giannetti",
+    "Martina Jasova",
+    "Maria Loumioti",
+    "Caterina Mendicino"
+   ],
+   "abstract": "Using confidential information on banks’ portfolios, we show that banks that emphasize the sustainability of their lending policies in their disclosures do not exhibit a reduced environmental impact and, if anything, they extend a higher volume of credit to brown borrowers, without charging higher interest rates, shortening debt maturity, or requiring more collateral. These results cannot be attributed to the financing of borrowers’ transition toward greener technologies. Examining the mechanisms behind the strategic disclosure choices reveals that banks extend credit to existing brown borrowers, especially those who are financially underperforming. This paper was accepted by Caroline Flammer, sustainability. Funding: M. Giannetti acknowledges financial support from the Swedish House of Finance, the Nasdaq Nordic Foundation, the Karl-Adam Bonnier Foundation, and the Jan Wallander and Tom Hedelius Foundation. M. Jasova acknowledges financial support from the Barnard College Presidential Research Award. M. Loumioti acknowledges financial support from the University of Texas at Dallas. The opinions expressed herein are those of the authors and do not necessarily reflect those of the ECB or the Eurosystem. All errors are the authors’ own. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07420 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.07420",
+   "published": "2026-12-01",
+   "id": "b8139c48b8ef",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "fd9e59371390": {
+   "doi": "10.1287/mnsc.2023.02575",
+   "title": "Estimating Effects of Long-Term Treatments",
+   "authors": [
+    "Shan Huang",
+    "Chen Wang",
+    "Yuan Yuan",
+    "Jinglong Zhao",
+    "Brocco (Jingjing) Zhang"
+   ],
+   "abstract": "Estimating the effects of long-term treatments through A/B testing is challenging. Treatments, such as updates to product functionalities, user interface designs, and recommendation algorithms, are intended to persist within the system for a long duration of time after their initial launches. However, because of the constraints of conducting long-term experiments, practitioners often rely on short-term experimental results to make product launch decisions. It remains open how to accurately estimate the effects of long-term treatments using short-term experimental data. To address this question, we introduce a longitudinal surrogate framework that decomposes the long-term effects into functions based on user attributes, short-term metrics, and treatment assignments. We outline identification assumptions, estimation strategies, inferential techniques, and validation methods under this framework. Empirically, we demonstrate that our approach outperforms existing solutions by using data from two real-world experiments, each involving more than a million users on WeChat, one of the world’s largest social networking platforms. This paper was accepted by Omar Besbes, revenue management and market analytics. Funding: S. Huang and C. Wang were supported by the Innovation and Technology Support Programme, Hong Kong [Grant ITS/311/22FP]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.02575 .",
+   "url": "https://doi.org/10.1287/mnsc.2023.02575",
+   "published": "2026-12-01",
+   "id": "fd9e59371390",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "87efb4b69968": {
+   "doi": "10.1287/mnsc.2021.00430",
+   "title": "Labor Market Outcomes of Restatements for Corporate Accountants",
+   "authors": [
+    "John (Xuefeng) Jiang",
+    "Michael Shen"
+   ],
+   "abstract": "Our study examines the impact of nonfraud financial restatements on the careers of corporate accountants. Using LinkedIn data, we identify a sample of accountants working at 201 firms that restated their financial statements between 2004 and 2014. We find that compared with human resource employees within the same company or corporate accountants in matched control firms, accountants in restatement firms, particularly senior staff, have a higher rate of departure and a lower probability of moving to a higher-ranked position outside the company after a restatement is announced. Using a longer job search period as a measure of being forced to leave, we find that the higher departure rate for senior accountants is because of being forced out rather than leaving voluntarily. The higher departure rates occur only for accountants working at firms with more severe restatements. In a separate sample of firms that restate financial statements because of clerical errors, we do not find higher departure rates for accountants after the restatement is revealed. Our results suggest that senior accountants in restatement firms experience negative outcomes in the labor market. This paper was accepted by Suraj Srinivasan, accounting. Funding: J. (X.) Jiang acknowledges research support from the Eli Broad College of Business. M. Shen acknowledges financial support from the NUS Start-up Grant [Grant A-0003914-00-00] and the Singapore MOE Tier-1 Grant [Grant A-8000098-00-00]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2021.00430 .",
+   "url": "https://doi.org/10.1287/mnsc.2021.00430",
+   "published": "2026-12-01",
+   "id": "87efb4b69968",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "1c35d05d0cdc": {
+   "doi": "10.1287/mnsc.2024.05241",
+   "title": "Investment Performance of Private Pension Plans: Defined Benefit vs. Defined Contribution",
+   "authors": [
+    "Donghyeok Jang",
+    "Youchang Wu"
+   ],
+   "abstract": "Using data on over 160,000 U.S. private pension plans, we analyze the investment performance of defined benefit (DB) and defined contribution (DC) plans. We find a positive asset size effect in performance, stronger in DB plans partly because of greater economies of scale in administrative expenses. Small DB plans underperform small DC plans on various performance metrics and face the highest termination risk. After adjusting for investable passive benchmarks, DC plans outperform DB plans in all but the largest size decile. Our findings suggest that plan consolidation and converting small DB plans to the DC structure are likely to improve the efficiency of pension financing. This paper was accepted by Camelia Kuhnen, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05241 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.05241",
+   "published": "2026-12-01",
+   "id": "1c35d05d0cdc",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "ab2af97b64b9": {
+   "doi": "10.1287/mnsc.2023.00475",
+   "title": "Analyzing Network Formation Using Big Data Analytics: A Study of Degree Distribution, Clustering Coefficient, Diameter, and Assortativity",
+   "authors": [
+    "Hao Li",
+    "Tianzhuang Xu",
+    "Jin Qi",
+    "Ying-Ju Chen"
+   ],
+   "abstract": "This research presents an innovative approach to network development which goes beyond conventional models that use connection rules for individual agents. We show that agents can produce diverse network structures through uniform edge searches which involve random connection attempts without preference. This model offers a new viewpoint on network formation by emphasizing edges in contrast to nodes. Within this framework, edges are considerably more crucial than those in other network formation models as they represent tangible interactions such as question-and-answer exchanges, commercial transactions, and coauthorships, rather than abstract relationships. We prove that the model converges to a stationary equilibrium degree distribution, implying that in the long term, the probability of observing certain network characteristics stabilizes and becomes time-invariant. Furthermore, we derive closed‐form asymptotic expressions for key network statistics and validate them through both simulations and real‐world data sets. Our research shows that three core dimensions are inherently in competition with one another: (1) quantity (mean degree), reflecting agents’ overall connectivity; (2) quality (clustering coefficient), capturing local cohesion; and (3) equity (skewness of the in-degree distribution), indicating how strongly connections concentrate on a few nodes. Our results show that raising the search times boosts quantity but lowers quality by diluting clustering, whereas raising the secondary connection probability enhances clustering yet decreases equity by concentrating in-degree and intensifying the Matthew effect. These trade-offs reveal essential limits of network formation while providing a flexible framework which connects theoretical insight to practical decisions in network design and management. This paper was accepted by J. George Shanthikumar, data science. Funding: The research of J. Qi is funded by the National Natural Science Foundation of China [Grant 72422005] and the Hong Kong Research Grant Council [Grants GRF 16209923, 16213424, and TRS T32-615/24-R]. Y.-J. Chen acknowledges financial support from the Hong Kong Research Grant Council [Grants C6020-21GF, 16212821, and 16204521]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.00475 .",
+   "url": "https://doi.org/10.1287/mnsc.2023.00475",
+   "published": "2026-12-01",
+   "id": "ab2af97b64b9",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "9fdddb6b17cb": {
+   "doi": "10.1287/mnsc.2023.00484",
+   "title": "The Market Cost of Business Cycle Fluctuations",
+   "authors": [
+    "Anisha Ghosh",
+    "Christian Julliard",
+    "Michael J. Stutzer"
+   ],
+   "abstract": "We propose a novel approach to measure the cost of aggregate economic fluctuations that does not require complete specification of investors’ risk preferences or their beliefs. With data on consumption and asset prices, an information-theoretic method is used to recover an information kernel (I-SDF). The I-SDF prices asset returns much better than tightly parametrized structural models, thereby offering a reliable candidate for the measurement of the welfare cost of business cycles. Our method enables the estimation of both the unconditional (or, average) cost of fluctuations, as well as the cost conditional on the state of the economy. We find that the cost of fluctuations is strongly time varying and countercyclical and that the cost of business cycle fluctuations is substantial, accounting for a quarter to a third of the cost of all consumption uncertainty. This paper was accepted by Lukas Schmid, finance. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2023.00484 .",
+   "url": "https://doi.org/10.1287/mnsc.2023.00484",
+   "published": "2026-12-01",
+   "id": "9fdddb6b17cb",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "3d6ae222ae42": {
+   "doi": "10.1287/mnsc.2023.00980",
+   "title": "Investing in Growth Stocks: Bimodal Payoff Distribution and Expected Returns",
+   "authors": [
+    "Jasmine Zhang",
+    "Xiao-Jun Zhang"
+   ],
+   "abstract": "This paper documents that the payoffs from investing in growth stocks, as measured by the decile-rank distributions (DRD) of future revenues, earnings, investment, and stock returns, follow a bimodal U-shaped pattern. In contrast, the DRD of value stocks follows a traditional bell-shaped distribution. This divergence in payoff structures suggests growth stocks are more prone to structural shocks, such as disruptive technologies. Consequently, their pricing is heavily influenced by investors’ attitude toward exceptional outcomes, resulting in lower expected stock returns in equilibrium. We find that stocks with more pronounced bimodal payoffs are associated with significantly lower subsequent stock returns. This paper was accepted by Eric So, accounting. Supplemental Material: The data files are available at https://doi.org/10.1287/mnsc.2023.00980 .",
+   "url": "https://doi.org/10.1287/mnsc.2023.00980",
+   "published": "2026-12-01",
+   "id": "3d6ae222ae42",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "e2ae0f5a7f5c": {
+   "doi": "10.1287/mnsc.2024.06510",
+   "title": "The Trillion Dollar Bonus of Private Capital Fund Managers",
+   "authors": [
+    "Ludovic Phalippou"
+   ],
+   "abstract": "Carried interest (carry) is the main performance-based component of compensation for private capital fund managers. Using fund-level cash flows and fee terms for more than 12,000 funds, we estimate which funds are in the carry and the total amount earned. Aggregate carry exceeds one trillion dollars and accounts for 18% of investor profits, about equal the contractual value-weighted rate of 19%. The difference reflects the role of hurdle rates and the relatively smooth distribution of fund outcomes. Carry is strongly related to both performance and fund size, and past carry is a stronger predictor of future performance than past returns. This paper was accepted by Lukas Schmid, finance.",
+   "url": "https://doi.org/10.1287/mnsc.2024.06510",
+   "published": "2026-12-01",
+   "id": "e2ae0f5a7f5c",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "bb91161bb74e": {
+   "doi": "10.1287/mnsc.2020.01979",
+   "title": "Government Debt Maturity and Term Structure of Credit Spreads",
+   "authors": [
+    "Xiang Gao"
+   ],
+   "abstract": "We investigate how government borrowing behaviors influence private sectors by exploring the relationship between government debt maturity and credit term structures. Using individual corporate bonds data between 1987 and 2015, we find that a longer government debt maturity is associated with a steeper credit term structure in both the primary and secondary corporate bond markets. An instrumental variable approach and an exogenous event study help us establish a causality. Our findings are more pronounced among riskier corporate bonds, and the influences of Treasury bond supply on credit term spreads are more pronounced near the maturity where this supply shock originates, suggesting that the credit risk and the maturity clientele channels together drive our findings. This paper was accepted by Victoria Ivashina, finance. Supplemental Material: The internet appendix and data files are available at https://doi.org/10.1287/mnsc.2020.01979 .",
+   "url": "https://doi.org/10.1287/mnsc.2020.01979",
+   "published": "2026-12-01",
+   "id": "bb91161bb74e",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "fc62a6601ad9": {
+   "doi": "10.1287/mnsc.2024.05903",
+   "title": "Unlocking Local Market Information Through Franchising",
+   "authors": [
+    "Steven Chong Xiao",
+    "Jiadi Xu"
+   ],
+   "abstract": "This paper examines the role of franchising in enabling firms to access valuable local market information. Using comprehensive data on U.S. franchised establishments, we show that franchisee-owned establishment openings robustly predict future local economic growth reflected by house price appreciation, whereas franchisor-owned outlets lack such predictive power. Franchisee investments are especially informative in markets with greater uncertainty and complexity and when facing higher investment hurdles. Franchisors appear sensitive to information frictions, avoiding direct investment in new markets that are geographically distant and lack direct flight connectivity. Our findings support the long-standing but untested assumption that franchisees possess superior private information. This paper was accepted by Maria Guadalupe, business strategy. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05903 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.05903",
+   "published": "2026-12-01",
+   "id": "fc62a6601ad9",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "124eb49a8354": {
+   "doi": "10.1287/mnsc.2023.00885",
+   "title": "From Black to Gray: Improving Access to Antimalarial Drugs in the Presence of Deceptive Counterfeits",
+   "authors": [
+    "Jiatao Ding",
+    "Michael Freeman",
+    "Saša Zorc"
+   ],
+   "abstract": "In malaria-endemic countries, the limited availability of affordable antimalarial medication has contributed to the widespread distribution of counterfeit drugs. This paper examines such markets to determine how philanthropic donors can best allocate limited funds to subsidize the purchase or sales of antimalarial drugs via private-sector distribution channels. We develop a game-theoretic model of the antimalarial supply chain wherein the retailer strategically sources legitimate drugs from a donor-certified supplier, potentially counterfeit drugs from an uncertified supplier, or both. In contrast with the extant literature, we demonstrate that, in the presence of counterfeits, exclusive reliance on purchase subsidies may no longer be optimal. Specifically, under donor budget constraints, offering sales subsidies that incorporate both legitimate and counterfeit drugs may be preferable or, in some cases, abstaining from subsidy provision completely. Additionally, we evaluate the implications of three pertinent nonsubsidy strategies deployed to combat counterfeit drugs: imposing penalties for sourcing counterfeits, eliminating subsidies on counterfeit drugs with traceability technology, and implementing price controls. Our study concludes with extensive numerical analysis calibrated to malaria data from Mozambique. Overall, this paper offers strategic guidance for improving outcomes in the presence of counterfeit drugs. Our results highlight the need for governments and donors to carefully consider market-specific factors, such as retailers’ pricing power and donors’ budget constraints, when designing subsidy schemes and access policies for life-saving medicines. These insights could potentially be extrapolated to address similar challenges in other endemic disease contexts, offering a broader framework for enhancing public health in resource-constrained environments. This paper was accepted by Jeannette Song, operations management. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.00885 .",
+   "url": "https://doi.org/10.1287/mnsc.2023.00885",
+   "published": "2026-12-01",
+   "id": "124eb49a8354",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "103e50a7fa50": {
+   "doi": "10.1287/mnsc.2024.05665",
+   "title": "Revenue Management Under a Price Alert Mechanism",
+   "authors": [
+    "Bo Jiang",
+    "Zizhuo Wang",
+    "Nanxi Zhang"
+   ],
+   "abstract": "Many online platforms adopt a price alert mechanism to facilitate customers tracking price changes. This mechanism allows customers to register their valuation with the system if they find the price higher than their valuation. Once the price drops below the customers’ registered price, a message is sent to notify customers. This paper formulates the interaction between the seller and customers as a Markov decision process. We assume customers are patient and are willing to wait for K additional periods for the price to drop if the current price is high. We first analyze the model in which [Formula: see text] and find that the seller’s optimal policy has three properties: (i) the threshold property by which the seller uses a threshold to decide whether to accept or reject a registered price, (ii) the price-at-register property by which the seller sets the price at the customer’s registered level if the registered price exceeds the threshold, and (iii) the cyclic decreasing property by which the price trajectory under the optimal policy has a stochastic cyclic decreasing structure. Modified versions of these properties still hold for the general model in which K is large or when the waiting time is heterogeneous among customers. On the policy computation side, we propose a heuristic pricing policy based on the price-at-register property. Numerical results show that the policy achieves near-optimal performance on all cases tested. We also observe that the impact of the value of K on the optimal revenue is almost negligible in many cases, and this ensures that the policies derived under our model are robust to the misspecification of K. This policy can also be adapted to the model in which customer patience is different and achieves near-optimal performance. Lastly, we show the impact of the price alert mechanism on seller’s revenue, customer surplus, and social welfare. This paper was accepted by Omar Besbes, revenue management and market analytics. Funding: B. Jiang’s research is partially supported by the National Natural Science Foundation of China (NSFC) [Grants 72394364, 72171141, 72394363, and 72442013]. Z. Wang’s research is partially supported by the National Natural Science Foundation of China (NSFC) [Grants 72394361 and 72425013], the Guangdong Provincial Key Laboratory of Mathematical Foundations for Artificial Intelligence [2023B1212010001], and the 1+1+1 CUHK-CUHK(SZ)-GDSTC Joint Collaboration Fund [2025A0505000079]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05665 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.05665",
+   "published": "2026-12-01",
+   "id": "103e50a7fa50",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "976d8a7f5424": {
+   "doi": "10.1287/mnsc.2023.04308",
+   "title": "Distributionally Robust Group Testing with Correlation Information",
+   "authors": [
+    "Daniel Zhuoyu Long",
+    "Jin Qi",
+    "Yu Sun",
+    "Aiqi Zhang"
+   ],
+   "abstract": "Motivated by the need for more efficient and reliable methods of group testing during widespread infectious outbreaks, this paper introduces a novel operational improvement to the widely used Dorfman’s group testing procedure, where a single test is conducted on the pooled sample, followed by individual testing of positive pools. Our method minimizes a weighted sum of testing volume and misclassifications, taking prevalence rates and interindividual Pearson correlation coefficients as inputs, and employs a distributionally robust optimization (DRO) framework to address the ambiguity in the joint infection distribution induced by these correlations. We study two correlation structures within a population. In single-cluster cases, where all subject pairs share equal correlation, we connect our analysis to Nash equilibrium principles and show that higher correlation favors larger testing groups, whereas higher prevalence often calls for individual testing. In multicluster cases, where the population consists of several intracorrelated but interindependent clusters, we highlight the effectiveness of mixed-cluster testing strategies, particularly under low prevalence and correlation. This is a notable addition to the prevailing view that advocates pooling correlated individuals. We provide polynomial-time solutions for both correlation structures and demonstrate the trade-offs and benefits of our DRO approach through a thorough comparison with stochastic alternatives. Using a case study based on a real-world COVID-19 data set, we show that our proposed pooling strategy can save up to 0.1 tests per individual compared with an independence-based pooling scheme and up to 0.5 tests per individual compared with a heuristic pooling strategy implemented in the studied region. This paper was accepted by Jeannette Song, operations management. Funding: This research was supported by the National Natural Science Foundation of China [Grants 72293582 and 72422005], the Hong Kong Research Grants Council [Collaborative Research Fund C6103-20GF, General Research Fund 14210523, 16209923, and 16213424], and the Natural Sciences and Engineering Research Council of Canada [Grants RGPIN-2024-05910 and DGECR-2024-00094]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.04308 .",
+   "url": "https://doi.org/10.1287/mnsc.2023.04308",
+   "published": "2026-12-01",
+   "id": "976d8a7f5424",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "a1a54e5d1890": {
+   "doi": "10.1287/mnsc.2025.01176",
+   "title": "Willful Ignorance and Moral Behavior",
+   "authors": [
+    "Raphael Epperson",
+    "Andreas Gerster"
+   ],
+   "abstract": "Consumers’ willful ignorance about the consequences of their actions may impede moral behavior. We test this concern in a real-world context based on a laboratory experiment and field data. We find that willful ignorance about farming practices increases consumption of meat from intensive farming, both in the laboratory and at university canteens. Individuals who prefer to avoid costless evidence are particularly responsive to it, yet their behavioral response vanishes within two weeks. Both findings demonstrate how difficult it is for organizations and governments to address willful ignorance through information interventions. This paper was accepted by Marie Claire Villeval, behavioral economics and decision analysis. Funding: This work was funded by the Austrian Science Fund [Grant 10.55776/F63] and the Deutsche Forschungsgemeinschaft [Grant CRC TR 224]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01176 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.01176",
+   "published": "2026-12-01",
+   "id": "a1a54e5d1890",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "54ec8b684c7f": {
+   "doi": "10.1287/mnsc.2023.00163",
+   "title": "The Value of Logistic Flexibility in E-commerce",
+   "authors": [
+    "Bing Bai",
+    "Tat Y. Chan",
+    "Dennis J. Zhang",
+    "Fuqiang Zhang",
+    "Yujie Chen",
+    "Haoyuan Hu"
+   ],
+   "abstract": "Shipping experience improvement has been an essential business strategy in e-commerce. Beyond investing directly in improving shipping speed, online retailers have recently expanded their focus on other shipping strategies, such as offering consumers the option to pick up orders at a local station. This paper uses the opening of hundreds of such pickup stations as a natural experiment to study the impact of these stations on consumers. We find that the introduction of pickup stations increased total sales by [Formula: see text]. In contrast with past literature, we show that shipping time reduction is not the driving factor in the impact of pickup stations. Yet, the logistic flexibility introduced by pickup stations explains the sales impact. To explicitly examine how logistic flexibility affects consumers’ decisions on purchases, we develop and estimate a structural model of consumer choice. In our model, consumers value two types of logistics flexibility—the flexibility to pick up their items at their preferred times, referred to as the value of preferred time flexibility, and the flexibility to delay pickup decisions to the last moment, referred to as the value of last-minute choice flexibility. We show that the value of preferred time flexibility accounts for [Formula: see text] of the impact on sales, whereas the value of last-minute choice flexibility accounts for the remaining [Formula: see text]. Using our estimated model, we develop a counterfactual strategy in building pickup stations that could achieve the sales lift with [Formula: see text]–[Formula: see text] fewer stations. Last but not least, using our estimated time flexibility, we also develop a novel shipping strategy without pickup stations that could improve sales by [Formula: see text]. Our estimates suggest that our counterfactual logistic strategies could increase consumer welfare by [Formula: see text]–[Formula: see text]. This paper was accepted by Elena Katok, operations management. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.00163 .",
+   "url": "https://doi.org/10.1287/mnsc.2023.00163",
+   "published": "2026-12-01",
+   "id": "54ec8b684c7f",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "3ec767d16aa9": {
+   "doi": "10.1287/mnsc.2024.04608",
+   "title": "Investing in Lending Technology: IT Spending in Banking",
+   "authors": [
+    "Zhiguo He",
+    "Sheila Jiang",
+    "Douglas Xu",
+    "Xiao Yin"
+   ],
+   "abstract": "Banks’ lending technology hinges on their handling of soft and hard information in dealing with different types of credit demand. Through assembling a novel data set on banks’ investment in information technologies (IT), this paper provides concrete empirical evidence on how banks adapt their lending technologies. We find investment in communication IT is associated with improving banks’ ability to produce and transmit soft information, whereas investment in software IT helps enhance banks’ hard information processing capacity. We exploit policies that affect geographic regions differentially to show causally that banks respond to an increased demand for small business credit (mortgage refinance) by increasing their spending on communication (software) IT spending. We also find that the entry of fintech induces commercial banks to increase their investment in IT—more so in the software IT category. This paper was accepted by Bo Becker, finance. Funding: Z. He acknowledges financial support from the John E. Jeuck Endowment at the University of Chicago Booth School of Business, as most of the work was done while he worked at the University of Chicago. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.04608 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.04608",
+   "published": "2026-12-01",
+   "id": "3ec767d16aa9",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "218111b68c17": {
+   "doi": "10.1287/mnsc.2024.05302",
+   "title": "Does the Financial Experience of SEC Regional Directors Impact SEC Investigations?",
+   "authors": [
+    "James Justin Blann"
+   ],
+   "abstract": "The U.S. Security and Exchange Commission’s (SEC’s) Division of Enforcement is frequently criticized for its ineffective oversight, and certain vocal critics attribute this to a lack of financial experience within the SEC. Using novel hand-collected data on SEC regional directors, I find that most of these senior SEC officials lack practical financial experience. I then use a staggered difference-in-differences research design and find that directors with financial experience open 62% more investigations (i.e., four to five additional investigations per office-year). This result is consistent with their financial experience impacting investigations. Additional analyses reveal that this effect is stronger when financial acumen likely matters more and that financial directors conduct more efficient and consequential investigations. Importantly, these results do not appear to be explained by the experience of other directors or by financial regional directors handling more cases. This study answers recent calls for more research on individual regulators and presents timely evidence as the SEC seeks to improve its investigation process. More generally, these findings provide new insights into the SEC’s oversight process and should be of interest to regulators and market participants concerned with the SEC’s policing of financial misreporting. This paper was accepted by Suraj Srinivasan, accounting. Supplemental Material: The data files are available at https://doi.org/10.1287/mnsc.2024.05302 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.05302",
+   "published": "2026-12-01",
+   "id": "218111b68c17",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "c1785a58eced": {
+   "doi": "10.1287/mnsc.2024.08294",
+   "title": "Forecasting and Managing Correlation Risks",
+   "authors": [
+    "Tim Bollerslev",
+    "Sophia Zhengzi Li",
+    "Yushan Tang"
+   ],
+   "abstract": "We propose a novel and easy-to-implement framework for forecasting time-varying correlations based on a large set of salient realized correlation features and the sparsity-encouraging Least Absolute Shrinkage and Selection Operator technique. Considering the universe of S&P 500 stocks, we find that the new approach manifests in statistically superior out-of-sample forecasts compared with commonly used procedures. We further demonstrate how the forecasts translate into significant economic gains in the form of higher pairs trading profits, better equity premium predictions, more accurate portfolio risk targeting, and superior overall risk control and minimization. This paper was accepted by Kay Giesecke, finance. Funding: S. Z. Li received financial support from the Rutgers Business School Dean’s Research Seed Fund. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.08294 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.08294",
+   "published": "2026-12-01",
+   "id": "c1785a58eced",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "cf1282b2cc7e": {
+   "doi": "10.1287/mnsc.2023.03335",
+   "title": "Crowding-Out or Crowding-In? The Effects of Idea Evaluation on Evaluators’ Idea Generation",
+   "authors": [
+    "Johanna Schnier",
+    "Christina Raasch",
+    "Tim Schweisfurth"
+   ],
+   "abstract": "Organizations rely on their employees to produce many high-quality ideas for the improvement of products, processes, and strategies. Evaluators such as managers and technical experts need to not only assess these ideas but also face expectations to contribute ideas of their own. We investigate this task duality by asking how idea evaluation activities affect evaluators’ ideation performance. Although much of the creativity and innovation literature points to a crowding-out effect, some theoretical arguments support idea crowding-in. Using data from a multinational firm’s idea management system and a difference-in-differences framework, we find robust evidence of substantial idea crowding-in: Evaluators’ likelihood of idea generation increases by 205% on the day that they evaluate ideas and remains elevated for the following two weeks. Extensive analyses support knowledge recombination as the key mechanism: By exposing evaluators to unfamiliar knowledge, idea evaluation creates new opportunities for recombination and idea generation. The ideas that evaluators generate postevaluation are 19% more valuable (but not more novel) than those they generate outside the postevaluation window. We contribute to innovation scholarship by identifying a hitherto overlooked effect of idea evaluation: triggering idea generation among evaluators. This paper was accepted by Karan Girotra, operations management. Funding: J. Schnier and C. Raasch acknowledge funding from the Deutsche Forschungsgemeinschaft [Grant RA 1798/4-1]. T. Schweisfurth acknowledges funding from the Tempowerk Technology Center Hamburg. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.03335 .",
+   "url": "https://doi.org/10.1287/mnsc.2023.03335",
+   "published": "2026-12-01",
+   "id": "cf1282b2cc7e",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "afba9cb7eb93": {
+   "doi": "10.1287/mnsc.2024.05530",
+   "title": "Service-Oriented Considerate Routing: Data, Predictions, and Robust Decisions",
+   "authors": [
+    "Yue Zhao",
+    "Zhixing Luo",
+    "Stanley Frederick W. T. Lim",
+    "Caihua Chen",
+    "Melvyn Sim"
+   ],
+   "abstract": "In this research, we focus on improving service-oriented routing by addressing the nuanced challenge of punctuality through the consideration of couriers’ ability to ensure on-time deliveries. We utilize a comprehensive real-world data set from a cold chain logistics firm for analysis. Our empirical investigation indicates that relying solely on travel distance is inadequate for accurate delivery time prediction. We highlight critical elements, including couriers’ fixed effects and workload, as key covariates to improve prediction performance. Distinguishing our work from existing literature, we integrate couriers’ workload and location familiarity into our service-oriented routing model to enhance predictions of delivery times. We introduce the courier-assigned location mismatch (CALM) metric as a less intrusive approach to incorporating couriers’ location familiarity into their delivery efficiency. We propose the novel service-oriented considerate routing (SOCR) model; by minimizing the CALM metric, couriers are assigned routes within familiar territories to the extent possible within the total routing distance constraint. The considerate routing strategies could potentially reduce the stress couriers face when delivering in unfamiliar areas. Additionally, we develop the connection of the SOCR model with a robust satisficing approach. This strategy guarantees timely deliveries by effectively mitigating the effects of predictive inaccuracies and potential model misspecifications. To solve the SOCR model, we apply Benders decomposition for an exact solution and tabu search for a heuristic approach, demonstrating their effectiveness and superior out-of-sample performance. Notably, our heuristic solutions significantly outperform exact solutions of classical vehicle routing problems with deadlines, resulting in substantial improvements in timely delivery performance. This paper was accepted by Wolfram Wiesemann, data science. Funding: Y. Zhao and M. Sim were partially supported by the Ministry of Education, Singapore, under its 2019 Academic Research Fund Tier 3 [Grant MOE-2019-T3-1-010]. Z. Luo was supported by the National Natural Science Foundation of China [Grants 72222011, 72171112, and 72442006]. C. Chen was supported in part by the National Natural Science Foundation of China [Grants 72394363, 12431011, and 72394364]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05530 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.05530",
+   "published": "2026-12-01",
+   "id": "afba9cb7eb93",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "d2593ec8dfea": {
+   "doi": "10.1287/mnsc.2024.04324",
+   "title": "Shared or Solo? Platform Pricing and Rider Choices in Ride-Hailing",
+   "authors": [
+    "Ming Hu",
+    "Jianfu Wang",
+    "Hengda Wen",
+    "Zhoupeng (Jack) Zhang"
+   ],
+   "abstract": "As ride-sharing becomes an integral part of ride-hailing platforms, understanding its operational and economic implications is crucial. Although shared rides can improve system efficiency and reduce congestion, they also introduce trade-offs, such as longer wait times and rider discomfort. In this paper, we develop a game-theoretic queueing model to examine how a platform operating with one of three objectives, i.e., volume, revenue, or social welfare maximization, sets prices for solo and shared rides, while self-interested riders decide whether to request a ride and, if so, whether to share. Our analysis uncovers a counterintuitive pricing pattern in stark contrast to the standard pricing theory: a platform that aims to maximize volume or social welfare may charge higher prices for both solo and shared rides than when it pursues revenue maximization. Because ride-sharing expands service capacity and improves society-wide service access (particularly for riders not so sensitive to the discomfort of sharing), a volume-maximizing platform and a social planner tend to induce more ride-sharing than a revenue-centric platform. Increased ride-sharing, in turn, further relieves platform congestion, decreases riders’ average wait times, and boosts their willingness to pay for both shared and solo services. That said, a platform may shut down shared services in small markets with low arrival rates of riders, as the extended rider-pairing process can make the entire system less efficient than one with only solo services. Finally, although ride-sharing always (weakly) enhances a specific targeted performance metric desired by the platform, its effect on rider welfare is more nuanced. Under volume or revenue maximization, ride-sharing expands service access and benefits riders overall. However, under social welfare maximization, it may reduce total rider surplus, as the platform restricts service access to prevent excessive discomfort borne by sharing riders from outweighing the overall gains in the platform’s operational efficiency. We calibrate the model and illustrate our insights using the Chicago ride-hailing data. This paper was accepted by Karan Girotra, operations management. Funding: This research was supported by the Natural Sciences and Engineering Research Council of Canada [Grant RGPIN-2021-04295]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.04324 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.04324",
+   "published": "2026-12-01",
+   "id": "d2593ec8dfea",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "f6d8c749a411": {
+   "doi": "10.1287/mnsc.2024.07027",
+   "title": "Does AI Cheapen Talk? Theory and Evidence from Global Entrepreneurship and Hiring",
+   "authors": [
+    "Bo Cowgill",
+    "Pablo Hernández-Lagos",
+    "Nataliya Langburd Wright"
+   ],
+   "abstract": "Screening human capital based on signals such as job applications or entrepreneurial pitches is crucial for organizations. Signals are often informative insofar as they require differential knowledge and effort to produce. Generative AI (GAI) complicates screening by lowering the cost of producing impressive signals. We model the informational effects of GAI, showing that applicants’ access to GAI can increase—and also decrease—an evaluator’s screening mistakes. This result depends on how GAI affects experts’ signals compared with nonexperts’. Using experiments in hiring and start-up investing, we estimate that senders’ access to GAI (ChatGPT) lowers screening accuracy by 4%–9% for employers and start-up investors. Consistent with our model, senders’ access to GAI also improves screening accuracy in some settings, in our case, among senders from non–English-speaking countries. These results show that GAI can profoundly shape screening accuracy. This paper was accepted by Anindya Ghose, information systems. Funding: We are grateful for the Columbia Business School Digital Future Initiative Grant for helping fund this project. B. Cowgill thanks the Kauffman Foundation Emerging Scholars Program, the Columbia Center for Political Economy, the NET Institute, and the Stellar Development Foundation. P. Hernandez-Lagos thanks the Yeshiva University Sy Syms Dean’s Research Fund. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07027 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.07027",
+   "published": "2026-12-01",
+   "id": "f6d8c749a411",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "9f09083fa40c": {
+   "doi": "10.1287/mnsc.2025.02874",
+   "title": "Privacy Regulation and Fintech Lending",
+   "authors": [
+    "Sebastian Doerr",
+    "Leonardo Gambacorta",
+    "Luigi Guiso",
+    "Marina Sanchez del Villar"
+   ],
+   "abstract": "Consumers dislike sharing data with fintechs, but greater access to data can improve loan market outcomes through better screening. We study how the California Consumer Privacy Act (CCPA), which grants users control over and mitigates concerns about sharing their data, affects fintech lending. After the CCPA’s introduction, fintechs’ loan rates decline relative to those of other lenders. In addition, rate dispersion across fintech loans increases, fintechs deny more applications, and they make greater use of nontraditional credit scoring models, whereas their default rates decline by more than those of other lenders. These results are consistent with an improved screening process enabled by additional data. Mortgage originations by fintechs also increase, suggesting that well-designed privacy regulation may enhance financial inclusion. This paper was accepted by Bo Becker, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02874 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.02874",
+   "published": "2026-12-01",
+   "id": "9f09083fa40c",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "ff743133fab4": {
+   "doi": "10.1287/mnsc.2025.02733",
+   "title": "Evolution of Ride Services: From Ride Hailing to Autonomous Vehicles",
+   "authors": [
+    "Daehoon Noh",
+    "Tunay I. Tunca",
+    "Yi Xu"
+   ],
+   "abstract": "In recent years, the ride service industry has been evolving rapidly, driven by disruptive technologies such as mobile apps, artificial intelligence, and autonomous vehicles (AVs). Whereas platform-based decentralized ride-hailing (RH) companies have gained significant market share, vertically integrated robotaxi services using emerging AVs are starting to enter the market. In this paper, we aim to provide insights about the evolution and the future of ride services, studying these two competing business approaches. We game-theoretically model and analyze the competition between a platform-based RH firm and an AV-based ride-service firm. Although the AV model has a capacity commitment advantage, we find that, in larger markets with sufficiently patient customers, the RH firm surprisingly gains the upper hand in competition, having higher market share and profits as well as lower service delays and higher prices even if it has a cost disadvantage. Further, entry of the AV firm into a market with an RH monopolist incumbent may reduce total vehicle supply and increase customer wait costs. We also find that, when customers are impatient, the entry of a high-cost AV firm may lead to a decrease in social welfare despite introducing competition, suggesting that regulators should be careful about introduction of robotaxi services in a market if they are not sufficiently cost-efficient. From a broader perspective, our results demonstrate that platform business models may have significant strategic advantages over firms with traditional vertically integrated models under competition, and loss of platforms’ dominance in a market may result in welfare losses. This paper was accepted by Victor Martinez-de-Albeniz, operations management. Funding: This study is partially supported by Korea University Business School Research Grant. Supplemental Material: The online appendix is available at https://doi.org/10.1287/mnsc.2025.02733 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.02733",
+   "published": "2026-12-01",
+   "id": "ff743133fab4",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "8fa08ecd3ad8": {
+   "doi": "10.1287/mnsc.2024.06126",
+   "title": "Choosing Scenarios to Estimate Resilience and Stress Test Financial Institutions",
+   "authors": [
+    "Rohit Arora",
+    "Rui Gao",
+    "Stathis Tompaidis"
+   ],
+   "abstract": "We provide a systematic, data-driven methodology for choosing test scenarios among a set of potential scenarios. The test scenarios can be used to accurately estimate measures of tail risk of financial institutions, such as conditional value at risk (CVaR), and can also simultaneously be used for stress testing, that is, to identify conditions for large losses. We validate the methodology on historical data used in stress tests by the Commodity Futures Trading Commission and the Federal Reserve and connect it to the design of experiments methodology with a risk-based objective. The methodology does not require detailed knowledge of financial institutions’ portfolios and can aid regulators in evaluating the resilience of multiple institutions using uniform risk assessment standards. This paper was accepted by Giesecke Kay, finance. Supplemental Material: The electronic companion and data files are available at https://doi.org/10.1287/mnsc.2024.06126 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.06126",
+   "published": "2026-12-01",
+   "id": "8fa08ecd3ad8",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "b41069bd18bf": {
+   "doi": "10.1287/mnsc.2024.06956",
+   "title": "Strategic Disinformation Generation and Detection",
+   "authors": [
+    "Wenxiao Yang",
+    "Yunfei (Jesse) Yao",
+    "Pengxiang (Shawn) Zhou"
+   ],
+   "abstract": "Disinformation detection is becoming increasingly important and relevant because it is easier than ever to create and disseminate disinformation. How does detection ability affect the incentive to generate disinformation? Given the practical constraints of classification technology, how should a detector be designed? To answer these questions, this paper studies the problem where a sender strategically communicates his type to a receiver, and a lie detector generates a noisy signal on the truthfulness of the sender’s message. The receiver then infers the sender’s type both through the message from the sender and through the signal from the detector. We find a nonmonotonic relationship between the probability that the low-type sender is lying and the accuracy of detection. More accurate detection increases the probability of lying when the true-positive rate is low, because of a persuasive effect. By contrast, more accurate detection decreases the probability of lying when the true-positive rate is high, because of a dissuasive effect. We also characterize the optimal detector design. The designer always chooses the lowest feasible false-positive rate for any true-positive rate. The possibility of false-positive alarms implies that the designer chooses an intermediate true-positive rate rather than the highest true-positive rate. This paper was accepted by Dmitri Kuksov, marketing. Supplemental Material: The online appendix is available at https://doi.org/10.1287/mnsc.2024.06956 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.06956",
+   "published": "2026-12-01",
+   "id": "b41069bd18bf",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "1ba45d691040": {
+   "doi": "10.1287/mnsc.2025.03401",
+   "title": "Continuity of Fixed-Fraction Rules: Comment on “Sharing Sequentially Triggered Losses: Automated Conflict Resolution Through Smart Contracts”",
+   "authors": [
+    "René van den Brink",
+    "Elena Gavilán",
+    "Conrado Manuel",
+    "Takayuki Oishi"
+   ],
+   "abstract": "The class of fixed-fraction rules for sharing sequentially triggered losses has been axiomatized using a set of axioms that include continuity. In this note, we show that continuity is redundant because it is implied by the other axioms. This allows for a more parsimonious characterization and thus reducing complexity. This paper was accepted by Manel Baucels, behavioral economics and decision analysis. Funding: T. Oishi acknowledges financial support from the Japan Society for the Promotion of Science [KAKENHI Grant-in-Aid for Scientific Research (C), Project 24K04913]. E. Gavilán and C. Manuel acknowledge financial support from the Complutense University of Madrid [Grant PR27/25-32473].",
+   "url": "https://doi.org/10.1287/mnsc.2025.03401",
+   "published": "2026-12-01",
+   "id": "1ba45d691040",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "8d73b6482a97": {
+   "doi": "10.1287/mnsc.2024.08287",
+   "title": "Collaboration, Workplace Practice Adoption, and Performance: Evidence from a Field Experiment",
+   "authors": [
+    "Francisco Brahm",
+    "Jeanne Lafortune",
+    "Catherine Magelssen",
+    "Jose Tessada"
+   ],
+   "abstract": "Many performance-enhancing workplace practices require collaboration between managers and workers for successful adoption. However, managers and workers often have diverging incentives and misunderstandings regarding what needs to be done, impeding collaboration. We conduct a field experiment involving 12,761 small- and medium-sized firms, encouraging collaboration between owners/managers and workers on workplace safety. We find that the treatment increases safety training and reduces the rate and severity of accidents. Further, firms achieve these safety improvements without an increase in the number of workers. We explore heterogeneous treatment effects and find the following: At the managerial level, managers informed about safety yield stronger results; at the firm level, pre-existing intermediate levels of safety practices, low supervisory span of control, and low worker turnover enhance the effectiveness of the collaboration treatment; and at the environmental level, low market competition strengthens the treatment’s impact. Overall, we provide evidence on the importance of manager-worker collaboration and its contingencies for practice adoption and performance. This paper was accepted by Maria Guadalupe, business strategy. Funding: This work was supported by the Agencia Nacional de Investigacion y Desarrollo [Grant NC2024-021, M-NEW]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.08287 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.08287",
+   "published": "2026-12-01",
+   "id": "8d73b6482a97",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "92b5355a5514": {
+   "doi": "10.1287/mnsc.2024.05040",
+   "title": "Product Variety and Asset Pricing",
+   "authors": [
+    "Florin Bidian",
+    "Carlos Nunez",
+    "Ajay Subramanian",
+    "Baozhong Yang"
+   ],
+   "abstract": "We develop a general-equilibrium multi-industry model with endogenous product variety and study its implications for asset prices. We estimate the model with both the Generalized Method of Moments (GMM) and the Simulated Method of Moments (SMM) and show that the equity premium and risk-free rate are consistent with empirically reasonable risk aversions and discount factors. The market risk premium increases significantly with the interindustry product complementarity. The model also generates the additional novel predictions that the market risk premium increases with the intraindustry product substitutability, and that industries with more substitutable products have higher excess returns. We show support for these implications in our empirical analysis. This paper was accepted by Agostino Capponi, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05040 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.05040",
+   "published": "2026-12-01",
+   "id": "92b5355a5514",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "1a912e539d86": {
+   "doi": "10.1287/mnsc.2024.05977",
+   "title": "An Information-Based Theory of Auditor Switching",
+   "authors": [
+    "Mingcherng Deng",
+    "Jing Li",
+    "Nan Zhou"
+   ],
+   "abstract": "We model auditor switching through a tender process involving an incumbent auditor, who has private information about the client firm’s audit cost (driven by audit complexity or audit risk), and an uninformed prospective auditor. When a firm’s audit cost is high, the auditor is more susceptible to audit failure by erroneously attesting to the firm’s favorable report. We show that, in equilibrium, the client facing a high audit cost is more likely to switch to a prospective auditor because of the winner’s curse. Clients who switch auditors experience a reduction in the overall expected audit fee and are more likely to receive favorable audited reports from the new auditor than clients who do not switch. Our analytical findings collectively present a new information-based perspective on auditor switching, extending beyond the conventional “opinion shopping” explanation. We caution researchers to consider the potential influence of information asymmetry among auditors when examining auditor switching. This paper was accepted by Suraj Srinivasan, accounting. Supplemental Material: The online appendices are available at https://doi.org/10.1287/mnsc.2024.05977 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.05977",
+   "published": "2026-12-01",
+   "id": "1a912e539d86",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "61d5fe512906": {
+   "doi": "10.1287/mnsc.2024.06504",
+   "title": "Too Good to Be True – Individual and Collective Decision-Making with Misleading Signals",
+   "authors": [
+    "Sebastian Fehrler",
+    "Anna Hochleitner",
+    "Moritz Janas"
+   ],
+   "abstract": "In many situations, an abundance of misleading evidence—such as fake customer reviews—can lead to false or deceptive conclusions. We experimentally investigate individual and collective decision-making in an information structure in which signals can be correlated, depending on the state of the world. In this setting, too much evidence pointing in one direction has the potential to mislead, necessitating a level of sophistication for rational decision-making. Overall, participants’ performance is poor with only small differences in collective and individual decision-making accuracy. Interestingly, the more complex environment tends to encourage greater honesty within heterogeneous groups than a benchmark setting with independent signals, thus corroborating a rather subtle game-theoretic prediction. This paper was accepted by Dorothea Kübler, behavioral economics and decision analysis. Funding: The authors received financial support from Tamkeen under NYU Abu Dhabi Research Institute Award CG005, from the Juniorprofessorenprogramm Baden-Württemberg, and from the Federal Ministry of Labour and Social Affairs (Germany) through the funding network Interdisciplinary Social Policy Research (BMAS-FIS). Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.06504 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.06504",
+   "published": "2026-12-01",
+   "id": "61d5fe512906",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "34d34ce207f5": {
+   "doi": "10.1287/mnsc.2023.00899",
+   "title": "The Information Content of Commodity Futures Markets",
+   "authors": [
+    "Romulo Alves",
+    "Yifan Ma",
+    "Marta Szymanowska"
+   ],
+   "abstract": "Among commodity futures sectors, only industrial metals returns predict future industrial production growth and revisions in producers’ expectations about future economic conditions across a wide range of countries. This predictive power is stronger in countries more exposed to the global economy, is driven by demand shocks, persists after controlling for trade dependence, continues to hold after the financialization of commodity markets, and is reflected in international stock returns. In contrast, energy and agriculture futures also contain relevant information but mainly for countries that depend on these commodities through trade. Our findings provide global evidence in support of the informational role of commodity markets and identify industrial metals as a reliable barometer of future global economic activity. This paper was accepted by Lukas Schmid, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.00899 .",
+   "url": "https://doi.org/10.1287/mnsc.2023.00899",
+   "published": "2026-12-01",
+   "id": "34d34ce207f5",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "e470171c0fed": {
+   "doi": "10.1287/mnsc.2024.05295",
+   "title": "COPPAcalypse? The YouTube Settlement’s Impact on Kids’ Content",
+   "authors": [
+    "Garrett A. Johnson",
+    "Tesary Lin",
+    "Liang Zhong",
+    "James C. Cooper"
+   ],
+   "abstract": "We examine how privacy restrictions affect online content creation and consumption by evaluating the impact of YouTube’s settlement with the Federal Trade Commission over violating the Children’s Online Privacy Protection Act. Under the settlement, YouTube limited personalization for made-for-kids (MFK) content starting in January 2020, and this included personalized ads and content engagement features such as subscriber notifications and playlists. We study the resulting impact on 5,066 top American YouTube channels by comparing the MFK content creators to their non-MFK counterparts using a difference-in-differences design. On the supply side, MFK content creators produce 18% less content and pivot toward non-MFK content production. MFK content creators also invest less in content quality: the proportion of original content falls by 9% and manual captioning drops by 28%, whereas viewer content ratings fall by 9%. On the demand side, views of MFK channels fall by 20%. The restrictions also affected market competition, increasing concentration of both content creation and viewership among top MFK channels. This paper was accepted by Jean-Pierre Dubé, marketing. Funding: This work was supported by the Questrom School of Business Digital Business Institute, the Program on Economics & Privacy at George Mason University, and the “Economics of Digital Services” initiative by the University of Pennsylvania’s Center of Technology, Innovation & Competition and Warren Center. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05295 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.05295",
+   "published": "2026-12-01",
+   "id": "e470171c0fed",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "d38cc8fea512": {
+   "doi": "10.1287/mnsc.2023.03108",
+   "title": "Backfiring AI? AI Deployment in Workplace",
+   "authors": [
+    "Di Yuan",
+    "Manmohan Aseri",
+    "Narayan Ramasubbu"
+   ],
+   "abstract": "Seeking value from artificial intelligence (AI) technologies, firms are rapidly deploying them to augment employees and improve business performance. The diffusion of AI into a firm’s business processes affords the tracking of task actions performed by high-performing employees and the codification of best practices into recommendation systems and training programs. The rising trend in AI deployment reveals managers’ expectations that AI-facilitated knowledge transfer would elevate overall firm performance. However, deploying AI in a workplace has the potential to change the competitive dynamics among employees. The AI system can learn from high-performing employees and make that knowledge available to others. In a competitive environment, this can disincentivize high-performing employees and ultimately backfire, leading to a decline in overall firm productivity. In this paper, we study this problem of employee incentive issues when deploying AI in a competitive workplace, using a game-theoretic model. Our results show that when employees compete using both tangible (“hard”) and intangible (“soft”) skills, firm policies that favor AI-facilitated knowledge transfer and task outcome-based compensation may lower firm performance. We illustrate that payoffs from AI deployments depend on workforce heterogeneity, reliance on tangible skills, the skill disparity between employees, and AI efficacy. Using our model, we develop policy recommendations for maximizing the return on organizational AI deployments. Our results suggest that some ostensibly simple solutions, like guaranteeing or increasing the wages of adversely affected employees, may not solve the problem effectively, and firms would have to judiciously choose optimal AI efficacy levels for achieving better outcomes. This paper was accepted by D. J. Wu, information systems. Supplemental Material: The online appendix is available at https://doi.org/10.1287/mnsc.2023.03108 .",
+   "url": "https://doi.org/10.1287/mnsc.2023.03108",
+   "published": "2026-12-01",
+   "id": "d38cc8fea512",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "fa3934337a22": {
+   "doi": "10.1287/mnsc.2024.08861",
+   "title": "Before the Storm: Firm Policies and Varying Recession Risk",
+   "authors": [
+    "Ali Kakhbod",
+    "Dmitry Livdan",
+    "Max Reppen",
+    "Tarik Umar"
+   ],
+   "abstract": "Recession risk fluctuates substantially “before the storm,” yet little is known about how firms of different sizes adapt their policies accordingly. We embed time-varying recession risk into a model of liquidity management and investment, allowing firms to time their precautionary policies. Estimation reveals that small firms are less sensitive than large firms in their issuance, payout, and investment strategies to variations in recession risk. This is because small firms proactively build larger cash reserves relative to their current cash flow volatility during periods of low recession risk, anticipating that aggressive investment will gradually drain liquidity, grow cash flow volatility, and raise the risk of liquidation if a recession occurs. In contrast, large firms rely on robust cash flows to replenish liquidity during periods of low recession risk, deferring other precautionary actions until recession risk intensifies. These results have important implications for estimating the impact of recessions and macroprudential policy. This paper was accepted by Lukas Schmid, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.08861 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.08861",
+   "published": "2026-12-01",
+   "id": "fa3934337a22",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "7f1b2dc934e6": {
+   "doi": "10.1287/mnsc.2023.01327",
+   "title": "Soft Collateral, Bank Lending, and the Optimal Credit Registry",
+   "authors": [
+    "Lixin Huang",
+    "Andrew Winton"
+   ],
+   "abstract": "We study the design of an optimal credit registry in a general equilibrium steady-state setting where borrowers can default strategically and future access to credit markets serves as soft collateral to enforce loan repayment. We endogenize the probabilities for exclusion after default and subsequent reinstatement of clean credit records. When there are sufficient funds, optimal credit stringency is as loose as possible, subject to borrowers’ incentive constraints. When there are insufficient funds, credit stringency is driven by the need to equilibrate nonexcluded borrowers with available funds, and it increases as the imbalance grows. We examine how population growth, mortality, and persistence affect our results. Finally, we compare the simple two-tier scheme with the three-tier scheme and characterize solutions to a general N-tier registry. We show that a more graduated registry is not necessarily a better one. This paper was accepted by Will Cong, finance.",
+   "url": "https://doi.org/10.1287/mnsc.2023.01327",
+   "published": "2026-12-01",
+   "id": "7f1b2dc934e6",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "f3070847b096": {
+   "doi": "10.1287/mnsc.2024.05069",
+   "title": "Crypto Carry",
+   "authors": [
+    "Maik Schmeling",
+    "Andreas Schrimpf",
+    "Karamfil Todorov"
+   ],
+   "abstract": "We analyze the dynamics of carry in crypto markets—the difference between futures and spot prices—and document that it can reach exceptionally high levels, sometimes exceeding 40% per annum, with significant variation over time. This phenomenon reflects a substantial and volatile inconvenience yield associated with holding spot cryptocurrencies relative to futures. We trace the large and volatile crypto carry to the interplay of two main forces: (i) demand from smaller, trend-chasing investors seeking leveraged exposure and (ii) the limited deployment of arbitrage capital because of regulatory and margin frictions. Our findings highlight how structural limits to arbitrage—especially severe in the case of crypto—can amplify price inefficiencies across financial markets, offering lessons for understanding asset pricing and market behavior more generally. This paper was accepted by Agostino Capponi, finance. Funding: M. Schmeling acknowledges financial support from the German Science Foundation [Grant SCHM 2623/2-1]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05069 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.05069",
+   "published": "2026-12-01",
+   "id": "f3070847b096",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "e40d3160701d": {
+   "doi": "10.1287/mnsc.2023.03688",
+   "title": "Transfer Learning, Cross Learning and Co-Learning with Operational Data Analytics (ODA)",
+   "authors": [
+    "Qi Feng",
+    "Lei Li",
+    "J. George Shanthikumar"
+   ],
+   "abstract": "Making decisions with limited data and incomplete statistical characterization is challenging. The typical statistical-machine-learning approaches would call for migrating the experience of a related system with ample data through transfer learning or leveraging the similarity of multiple systems with limited data through data pooling. We, instead, develop new solution concepts to learn across related systems by adapting the parametric Operational Data Analytics (ODA) framework, which is known to produce uniformly optimal data-integrated decisions in the corresponding parametric settings, for nonparametric decision-making. We demonstrate, through the application of newsvendor systems, that transfer learning can, indeed, improve decision performance in the focal system by utilizing a model pretrained with ample data in a related system. However, through the lens of the ODA framework, the best transfer-learning decision falls in a subclass of operational statistics, limiting the ultimate optimality. In contrast, the ODA cross-learning approach utilizes the ample data from the related system to mimic the stochastic environment of the focal system. When the data from the old system are sufficiently large, the cross-learning solutions derived outperform any transfer-learning solution, and they are shown to asymptotically approach the parametric ODA solutions. When there are multiple related systems with limited data, we aggregate the data from different systems to create a generic stochastic environment for the decision-making problem, which facilitates the implementation of the parametric ODA solutions. We show that the derived co-learning solutions are asymptotically optimal for the aggregate system and for each subsystem. This approach outperforms the existing data-pooling techniques in the sense that the latter focuses only on the aggregated performance, and the chosen solution may be (asymptotically) suboptimal for individual subsystems. Our results underscore the roles of domain knowledge and the structural relationships between the data and the decision in designing efficient learning solutions with limited data. Though we demonstrate our development through the application of newsvendor systems, the solutions developed in this study apply to a much wider class of operational decision-making problems that exhibit certain homogeneous properties. This paper was accepted by David Simchi-Levi, operations management. Funding: L. Li’s research is partly supported by the Research Grants Council of Hong Kong [Grant 15515324] and The Hong Kong Polytechnic University under Grant 1-BEAT. Supplemental Material: The online appendix is available at https://doi.org/10.1287/mnsc.2023.03688 .",
+   "url": "https://doi.org/10.1287/mnsc.2023.03688",
+   "published": "2026-12-01",
+   "id": "e40d3160701d",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "a0046a84fb95": {
+   "doi": "10.1287/mnsc.2021.00840",
+   "title": "Peer Evaluation and Team Performance: An Experiment on Complex Problem Solving",
+   "authors": [
+    "John Morgan",
+    "Henrik Orzen",
+    "Dana Sisak"
+   ],
+   "abstract": "Today’s employees often work in teams on complex problems. Yet, we know very little about how to incentivize such work. We conduct two laboratory experiments where groups of three work on a complex task and are paid by the quality of their answer. We then study whether a peer evaluation which determines the individual pay share improves group performance. We do so both in an in-person as well as in an online setting. In both settings, overall group performance was not significantly affected by the peer evaluation. Yet, groups behaved differently under peer evaluation: Participants reported higher motivation and groups worked longer and communicated more. We find evidence consistent with two possible performance-reducing channels of peer evaluation tied to performance pay. First, behavior may shift toward impressing one’s team members, though this does not necessarily improve performance. Second, higher work effort because of the peer evaluation in the presence of time constraints may lead to more timeouts and incompletely worked-out solutions. This paper was accepted by Yan Chen, behavioral economics and decision analysis. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2021.00840 .",
+   "url": "https://doi.org/10.1287/mnsc.2021.00840",
+   "published": "2026-12-01",
+   "id": "a0046a84fb95",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "eaaa14bb5b28": {
+   "doi": "10.1287/mnsc.2024.05617",
+   "title": "Can Information Sharing Reduce Diagnostic Disparate Impact? Evidence from a Health Information Exchange",
+   "authors": [
+    "Minghong Yuan",
+    "Indranil Bardhan",
+    "Wen Wen"
+   ],
+   "abstract": "The literature has documented qualitative evidence of disparities in physician diagnoses, which can lead to disparities in healthcare delivery, patients’ perception of care, and health outcomes. In this research, we seek to understand whether (a) disparities in physician diagnoses can be attributed to disparate impact based on patient race, and (b) information technology–enabled health information sharing among healthcare providers can mitigate such disparate impact. Our empirical context focuses on racial disparities in diagnoses of heart disease between Hispanic patients and non-Hispanic, White patients. Utilizing patient-level, emergency room (ER) encounter data from 2015 to 2022, we find statistical evidence of diagnostic disparate impact where the likelihood of Hispanic patients being diagnosed with heart disease is around three percentage points lower than White patients after accounting for their underlying race-specific risk of heart disease. However, we find that health information sharing can reduce the level of diagnostic disparate impact against Hispanic patients by 18% and the likelihood of severe disparate impact by seven percentage points. We evaluate the robustness of our results using a range of specifications, such as instrumental variable estimation, falsification tests, and alternative measures of disparate impact. We also highlight the underlying mechanism that explains the role of health information sharing in mitigating diagnostic disparate impact. Specifically, we show that health information sharing between healthcare providers can reduce diagnostic uncertainty, especially for Hispanic patients, and low-skilled physicians benefit more from health information sharing compared with highly skilled physicians. This paper was accepted by D. J. Wu, information systems. Funding: The authors gratefully acknowledge the McCombs Dean’s Excellence Research Grant for this research. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05617 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.05617",
+   "published": "2026-12-01",
+   "id": "eaaa14bb5b28",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
+  },
+  "100c660c0bdb": {
+   "doi": "10.1287/mnsc.2024.07817",
+   "title": "Dynamic Matching with Postallocation Service and Its Application to Refugee Resettlement",
+   "authors": [
+    "Kirk Bansak",
+    "Soonbong Lee",
+    "Vahideh Manshadi",
+    "Rad Niazadeh",
+    "Elisabeth Paulson"
+   ],
+   "abstract": "Motivated by our collaboration with a major refugee resettlement agency in the United States, we study a dynamic matching problem where each new arrival (a refugee case) must be matched immediately and irrevocably to one of the static resources (a location with a fixed annual quota). In addition to consuming the static resource, each case requires postallocation service from a server, such as a translator. Given the time-consuming nature of service, a server may not be available at a given time, thus we refer to it as a dynamic resource. Upon matching, the case will wait to avail service in a first-come-first-serve manner. Bursty matching to a location may result in undesirable congestion at its corresponding server. Consequently, the central planner (the agency) faces a dynamic matching problem with an objective that combines the matching reward (captured by pair-specific employment outcomes) with the cost for congestion for dynamic resources and overallocation for the static ones. Motivated by the observed fluctuations in the composition of refugee pools across the years, we design algorithms that do not rely on distributional knowledge constructed based on past years’ data. To that end, we develop learning-based algorithms that are asymptotically optimal in certain regimes, easy to interpret, and computationally fast. Our design is based on learning the dual variables of the underlying optimization problem; however, the main challenge lies in the time-varying nature of the dual variables associated with dynamic resources. To overcome this challenge, our theoretical development brings together techniques from Lyapunov analysis, adversarial online learning, and stochastic optimization. On the application side, when tested on real data from our partner agency and incorporating practical considerations, our method outperforms existing ones, making it a viable candidate for replacing the current practice upon experimentation. This paper was accepted by Martin Bichler, market design, platform, and demand analytics. Funding: This work was supported by the Stanford Impact Lab [Stage 2 Grant], Google.org [AI for Social Good Grant TF2111-103726], the Charles Koch Foundation, and the Stanford Institute for Human-Centered Artificial Intelligence [Hoffman-Yee Research Grant]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07817 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.07817",
+   "published": "2026-12-01",
+   "id": "100c660c0bdb",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-04"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-03T18:20:09+00:00",
+   "checked": "2026-12-04T10:22:19+00:00",
    "new": 0,
    "seen": 12
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-03T18:20:14+00:00",
+   "checked": "2026-12-04T10:22:24+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-03T18:20:19+00:00",
+   "checked": "2026-12-04T10:22:28+00:00",
    "new": 0,
    "seen": 2
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-03T18:20:24+00:00",
+   "checked": "2026-12-04T10:22:33+00:00",
    "new": 0,
    "seen": 1
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-03T18:20:29+00:00",
+   "checked": "2026-12-04T10:22:38+00:00",
    "new": 0,
    "seen": 1
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-03T18:20:33+00:00",
+   "checked": "2026-12-04T10:22:42+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-03T18:20:38+00:00",
+   "checked": "2026-12-04T10:22:47+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-03T18:20:44+00:00",
-   "new": 1,
+   "checked": "2026-12-04T10:22:53+00:00",
+   "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-03T18:20:48+00:00",
+   "checked": "2026-12-04T10:22:57+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-03T18:20:53+00:00",
+   "checked": "2026-12-04T10:23:02+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-03T18:20:58+00:00",
+   "checked": "2026-12-04T10:23:08+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-03T18:21:04+00:00",
+   "checked": "2026-12-04T10:23:13+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-03T18:21:09+00:00",
+   "checked": "2026-12-04T10:23:19+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-03T18:21:14+00:00",
-   "new": 0,
-   "seen": 29
+   "checked": "2026-12-04T10:23:26+00:00",
+   "new": 1,
+   "seen": 30
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-03T18:21:20+00:00",
-   "new": 0,
-   "seen": 79
+   "checked": "2026-12-04T10:23:32+00:00",
+   "new": 2,
+   "seen": 81
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-03T18:21:24+00:00",
+   "checked": "2026-12-04T10:23:37+00:00",
    "new": 0,
    "seen": 0
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-03T18:21:29+00:00",
-   "new": 1,
+   "checked": "2026-12-04T10:23:46+00:00",
+   "new": 0,
    "seen": 1
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-03T18:21:34+00:00",
-   "new": 0,
-   "seen": 37
+   "checked": "2026-12-04T10:23:52+00:00",
+   "new": 1,
+   "seen": 38
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-03T18:21:38+00:00",
+   "checked": "2026-12-04T10:23:58+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-03T18:21:39+00:00",
+   "checked": "2026-12-04T10:24:00+00:00",
    "new": 0,
    "seen": 25
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-03T18:21:40+00:00",
-   "new": 3,
+   "checked": "2026-12-04T10:24:00+00:00",
+   "new": 5,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-03T18:21:43+00:00",
+   "checked": "2026-12-04T10:24:05+00:00",
    "new": 0,
    "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-03T18:21:45+00:00",
-   "new": 1,
-   "seen": 4
+   "checked": "2026-12-04T10:24:06+00:00",
+   "new": 3,
+   "seen": 7
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-03T18:21:45+00:00",
+   "checked": "2026-12-04T10:24:07+00:00",
    "new": 2,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-03T18:21:46+00:00",
+   "checked": "2026-12-04T10:24:07+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-03T18:21:47+00:00",
-   "new": 30,
+   "checked": "2026-12-04T10:24:08+00:00",
+   "new": 0,
    "seen": 33
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-03T18:21:48+00:00",
-   "new": 0,
-   "seen": 35
+   "checked": "2026-12-04T10:24:08+00:00",
+   "new": 37,
+   "seen": 37
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-03T18:21:52+00:00",
-   "new": 27,
+   "checked": "2026-12-04T10:24:14+00:00",
+   "new": 0,
    "seen": 69
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-03T18:21:54+00:00",
-   "new": 8,
+   "checked": "2026-12-04T10:24:16+00:00",
+   "new": 1,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-03T18:21:57+00:00",
+   "checked": "2026-12-04T10:24:20+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-03T18:22:01+00:00",
+   "checked": "2026-12-04T10:24:27+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-03T18:22:07+00:00",
+   "checked": "2026-12-04T10:24:32+00:00",
    "new": 0,
    "seen": 3
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-03T18:22:11+00:00",
-   "new": 3,
-   "seen": 11
+   "checked": "2026-12-04T10:24:40+00:00",
+   "new": 45,
+   "seen": 56
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-03T18:22:16+00:00",
+   "checked": "2026-12-04T10:24:51+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-03T18:22:17+00:00",
-   "new": 1,
+   "checked": "2026-12-04T10:24:52+00:00",
+   "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-03T18:22:18+00:00"
+ "updated": "2026-12-04T10:24:52+00:00"
 }
