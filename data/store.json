@@ -19047,219 +19047,766 @@
    "source": "mnsc",
    "group": "math",
    "first_seen": "2026-12-04"
+  },
+  "5f4ce5eae059": {
+   "doi": "10.1093/wber/lhag042",
+   "title": "Tracking the Leakage of Development Goods Using iBeacon Technology",
+   "authors": [
+    "Jennifer A Hamilton",
+    "Muthoni Nganga",
+    "Daniel N Posner"
+   ],
+   "abstract": "The leakage of development goods is a major challenge for governments and a preoccupation of development practitioners and academic researchers. Although commonly reported and lamented, leakage is challenging to quantify and trace. We address this evidentiary blind spot by piloting the use of iBeacon technology to track how village elders distribute solar lanterns within off-grid communities in western Kenya. We provide evidence on the efficacy of the technology for detecting the lanterns and tracking their movement. We analyze why some households received lanterns and others did not, finding compelling and unexpected patterns. Nearly all lanterns remained within the participating communities, contrary to expert predictions. Although we find some evidence for the salience of social connections between village elders and lantern recipients, most households with a lantern met the priority distribution criterion. We find also evidence of lantern distribution to households with needs along dimensions beyond our designated criterion. Our findings run against the common equation of “leakage” with malfeasance. They also underline the potential for political economy research leveraging iBeacon technology at scale.",
+   "url": "https://doi.org/10.1093/wber/lhag042",
+   "published": "2026-12-04",
+   "id": "5f4ce5eae059",
+   "source": "wber",
+   "group": "econ",
+   "first_seen": "2026-12-04"
+  },
+  "af555f4b657f": {
+   "doi": "",
+   "title": "DP22247 Foul Play: The impact of financial incentives on aggression in sports",
+   "authors": [
+    "Jeffrey Cisyk",
+    "Pascal Courty",
+    "Amin Kouhbor"
+   ],
+   "abstract": "We examine the impact of match-specific monetary incentives on match outcome and team behavior in the English Premier League. Our findings reveal that higher financial stakes increase the likelihood of a team winning a match while also encouraging more aggressive play: a £1M increase in the expected award from winning a game raises the probability of winning by 1.1 percentage points and results in an expected rise of 0.07 fouls per game. Teams adapt to financial incentives to maximize success in high-stakes games. These results help sports organizations understand the trade-offs in mitigating misconduct while preserving the competitive intensity of the game.",
+   "url": "https://cepr.org/publications/dp22247",
+   "published": "2026-12-04",
+   "id": "af555f4b657f",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-04"
+  },
+  "212c7278ac7f": {
+   "doi": "",
+   "title": "DP22249 Are English Premier League teams paid like bureaucrats? An incentive analysis of monetary match importance",
+   "authors": [
+    "Pascal Courty"
+   ],
+   "abstract": "Teams playing in the top English football league—English Premier League—face three types of financial incentives: rank-based prize money, qualification to European competitions, and relegation. For each type of incentive, we compute the monetary importance of each match for each team. A team’s monetary match importance (MMI) is the difference between the team’s expected award in the event it wins versus loses the match. We find that strong EPL teams have low average MMI relative to other teams. They are paid like bureaucrats as they face no risk of relegation, yet still receive a large and guaranteed award. We also show that total EPL MMI could be greatly increased by having a league with competitive balance.",
+   "url": "https://cepr.org/publications/dp22249",
+   "published": "2026-12-04",
+   "id": "212c7278ac7f",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-04"
+  },
+  "54a0489a3bdc": {
+   "doi": "",
+   "title": "DP22250 Who Owns Growth?",
+   "authors": [
+    "Luigi Maria Briglia",
+    "Ralph Luetticke",
+    "Łukasz Rachel"
+   ],
+   "abstract": "Why would households oppose AI when automation raises output? We combine survey evidence on capital ownership with a model of automation, wages, and saving calibrated to the United States and the euro area. Under uniform labor displacement, wages fall for decades and most households own too little capital to offset earnings losses. Only 38.7 percent of US and 32.0 percent of euro-area households gain over their lifetimes. Concentrating displacement among low earners erodes support further, whereas high-earner displacement generates majority support for untaxed automation. Taxing machine use to finance equal cash payments wins wide majorities despite smaller output gains.",
+   "url": "https://cepr.org/publications/dp22250",
+   "published": "2026-12-04",
+   "id": "54a0489a3bdc",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-04"
+  },
+  "89ad2efc45df": {
+   "doi": "",
+   "title": "DP22248 Are English Premier League teams paid like bureaucrats? An incentive analysis of monetary match importance",
+   "authors": [
+    "Jeffrey Cisyk",
+    "Pascal Courty",
+    "Amin Kouhbor"
+   ],
+   "abstract": "Teams playing in the top English football league—English Premier League—face three types of financial incentives: rank-based prize money, qualification to European competitions, and relegation. For each type of incentive, we compute the monetary importance of each match for each team. A team’s monetary match importance (MMI) is the difference between the team’s expected award in the event it wins versus loses the match. We find that strong EPL teams have low average MMI relative to other teams. They are paid like bureaucrats as they face no risk of relegation, yet still receive a large and guaranteed award. We also show that total EPL MMI could be greatly increased by having a league with competitive balance.",
+   "url": "https://cepr.org/publications/dp22248",
+   "published": "2026-12-04",
+   "id": "89ad2efc45df",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-04"
+  },
+  "613e90c10f44": {
+   "doi": "10.5089/9798229068017.001",
+   "title": "The Global Tax Policy and Revenue Evaluation Database (TAPRED)",
+   "authors": [
+    "Jean-Marc Atsebi",
+    "Radhika Goyal"
+   ],
+   "abstract": "This paper introduces the Global Tax Policy and Revenue Evaluation Database (TAPRED), a new large-scale fiscal dataset that documents tax policy measures and their expected revenue yields. TAPRED compiles 3,922 tax measures across 193 countries over the period 1997–2024, extracted from IMF Staff Reports and Memoranda of Economic and Financial Policies using a hybrid workflow that combined large language models with extensive manual validation. The database records detailed information on the direction, nature (rate versus base), tax instrument, timing, implementation status, and expected revenue yield of each measure. Validation exercises conducted in two papers using this database show that expected yields recorded in TAPRED significantly predict changes in actual tax revenues. Using the database, the paper documents novel stylized facts on tax policy measures and provides a foundation for cross-country research on tax policy and revenue mobilization, and for systematic comparisons of tax policy measures and their fiscal impacts.",
+   "url": "https://doi.org/10.5089/9798229068017.001",
+   "published": "2026-12-01",
+   "id": "613e90c10f44",
+   "source": "imfwp",
+   "group": "wp",
+   "first_seen": "2026-12-04"
+  },
+  "145b6cc63927": {
+   "doi": "10.5089/9798229068802.001",
+   "title": "Trend Inflation in China",
+   "authors": [
+    "Chris Redl"
+   ],
+   "abstract": "This paper estimates trend inflation in China using a multivariate unobserved components model with stochastic volatility applied to the components of the CPI basket. Each sectoral trend is decomposed into a common trend and a sector-specific trend while allowing for time varying volatility in the shocks to the cyclical component of inflation. The optimal model is chosen by out-of-sample forecast performance targeting medium term inflation. The results show that trend inflation was stable around 2 percent over 2013–18 and began declining before the COVID-19 shock. It has fallen almost continuously since 2023 and has been statistically indistinguishable from zero since August 2024. Services and housing components load most heavily on the common trend, consistent with weak domestic demand, while persistent trend declines in food and transport point to a role for supply-side factors. The results are consistent with alternative measures of underlying inflation, the inclusion of an output gap, accounting for serially correlated cyclical inflation and estimation via Bayesian methods. The model is effective is identifying the transition from a persistently low inflation equilibrium to a higher inflation equilibrium when applied to Japan’s 2021-22 shift to 2 percent trend inflation, albeit with a lag in real time.",
+   "url": "https://doi.org/10.5089/9798229068802.001",
+   "published": "2026-12-01",
+   "id": "145b6cc63927",
+   "source": "imfwp",
+   "group": "wp",
+   "first_seen": "2026-12-04"
+  },
+  "62f3391baac7": {
+   "doi": "10.5089/9798229066242.001",
+   "title": "Who Benefits from Better Tax Administration? Evidence from Firm Performance and Perceptions",
+   "authors": [
+    "Jean-Marc Atsebi",
+    "Era Dabla-Norris",
+    "Modeste Fatoing Mopa"
+   ],
+   "abstract": "This paper examines how tax administration quality affects the relative performance, compliance costs, and perceptions of small and young firms compared with large and older firms. Using firm-level data from the World Bank Enterprise Surveys (WBES) matched with a multidimensional Tax Administration Quality Index (TAQI), we estimate whether improvements in tax administration disproportionately benefit smaller and younger firms. We find that better tax administration is associated with narrower gaps in labor productivity, productivity growth, sales growth and total factor productivity between small and large firms, and between young and older firms. We also find that stronger tax administration is associated with lower compliance costs and better perceptions of tax administration for smaller and young firms. The results are robust to a range of controls, alternative specifications and identification strategies. Overall, the evidence suggests that tax administration quality contributes to a more favorable business environment and a more level playing field for small and young firms.",
+   "url": "https://doi.org/10.5089/9798229066242.001",
+   "published": "2026-12-01",
+   "id": "62f3391baac7",
+   "source": "imfwp",
+   "group": "wp",
+   "first_seen": "2026-12-04"
+  },
+  "3acb73bca3b9": {
+   "doi": "10.5089/9798229068949.001",
+   "title": "The Political Economy of Tax Reforms",
+   "authors": [
+    "Ghislain Afavi",
+    "Clara Arroyo",
+    "Tohid Atashbar",
+    "Canghao Chen",
+    "Faizaan Kisat",
+    "Aleksandra Zdzienicka"
+   ],
+   "abstract": "We study public reception of tax reforms using a new LLM-based dataset covering more than 7,800 tax reforms across all OECD member countries over the period 1990–2025. The dataset records reform characteristics, implementation paths, motivations, and real-time sentiment expressed in public discourse. We find that revenue-raising tax reforms are generally viewed negatively. However, this initial friction is comparatively milder when reforms are medium or minor in scale, focus on the tax base rather than statutory rates, involve direct rather than indirect taxes, and are motivated by objectives other than fiscal consolidation. Furthermore, early public reception serves as a strong indicator of policy credibility, with favorable initial discourse predicting successful implementation and a much lower likelihood of subsequent reversal. Finally, while major reforms require careful political management, initial negative public sentiment does not inevitably translate into electoral losses, and financial markets signal confidence by responding favorably to the announcement of non-consolidation tax measures.",
+   "url": "https://doi.org/10.5089/9798229068949.001",
+   "published": "2026-12-01",
+   "id": "3acb73bca3b9",
+   "source": "imfwp",
+   "group": "wp",
+   "first_seen": "2026-12-04"
+  },
+  "330015dca06f": {
+   "doi": "",
+   "title": "Forcibly Displaced Populations: Lessons from the Experimental and Quasi-Experimental Research, 2010–2026",
+   "authors": [],
+   "abstract": "By the end of 2025, nearly 118 million people were forcibly displaced due to conflict, violence, climate change, and human rights violations. Today, development, humanitarian, and academic institutions agree on the necessity of creating solutions that facilitate the economic self-reliance of these populations. The United Naitons Refugee Agency has set a target to support 50 percent of the world’s aid-reliant refugees in low- and middle-income countries, nearly 8 million people, to move beyond aid through greater self-reliance by 2035. The remaining challenge is to generate evidence on how to do it. This paper synthesizes quantitative research conducted between 2010 and 2026, focusing on studies that use experimental or quasi-experimental methods to examine (1) the impacts of forced displacement on host communities and (2) the effectiveness of policies designed to support both forcibly displaced populations and their hosts, with a strong focus on policies that can facilitate refugees’ self-reliance. Key insights from this body of work indicate that displaced populations have, on average, neutral to positive effects on economic outcomes, although informal workers and other migrants may initially face challenges, especially if their skills are close substitutes for those of the displaced populations. In terms of the effectiveness of programs that can support displaced populations and their hosts, four main lessons can be distinguished. (1) Investments in inclusive social protection services that benefit both displaced populations and host communities can alleviate pressures and foster social cohesion. They can also be more cost-effective than running separate, parallel social protection systems for hosts and displaced groups. (2) Programs that facilitate the economic integration of displaced populations, such as granting work rights through regularization programs, facilitating market access, and providing language training, business mentoring, or networking sessions, have unequivocally helped displaced populations improve their well-being and make sustainable progress toward economic self-reliance. (3) The programmatic agenda to support displaced populations needs to consider the mental health and discrimination challenges faced by displaced populations. (4) Cash transfers improve well-being in the short term, but their effects fade once the transfers stop. As such, it is crucial to pair cash transfers with initiatives that promote economic self-reliance, such as the right to work, access to markets, or business ownership. This review also underscores the importance of adopting a clear definition of self-reliance, adding cost-effectiveness analyses to program evaluations, and studying the medium- to long-run effects of policies that aim to facilitate self-reliance.",
+   "url": "http://documents.worldbank.org/curated/en/099906212042616123",
+   "published": "2026-12-04",
+   "id": "330015dca06f",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-04"
+  },
+  "b8d4af5feae9": {
+   "doi": "",
+   "title": "Is AI a Climate Problem or a Climate Solution?",
+   "authors": [],
+   "abstract": "Every problem an AI solves depends on chips that must be made, data centres that must be built, and servers that must be powered and cooled, sometimes in places already short of water. But the technology can forecast the wind for power companies, warn towns of floods, and develop better batteries. Leonardo Gambacorta (BIS, CEPR) analyses risks and benefits for the environment of AI. Is it solution or problem? That depends on how capable AI becomes, what powers the grid, and how our behaviour changes too. And, of course, the environmental costs of AI may arrive before the benefits.",
+   "url": "https://cepr.org/multimedia/ai-climate-problem-or-climate-solution",
+   "published": "2026-12-04",
+   "id": "b8d4af5feae9",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-04"
+  },
+  "0d658633e394": {
+   "doi": "",
+   "title": "Teaching children about climate change shifts their parents’ choices",
+   "authors": [
+    "Shubhro Bhattacharya",
+    "Sara Constantino",
+    "Nirajana Mishra",
+    "Nishith Prakash",
+    "Shwetlena Sabarwal",
+    "Dighbijoy Samaddar",
+    "Raisa Sherif"
+   ],
+   "abstract": "In India, environmental lessons for children shifted their parents’ concern about climate risks and their willingness to make a low-cost green choice, even without the parents taking part. Teaching both generations added little, suggesting that children can be an efficient entry point for household climate programmes.",
+   "url": "https://voxdev.org/topic/energy-environment/teaching-children-about-climate-change-shifts-their-parents-choices",
+   "published": "2026-12-04",
+   "id": "0d658633e394",
+   "source": "voxdev",
+   "group": "comm",
+   "first_seen": "2026-12-04"
+  },
+  "0e27bdeb6a0a": {
+   "doi": "10.1038/s41586-026-11503-6",
+   "title": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
+   "authors": [
+    "Marcello Righetto",
+    "Debalina Banerjee",
+    "Zhenglin Jia",
+    "Joshua R. S. Lilly",
+    "Vincent J. -Y. Lim",
+    "Snigdha Lal",
+    "Siyu Yan",
+    "Jae Eun Lee",
+    "Jay B. Patel",
+    "Michael B. Johnston",
+    "Qianqian Lin",
+    "Marina R. Filip"
+   ],
+   "abstract": "Nature, Published online: 04 December 2026; doi:10.1038/s41586-026-11503-6 Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
+   "url": "https://www.nature.com/articles/s41586-026-11503-6",
+   "published": "2026-12-04",
+   "id": "0e27bdeb6a0a",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "22a57b378aec": {
+   "doi": "10.1073/pnas.2536588123",
+   "title": "Generative Monte Carlo sampling for constant-cost particle transport",
+   "authors": [
+    "Joseph A. Farmer",
+    "Aidan Murray",
+    "Johannes Krotz",
+    "Ryan G. McClarren"
+   ],
+   "abstract": "We present Generative Monte Carlo (GMC), a paradigm for particle transport simulation that integrates generative AI directly into the stochastic solution of the linear Boltzmann equation. By reformulating the cell-transmission problem as a conditional generation task, we train neural networks using conditional flow matching to sample particle exit states, including position, direction, and path length, without simulating scattering histories. The method employs optical coordinate scaling, enabling a single trained model to generalize across many materials. We validate GMC on a time-dependent unstructured heterogeneous benchmark inspired by the standard lattice problem and on the three-dimensional Kobayashi shielding benchmark. Results demonstrate that GMC preserves the statistical fidelity of standard Monte Carlo, exhibiting the expected 1 / N convergence rate while maintaining accurate scalar flux profiles. While standard Monte Carlo computational cost increases with optical thickness in the diffusive limit, GMC achieves constant O ( 1 ) cost per cell transmission, yielding order-of-magnitude speedups in optically thick regimes. This framework strategically aligns particle transport with modern computing architectures optimized for neural network inference, positioning transport codes to leverage ongoing advances in AI hardware and algorithms.",
+   "url": "https://doi.org/10.1073/pnas.2536588123",
+   "published": "2026-12-04",
+   "id": "22a57b378aec",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "8c8c253b8ba9": {
+   "doi": "10.1073/pnas.2538062123",
+   "title": "Pannexin-1 regulates cellular identity and excitability in the developing cortex",
+   "authors": [
+    "Norma K. Hylton",
+    "David J. Kang",
+    "Steven C. Decker",
+    "David Exposito-Alonso",
+    "Christie N. Cambridge",
+    "Sean R. Golinski",
+    "Karla I. Soriano",
+    "Madeline C. Burke",
+    "Ximena Gomez-Maqueo",
+    "Qiurui Chen",
+    "Ruilong Hu",
+    "Jennifer E. Neil"
+   ],
+   "abstract": "Mutations in genes encoding a range of ion-conducting proteins disrupt development of the cerebral cortex in humans, often causing polymicrogyria (PMG); yet how ion conduction guides the development of cortical architecture is not clear. Here, we describe three individuals with brain malformations including PMG and microcephaly in whom de novo, missense mutations were identified in Pannexin-1 ( PANX1 )–encoding an ATP and ion conducting channel. We show that these PMG-associated PANX1 mutations (p.D14H, p.M37R, and p.N338T) disrupt normal glycosylation and confer gain-of-function with respect to ATP release and channel conductance. In vivo modeling of mutant PANX1 in cortical progenitor cells demonstrated disrupted cell migration and excess cell death in both mice and ferret models. In vitro modeling of the p.N338T allele in human induced pluripotent stem cell-derived neurons further revealed changes in neuronal morphology and increased excitability, and dysregulation of key transcription factors critical for neurogenesis and cell fate. In addition, p.N338T iPSC-derived neural progenitor cells displayed increased PANX1 activation. Our results show that normal PANX1 function contributes to cortical structure through regulation of ion conductance and ATP release and provides insight into how these processes influence corticogenesis and cytoarchitecture more broadly.",
+   "url": "https://doi.org/10.1073/pnas.2538062123",
+   "published": "2026-12-04",
+   "id": "8c8c253b8ba9",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "bbf47f199c79": {
+   "doi": "10.1073/pnas.2607902123",
+   "title": "Structural basis for the coordinated assembly of the F-type pyocin from Pseudomonas aeruginosa",
+   "authors": [
+    "Fulin Yang",
+    "Zelin Zhang",
+    "Chengkai Yang",
+    "Jun Hou",
+    "Hanzhong Feng",
+    "Sihan Guo",
+    "Dongsheng Lei",
+    "Yong-Xing He"
+   ],
+   "abstract": "The rise of multidrug-resistant bacteria poses a major threat to human health. Tailocins—phage tail-like bacteriocins—offer a way to kill specific bacteria without the horizontal-gene-transfer risks associated with phage therapy. While the structure and assembly of contractile R-type tailocins are well established, less is known about those of noncontractile F-type tailocins. Here we report the high-resolution cryo-EM structure of the F-pyocin from Pseudomonas aeruginosa PAO1. The structure reveals a complex nanomachine comprising a cap protein (Cap, AlpD/PA0910), a helical tube formed by the tail tube protein (PA0633), and a tail tip where the adapter protein (PA0637) mediates a sixfold-to-threefold symmetry transition. The tail tip connects to an elongated central fiber formed by the C-terminal region of the central fiber protein (PA0641) and decorated with trimeric side fibers composed of side fiber proteins (PA0643/PA0646) that contribute to host recognition. Analyses of the individual F-pyocin components reveal that a functional side fiber composed of either PA0643 or PA0646, together with the putative adhesin (PA0642), is required for proper assembly of the tail-tip–fiber apparatus. Cryo-EM analysis of F-pyocin preparations from mutants lacking tail-tip components further supports an assembly model in which incorporation of the tape-measure protein (PA0636) into the tube is coupled to proper assembly of the tail-tip–fiber apparatus. Taken together, our findings define the atomic architecture of an F-type tailocin and provide a framework for understanding its assembly and exploring its potential as a targeted antibacterial.",
+   "url": "https://doi.org/10.1073/pnas.2607902123",
+   "published": "2026-12-04",
+   "id": "bbf47f199c79",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "173a7f4f671b": {
+   "doi": "10.1073/pnas.2614874123",
+   "title": "Contrasting skewness and fattening of meander bends in alluvial and bedrock rivers: A wavelet-based analysis",
+   "authors": [
+    "Muhammad Asghar",
+    "Takuya Inoue",
+    "Gary Parker"
+   ],
+   "abstract": "Meandering rivers are a fundamental feature of Earth’s surface, shaping landscapes through interactions of flowing water and channel boundaries. Existing meander theories have been developed for alluvial rivers, but many sinuous channels flow through resistant bedrock where lateral erosion processes differ fundamentally. Although studies have examined bedrock erosion and meander development, how these processes are expressed at the bend-scale geometry of natural rivers remains poorly resolved. Here, we apply wavelet-based curvature analysis to 10 bedrock and 8 alluvial river reaches distributed across different geographic regions worldwide, including vegetated and unvegetated alluvial rivers. We quantify skewness (S), measuring the upstream or downstream displacement of maximum curvature within bends, and fattening (F), describing whether bends are rounded or angular. In bedrock rivers downstream-skewed bends (54.64%) and angular bends (56.68%) dominate, while upstream-skewed bends and rounded bends account for 45.35% and 43.31%, respectively. In contrast, alluvial rivers (with and without vegetation) show a dominance of upstream-skewed bends (66.4% in vegetated and 63.92% in unvegetated) and rounded bends (57.9% and 55.9%, respectively), while downstream-skewed and angular bends remain less frequent, indicating a reversal in bend asymmetry. Independent validation using a different geometric framework confirms the same skewness patterns, demonstrating that these contrasts are robust and not method-dependent. These results show bend asymmetry reflects substrate-controlled erosion dynamics rather than a universal planform trajectory, providing quantitative evidence of how contrasting erosion mechanisms are expressed in bend-scale geometry across different substrates. This provides a framework for interpreting landscape evolution and diagnosing substrate control in sinuous channels.",
+   "url": "https://doi.org/10.1073/pnas.2614874123",
+   "published": "2026-12-04",
+   "id": "173a7f4f671b",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "88ae5e944f88": {
+   "doi": "10.1073/pnas.2535035123",
+   "title": "Assessing the risk of fire-driven feedbacks in the Congo Basin",
+   "authors": [
+    "Hannah Stouter",
+    "Douglas C. Morton",
+    "Paulo M. Brando",
+    "Shane R. Coffield",
+    "Benis Egoh",
+    "Yue Li",
+    "Landing Mané",
+    "Florence Palla",
+    "Denis Jean Sonwa",
+    "Isabella Zouh",
+    "Elsa M. Ordway"
+   ],
+   "abstract": "Increasing fire activity in the Amazon has garnered widespread scientific and media attention because of the risk it poses to the resilience of some of Earth’s most biodiverse and carbon-rich ecosystems. Satellite data also show increasing fire activity across the Congo Basin, the world’s second-largest tropical forest and largest tropical peatland complex. However, little is known about the region’s fire dynamics and how they are changing. Satellite-based fire detection capabilities in the Congo Basin are limited by persistent cloud cover, dense overstory vegetation, and the small, short-lived, and low-intensity nature of fire activity, suggesting under detection of fires and underestimation of carbon emissions. Widespread fire ignitions along forest frontiers in the Congo Basin, primarily from small-scale agriculture, may increase the potential for fire spread to forests and peatlands. Combined with accelerating pressure from climate and land use change, the likelihood of fire-driven feedbacks in the Congo Basin may be increasing. Here, we synthesize what is known about fire in the region and examine trends in active fire data from satellite sensors. We hypothesize the trajectory of Congo Basin forests in response to increasing fire activity and provide a road map for future research and management in light of the Belém Call to Action for Congo Basin forests. Advancing understanding of fire dynamics in the Congo Basin, supporting regional fire management, and improving the representation of fire in Earth system models are essential to assess how fire may shape the trajectory of the Congo Basin, and tropical forests and peatlands globally.",
+   "url": "https://doi.org/10.1073/pnas.2535035123",
+   "published": "2026-12-04",
+   "id": "88ae5e944f88",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "bd5983718341": {
+   "doi": "10.1073/pnas.2600085123",
+   "title": "Metabolic network modeling of heterotrophic bacteria for ocean biogeochemistry",
+   "authors": [
+    "Heather H. Kim",
+    "Wiley Wolfe",
+    "Eleanor Lawrence",
+    "Scott C. Doney",
+    "Mary Ann Moran",
+    "Mara A. Freilich",
+    "Arianna I. Krinos",
+    "Mica Yang",
+    "Markus W. Covert",
+    "Rogier Braakman",
+    "Helen Scott",
+    "Daniel Segrè"
+   ],
+   "abstract": "Marine heterotrophic bacteria are hidden architects of Earth’s biogeochemical cycles. Through their metabolic networks, they route organic carbon toward growth, respiration, or exudation, regenerate nutrients, and regulate oxygen and carbon dioxide concentrations. Yet Earth system models insufficiently represent bacterial metabolism to quantify these effects. We propose a multiscale framework centered on a bidirectional metabolic translator that maps biogeochemical states, dissolved organic matter supply, and environmental conditions to genome-scale metabolic model constraints, then converts predicted growth, respiration, and substrate uptake into biogeochemical source and sink terms. Data-driven emulators, including metabolically informed architectures, extend these relationships globally where direct coupling is impractical. Together, these approaches translate genome-scale bacterial metabolism into ecosystem-relevant fluxes, enabling bacterial metabolic feedbacks to be represented in Earth system projections.",
+   "url": "https://doi.org/10.1073/pnas.2600085123",
+   "published": "2026-12-04",
+   "id": "bd5983718341",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "72368b5281a7": {
+   "doi": "10.1073/pnas.2628017123",
+   "title": "Genetic and epigenetic divergence among Arabidopsis thaliana Col-0 laboratory lineages since the 1950s",
+   "authors": [
+    "Alexandra M. Tadros",
+    "Zhilin Zhang",
+    "Nan Yao",
+    "Rebecca A. Mosher",
+    "Frank Johannes",
+    "Robert J. Schmitz"
+   ],
+   "abstract": "The model plant Arabidopsis thaliana has been a workhorse of plant biology since the 1950s, when the Columbia-0 (Col-0) accession was widely adopted by the research community as a reference genotype. Since then, Col-0 seeds have been shared among laboratories worldwide and propagated independently, creating a network of related laboratory lineages. Here, we sequenced the genomes and DNA methylomes of 78 Col-0 strains from laboratories and stock centers around the world to assess the genetic and epigenetic variation accumulated during this period and to reconstruct their propagation history from de novo variants. After quality filtering, we identified 1,415 single-nucleotide polymorphisms and 169,677 epimutations across 75 Col-0 lines and used these variants to generate SNP- and epimutation-based phylogenies. The two phylogenies showed highly concordant topologies, but the epimutation-based tree provided greater resolution of relationships among closely related lineages. Divergence-time estimates suggest that many lines have been propagated for approximately one generation per year over several decades, resulting in pairwise divergences of up to approximately 100 generations. We further identified 170 nonsynonymous substitutions and more than 200 candidate epialleles, some of which were associated with gene-expression differences among Col-0 clades and may therefore have functional consequences. Together, these findings show that Col-0 is best viewed as a collection of related laboratory lineages that have accumulated genetic, epigenetic, and transcriptional divergence through time, highlighting both the potential consequences for experimental reproducibility across laboratories and the functional relevance of small-effect mutations.",
+   "url": "https://doi.org/10.1073/pnas.2628017123",
+   "published": "2026-12-04",
+   "id": "72368b5281a7",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "de5397f79108": {
+   "doi": "10.1073/pnas.2633129123",
+   "title": "Cousin-marriage associations with intimate-partner violence are not generalizable and do not identify kin protection",
+   "authors": [
+    "Burak Sonmez"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2633129123",
+   "published": "2026-12-04",
+   "id": "de5397f79108",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "9330111d82ab": {
+   "doi": "10.1073/pnas.2635683123",
+   "title": "Reply to Sonmez: The original association is stable across weighting specifications, and heterogeneity is anticipated",
+   "authors": [
+    "Olympia L. K. Campbell"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2635683123",
+   "published": "2026-12-04",
+   "id": "9330111d82ab",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "8884899d1c02": {
+   "doi": "10.1038/s41467-026-79396-7",
+   "title": "Genome-wide mapping of transcription factor/DNA interactions reveals quantitative constraints on transcriptional regulation",
+   "authors": [
+    "Sadia Siddika Dima",
+    "Gregory T. Reeves"
+   ],
+   "abstract": "Nature Communications, Published online: 04 December 2026; doi:10.1038/s41467-026-79396-7 Morphogen gradients provide positional information during development, but how they generate precise gene-expression patterns remains unclear. Here, the authors quantitatively map Bicoid-DNA interactions and show that passive competition with nucleosomes, coupled to enhancer and promoter dynamics, can explain the transcriptional response of the developmental target gene hunchback.",
+   "url": "https://www.nature.com/articles/s41467-026-79396-7",
+   "published": "2026-12-04",
+   "id": "8884899d1c02",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "074e4a40c7ed": {
+   "doi": "10.1038/s41467-026-80085-8",
+   "title": "Cryo-EM analysis of malignant hyperthermia RyR1 shows symmetry-breaking pore block by the 1,4-benzothiazepine S107",
+   "authors": [
+    "Yu Seby Chen",
+    "Maricela García-Castañeda",
+    "Rick B. Hu",
+    "Christine P. Diggle",
+    "Paul D. Allen",
+    "Filip Van Petegem"
+   ],
+   "abstract": "Nature Communications, Published online: 04 December 2026; doi:10.1038/s41467-026-80085-8 Mutations in the calcium channel RyR1 can cause malignant hyperthermia, a life-threatening reaction to anesthesia. Here, the authors uncover how a disease-causing mutation stabilizes the open state and how dantrolene and S107 modulate the channel through distinct mechanisms.",
+   "url": "https://www.nature.com/articles/s41467-026-80085-8",
+   "published": "2026-12-04",
+   "id": "074e4a40c7ed",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "b015ceefeedd": {
+   "doi": "10.1038/s41467-026-79724-x",
+   "title": "Diel rhythms shape marine viral community structure and activity across the host domains of life",
+   "authors": [
+    "Muhammad Zain Ul Arifeen",
+    "Songze Chen",
+    "Xiaomeng Wang",
+    "Shuaishuai Xu",
+    "Jianchang Tao",
+    "Yanlin Zhao",
+    "Chuanlun Zhang",
+    "Claudia Steglich",
+    "Shengwei Hou"
+   ],
+   "abstract": "Nature Communications, Published online: 04 December 2026; doi:10.1038/s41467-026-79724-x In this study, conducting a three-day meta-omics study in a marine bay, the authors reveal rhythmic viral activity including diel expression of viral auxiliary genes across host domains, from bacteria and archaea to protists, suggesting synchronization of viruses with environmental cues.",
+   "url": "https://www.nature.com/articles/s41467-026-79724-x",
+   "published": "2026-12-04",
+   "id": "b015ceefeedd",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "a70b31190ff2": {
+   "doi": "10.1038/s41467-026-80573-x",
+   "title": "Cancer nanovaccine derived from chemotherapy-treated tumor cell vesicles with spherical nucleic acids adjuvant",
+   "authors": [
+    "Xuxiang Yao",
+    "Chengyi Hu",
+    "Kejian Ding",
+    "Pan Fu",
+    "Lin Li",
+    "Sihua Qian",
+    "Yuhui Wang",
+    "Akinori Kuzuya",
+    "Jianping Zheng",
+    "Chunhai Fan",
+    "Jiang Li",
+    "Kaizhe Wang"
+   ],
+   "abstract": "Nature Communications, Published online: 04 December 2026; doi:10.1038/s41467-026-80573-x Tumor-derived extracellular vesicles (EVs) have potential in assisting the design of personalized tumor vaccine approach. Here, the authors develop a personalized nanovaccine platform using EVs deriving from chemotherapy treated autologous immunogenic tumor cell, further coated with CpG DNA adjuvants, demonstrating enhanced tumor antigen presentation for cancer immunotherapy.",
+   "url": "https://www.nature.com/articles/s41467-026-80573-x",
+   "published": "2026-12-04",
+   "id": "a70b31190ff2",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "3aa967a9f033": {
+   "doi": "10.1038/s41467-026-79816-8",
+   "title": "Tension TRAAKer: a chemigenetic fluorescent membrane tension reporter",
+   "authors": [
+    "Anna V. Elleman",
+    "Nels C. Gerstner",
+    "Benjamin E. Smith",
+    "Evan W. Miller",
+    "Richard H. Kramer",
+    "Stephen G. Brohawn"
+   ],
+   "abstract": "Nature Communications, Published online: 04 December 2026; doi:10.1038/s41467-026-79816-8 Exogenous forces are translated to intracellular signals through transient changes in membrane tension. Here, the authors present Tension TRAAKer, a chemigenetic tool that reports membrane tension changes rapidly, reversibly, and with spatiotemporal precision.",
+   "url": "https://www.nature.com/articles/s41467-026-79816-8",
+   "published": "2026-12-04",
+   "id": "3aa967a9f033",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "ef194c4fd55b": {
+   "doi": "10.1038/s41467-026-79731-y",
+   "title": "Beta decay of potassium-54 reveals the role of two-body currents in neutron-rich nuclei",
+   "authors": [
+    "Z. Y. Xu",
+    "R. Grzywacz",
+    "M. Heinz",
+    "T. Papenbrock",
+    "W.-J. Ong",
+    "J. M. Allmond",
+    "B. C. Rasco",
+    "K. P. Rykaczewski",
+    "H. Schatz",
+    "B. M. Sherrill",
+    "O. B. Tarasov",
+    "P. Gysbers"
+   ],
+   "abstract": "Nature Communications, Published online: 04 December 2026; doi:10.1038/s41467-026-79731-y Despite its widespread use in nuclear structure studies and potential role in nucleosynthesis, nuclear β-decay of neutron rich nuclei is still not fully understood. Here, the authors report measurements of the Gamow-Teller β-decay of 54K at FRIB. These unveil the role of two-body currents in the Gamow-Teller transitions of exotic nuclei with large neutron excess.",
+   "url": "https://www.nature.com/articles/s41467-026-79731-y",
+   "published": "2026-12-04",
+   "id": "ef194c4fd55b",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "d9052ed08e72": {
+   "doi": "10.1038/s41467-026-79736-7",
+   "title": "Microbiome-based assessment of pathogen diversity and ecological drivers in Asian longhorned ticks",
+   "authors": [
+    "Han-Zheng Mu",
+    "Mei-Qi Zhang",
+    "Pei-Jun Guo",
+    "Xiao-Fang Ma",
+    "Yong-Jian Ma",
+    "Ji-Min Sun",
+    "Jing Li",
+    "Xiao-Ai Zhang",
+    "Wei Liu"
+   ],
+   "abstract": "Nature Communications, Published online: 04 December 2026; doi:10.1038/s41467-026-79736-7 Anthropogenic influence on the distribution of ticks and their associated microbiomes remain unclear. This study systematically characterized population genetic structure, microbial diversity, and key ecological drivers of the Asian longhorned tick (ALT) across heterogeneous habitats in China.",
+   "url": "https://www.nature.com/articles/s41467-026-79736-7",
+   "published": "2026-12-04",
+   "id": "d9052ed08e72",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-04"
+  },
+  "ae5eaff0c134": {
+   "doi": "",
+   "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
+   "authors": [
+    "Rohini Subrahmanyam"
+   ],
+   "abstract": "Snow flies stay alive and active in temperatures that kills most other life. To do it, they recruit antifreeze strategies from across the animal kingdom. The post ‘They Should Be Dead’: How Snow Insects Survive Freezing Temps first appeared on Quanta Magazine",
+   "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+   "published": "2026-12-04",
+   "id": "ae5eaff0c134",
+   "source": "quanta",
+   "group": "comm",
+   "first_seen": "2026-12-04"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-04T10:22:19+00:00",
+   "checked": "2026-12-04T21:00:53+00:00",
    "new": 0,
    "seen": 12
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-04T10:22:24+00:00",
+   "checked": "2026-12-04T21:00:59+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-04T10:22:28+00:00",
+   "checked": "2026-12-04T21:01:05+00:00",
    "new": 0,
    "seen": 2
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-04T10:22:33+00:00",
+   "checked": "2026-12-04T21:01:09+00:00",
    "new": 0,
    "seen": 1
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-04T10:22:38+00:00",
+   "checked": "2026-12-04T21:01:15+00:00",
    "new": 0,
    "seen": 1
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-04T10:22:42+00:00",
+   "checked": "2026-12-04T21:01:23+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-04T10:22:47+00:00",
+   "checked": "2026-12-04T21:01:28+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-04T10:22:53+00:00",
+   "checked": "2026-12-04T21:01:32+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-04T10:22:57+00:00",
+   "checked": "2026-12-04T21:01:36+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-04T10:23:02+00:00",
+   "checked": "2026-12-04T21:01:41+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-04T10:23:08+00:00",
+   "checked": "2026-12-04T21:01:47+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-04T10:23:13+00:00",
+   "checked": "2026-12-04T21:01:52+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-04T10:23:19+00:00",
+   "checked": "2026-12-04T21:01:56+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-04T10:23:26+00:00",
-   "new": 1,
-   "seen": 30
+   "checked": "2026-12-04T21:02:05+00:00",
+   "new": 0,
+   "seen": 31
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-04T10:23:32+00:00",
-   "new": 2,
+   "checked": "2026-12-04T21:02:10+00:00",
+   "new": 0,
    "seen": 81
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-04T10:23:37+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-04T21:02:15+00:00",
+   "new": 1,
+   "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-04T10:23:46+00:00",
+   "checked": "2026-12-04T21:02:20+00:00",
    "new": 0,
    "seen": 1
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-04T10:23:52+00:00",
-   "new": 1,
-   "seen": 38
+   "checked": "2026-12-04T21:02:25+00:00",
+   "new": 0,
+   "seen": 39
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-04T10:23:58+00:00",
+   "checked": "2026-12-04T21:02:30+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-04T10:24:00+00:00",
+   "checked": "2026-12-04T21:02:32+00:00",
    "new": 0,
    "seen": 25
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-04T10:24:00+00:00",
-   "new": 5,
+   "checked": "2026-12-04T21:02:33+00:00",
+   "new": 4,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-04T10:24:05+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-04T21:02:36+00:00",
+   "new": 4,
+   "seen": 4
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-04T10:24:06+00:00",
-   "new": 3,
-   "seen": 7
+   "checked": "2026-12-04T21:02:37+00:00",
+   "new": 1,
+   "seen": 8
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-04T10:24:07+00:00",
-   "new": 2,
+   "checked": "2026-12-04T21:02:37+00:00",
+   "new": 1,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-04T10:24:07+00:00",
-   "new": 0,
+   "checked": "2026-12-04T21:02:38+00:00",
+   "new": 1,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-04T10:24:08+00:00",
-   "new": 0,
-   "seen": 33
+   "checked": "2026-12-04T21:02:38+00:00",
+   "new": 1,
+   "seen": 32
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-04T10:24:08+00:00",
-   "new": 37,
+   "checked": "2026-12-04T21:02:39+00:00",
+   "new": 0,
    "seen": 37
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-04T10:24:14+00:00",
-   "new": 0,
-   "seen": 69
+   "checked": "2026-12-04T21:02:43+00:00",
+   "new": 9,
+   "seen": 78
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-04T10:24:16+00:00",
-   "new": 1,
+   "checked": "2026-12-04T21:02:44+00:00",
+   "new": 7,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-04T10:24:20+00:00",
+   "checked": "2026-12-04T21:02:48+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-04T10:24:27+00:00",
+   "checked": "2026-12-04T21:02:51+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-04T10:24:32+00:00",
+   "checked": "2026-12-04T21:02:55+00:00",
    "new": 0,
    "seen": 3
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-04T10:24:40+00:00",
-   "new": 45,
+   "checked": "2026-12-04T21:03:00+00:00",
+   "new": 0,
    "seen": 56
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-04T10:24:51+00:00",
+   "checked": "2026-12-04T21:03:09+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-04T10:24:52+00:00",
-   "new": 0,
+   "checked": "2026-12-04T21:03:10+00:00",
+   "new": 1,
    "seen": 5
   }
  },
- "updated": "2026-12-04T10:24:52+00:00"
+ "updated": "2026-12-04T21:03:10+00:00"
 }
