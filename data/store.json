@@ -19896,219 +19896,326 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-05"
+  },
+  "affff5d93cf6": {
+   "doi": "",
+   "title": "DP22251 Beyond the Bars: Labor Market Valuations among Incarcerated Individuals",
+   "authors": [
+    "Francesco Drago",
+    "Calogero Guccio",
+    "Massimo FInocchiaro Castro"
+   ],
+   "abstract": "We study post-release labor market valuations among 263 inmates across seven prisons in Sicily using discrete choice experiments. We find that respondents generally prefer formal to informal job offers but this pattern reverses once wages, job stability, and working hours are accounted for. The negative valuation of formal employment is higher among inmates with prior incarceration experience. Respondents also place a high value on job stability and geographic proximity and strongly dislike working with other former inmates. We also find suggestive evidence that risk-averse inmates penalize job instability more strongly.",
+   "url": "https://cepr.org/publications/dp22251",
+   "published": "2026-12-05",
+   "id": "affff5d93cf6",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-05"
+  },
+  "2cb05dc53cb9": {
+   "doi": "10.1038/s41467-026-80486-9",
+   "title": "Raw lacquer-derived sustainable interface enables stable Zn negative electrode for high-rate and low-temperature Zn-ion batteries",
+   "authors": [
+    "Fan Bu",
+    "Ting Zhang",
+    "Wenbo Zhao",
+    "Yong Gao",
+    "Qiwen Wu",
+    "Jipeng Chen",
+    "Jingzhu Chen",
+    "Ru Shen",
+    "Cao Guan"
+   ],
+   "abstract": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-80486-9 Low-temperature Zn-ion batteries are limited by corrosion and uneven Zn deposition. Here, authors develop a raw lacquer-derived interface that implements a molecular sieving effect, enabling stable and high-rate Zn-ion battery operation at −50 °C.",
+   "url": "https://www.nature.com/articles/s41467-026-80486-9",
+   "published": "2026-12-05",
+   "id": "2cb05dc53cb9",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-05"
+  },
+  "9e320b53e4ce": {
+   "doi": "10.1038/s41467-026-79531-4",
+   "title": "Recovery Dynamics and Operational Stability of Proton-Irradiated Perovskite Solar Cells",
+   "authors": [
+    "Minwoo Lee",
+    "Youngmin Kim",
+    "Dong Gyu Lee",
+    "Chanhyeok Kim",
+    "Kihoon Kim",
+    "Jinsoo Park",
+    "Sangheon Lee",
+    "Dong Hoe Kim",
+    "Bong Joo Kang",
+    "Jun Hyeok Choi",
+    "Jincheol Kim",
+    "Jan Seidel"
+   ],
+   "abstract": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-79531-4 Perovskite solar cells show promise for space applications due to their radiation tolerance and recovery. Lee et al. use controlled cesium incorporation to probe post-proton irradiation lattice recovery, showing that recovered efficiency does not necessarily reflect full lattice and device recovery.",
+   "url": "https://www.nature.com/articles/s41467-026-79531-4",
+   "published": "2026-12-05",
+   "id": "9e320b53e4ce",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-05"
+  },
+  "f70dc4aeacf3": {
+   "doi": "10.1038/s41467-026-80378-y",
+   "title": "Aromatic grafting reprograms rituximab for enhanced CD20 recognition and potent complement-driven tumor clearance",
+   "authors": [
+    "Ander Ramos-Caballero",
+    "Sara Insausti",
+    "Juan García Valero",
+    "Ainhoa Goenaga",
+    "Carla Amador-Hernández",
+    "Luis Fonseca-Ornelas",
+    "Lina Susana Silva-Bermudez",
+    "Arkaitz Cano",
+    "Noelia Sandoval-Hellín",
+    "Isabel Gris-Cárdenas",
+    "Matthias Peipp",
+    "Patricia Pérez-Galán"
+   ],
+   "abstract": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-80378-y Enhancing antibody binding to CD20 remains challenging due to its small, membrane proximal epitope. The authors here show that grafting a polycyclic aromatic compound onto rituximab promotes lipid-mediated engagement, strengthens complement activation, and improves antitumor activity.",
+   "url": "https://www.nature.com/articles/s41467-026-80378-y",
+   "published": "2026-12-05",
+   "id": "f70dc4aeacf3",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-05"
+  },
+  "12a3ca13d489": {
+   "doi": "10.1038/s41467-026-79786-x",
+   "title": "Crop yield response to drought-pluvial volatility over the contiguous United States",
+   "authors": [
+    "Yichan Li",
+    "Linyin Cheng",
+    "Yaqian He",
+    "Brad G. Peter",
+    "Di Yang",
+    "Song Feng"
+   ],
+   "abstract": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-79786-x Droughts and floods threaten crop yields globally, yet their compound effects remain poorly understood. Pluvial-to-drought transitions cause greater yield losses than the recovery benefit of drought-to-pluvial transitions for U.S. corn and soybeans.",
+   "url": "https://www.nature.com/articles/s41467-026-79786-x",
+   "published": "2026-12-05",
+   "id": "12a3ca13d489",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-05"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-05T08:05:32+00:00",
+   "checked": "2026-12-05T17:19:37+00:00",
    "new": 0,
    "seen": 12
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-05T08:05:45+00:00",
+   "checked": "2026-12-05T17:19:42+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-05T08:05:55+00:00",
+   "checked": "2026-12-05T17:19:47+00:00",
    "new": 0,
    "seen": 2
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-05T08:06:02+00:00",
+   "checked": "2026-12-05T17:19:53+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-05T08:06:13+00:00",
+   "checked": "2026-12-05T17:19:59+00:00",
    "new": 0,
    "seen": 1
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-05T08:06:24+00:00",
+   "checked": "2026-12-05T17:20:06+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-05T08:06:33+00:00",
+   "checked": "2026-12-05T17:20:12+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-05T08:06:43+00:00",
-   "new": 1,
+   "checked": "2026-12-05T17:20:17+00:00",
+   "new": 0,
    "seen": 2
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-05T08:06:52+00:00",
+   "checked": "2026-12-05T17:20:22+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-05T08:06:58+00:00",
+   "checked": "2026-12-05T17:20:26+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-05T08:07:09+00:00",
+   "checked": "2026-12-05T17:20:32+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-05T08:07:16+00:00",
+   "checked": "2026-12-05T17:20:41+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-05T08:07:24+00:00",
+   "checked": "2026-12-05T17:20:46+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-05T08:07:33+00:00",
+   "checked": "2026-12-05T17:20:52+00:00",
    "new": 0,
    "seen": 31
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-05T08:07:40+00:00",
+   "checked": "2026-12-05T17:20:58+00:00",
    "new": 0,
    "seen": 82
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-05T08:07:47+00:00",
+   "checked": "2026-12-05T17:21:04+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-05T08:07:53+00:00",
+   "checked": "2026-12-05T17:21:09+00:00",
    "new": 0,
    "seen": 1
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-05T08:08:00+00:00",
+   "checked": "2026-12-05T17:21:14+00:00",
    "new": 0,
    "seen": 39
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-05T08:08:08+00:00",
+   "checked": "2026-12-05T17:21:19+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-05T08:08:10+00:00",
+   "checked": "2026-12-05T17:21:21+00:00",
    "new": 0,
    "seen": 25
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-05T08:08:10+00:00",
-   "new": 0,
+   "checked": "2026-12-05T17:21:22+00:00",
+   "new": 1,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-05T08:08:19+00:00",
-   "new": 4,
+   "checked": "2026-12-05T17:21:25+00:00",
+   "new": 0,
    "seen": 8
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-05T08:08:21+00:00",
+   "checked": "2026-12-05T17:21:26+00:00",
    "new": 0,
    "seen": 8
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-05T08:08:21+00:00",
-   "new": 2,
+   "checked": "2026-12-05T17:21:27+00:00",
+   "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-05T08:08:22+00:00",
+   "checked": "2026-12-05T17:21:27+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-05T08:08:22+00:00",
+   "checked": "2026-12-05T17:21:28+00:00",
    "new": 0,
    "seen": 32
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-05T08:08:23+00:00",
+   "checked": "2026-12-05T17:21:28+00:00",
    "new": 0,
    "seen": 37
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-05T08:08:29+00:00",
+   "checked": "2026-12-05T17:21:32+00:00",
    "new": 0,
    "seen": 56
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-05T08:08:31+00:00",
-   "new": 8,
+   "checked": "2026-12-05T17:21:35+00:00",
+   "new": 4,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-05T08:08:36+00:00",
+   "checked": "2026-12-05T17:21:38+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-05T08:08:41+00:00",
+   "checked": "2026-12-05T17:21:42+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-05T08:08:48+00:00",
+   "checked": "2026-12-05T17:21:46+00:00",
    "new": 0,
    "seen": 2
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-05T08:08:53+00:00",
+   "checked": "2026-12-05T17:21:51+00:00",
    "new": 0,
    "seen": 51
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-05T08:08:59+00:00",
+   "checked": "2026-12-05T17:21:54+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-05T08:09:00+00:00",
+   "checked": "2026-12-05T17:21:56+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-05T08:09:00+00:00"
+ "updated": "2026-12-05T17:21:56+00:00"
 }
