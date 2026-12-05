@@ -17499,7 +17499,7 @@
     "Nadia Rocha",
     "Angelos Theodorakopoulos"
    ],
-   "abstract": "",
+   "abstract": "We analyse the impact of policy-driven (eg tariffs) and non‑policy-driven (eg conflicts, natural disasters) trade shocks on intermediate versus final goods components of gross production for low, middle, and high-income country groups. Further, we examine the role of direct versus indirect, and foreign versus domestic, channels in transmitting these shocks. Results indicate that tariffs and conflicts impact the composition of gross production by changing its intermediate input component, and these changes are driven predominantly by indirect and foreign channels. Trade protectionism in high‑income countries dampens low‑income countries’ global supply chain (GSC) network participation, but not that of middle‑income countries. Further, it increases their domestic input contribution to output, at the expense of developing nations. On the other hand, trade liberalisation in low and low‑middle‑income countries increases their level of GSC involvement, with the adjustment taking place in high‑income countries through an increase in their use of foreign intermediates.",
    "url": "https://doi.org/10.1016/j.jinteco.2026.104355",
    "published": "2026-12-01",
    "id": "86dde70448f1",
@@ -19594,219 +19594,521 @@
    "source": "quanta",
    "group": "comm",
    "first_seen": "2026-12-04"
+  },
+  "e985db080e46": {
+   "doi": "10.1093/ej/ueag153",
+   "title": "Anatomy of Countercyclical Price-Change Dispersion: HANK meets Non-homothetic Demand",
+   "authors": [
+    "Minghao Li"
+   ],
+   "abstract": "This paper shows that the rise in price-change dispersion during the Great Recession was driven largely by diverging adjustments across quality tiers: prices of low-quality goods fell sharply, whereas those of high-quality goods remained stable. Consumers of low-quality goods became more price-sensitive, inducing sellers to cut markups. We develop a multi-sector, two-agent HANK model with menu costs and non-homothetic preferences in which cyclical variation in desired markups generates persistent dispersion in price changes. Quantitatively, the model matches the evidence and implies that countercyclical price elasticity produces procyclical markups, which dampen output responses to demand and monetary policy shocks.",
+   "url": "https://doi.org/10.1093/ej/ueag153",
+   "published": "2026-12-04",
+   "id": "e985db080e46",
+   "source": "ej",
+   "group": "econ",
+   "first_seen": "2026-12-05"
+  },
+  "ab5e6b06f0c0": {
+   "doi": "10.5089/9798229069182.001",
+   "title": "To Act or Not to Act",
+   "authors": [
+    "Allan Dizioli",
+    "Richard Varghese"
+   ],
+   "abstract": "We study trade-offs involved in policies to mitigate supply chain vulnerabilities. We develop a model in which firms optimally source inputs but do not internalize that aggregate dependence on a concentrated supplier could increase the economy’s vulnerability to supply disruptions. Policy can reduce this vulnerability, but at a cost, creating a trade-off between resilience and efficiency. Our framework implies that optimal intervention is hump-shaped in baseline dependence. We illustrate the quantitative relevance with illustrative modelling scenarios, showing that even small exposures can generate large aggregate effects through production network amplification. Our results suggest that intervention is most valuable when inputs are central, hard to substitute, and shocks are large. By linking endogenous disruption risk, production networks, and policy design, the paper provides a unified framework to assess tradeoffs involved in building supply chain resilience.",
+   "url": "https://doi.org/10.5089/9798229069182.001",
+   "published": "2026-12-01",
+   "id": "ab5e6b06f0c0",
+   "source": "imfwp",
+   "group": "wp",
+   "first_seen": "2026-12-05"
+  },
+  "6e5f2c36b39f": {
+   "doi": "10.5089/9798229067867.001",
+   "title": "Central Clearing for FX Derivatives",
+   "authors": [
+    "Ismael Boudiaf"
+   ],
+   "abstract": "FX derivatives markets play a key role in facilitating cross-border economic activity, supporting capital flows, managing exchange-rate risks, and meeting global funding and liquidity needs. Unlike other asset classes, the FX market has remained predominantly decentralized and over-the-counter (OTC) since the Great Financial Crisis, with trading occurring bilaterally between counterparties rather than on centralized exchanges. This paper provides an overview of existing central clearing arrangements for FX derivatives and examines the key challenges to increasing the share of centrally cleared activity. It also presents a structured overview of recent solutions and industry initiatives, and identifies relevant regulatory prerequisites and lessons learned. Beyond potentially improving risk management arrangements, successful central clearing requires solutions that optimize transaction flows, facilitate market access, and support effective interoperability and cooperation with other financial market infrastructures (FMIs). Equally important are well-calibrated regulatory incentives and compliance with international standards. Taken together, these elements can facilitate greater participation in central clearing and contribute to enhanced financial resilience.",
+   "url": "https://doi.org/10.5089/9798229067867.001",
+   "published": "2026-12-01",
+   "id": "6e5f2c36b39f",
+   "source": "imfwp",
+   "group": "wp",
+   "first_seen": "2026-12-05"
+  },
+  "b2b7e7e208c2": {
+   "doi": "10.5089/9798229066631.001",
+   "title": "Crossing the Threshold",
+   "authors": [
+    "Nina Biljanovska",
+    "Jorge Galan",
+    "Raquel Vegas Sánchez",
+    "Gabriel Jiménez Zambrano"
+   ],
+   "abstract": "Using European Data Warehouse loan-level data on Spanish mortgages originated in 1999–2021, combined with bank supervisory and provincial macro-financial data, we examine how loan-to-value (LTV), loan-to-income (LTI), and loan-service-to-income (LSTI) ratios at origination link to mortgage delinquency. We find significantly higher delinquency beyond certain thresholds, with each ratio capturing a distinct, complementary dimension of borrower risk. These relationships are weaker for higher-income and younger borrowers, primary residences, and better-capitalized banks, but stronger during housing booms, robust growth, and in more competitive lending markets. Our findings suggest that more granular borrower-based prudential measures could better target high-risk lending when authorities choose to deploy them.",
+   "url": "https://doi.org/10.5089/9798229066631.001",
+   "published": "2026-12-01",
+   "id": "b2b7e7e208c2",
+   "source": "imfwp",
+   "group": "wp",
+   "first_seen": "2026-12-05"
+  },
+  "8cb50244628c": {
+   "doi": "10.5089/9798229068062.001",
+   "title": "Banking Across Borders",
+   "authors": [
+    "Catherine Casanova",
+    "Eugenio Cerutti",
+    "Swapan-Kumar Pradhan"
+   ],
+   "abstract": "Where do globally active banks choose to lend from? We study the geography of cross-border bank lending using BIS international banking statistics that identify the parent-bank nationality, the location where cross-border claims are booked, and the borrower country. We document the rapid growth of bank lending to NBFIs, mostly in advanced economies and financial centers, consistent with the increasingly important role of NBFIs in global financial intermediation. Our results reveal systematic differences in the geography of cross-border lending across borrower sectors. Headquarter-based lending to non-financial borrowers is strongly associated with geographic distance and informational frictions. When lending through foreign affiliates, banking systems tend to book claims closer to borrowers, even if it implies greater distance from headquarters. The conventional negative gravity relationship therefore operates primarily on the borrowerfacing side of the parent–location–borrower triangle, although its strength and broader economic ties vary across sectors. These findings highlight how borrower-side informational frictions and sectoral characteristics shape international banking.",
+   "url": "https://doi.org/10.5089/9798229068062.001",
+   "published": "2026-12-01",
+   "id": "8cb50244628c",
+   "source": "imfwp",
+   "group": "wp",
+   "first_seen": "2026-12-05"
+  },
+  "8e50b5a9d377": {
+   "doi": "",
+   "title": "Understanding the implications of climate risk: A research agenda for climate finance and macroeconomics",
+   "authors": [
+    "Michael Barnett",
+    "Anastasia Pappas",
+    "Parinitha Sastry",
+    "Caterina Seghini",
+    "Kevin Stiroh"
+   ],
+   "abstract": "Climate risk is priced by insurers and banks, shapes macroeconomic and fiscal outcomes, and challenges the models that guide policy. Drawing on a workshop with early-career researchers, senior economists, and policymakers, this column sets out a research agenda around one set of questions: How is climate risk shared between private actors and the state? And how should public intervention be designed when frictions, deep uncertainty and heterogeneity make blanket policies inadequate?",
+   "url": "https://cepr.org/voxeu/columns/understanding-implications-climate-risk-research-agenda-climate-finance-and",
+   "published": "2026-12-05",
+   "id": "8e50b5a9d377",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-05"
+  },
+  "fc99189598d4": {
+   "doi": "",
+   "title": "On-the-job search in Europe and the US",
+   "authors": [
+    "Alexander Bick",
+    "Antonio Dias da Silva",
+    "Marco Weissler"
+   ],
+   "abstract": "Why do people look for new jobs while already employed? This column examines the job search of prime-age employees in Europe and the US and their motives. US workers primarily search for better pay and career advancement, possibly because there is more room to climb the job ladder. In contrast, European workers search mainly to insure themselves against a perceived risk of job loss, as unemployment can be costly. For Europe, the impact of current shocks on wage demands may be mitigated if these demands can be traded off for additional job security.",
+   "url": "https://cepr.org/voxeu/columns/job-search-europe-and-us",
+   "published": "2026-12-05",
+   "id": "fc99189598d4",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-05"
+  },
+  "def14391f22c": {
+   "doi": "10.1038/s41467-026-79950-3",
+   "title": "Metasurface-empowered polarization LiDAR for multi-dimensional perception",
+   "authors": [
+    "Jitao Ji",
+    "Junyi Wang",
+    "Chengting Shen",
+    "Chen Wang",
+    "Zhizhang Wang",
+    "Xueyun Li",
+    "Jiacheng Sun",
+    "Zhenxing Sun",
+    "Kelan Chen",
+    "Xian Long",
+    "Yuxin Ma",
+    "Xiangfei Chen"
+   ],
+   "abstract": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-79950-3 A metasurface-integrated polarization FMCW LiDAR simultaneously measures distance, velocity, and full-Stokes polarization information, enabling multidimensional perception and distinguishing real objects from virtual images.",
+   "url": "https://www.nature.com/articles/s41467-026-79950-3",
+   "published": "2026-12-05",
+   "id": "def14391f22c",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-05"
+  },
+  "385d5f9a9231": {
+   "doi": "10.1038/s41467-026-80175-7",
+   "title": "Heterogeneous oxygen intermediate coupling mechanism enables long-term seawater electrolysis",
+   "authors": [
+    "Li Shao",
+    "Qitong Ye",
+    "Tongzhou Wang",
+    "Xiaokun Sheng",
+    "Yipu Liu",
+    "Lei Shi",
+    "Jihong Li",
+    "Xiaopeng Han",
+    "Yida Deng"
+   ],
+   "abstract": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-80175-7 Seawater electrolysis is limited by slow oxygen evolution and chloride corrosion. Here, the authors report a spin-state engineering strategy in cobalt oxides that suppresses chloride adsorption, enabling efficient and durable seawater electrolysis.",
+   "url": "https://www.nature.com/articles/s41467-026-80175-7",
+   "published": "2026-12-05",
+   "id": "385d5f9a9231",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-05"
+  },
+  "d9cbf30fa8fd": {
+   "doi": "10.1038/s41467-026-79842-6",
+   "title": "Nanostructured indium tin oxide interfacial contact layers for enhanced light harvesting and carrier transport in all-perovskite tandems",
+   "authors": [
+    "Shun Zhou",
+    "Dexin Pu",
+    "Ze Zhang",
+    "Shining Zhang",
+    "Kexin Ming",
+    "Guang Li",
+    "Weiqing Chen",
+    "Wei Ai",
+    "Qingxian Lin",
+    "Hongyi Fang",
+    "Yinghao Xu",
+    "Kailian Dong"
+   ],
+   "abstract": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-79842-6 Tin–lead perovskite solar cells require thick absorbers but face limited charge transport and unstable interfaces. Zhou et al. develop nanostructured indium tin oxide contact layers, enabling efficient, stable single-junction and tandem solar cells.",
+   "url": "https://www.nature.com/articles/s41467-026-79842-6",
+   "published": "2026-12-05",
+   "id": "d9cbf30fa8fd",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-05"
+  },
+  "f857fcdd4e62": {
+   "doi": "10.1038/s41467-026-79678-0",
+   "title": "Reversible control of T cell exhaustion by NR4A transcription factors revealed through targeted protein degradation",
+   "authors": [
+    "Erik Ehinger",
+    "Kristy C. Perez",
+    "Emi Sanchez",
+    "Barsha Dash",
+    "Bruno Villalobos Reveles",
+    "Leo J. Arteaga-Vazquez",
+    "Eric Johnson",
+    "Anjana Rao",
+    "Patrick G. Hogan"
+   ],
+   "abstract": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-79678-0 The NR4A family of transcription factors drive CD8+ T cell exhaustion downstream of NFAT. However, the individual contribution of each NR4A protein is still elusive. Here, the authors achieve acute and reversible depletion of individual NR4A proteins in mouse and primary human T cells, dissecting shared and non-redundant functions of NR4A factors in promoting features of T cell exhaustion.",
+   "url": "https://www.nature.com/articles/s41467-026-79678-0",
+   "published": "2026-12-05",
+   "id": "f857fcdd4e62",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-05"
+  },
+  "cd6e0c6651de": {
+   "doi": "10.1038/s41467-026-78737-w",
+   "title": "Axonal biomechanics regulates interstitial fluid and solute transport in brain white matter",
+   "authors": [
+    "Tian Yuan",
+    "Nicolò Pecco",
+    "Wenbo Zhan",
+    "Valentina Pieri",
+    "Stefano Galvan",
+    "Riccardo Secoli",
+    "Marco Riva",
+    "Lorenzo Bello",
+    "Andrea Falini",
+    "Ferdinando Rodriguez y. Baena",
+    "Antonella Castellano",
+    "Daniele Dini"
+   ],
+   "abstract": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-78737-w How cellular-scale fluid-axon interactions shape fluid transport in the brain remains unclear. Here the authors show that axonal mechanics regulate white matter transport across scales and enable accurate in vivo prediction of the injected tracers.",
+   "url": "https://www.nature.com/articles/s41467-026-78737-w",
+   "published": "2026-12-05",
+   "id": "cd6e0c6651de",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-05"
+  },
+  "30bb55a66605": {
+   "doi": "10.1038/s41467-026-80141-3",
+   "title": "Directly harvesting atmospheric ppm-level NO 2 into electricity",
+   "authors": [
+    "Jin Zhou",
+    "Qiangqiang Wang",
+    "Da Liu",
+    "Yufei He",
+    "Runhan Niu",
+    "Xinqiang Wang",
+    "Wengang Cui",
+    "Wenping Sun",
+    "Mingxia Gao",
+    "Xuebin Yu",
+    "Dalin Sun",
+    "Renbing Wu"
+   ],
+   "abstract": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-80141-3 Converting air pollutants into usable energy is a compelling but difficult goal. Here, authors develop a module that uses a zinc based organic electrode to chemically capture NO2 and convert it into electrical energy at concentrations as low as 0.4 ppm.",
+   "url": "https://www.nature.com/articles/s41467-026-80141-3",
+   "published": "2026-12-05",
+   "id": "30bb55a66605",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-05"
+  },
+  "3d039476a02d": {
+   "doi": "10.1038/s41467-026-80070-1",
+   "title": "DNA residence time sets an upper size limit for Wadjet plasmid restriction",
+   "authors": [
+    "Hon Wing Liu",
+    "Biswajit Pradhan",
+    "Florian Roisné-Hamelin",
+    "Roel Oldenkamp",
+    "Rachel Hope",
+    "Alice Deshayes",
+    "Ophélie J. Gosselin",
+    "Andrea Vettiger",
+    "Eugene Kim",
+    "Stephan Gruber"
+   ],
+   "abstract": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-80070-1 A bacterial defence system, known as ‘Wadjet’, scans and cleaves small circular DNAs such as plasmids. Here, Liu et al. show that limited DNA residence time sets the target-size range for plasmid restriction while protecting the host chromosome from being targeted.",
+   "url": "https://www.nature.com/articles/s41467-026-80070-1",
+   "published": "2026-12-05",
+   "id": "3d039476a02d",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-05"
+  },
+  "f88ec6bb5606": {
+   "doi": "10.1038/s41467-026-79831-9",
+   "title": "Large and strain-free perovskite wafers for low-dose and high-resolution CT imaging",
+   "authors": [
+    "Jinghui Han",
+    "Yuhong He",
+    "Xiangyu Ou",
+    "Mingbian Li",
+    "Chenglong Li",
+    "Haijing Hu",
+    "Weijun Li",
+    "Chao Wang",
+    "Guodong Xue",
+    "Hu Huang",
+    "Kaihui Liu",
+    "Feng Gao"
+   ],
+   "abstract": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-79831-9 Halide perovskites could enable next-generation X-ray detectors, but producing high-quality, strain-free wafers remains difficult. Han et al. used ultrasonic spray coating to create scalable wafers and integrated them with a transistor array for low-dose, high-resolution imaging.",
+   "url": "https://www.nature.com/articles/s41467-026-79831-9",
+   "published": "2026-12-05",
+   "id": "f88ec6bb5606",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-05"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-04T21:00:53+00:00",
+   "checked": "2026-12-05T08:05:32+00:00",
    "new": 0,
    "seen": 12
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-04T21:00:59+00:00",
+   "checked": "2026-12-05T08:05:45+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-04T21:01:05+00:00",
+   "checked": "2026-12-05T08:05:55+00:00",
    "new": 0,
    "seen": 2
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-04T21:01:09+00:00",
+   "checked": "2026-12-05T08:06:02+00:00",
    "new": 0,
-   "seen": 1
+   "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-04T21:01:15+00:00",
+   "checked": "2026-12-05T08:06:13+00:00",
    "new": 0,
    "seen": 1
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-04T21:01:23+00:00",
+   "checked": "2026-12-05T08:06:24+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-04T21:01:28+00:00",
+   "checked": "2026-12-05T08:06:33+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-04T21:01:32+00:00",
-   "new": 0,
-   "seen": 1
+   "checked": "2026-12-05T08:06:43+00:00",
+   "new": 1,
+   "seen": 2
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-04T21:01:36+00:00",
+   "checked": "2026-12-05T08:06:52+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-04T21:01:41+00:00",
+   "checked": "2026-12-05T08:06:58+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-04T21:01:47+00:00",
+   "checked": "2026-12-05T08:07:09+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-04T21:01:52+00:00",
+   "checked": "2026-12-05T08:07:16+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-04T21:01:56+00:00",
+   "checked": "2026-12-05T08:07:24+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-04T21:02:05+00:00",
+   "checked": "2026-12-05T08:07:33+00:00",
    "new": 0,
    "seen": 31
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-04T21:02:10+00:00",
+   "checked": "2026-12-05T08:07:40+00:00",
    "new": 0,
-   "seen": 81
+   "seen": 82
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-04T21:02:15+00:00",
-   "new": 1,
+   "checked": "2026-12-05T08:07:47+00:00",
+   "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-04T21:02:20+00:00",
+   "checked": "2026-12-05T08:07:53+00:00",
    "new": 0,
    "seen": 1
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-04T21:02:25+00:00",
+   "checked": "2026-12-05T08:08:00+00:00",
    "new": 0,
    "seen": 39
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-04T21:02:30+00:00",
+   "checked": "2026-12-05T08:08:08+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-04T21:02:32+00:00",
+   "checked": "2026-12-05T08:08:10+00:00",
    "new": 0,
    "seen": 25
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-04T21:02:33+00:00",
-   "new": 4,
+   "checked": "2026-12-05T08:08:10+00:00",
+   "new": 0,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-04T21:02:36+00:00",
+   "checked": "2026-12-05T08:08:19+00:00",
    "new": 4,
-   "seen": 4
+   "seen": 8
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-04T21:02:37+00:00",
-   "new": 1,
+   "checked": "2026-12-05T08:08:21+00:00",
+   "new": 0,
    "seen": 8
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-04T21:02:37+00:00",
-   "new": 1,
+   "checked": "2026-12-05T08:08:21+00:00",
+   "new": 2,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-04T21:02:38+00:00",
-   "new": 1,
+   "checked": "2026-12-05T08:08:22+00:00",
+   "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-04T21:02:38+00:00",
-   "new": 1,
+   "checked": "2026-12-05T08:08:22+00:00",
+   "new": 0,
    "seen": 32
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-04T21:02:39+00:00",
+   "checked": "2026-12-05T08:08:23+00:00",
    "new": 0,
    "seen": 37
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-04T21:02:43+00:00",
-   "new": 9,
-   "seen": 78
+   "checked": "2026-12-05T08:08:29+00:00",
+   "new": 0,
+   "seen": 56
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-04T21:02:44+00:00",
-   "new": 7,
+   "checked": "2026-12-05T08:08:31+00:00",
+   "new": 8,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-04T21:02:48+00:00",
+   "checked": "2026-12-05T08:08:36+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-04T21:02:51+00:00",
+   "checked": "2026-12-05T08:08:41+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-04T21:02:55+00:00",
+   "checked": "2026-12-05T08:08:48+00:00",
    "new": 0,
-   "seen": 3
+   "seen": 2
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-04T21:03:00+00:00",
+   "checked": "2026-12-05T08:08:53+00:00",
    "new": 0,
-   "seen": 56
+   "seen": 51
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-04T21:03:09+00:00",
+   "checked": "2026-12-05T08:08:59+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-04T21:03:10+00:00",
-   "new": 1,
+   "checked": "2026-12-05T08:09:00+00:00",
+   "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-04T21:03:10+00:00"
+ "updated": "2026-12-05T08:09:00+00:00"
 }

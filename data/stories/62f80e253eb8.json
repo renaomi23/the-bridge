@@ -1,0 +1,27 @@
+{
+ "id": "62f80e253eb8",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1038/s41586-026-11334-5",
+  "title": "Global inequalities in clinical trial participation",
+  "authors": [
+   "Wen Lou",
+   "Adrian A. Diaz-Faes",
+   "Jiangen He",
+   "Zhihao Liu",
+   "Vincent Larivière"
+  ],
+  "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11334-5 An analysis of randomized clinical trials worldwide shows that disparities in research participation stem primarily from national differences in research capacity and infrastructure, highlighting the need for broader investments to improve equitable representation.",
+  "url": "https://www.nature.com/articles/s41586-026-11334-5",
+  "published": "2026-12-02",
+  "id": "62f80e253eb8",
+  "source": "nature",
+  "group": "sci",
+  "first_seen": "2026-12-03"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-05",
+ "written_at": "2026-12-05T08:09:01+00:00"
+}
