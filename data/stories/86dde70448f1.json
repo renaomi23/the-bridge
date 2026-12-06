@@ -1,0 +1,29 @@
+{
+ "id": "86dde70448f1",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1016/j.jinteco.2026.104355",
+  "title": "Shock transmission, global supply chains, and development: Assessing responses to trade shocks",
+  "authors": [
+   "Akanksha Burman",
+   "Peter H. Egger",
+   "Rebecca Freeman",
+   "Oliver Krebs",
+   "Jean-Christophe Maur",
+   "Nadia Rocha",
+   "Angelos Theodorakopoulos"
+  ],
+  "abstract": "We analyse the impact of policy-driven (eg tariffs) and non‑policy-driven (eg conflicts, natural disasters) trade shocks on intermediate versus final goods components of gross production for low, middle, and high-income country groups. Further, we examine the role of direct versus indirect, and foreign versus domestic, channels in transmitting these shocks. Results indicate that tariffs and conflicts impact the composition of gross production by changing its intermediate input component, and these changes are driven predominantly by indirect and foreign channels. Trade protectionism in high‑income countries dampens low‑income countries’ global supply chain (GSC) network participation, but not that of middle‑income countries. Further, it increases their domestic input contribution to output, at the expense of developing nations. On the other hand, trade liberalisation in low and low‑middle‑income countries increases their level of GSC involvement, with the adjustment taking place in high‑income countries through an increase in their use of foreign intermediates.",
+  "url": "https://doi.org/10.1016/j.jinteco.2026.104355",
+  "published": "2026-12-01",
+  "id": "86dde70448f1",
+  "source": "jie",
+  "group": "econ",
+  "first_seen": "2026-12-04"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-06",
+ "written_at": "2026-12-06T13:47:09+00:00"
+}

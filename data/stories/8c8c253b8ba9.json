@@ -1,0 +1,34 @@
+{
+ "id": "8c8c253b8ba9",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1073/pnas.2538062123",
+  "title": "Pannexin-1 regulates cellular identity and excitability in the developing cortex",
+  "authors": [
+   "Norma K. Hylton",
+   "David J. Kang",
+   "Steven C. Decker",
+   "David Exposito-Alonso",
+   "Christie N. Cambridge",
+   "Sean R. Golinski",
+   "Karla I. Soriano",
+   "Madeline C. Burke",
+   "Ximena Gomez-Maqueo",
+   "Qiurui Chen",
+   "Ruilong Hu",
+   "Jennifer E. Neil"
+  ],
+  "abstract": "Mutations in genes encoding a range of ion-conducting proteins disrupt development of the cerebral cortex in humans, often causing polymicrogyria (PMG); yet how ion conduction guides the development of cortical architecture is not clear. Here, we describe three individuals with brain malformations including PMG and microcephaly in whom de novo, missense mutations were identified in Pannexin-1 ( PANX1 )–encoding an ATP and ion conducting channel. We show that these PMG-associated PANX1 mutations (p.D14H, p.M37R, and p.N338T) disrupt normal glycosylation and confer gain-of-function with respect to ATP release and channel conductance. In vivo modeling of mutant PANX1 in cortical progenitor cells demonstrated disrupted cell migration and excess cell death in both mice and ferret models. In vitro modeling of the p.N338T allele in human induced pluripotent stem cell-derived neurons further revealed changes in neuronal morphology and increased excitability, and dysregulation of key transcription factors critical for neurogenesis and cell fate. In addition, p.N338T iPSC-derived neural progenitor cells displayed increased PANX1 activation. Our results show that normal PANX1 function contributes to cortical structure through regulation of ion conductance and ATP release and provides insight into how these processes influence corticogenesis and cytoarchitecture more broadly.",
+  "url": "https://doi.org/10.1073/pnas.2538062123",
+  "published": "2026-12-04",
+  "id": "8c8c253b8ba9",
+  "source": "pnas",
+  "group": "sci",
+  "first_seen": "2026-12-04"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-06",
+ "written_at": "2026-12-06T13:47:09+00:00"
+}

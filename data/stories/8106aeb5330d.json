@@ -1,0 +1,25 @@
+{
+ "id": "8106aeb5330d",
+ "role": "flagship",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1073/pnas.2611309123",
+  "title": "Emergent mechanisms of proton-coupled transport from molecular simulations",
+  "authors": [
+   "Jonathan D. Colburn",
+   "Nithishwer M. Anand",
+   "Philip C. Biggin"
+  ],
+  "abstract": "Cystinosin is a proton-coupled transporter that exports cystine from the lysosome, and its dysfunction causes the disease cystinosis. Importantly, how and when protons actually drive this transport is not well understood. Here we build a molecular-level description of cystinosin from classical and quantum-mechanical (QM/MM) molecular dynamics simulations, constructing a thermodynamic map of its key functional states and use it to parameterize a kinetic model of the transporter under different external driving conditions. With this model we predict which transport mechanisms dominate under which conditions, determine whether proton-coupled concentrative uptake is possible, estimate a binding-affinity window for substrate transport and inhibition, and identify the thermodynamic features of the transporter that confer these properties. More broadly, this establishes a framework for connecting the molecular structure of proton-coupled transporters to their macroscopic behavior.",
+  "url": "https://doi.org/10.1073/pnas.2611309123",
+  "published": "2026-12-02",
+  "id": "8106aeb5330d",
+  "source": "pnas",
+  "group": "sci",
+  "first_seen": "2026-12-03"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-06",
+ "written_at": "2026-12-06T13:47:09+00:00"
+}

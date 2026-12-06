@@ -17703,7 +17703,7 @@
     "Rui Wang",
     "Kongyang Zhu"
    ],
-   "abstract": "",
+   "abstract": "Interactions between mobile pastoralists and settled farmers made the Gansu-Qinghai region a major crossroads of East Eurasia. We generated genome-wide data from 369 ancient individuals spanning 3000 years to reconstruct its demographic history. Bronze Age populations were genetically heterogeneous, with a tripartite ancestral structure involving middle Yellow River farmers, Tibetan Plateau highlanders, and Ancient Northeast Asian-related populations. During the Iron Age, nomadic and farming communities followed contrasting demographic trajectories: Nomadic groups incorporated increasing eastern steppe-related ancestry while retaining local Bronze Age ancestry, whereas agricultural populations maintained strong continuity with the middle Yellow River agricultural tradition. Historical populations became increasingly interconnected while retaining signatures of local ancestry. These findings show that ecological frontiers fostered genetically differentiated yet interconnected populations in northern East Asia.",
    "url": "https://www.science.org/doi/abs/10.1126/science.aeb5120?af=R",
    "published": "2026-12-03",
    "id": "b6ab1b182493",
@@ -20089,219 +20089,403 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-05"
+  },
+  "6fcd63531727": {
+   "doi": "",
+   "title": "DP22254 Prompt-Based Search Markets",
+   "authors": [
+    "Maarten Janssen",
+    "Daniel Garcia"
+   ],
+   "abstract": "Relative to search engines, chatbots enable interactive search through multiple queries. We study the effect on market prices and innovation when firms choose to produce innovative niche or broad appeal products. Interactive search is generally inefficient due to price differences between niche and broad products. Consumers benefit if, and only if, the chatbot’s quality is sufficiently high. The chatbot’s optimal quality provision crucially depends on its monetization strategy. Under a contextual-advertising business model, chatbots provide the minimum quality such that consumers adopt it. Instead, subscriptions-based chatbots may over- or underprovide quality and we characterize conditions which of these results hold.",
+   "url": "https://cepr.org/publications/dp22254",
+   "published": "2026-12-06",
+   "id": "6fcd63531727",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-06"
+  },
+  "1a4358955862": {
+   "doi": "",
+   "title": "DP22255 Enlightenment Under Autocracy: The Intellectual Origins of Liberalism in China",
+   "authors": [
+    "Xizi Luo",
+    "Melanie Meng Xue"
+   ],
+   "abstract": "Can liberal ideas take root under autocracy? We investigate the intellectual origins of liberalism in China through the spread and political legacy of Wang Yangming's ideas. Wang held that every person, regardless of rank, could judge right from wrong and had a responsibility to act on that judgment. Using a corpus of more than 12,000 full-length historical books alongside local historical records, we construct measures tracing the spread of his ideas across regions and over time. Public lectures were followed by an increased presence of these ideas in local writing. Regions with greater exposure produced more members of reform movements that sought to constrain arbitrary power. Officials' memorials to the emperor were more likely to call for limits on imperial power when writings from their hometowns more closely reflected Wang Yangming's ideas. In contemporary surveys, respondents in areas with greater historical affinity expressed slightly greater support for individual choice and human rights. In places with greater historical affinity, a larger share of recorded protests and grievances included a request for officials to explain or review their conduct.",
+   "url": "https://cepr.org/publications/dp22255",
+   "published": "2026-12-06",
+   "id": "1a4358955862",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-06"
+  },
+  "8363af49a3a7": {
+   "doi": "",
+   "title": "DP22253 A Theory of Political Acquisitions",
+   "authors": [
+    "Matteo Broso",
+    "Tommaso Valletti"
+   ],
+   "abstract": "We study a dynamic model where a firm can grow in size by acquiring competitors and lobby office-seeking politicians. When the firm is distressed, the incumbent politician loses the office with some probability. Larger firms are less likely to experience distress but their distress has more severe political consequences. To prevent these, politicians can offer political support to the firm. We show that, in equilibrium: (i) the level of political support is non-monotone in the firm's size; (ii) the firm can complete acquisitions just to extract political support; and (iii) the number of these ``Political Acquisitions'' is non-monotone in the strength of politicians' re-election incentives.",
+   "url": "https://cepr.org/publications/dp22253",
+   "published": "2026-12-06",
+   "id": "8363af49a3a7",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-06"
+  },
+  "4859fd63c72e": {
+   "doi": "10.1038/s41467-026-80351-9",
+   "title": "Cooperative organocatalysis in polymer science",
+   "authors": [
+    "Xinghong Zhang",
+    "Chengjian Zhang"
+   ],
+   "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-80351-9 Cooperative organocatalysis uses two or more catalytic sites synergistically to achieve enhanced catalytic efficiency and selectivity. Here, the authors review its use in polymer synthesis, such as in hydrogen-bonding systems and borane-based Lewis pairs, providing an overview of their development, design principles and future directions.",
+   "url": "https://www.nature.com/articles/s41467-026-80351-9",
+   "published": "2026-12-06",
+   "id": "4859fd63c72e",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-06"
+  },
+  "a48adc6546ab": {
+   "doi": "10.1038/s41467-026-79781-2",
+   "title": "A molecular pump for the synthesis and diversification of mechanically planar chiral rotaxanes",
+   "authors": [
+    "Honghua Zhang",
+    "Shen Sheng",
+    "Preston Shi Yang Long",
+    "Mingxin Wan",
+    "Zi Xuan Khoo",
+    "Anquan Li",
+    "Hong Ngan Duong",
+    "Shuyun Zhang",
+    "Lei Zhang",
+    "Chong Tian"
+   ],
+   "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-79781-2 Artificial molecular pumps can bias molecular motion but their application to mechanical stereochemistry remains underdeveloped. Here the authors integrate stereochemical control with a stepwise transamidation-driven molecular pump to generate and diversify mechanically planar chiral rotaxanes.",
+   "url": "https://www.nature.com/articles/s41467-026-79781-2",
+   "published": "2026-12-06",
+   "id": "a48adc6546ab",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-06"
+  },
+  "b58b8ef1239e": {
+   "doi": "10.1038/s41467-026-80030-9",
+   "title": "Decoding the global spatial patterns of surficial organic carbon content on continental margins",
+   "authors": [
+    "Sarah Paradis",
+    "Lisa Bröder",
+    "Nicolas Gruber",
+    "Timothy I. Eglinton"
+   ],
+   "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-80030-9 This data-driven study identifies global patterns of organic carbon content in continental margin sediments. Cold, low-oxygen and permafrost-fed margins hold more organic carbon, while warm, oxygen-rich and broad margins hold less organic carbon.",
+   "url": "https://www.nature.com/articles/s41467-026-80030-9",
+   "published": "2026-12-06",
+   "id": "b58b8ef1239e",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-06"
+  },
+  "6efd24b66f42": {
+   "doi": "10.1038/s41467-026-80436-5",
+   "title": "Grid cells encode distance along goal-directed trajectories during path integration in cue-rich environments",
+   "authors": [
+    "Satoshi Kuroki",
+    "Sébastien Royer"
+   ],
+   "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-80436-5 This study shows that grid cells in mice can switch from representing environmental landmarks to tracking distance toward a goal, and provides evidence for a theta interference mechanism underlying their spatial coding.",
+   "url": "https://www.nature.com/articles/s41467-026-80436-5",
+   "published": "2026-12-06",
+   "id": "6efd24b66f42",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-06"
+  },
+  "491900aa216a": {
+   "doi": "10.1038/s41467-026-79924-5",
+   "title": "Statistical significance of protein structure alignments",
+   "authors": [
+    "Robert C. Edgar",
+    "Harutyun Sahakyan"
+   ],
+   "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-79924-5 DALI, TM-align and Foldseek severely overestimate protein structure alignment significance, solved in Reseek via empirically fitted p-values.",
+   "url": "https://www.nature.com/articles/s41467-026-79924-5",
+   "published": "2026-12-06",
+   "id": "491900aa216a",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-06"
+  },
+  "4e0bd181dcef": {
+   "doi": "10.1038/s41467-026-79877-9",
+   "title": "Nonequilibrium polarization in triboelectric materials",
+   "authors": [
+    "Bochao Xie",
+    "Yingying Ma",
+    "Hanyu Chen",
+    "Xia Cao"
+   ],
+   "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-79877-9 By tuning lattice, defect, and interfacial polarization, a framework of matching triboelectric layers to transient electromechanical fields could enable controllable polarization bandwidth, durable charge retention, and predictable performance.",
+   "url": "https://www.nature.com/articles/s41467-026-79877-9",
+   "published": "2026-12-06",
+   "id": "4e0bd181dcef",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-06"
+  },
+  "71673dd5d0df": {
+   "doi": "10.1038/s41467-026-80128-0",
+   "title": "Crystallographic observation of Fe–NO bond photoactivation in a nonheme iron nitrosyl complex",
+   "authors": [
+    "Seungwon Sun",
+    "Sangho So",
+    "Dohyun Moon",
+    "Mu-Hyun Baik",
+    "Jaeheung Cho"
+   ],
+   "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-80128-0 The interplay between nitric oxide and iron centers in metalloenzymes is central to many biological functions. Here, the authors present structural evidence for the stepwise elongation of the Fe−NO bond in a crystalline nonheme iron nitrosyl complex, captured through photocrystallography under visible light.",
+   "url": "https://www.nature.com/articles/s41467-026-80128-0",
+   "published": "2026-12-06",
+   "id": "71673dd5d0df",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-06"
+  },
+  "fc42cd7920f4": {
+   "doi": "10.1038/s41467-026-80347-5",
+   "title": "Super-lubricated suction for stable and flexible joints inspired by human shoulder",
+   "authors": [
+    "Tianqi Yue",
+    "Lei Wu",
+    "Loong Yi Lee",
+    "Guanqi Liang",
+    "Hermes Bloomfield-Gadêlha",
+    "Jonathan Rossiter"
+   ],
+   "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-80347-5 The human shoulder combines exceptional mobility and stability, but the role of suction within the joint remains unclear. Here, the authors show that lubricated suction enables stable, low-friction robotic joints with broad motion and reconfigurable designs.",
+   "url": "https://www.nature.com/articles/s41467-026-80347-5",
+   "published": "2026-12-06",
+   "id": "fc42cd7920f4",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-06"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-06T01:48:04+00:00",
+   "checked": "2026-12-06T13:43:43+00:00",
    "new": 0,
-   "seen": 12
+   "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-06T01:48:09+00:00",
+   "checked": "2026-12-06T13:43:49+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-06T01:48:13+00:00",
+   "checked": "2026-12-06T13:43:56+00:00",
    "new": 0,
-   "seen": 2
+   "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-06T01:48:17+00:00",
+   "checked": "2026-12-06T13:44:06+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-06T01:48:20+00:00",
+   "checked": "2026-12-06T13:44:14+00:00",
    "new": 0,
-   "seen": 1
+   "seen": 0
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-06T01:48:24+00:00",
+   "checked": "2026-12-06T13:44:21+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-06T01:48:28+00:00",
+   "checked": "2026-12-06T13:44:27+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-06T01:48:32+00:00",
+   "checked": "2026-12-06T13:44:36+00:00",
    "new": 0,
    "seen": 2
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-06T01:48:35+00:00",
+   "checked": "2026-12-06T13:44:42+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-06T01:48:39+00:00",
+   "checked": "2026-12-06T13:44:48+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-06T01:48:43+00:00",
+   "checked": "2026-12-06T13:44:54+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-06T01:48:46+00:00",
+   "checked": "2026-12-06T13:45:00+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-06T01:48:50+00:00",
+   "checked": "2026-12-06T13:45:10+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-06T01:48:54+00:00",
+   "checked": "2026-12-06T13:45:18+00:00",
    "new": 0,
-   "seen": 31
+   "seen": 19
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-06T01:48:58+00:00",
+   "checked": "2026-12-06T13:45:26+00:00",
    "new": 0,
    "seen": 82
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-06T01:49:02+00:00",
+   "checked": "2026-12-06T13:45:32+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-06T01:49:05+00:00",
+   "checked": "2026-12-06T13:45:39+00:00",
    "new": 0,
    "seen": 1
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-06T01:49:09+00:00",
+   "checked": "2026-12-06T13:45:47+00:00",
    "new": 0,
-   "seen": 39
+   "seen": 2
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-06T01:49:13+00:00",
+   "checked": "2026-12-06T13:45:56+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-06T01:49:15+00:00",
+   "checked": "2026-12-06T13:45:57+00:00",
    "new": 0,
    "seen": 25
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-06T01:49:15+00:00",
-   "new": 1,
+   "checked": "2026-12-06T13:45:58+00:00",
+   "new": 3,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-06T01:49:18+00:00",
+   "checked": "2026-12-06T13:46:11+00:00",
    "new": 0,
    "seen": 8
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-06T01:49:20+00:00",
+   "checked": "2026-12-06T13:46:13+00:00",
    "new": 0,
-   "seen": 8
+   "seen": 5
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-06T01:49:20+00:00",
-   "new": 1,
+   "checked": "2026-12-06T13:46:13+00:00",
+   "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-06T01:49:21+00:00",
+   "checked": "2026-12-06T13:46:14+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-06T01:49:22+00:00",
+   "checked": "2026-12-06T13:46:14+00:00",
    "new": 0,
    "seen": 32
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-06T01:49:22+00:00",
+   "checked": "2026-12-06T13:46:15+00:00",
    "new": 0,
    "seen": 37
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-06T01:49:25+00:00",
+   "checked": "2026-12-06T13:46:25+00:00",
    "new": 0,
-   "seen": 56
+   "seen": 36
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-06T01:49:26+00:00",
-   "new": 3,
+   "checked": "2026-12-06T13:46:28+00:00",
+   "new": 8,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-06T01:49:29+00:00",
+   "checked": "2026-12-06T13:46:35+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-06T01:49:33+00:00",
+   "checked": "2026-12-06T13:46:44+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-06T01:49:36+00:00",
+   "checked": "2026-12-06T13:46:53+00:00",
    "new": 0,
    "seen": 2
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-06T01:49:40+00:00",
+   "checked": "2026-12-06T13:46:59+00:00",
    "new": 0,
-   "seen": 51
+   "seen": 4
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-06T01:49:45+00:00",
+   "checked": "2026-12-06T13:47:07+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-06T01:49:47+00:00",
+   "checked": "2026-12-06T13:47:09+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-06T01:49:47+00:00"
+ "updated": "2026-12-06T13:47:09+00:00"
 }
