@@ -20003,219 +20003,305 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-05"
+  },
+  "35f1cb5c569e": {
+   "doi": "",
+   "title": "DP22252 Polarizing Effects of Political Propaganda",
+   "authors": [
+    "Giampaolo Bonomi",
+    "Guido Tabellini"
+   ],
+   "abstract": "We show that race-related advertising generates partisan sorting of whites vs non-whites and polarizes the two groups across several policy domains. First, we derive this prediction in a model where race salience affects political identities. Next, we match CES survey data with political ads televised over 2006-2020 and compare residents of adjacent counties across media-market boundaries. Higher exposure to race ads makes non-whites more likely to identify as Democrats, and more progressive on affirmative action, government spending, abortion, gun control, immigration and gay marriage, relative to whites. Realignments are larger on issues where baseline party disagreement is larger, as predicted by the theory.",
+   "url": "https://cepr.org/publications/dp22252",
+   "published": "2026-12-05",
+   "id": "35f1cb5c569e",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-05"
+  },
+  "3cae19978898": {
+   "doi": "",
+   "title": "Sudden stops, steady remittances: Migrant transfers as crisis insurance",
+   "authors": [
+    "Jafet Baca",
+    "Justin S. Eloriaga"
+   ],
+   "abstract": "Remittances to low- and middle-income countries now dwarf official aid, yet the channels through which they flow are becoming more costly and more contested. This column uses data on 160 remittance-receiving economies between 1980 and 2022 to ask whether these transfers act as insurance when foreign capital suddenly withdraws. Economies with greater remittance exposure lose substantially less output in sudden stops. Remittances appear most valuable when market financing disappears, and the stability of remittance channels merits study alongside conventional external buffers.",
+   "url": "https://cepr.org/voxeu/columns/sudden-stops-steady-remittances-migrant-transfers-crisis-insurance",
+   "published": "2026-12-06",
+   "id": "3cae19978898",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-05"
+  },
+  "461b2d83efcc": {
+   "doi": "10.1038/s41467-026-79888-6",
+   "title": "Computational vibrational spectroscopy identifies the bond asymmetry in hexagonal diamond",
+   "authors": [
+    "Li Zhu"
+   ],
+   "abstract": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-79888-6 The bond lengths in hexagonal diamond have been disputed. Here the author uses first-principles lattice dynamics to show that its Raman spectrum gauges the axial bond, and inverting published spectra finds it is 24 mÅ longer than the basal bond.",
+   "url": "https://www.nature.com/articles/s41467-026-79888-6",
+   "published": "2026-12-05",
+   "id": "461b2d83efcc",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-05"
+  },
+  "74a0dcd90111": {
+   "doi": "10.1038/s41467-026-79948-x",
+   "title": "Neuronal coupling of CG and non-CG DNA methylation is an evolutionarily conserved mechanism linking aging, development, and synaptic function",
+   "authors": [
+    "Alejandro González-Ramón",
+    "Matthew A. Kocher",
+    "Raúl F. Pérez",
+    "Agustín F. Fernández",
+    "Mario F. Fraga",
+    "Jose V. Sanchez-Mut"
+   ],
+   "abstract": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-79948-x Aging is associated with widespread epigenetic changes in the brain, but the mechanisms underlying these changes remain unclear. Here, the authors identify an evolutionarily conserved coupling between CG and non‑CG DNA methylation that strengthens with age and is linked to opposing patterns of gene expression in developmental and neuronal pathways.",
+   "url": "https://www.nature.com/articles/s41467-026-79948-x",
+   "published": "2026-12-05",
+   "id": "74a0dcd90111",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-05"
+  },
+  "9e5e584cb2d8": {
+   "doi": "10.1038/s41467-026-79748-3",
+   "title": "Foundation model-powered computer-aided multi-task histopathological diagnosis for female breast cancer in an international multicenter study",
+   "authors": [
+    "Xu Chen",
+    "Yuxin Wu",
+    "Tingting Xie",
+    "Yuchuan Guo",
+    "Yanquan Lv",
+    "Anant Madabhushi",
+    "Xiujuan Lei",
+    "Zaiyi Liu",
+    "Peng Gao",
+    "Cheng Lu"
+   ],
+   "abstract": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-79748-3 The current artificial intelligence (AI) assisted breast cancer (BCa) diagnosis lack adequate validation for practical clinical implementation. In here, the authors show that BCa Computer-aided Diagnosis (BCaCAD) System could improve diagnostic performance and reduce misdiagnosis in patients with BCa.",
+   "url": "https://www.nature.com/articles/s41467-026-79748-3",
+   "published": "2026-12-05",
+   "id": "9e5e584cb2d8",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-05"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-05T17:19:37+00:00",
+   "checked": "2026-12-06T01:48:04+00:00",
    "new": 0,
    "seen": 12
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-05T17:19:42+00:00",
+   "checked": "2026-12-06T01:48:09+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-05T17:19:47+00:00",
+   "checked": "2026-12-06T01:48:13+00:00",
    "new": 0,
    "seen": 2
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-05T17:19:53+00:00",
+   "checked": "2026-12-06T01:48:17+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-05T17:19:59+00:00",
+   "checked": "2026-12-06T01:48:20+00:00",
    "new": 0,
    "seen": 1
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-05T17:20:06+00:00",
+   "checked": "2026-12-06T01:48:24+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-05T17:20:12+00:00",
+   "checked": "2026-12-06T01:48:28+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-05T17:20:17+00:00",
+   "checked": "2026-12-06T01:48:32+00:00",
    "new": 0,
    "seen": 2
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-05T17:20:22+00:00",
+   "checked": "2026-12-06T01:48:35+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-05T17:20:26+00:00",
+   "checked": "2026-12-06T01:48:39+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-05T17:20:32+00:00",
+   "checked": "2026-12-06T01:48:43+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-05T17:20:41+00:00",
+   "checked": "2026-12-06T01:48:46+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-05T17:20:46+00:00",
+   "checked": "2026-12-06T01:48:50+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-05T17:20:52+00:00",
+   "checked": "2026-12-06T01:48:54+00:00",
    "new": 0,
    "seen": 31
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-05T17:20:58+00:00",
+   "checked": "2026-12-06T01:48:58+00:00",
    "new": 0,
    "seen": 82
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-05T17:21:04+00:00",
+   "checked": "2026-12-06T01:49:02+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-05T17:21:09+00:00",
+   "checked": "2026-12-06T01:49:05+00:00",
    "new": 0,
    "seen": 1
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-05T17:21:14+00:00",
+   "checked": "2026-12-06T01:49:09+00:00",
    "new": 0,
    "seen": 39
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-05T17:21:19+00:00",
+   "checked": "2026-12-06T01:49:13+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-05T17:21:21+00:00",
+   "checked": "2026-12-06T01:49:15+00:00",
    "new": 0,
    "seen": 25
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-05T17:21:22+00:00",
+   "checked": "2026-12-06T01:49:15+00:00",
    "new": 1,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-05T17:21:25+00:00",
+   "checked": "2026-12-06T01:49:18+00:00",
    "new": 0,
    "seen": 8
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-05T17:21:26+00:00",
+   "checked": "2026-12-06T01:49:20+00:00",
    "new": 0,
    "seen": 8
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-05T17:21:27+00:00",
-   "new": 0,
+   "checked": "2026-12-06T01:49:20+00:00",
+   "new": 1,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-05T17:21:27+00:00",
+   "checked": "2026-12-06T01:49:21+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-05T17:21:28+00:00",
+   "checked": "2026-12-06T01:49:22+00:00",
    "new": 0,
    "seen": 32
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-05T17:21:28+00:00",
+   "checked": "2026-12-06T01:49:22+00:00",
    "new": 0,
    "seen": 37
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-05T17:21:32+00:00",
+   "checked": "2026-12-06T01:49:25+00:00",
    "new": 0,
    "seen": 56
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-05T17:21:35+00:00",
-   "new": 4,
+   "checked": "2026-12-06T01:49:26+00:00",
+   "new": 3,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-05T17:21:38+00:00",
+   "checked": "2026-12-06T01:49:29+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-05T17:21:42+00:00",
+   "checked": "2026-12-06T01:49:33+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-05T17:21:46+00:00",
+   "checked": "2026-12-06T01:49:36+00:00",
    "new": 0,
    "seen": 2
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-05T17:21:51+00:00",
+   "checked": "2026-12-06T01:49:40+00:00",
    "new": 0,
    "seen": 51
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-05T17:21:54+00:00",
+   "checked": "2026-12-06T01:49:45+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-05T17:21:56+00:00",
+   "checked": "2026-12-06T01:49:47+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-05T17:21:56+00:00"
+ "updated": "2026-12-06T01:49:47+00:00"
 }
