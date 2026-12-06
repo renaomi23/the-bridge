@@ -20273,219 +20273,236 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-06"
+  },
+  "032541ae6d42": {
+   "doi": "",
+   "title": "DP22256 Unequal Connections: Segregation, Friendship Networks and Racial Labor Market Gaps",
+   "authors": [
+    "Effrosyni Adamopoulou",
+    "Tristany Armangué-Jubert",
+    "Nezih Guner",
+    "Alessandro Ruggieri"
+   ],
+   "abstract": "We study how friendship networks contribute to racial labor market gaps in the United States. Blacks report fewer close friends than Whites, and this gap is larger in more residentially segregated states. Smaller networks tend to be more racially homophilous, particularly among Blacks. Across states, larger racial friendship gaps are associated with larger Black disadvantages in unemployment rates and duration. We use this evidence to discipline an equilibrium search model of costly network formation and job referrals, calibrated to state-level labor markets. Reducing cross-race friendship barriers to those of the least segregated state in our sample lowers Black unemployment by 1.5 percentage points, closing about 30 percent of the racial unemployment gap, and increases Black workers’ residual wages by 0.9 percent, closing almost one-fifth of the residual wage gap. The gains arise mainly from network expansion, which improves Black workers’ access to job leads and strengthens their outside options in wage bargaining. An endogenous increase in networking effort amplifies these gains.",
+   "url": "https://cepr.org/publications/dp22256",
+   "published": "2026-12-06",
+   "id": "032541ae6d42",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-06"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-06T13:43:43+00:00",
+   "checked": "2026-12-06T22:50:36+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-06T13:43:49+00:00",
+   "checked": "2026-12-06T22:50:41+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-06T13:43:56+00:00",
+   "checked": "2026-12-06T22:50:45+00:00",
    "new": 0,
    "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-06T13:44:06+00:00",
+   "checked": "2026-12-06T22:50:49+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-06T13:44:14+00:00",
+   "checked": "2026-12-06T22:50:52+00:00",
    "new": 0,
    "seen": 0
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-06T13:44:21+00:00",
+   "checked": "2026-12-06T22:50:56+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-06T13:44:27+00:00",
+   "checked": "2026-12-06T22:51:00+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-06T13:44:36+00:00",
+   "checked": "2026-12-06T22:51:04+00:00",
    "new": 0,
    "seen": 2
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-06T13:44:42+00:00",
+   "checked": "2026-12-06T22:51:07+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-06T13:44:48+00:00",
+   "checked": "2026-12-06T22:51:11+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-06T13:44:54+00:00",
+   "checked": "2026-12-06T22:51:15+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-06T13:45:00+00:00",
+   "checked": "2026-12-06T22:51:18+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-06T13:45:10+00:00",
+   "checked": "2026-12-06T22:51:22+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-06T13:45:18+00:00",
+   "checked": "2026-12-06T22:51:25+00:00",
    "new": 0,
    "seen": 19
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-06T13:45:26+00:00",
+   "checked": "2026-12-06T22:51:29+00:00",
    "new": 0,
    "seen": 82
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-06T13:45:32+00:00",
+   "checked": "2026-12-06T22:51:33+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-06T13:45:39+00:00",
+   "checked": "2026-12-06T22:51:36+00:00",
    "new": 0,
    "seen": 1
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-06T13:45:47+00:00",
+   "checked": "2026-12-06T22:51:40+00:00",
    "new": 0,
    "seen": 2
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-06T13:45:56+00:00",
+   "checked": "2026-12-06T22:51:43+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-06T13:45:57+00:00",
+   "checked": "2026-12-06T22:51:46+00:00",
    "new": 0,
    "seen": 25
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-06T13:45:58+00:00",
-   "new": 3,
+   "checked": "2026-12-06T22:51:47+00:00",
+   "new": 1,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-06T13:46:11+00:00",
+   "checked": "2026-12-06T22:51:49+00:00",
    "new": 0,
    "seen": 8
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-06T13:46:13+00:00",
+   "checked": "2026-12-06T22:51:51+00:00",
    "new": 0,
    "seen": 5
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-06T13:46:13+00:00",
+   "checked": "2026-12-06T22:51:52+00:00",
    "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-06T13:46:14+00:00",
+   "checked": "2026-12-06T22:51:52+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-06T13:46:14+00:00",
+   "checked": "2026-12-06T22:51:52+00:00",
    "new": 0,
    "seen": 32
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-06T13:46:15+00:00",
+   "checked": "2026-12-06T22:51:53+00:00",
    "new": 0,
    "seen": 37
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-06T13:46:25+00:00",
+   "checked": "2026-12-06T22:51:57+00:00",
    "new": 0,
    "seen": 36
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-06T13:46:28+00:00",
-   "new": 8,
+   "checked": "2026-12-06T22:51:59+00:00",
+   "new": 0,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-06T13:46:35+00:00",
+   "checked": "2026-12-06T22:52:02+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-06T13:46:44+00:00",
+   "checked": "2026-12-06T22:52:06+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-06T13:46:53+00:00",
+   "checked": "2026-12-06T22:52:10+00:00",
    "new": 0,
    "seen": 2
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-06T13:46:59+00:00",
+   "checked": "2026-12-06T22:52:13+00:00",
    "new": 0,
    "seen": 4
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-06T13:47:07+00:00",
+   "checked": "2026-12-06T22:52:17+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-06T13:47:09+00:00",
+   "checked": "2026-12-06T22:52:18+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-06T13:47:09+00:00"
+ "updated": "2026-12-06T22:52:19+00:00"
 }
