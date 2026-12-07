@@ -1,0 +1,34 @@
+{
+ "id": "30bb55a66605",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1038/s41467-026-80141-3",
+  "title": "Directly harvesting atmospheric ppm-level NO 2 into electricity",
+  "authors": [
+   "Jin Zhou",
+   "Qiangqiang Wang",
+   "Da Liu",
+   "Yufei He",
+   "Runhan Niu",
+   "Xinqiang Wang",
+   "Wengang Cui",
+   "Wenping Sun",
+   "Mingxia Gao",
+   "Xuebin Yu",
+   "Dalin Sun",
+   "Renbing Wu"
+  ],
+  "abstract": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-80141-3 Converting air pollutants into usable energy is a compelling but difficult goal. Here, authors develop a module that uses a zinc based organic electrode to chemically capture NO2 and convert it into electrical energy at concentrations as low as 0.4 ppm.",
+  "url": "https://www.nature.com/articles/s41467-026-80141-3",
+  "published": "2026-12-05",
+  "id": "30bb55a66605",
+  "source": "ncomms",
+  "group": "sci",
+  "first_seen": "2026-12-05"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-07",
+ "written_at": "2026-12-07T08:40:49+00:00"
+}

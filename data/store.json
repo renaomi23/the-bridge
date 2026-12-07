@@ -20290,219 +20290,696 @@
    "source": "cepr",
    "group": "wp",
    "first_seen": "2026-12-06"
+  },
+  "e5e00d191199": {
+   "doi": "",
+   "title": "The Innovation Engel Curve -- by Vasco M. Carvalho, Nir Jaimovich, Sergio Rebelo",
+   "authors": [],
+   "abstract": "Linking U.S. household purchases to firms’ sales and patent records, we find that firms deriving a disproportionate share of their revenue from affluent households are less innovation-intensive than firms serving broader markets. We incorporate this pattern into a general equilibrium model to quantify how income concentration affects growth and welfare. When AI raises research productivity but concentrates income gains at the top, weaker demand for mass-market products can offset or reverse the growth gains from higher research productivity. Even when growth and aggregate welfare rise, households outside the top group can be worse off.",
+   "url": "https://www.nber.org/papers/w35995#fromrss",
+   "published": null,
+   "id": "e5e00d191199",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "b2f4eb2f4e02": {
+   "doi": "",
+   "title": "Misallocation in Differentiated Product Markets: Evidence from Collusion under Uniform Pricing -- by Daniel V. Chaves, Robert Clark, Marco Duarte, Jean-François Houde",
+   "authors": [],
+   "abstract": "We develop a method to quantify misallocation from collusion, accounting for demand-side frictions using a novel model of spatial differentiation. By estimating a non-cooperative equilibrium model, we recover marginal costs and decompose inefficiencies due to collusion versus other frictions. We apply this to Quebec City’s retail gasoline market, which transitioned to uniform-price collusion. We show that colluding on a common focal price causes substantial misallocation, accounting for 80\\% of allocative efficiency gains from marginal-cost pricing. Measures ignoring demand-side frictions overstate collusion’s effect by a factor of eight. Finally, uniform-price collusion introduces dynamic inefficiencies by maintaining excess capacity and reducing investment.",
+   "url": "https://www.nber.org/papers/w36086#fromrss",
+   "published": null,
+   "id": "b2f4eb2f4e02",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "f45d945b7368": {
+   "doi": "",
+   "title": "Optimal Immigration and Long-Run Growth -- by Andrew B. Abel, Stavros Panageas",
+   "authors": [],
+   "abstract": "We introduce immigration into an overlapping-generations growth model. A planner chooses the rate of immigration to maximize the utility of a representative native consumer in the steady state, subject to providing each immigrant with a threshold level of utility. We derive a sufficient condition for the optimal immigration rate to be positive, identifying the components of the marginal cost and marginal benefit of immigration. The planner’s optimal steady state can be implemented in a competitive economy using a fiscal package that taxes (or subsidizes) entry by immigrants and consumption by all residents, along with government bonds.",
+   "url": "https://www.nber.org/papers/w36087#fromrss",
+   "published": null,
+   "id": "f45d945b7368",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "562e69018126": {
+   "doi": "",
+   "title": "Where It All Begins: Eurodollars and International Monetary Policy Transmission under Bretton Woods -- by Guillaume Bazot, Eric Monnet, Matthias Morys",
+   "authors": [],
+   "abstract": "The origins of modern financial globalization are often traced to the emergence of the Eurodollar market in the 1960s, but its implications for monetary policy under Bretton Woods remain unclear. This paper revisits international monetary transmission between 1948 and 1971 using a new monthly series of exogenous U.S. monetary policy shocks based on unanticipated daily changes in the Fed discount rate. We show that U.S. monetary tightening strongly affected U.S. inflation, output, and unemployment, while attracting capital inflows primarily through borrowing Eurodollars from the foreign branches of U.S. banks. After the restoration of current account convertibility in 1958, U.S. monetary shocks also increased Eurodollar and foreign interest rates, pointing to growing international financial integration. However, they had no significant effects on foreign output or credit, suggesting that domestic financial regulation and market segmentation continued to insulate Japanese and European economies from international shocks despite the expansion of offshore dollar markets.",
+   "url": "https://www.nber.org/papers/w36088#fromrss",
+   "published": null,
+   "id": "562e69018126",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "34b7e9ab8c1a": {
+   "doi": "",
+   "title": "Structural Macroeconomics with AI Agents -- by Antonio Coppola, Andreas Schaab",
+   "authors": [],
+   "abstract": "We propose a method for estimating and simulating dynamic structural models in which the rational-expectations decision rule is replaced by the forward pass of a pre-trained large language model. We consider a calibrated two-asset life-cycle model of consumption and saving with unemployment risk. We hold the economic environment and estimation targets strictly fixed, while replacing the optimizing policy of a rational household with that of a frozen, pre-trained language model, which we call an AI agent. We benchmark the resulting estimation against the model’s rational-expectations solution. Frontier language models match standard life-cycle and cross-sectional untargeted moments, while jointly reproducing a set of empirical consumption puzzles that the rational benchmark misses. These include the spending cliff at unemployment-benefit exhaustion, large marginal propensities to consume out of large windfalls, excess sensitivity to anticipated payments, source-dependence of consumption behavior, and widespread pre-retirement withdrawals from retirement accounts. We show that AI agents are able to match these empirical regularities simultaneously in a single calibrated economy disciplined only by static balance-sheet moments, with no parameters or prompts fit to any of the spending responses. We apply the model to evaluate counterfactual reforms to the design of social insurance, a setting where the rational model’s poor empirical fit to the governing empirical moments limits its applicability.",
+   "url": "https://www.nber.org/papers/w36089#fromrss",
+   "published": null,
+   "id": "34b7e9ab8c1a",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "5b6afb0bf66f": {
+   "doi": "",
+   "title": "Equality of Opportunity vs Equality of Outcomes: A Theory of Optimal Predistribution -- by Raj Chetty, Henrik Kleven, Damián Vergara, Danny Yagan",
+   "authors": [],
+   "abstract": "We generalize the Mirrleesian framework to incorporate two features central to public policy debates: (i) the use of “predistributive” policies, such as public education, that reduce inequality before individuals enter the labor market and (ii) social preferences for equality of opportunity. In our model, income inequality arises from heterogeneity in two dimensions: preferences for work and family background. The government accepts inequality arising from preferences, but seeks to offset inequality arising from family background. Taxes and transfers redistribute income regardless of the source of income differences, whereas predistributive policies affect skills based solely on family background. We derive simple policy rules in terms of estimable parameters, providing a normative framework for interpreting the empirical literature on economic mobility. Governments optimally place greater weight on predistribution relative to redistribution when the earnings elasticity with respect to taxes is large and when the earnings elasticity with respect to education is large. Predistribution is also favored when income inequality is driven primarily by preference heterogeneity, because predistribution targets background disadvantage while preserving preference-driven differences. Calibrations based on existing empirical estimates suggest that, relative to the Mirrleesian benchmark, optimal policy is more progressive overall, but the tax and transfer system is less progressive.",
+   "url": "https://www.nber.org/papers/w36090#fromrss",
+   "published": null,
+   "id": "5b6afb0bf66f",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "e3183bd5e483": {
+   "doi": "",
+   "title": "Climate Risk in Dynamic Spatial Equilibrium -- by Adrien Bilal, Santiago Franco, Esteban Rossi-Hansberg",
+   "authors": [],
+   "abstract": "We study the economic implications, over time and space, of the aggregate and local risks arising from climate change. We develop a dynamic spatial model of the U.S. economy disaggregated at the county level that features costly forward-looking migration and capital investment decisions, aggregate risk due to uncertain warming trajectories, and local risk due to uncertain exposure to extreme weather. We achieve tractability by leveraging the ‘Master Equation’ representation of the economy. We estimate structural elasticities and county-level damage functions by matching reduced-form estimates linking population, income, and investment to coastal storms and heat waves. We compare two market structures: island capitalists who hold only local capital, and diversified capitalists who hold capital everywhere. Three lessons emerge. Local risk from shifting weather distributions is far larger than aggregate risk from uncertain warming paths in any given year, although the persistence of aggregate risk makes their lifetime costs comparable for exposed investors. Equilibrium responses of capital prices and diversification insure investors against most of this risk. As a result, the welfare cost of climate risk is small relative to the cost of the warming trend itself.",
+   "url": "https://www.nber.org/papers/w36091#fromrss",
+   "published": null,
+   "id": "e3183bd5e483",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "749e38c62d9d": {
+   "doi": "",
+   "title": "Do Information Sharing Platforms Facilitate Coordination? Evidence from the Collapse of a Cartel -- by Robert Clark, Jean-François Houde",
+   "authors": [],
+   "abstract": "Platforms aggregating sales data face growing scrutiny, yet their effects on collusion and efficiency remain ambiguous. We study Québec’s gasoline industry, where cartels operated until the Competition Bureau’s 2006 investigation, while a market-intelligence provider collected stations’ sales volumes. We model how volume reports complement communication and derive a revealed-preference test: participation should decline when collusion collapses if reports facilitate coordination. Participation fell 13 percentage points but persisted, suggesting both efficiency and collusive value. Volume shifted toward neighborhoods where stations stopped sharing, consistent with more aggressive pricing. We conclude that even passive platforms can facilitate collusion with granular and timely data.",
+   "url": "https://www.nber.org/papers/w36092#fromrss",
+   "published": null,
+   "id": "749e38c62d9d",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "c0513de2d1f0": {
+   "doi": "",
+   "title": "The Rise of the Contract Workforce in U.S. Manufacturing -- by Matthew Dey, Susan N. Houseman",
+   "authors": [],
+   "abstract": "Research on labor market issues often relies on employment measures that capture only the direct-hire employees of firms. Although prior studies have pointed to high levels of contract labor in some sectors, lack of data has hampered research into the size of this workforce and its broader implications for workers and labor market analyses. We help fill this data gap with a study of contract workers in U.S. manufacturing. Using microdata from the Occupational Employment and Wage Statistics program and the Quarterly Census of Employment and Wages, we develop a new method for imputing staffing services workers in core manufacturing occupations to detailed industries by occupation, area, and year. We estimate that the share of contract workers in manufacturing’s core occupations rose from 1.7 percent in 1990 to 5.4 percent in 1997. The contract share continued to grow in the 2000s, even as direct-hire employment in manufacturing declined sharply, peaking at 10.0 percent in 2015. The shift to contract workers can explain 22 percent of the employment decline in core manufacturing jobs from 1990 to 2018 and 10 percent of the decline from 1997 to 2018. We find that the share of contract use varies considerably across industries and areas.",
+   "url": "https://www.nber.org/papers/w36093#fromrss",
+   "published": null,
+   "id": "c0513de2d1f0",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "a08e9a21fa6f": {
+   "doi": "",
+   "title": "Unafraid and Underpaid: Occupational Choice When Workers Disagree About AI -- by Joshua S. Gans, Peter Landry",
+   "authors": [],
+   "abstract": "Training for an occupation pays off only if AI does not take its work first. We extend Mincer's occupational choice model so that AI takes an occupation's premium at a rate rising with its pay, and workers may misjudge AI's pace. Workers who share an underestimate of AI accept less pay, leaving them underpaid, slowing automation, and keeping open occupations that would otherwise close, while overestimation can have the opposite effects. When workers disagree, the most optimistic train, choosing the most exposed occupations, so pay can reflect underestimation even where fear is widespread. Pay reveals entrants' relative beliefs; only realised losses reveal whether they underestimate AI.",
+   "url": "https://www.nber.org/papers/w36094#fromrss",
+   "published": null,
+   "id": "a08e9a21fa6f",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "0fe8bd4f95aa": {
+   "doi": "",
+   "title": "Skills That Pay: The Differential Returns to Academic Achievement -- by Cameron Conrad, Nolan G. Pope, George W. Zuo",
+   "authors": [],
+   "abstract": "Schools devote thousands of instructional hours to different subjects, but without evidence on how achievement in each subject influences long-run outcomes, policymakers cannot optimally allocate students’ time. Using linked Maryland administrative data, we show that achievement in different K-12 subjects predicts adult outcomes very differently. A one standard deviation increase in math scores predicts $8,100 higher annual earnings at ages 29-32, nearly four times the $2,200 gradient for English, although both predict college completion. Degree attainment and field explain most of the English earnings gradient but only about half of the math gradient. Within subjects, applied reasoning skills such as mathematical modeling and writing predict earnings more strongly than content knowledge. Math and English act as substitutes for early milestones but as complements for BA completion and earnings.",
+   "url": "https://www.nber.org/papers/w36095#fromrss",
+   "published": null,
+   "id": "0fe8bd4f95aa",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "069051637289": {
+   "doi": "",
+   "title": "Not All Bids Are Equal: Racial Gaps in the Housing Market -- by Zach Babat, Jonathan Goodman, Lu Han, Christopher Timmins",
+   "authors": [],
+   "abstract": "We study racial disparities in the acceptance of purchase offers for single-family homes using records of winning and losing bids in the Denver and Colorado Springs metropolitan areas from 2014 to 2024. Comparing offers for the same listing and conditioning on price, financing, contract terms, and buyer-agent fixed effects, we estimate that Asian, Black, and Hispanic bidders are 3.5, 4.1, and 4.3 percentage points less likely, respectively, to win than comparable white bidders. A conditional logit model estimated on sales by individual sellers implies bid-equivalent penalties of 1.1-1.6 percent. The estimated penalties are larger for listings with more bidders and in faster-moving markets, consistent with stronger seller alternatives expanding the scope for non-price considerations. The estimated penalties also vary with seller and neighborhood characteristics. These findings identify offer acceptance as an important margin of racial disparity in access to homeownership.",
+   "url": "https://www.nber.org/papers/w36096#fromrss",
+   "published": null,
+   "id": "069051637289",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "95521f52dfb1": {
+   "doi": "",
+   "title": "The Rate of Return on an Investment to Eliminate Hepatitis C in the U.S. -- by Tomas J. Philipson, Deyu Zhang, Shumaila Abbasi, Qi Zhao, Katherine J. Kosch, Manish Mittal",
+   "authors": [],
+   "abstract": "This paper evaluates the net present value of an investment in eliminating the hepatitis C virus (HCV) in the United States. We construct 35-year projections of HCV-related medical costs and disease burden. We monetize avoided health losses and reductions in treatment and prevention expenditures under a counterfactual elimination scenario and compare these benefits to the investment costs required to achieve elimination. A ten-year national elimination program requiring approximately $134 billion would generate an estimated $23.7 trillion in societal value over 35 years, or roughly $677 billion in societal benefit each year. We find that every dollar invested returns about $142 in present value at a discount rate of 3% and $109 at a discount rate of 10%. A large part of the value is approximately 37 million life-years saved, corresponding to $22 trillion in monetized health gains as valued by federal government metrics. Part of the health gain is that HCV elimination also produces substantial spillover value for the transplant system by reallocating 88,043 liver transplants, or 2,516 per year, and creating approximately 21,000 additional transplantable organs, comparable to reducing the current U.S. waiting list by 18.8%. We find that a small share of the total value accrues to manufacturers delivering the innovative medicines: approximately 0.47% of the total value created, or $3.2 billion per year averaged over the 35-year horizon. These findings indicate that evaluations focused solely on near-term public spending substantially understate the economic case for HCV elimination. Incorporating comprehensive social value may better inform federal and state policy decisions and support evidence-based investments in disease elimination programs.",
+   "url": "https://www.nber.org/papers/w36097#fromrss",
+   "published": null,
+   "id": "95521f52dfb1",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "dcd89672072f": {
+   "doi": "",
+   "title": "Do Firm Effects Add Up? -- by Xun Huang, Thibaut Lamadon, Magne Mogstad, Daniel Wilhelm, Azeem Shaikh",
+   "authors": [],
+   "abstract": "Empirical studies often use panel data to regress the wages paid to workers on fixed effects for the identities of the workers and the firms in which they work. Despite the ubiquity of these regressions, the appropriate interpretation of the resulting firm effect estimates remains elusive. We provide necessary and sufficient conditions for firm effect estimates to accurately describe the wage changes that accompany the mobility of workers between firms. We also show the additional assumptions needed for firm effects estimates to be interpreted as the causal wage effects of a randomly drawn worker moving between firms. These additional assumptions do not have testable implications, in contrast to the conditions needed for the estimates to be interpreted descriptively. The key to deriving these results is to show how firm effect estimates add up: the firm effect contrast for any pair of origin and destination firms first sums the wage changes of moving between firms within paths starting at the origin firms and ending in the destination firm, and then takes a positively weighted average of these sums across paths. The paths will generally involve firms other than the origin and destination firms, and these intermediate firms may differ systematically and so can the workers moving between them. As a result, the conditions needed for the firm effects to be interpreted descriptively or causally are likely to fail. We therefore propose alternative estimators that can be given the same descriptive or causal interpretation under weaker conditions. We use Italian employer-employee data to show the empirical relevance of our theoretical results. This analysis examines several prominent conclusions about firm effects and their dispersion.",
+   "url": "https://www.nber.org/papers/w36098#fromrss",
+   "published": null,
+   "id": "dcd89672072f",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "6296e5caf7e6": {
+   "doi": "",
+   "title": "The Limits of Capital: Grant and Loan Experiments with an Anti-Poverty Program in Uganda -- by Lasse Brune, Kim Fe Cramer, Dean Karlan, Natalia Seimel, Christopher R. Udry",
+   "authors": [],
+   "abstract": "We study the shape of returns to capital by randomly varying lump-sum grant size within a Ugandan multi-faceted anti-poverty program. The small grants program substantially raises consumption, productive assets, and well-being, but a threefold larger grant adds little beyond modest asset accumulation. This is true whether granted to individuals or to a community loan fund designed to generate more efficient capital allocation. Groups allocate loans to members with higher program returns, but not with higher marginal returns to capital. A cross-randomized market-development intervention raises program returns and thus supports an interpretation that complementary inputs, not capital, bind at the margin.",
+   "url": "https://www.nber.org/papers/w36099#fromrss",
+   "published": null,
+   "id": "6296e5caf7e6",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "d2f5e53b8767": {
+   "doi": "",
+   "title": "Social Security Math and Modeling: A Primer for Economists -- by Kent Smetters",
+   "authors": [],
+   "abstract": "Renewed interest in Social Security motivates this comprehensive primer for public economists. Topics include accounting metrics, lifetime incidence, microfoundations of macro responses, policy equivalencies, welfare, the role of missing insurance markets, and political economy. I show analytically that standard “headline” accounting measures, including the long-run actuarial balance, convey little economic information while less prominent “appendix” measures of open- and closed-group obligations capture transversality and capital effects. Household saving responses to pay-as-you-go (PAYG) financing and reform are algebraically bounded. The classic intergenerational zero-sum result is extended to elastic labor supply. Despite this, I give an example of Pareto-improving privatization as well as a condition ruling out such gains. Without fairly priced private annuities, the disposition of non-annuitized assets at death determines whether PAYG raises or lowers stationary welfare. Common trust fund equity proposals cost future generations more, after adjusting for risk, than raising payroll taxes today. A median voter generally supports continuing actuarially unfair PAYG but may selfishly favor efficient education spending on the next generation. Some reforms are not time consistent under standard trigger strategies, so their savings projected today may not materialize.",
+   "url": "https://www.nber.org/papers/w36100#fromrss",
+   "published": null,
+   "id": "d2f5e53b8767",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "06a2d77de1bb": {
+   "doi": "",
+   "title": "Pricing the Graduate Ladder: Years, Degrees, and the Measured Return to Education -- by Sarah Turner",
+   "authors": [],
+   "abstract": "The canonical presentation of the human capital earnings function (HCEF, sometimes called the Mincer equation) as a regression of log wages on years of education is a foundational tool for studying the structure of wages and determinants of inequality. Even as the Census and CPS have recorded the highest degree held since 1990 and 1992, many presentations continue to rely on the years-of-attainment representation. Between 1992 and 2024, the share of adults ages 25 to 64 with graduate degrees increased from 8.0% to 15.3% (and from 5.4% to 12.8% among those ages 25 to 34), making this group an increasingly consequential part of the labor force, particularly at the top of the earnings distribution. From 1992–94 to 2022–24, the log wage premium over high school rose 6 log points for the BA and 10, 17, and 19 log points for master’s, professional, and doctoral degrees. These differential changes are not proportional to assigned years of education. Specifying educational attainment by earned credentials rather than by a linear function in years of schooling raises the share of the 1999–2001 to 2022–24 rise in the variance of log wages attributed to education prices from 38% to 47%. Differences of these magnitudes, combined with the existence of data series extending more than three decades, make the case for models and measurement specifying educational attainment in terms of degrees rather than years of attainment.",
+   "url": "https://www.nber.org/papers/w36101#fromrss",
+   "published": null,
+   "id": "06a2d77de1bb",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "7d3fcc680be1": {
+   "doi": "",
+   "title": "Relationships and Responsibility -- by Laura E. Boudreau, Julia Cajal-Grossi, Canyon Can, Rocco Macchiavello",
+   "authors": [],
+   "abstract": "Do long-term sourcing relationships in global supply chains protect workers from economic shocks? Studying order cancellations during Covid-19 in Bangladesh’s garment sector, we find that buyers relying on long-term supplier relationships cut purchases as much as other buyers but provided more support and preserved more relationships. Employment remained stable at their suppliers but fell by 7-8% elsewhere. Their workers experienced better employment, income, savings, and health during and after the shock. A model clarifies how sourcing and employment relationships sustain each other and rationalizes these facts; this suggests that relational sourcing provides informal insurance to workers in global supply chains.",
+   "url": "https://www.nber.org/papers/w36102#fromrss",
+   "published": null,
+   "id": "7d3fcc680be1",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "85723c07a3f2": {
+   "doi": "",
+   "title": "Optimal Tariffs with Trade Dynamics -- by George A. Alessandria, Jiaxiaomei Ding, Shafaat Y. Khan, Carter B. Mix",
+   "authors": [],
+   "abstract": "We study how the dynamics of trade adjustment determine the optimal unilateral import tariff. The optimal tariff exploits a tariff-imposing country’s monopsony power on foreign exports. In a static model, that monopsony power is maximized with a tariff equal to the inverse of the foreign country’s export supply elasticity. But, when trade responds gradually to tariff changes, that export supply elasticity—and the imposing country’s monopsony power—also changes over time. We show both analytically and quantitatively that the optimal one-time tariff chosen by a government with full commitment depends on the full dynamic path of the foreign export supply elasticity and aggregate economy. If the government can commit to a path of tariffs, it chooses tariffs that start high and fall to a lower level over time to exploit the relative fixity of trade in the short run and lessen the long-run distortion. Finally, without commitment, there is a protectionism bias that leads the optimal tariff to primarily depend on the short-run foreign export supply elasticity.",
+   "url": "https://www.nber.org/papers/w36103#fromrss",
+   "published": null,
+   "id": "85723c07a3f2",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "03ba2a52c528": {
+   "doi": "",
+   "title": "Market Returns, Social Value, and the Direction of Innovation: Evidence from U.S. Biomedical R&D -- by Luis Cabral, Chiara Gardenghi, Deepak Hegde, Junrui Lin",
+   "authors": [],
+   "abstract": "What determines the direction of innovation when the organizations that fund it pursue different objectives? We study U.S. biomedical R&D, where a private sector maximizing expected returns and a public sector maximizing social health value face the same menu of diseases and choose how much to invest in each. We construct a new disease-year panel of 85 diseases spanning 2002–2019 and estimate how much each sector values different disease attributes when making investment decisions. We find that the two sectors build systematically different investment portfolios: both favor high-burden diseases, but only private activity responds to commercial attributes such as revenue potential and the existing science base. The sharpest difference is demographic: conditional on burden, scientific opportunity, and revenue potential, private investment is lower, and public funding is higher, for diseases that are relatively more common among Black Americans—a gap that lower revenue explains only in part, and that unequal access to clinical trials does not explain. We show that current public effort compensates the private shortfall only partially and unevenly across diseases. More broadly, whenever one sector values investment opportunities by private return and another by social value, their portfolios diverge and the public sector acts as a partial residual investor—a pattern that is not specific to health. We discuss the implications of our findings for pharmaceutical companies’ investment decisions, payers’ and insurers’ coverage strategies, and public agencies’ priority setting.",
+   "url": "https://www.nber.org/papers/w36104#fromrss",
+   "published": null,
+   "id": "03ba2a52c528",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "6a728d51057c": {
+   "doi": "",
+   "title": "A Theory of Strategic Sovereignty -- by Sultan Mehmood, Shahir Safi, Leonard Wantchekon",
+   "authors": [],
+   "abstract": "Foreign powers often intervene to weaken governments they oppose. Yet visible intervention can strengthen an incumbent’s political position at home without making citizens more supportive of it. We develop a theory of strategic sovereignty to explain this paradox. Citizens with domestic grievances care not only about whether political change occurs, but also about whether that change reflects their own objectives and remains under domestic control. We separate foreign intervention into its intensity, which weakens the regime materially, and its visibility, which determines how strongly the foreign power appears to own domestic political change. In a global game of regime change, citizens choose among protest, mobilization in defense of sovereignty, and inactivity, while their valuation of the incumbent remains fixed. Visible foreign ownership weakens the autonomy and appeal of domestic protest, moving citizens who continue to oppose the incumbent out of protest, making domestic replacement less likely without requiring greater alignment with the regime. More intervention strengthens the opposition when the sponsor claims no ownership and can weaken it when the claim is sufficiently visible. A foreign power can also choose more visible ownership than the domestic movement prefers. With costly repression, greater foreign visibility can also reduce both protest and repression while increasing incumbent survival. When the incumbent can negotiate a democratic exit, the same foreign support can promote democratization without a public ownership claim and impede it with one. Historical episodes from the Bay of Pigs, communist Albania, and contemporary Iran illustrate how foreign involvement can reshape the political meaning of domestic opposition even when underlying grievances remain unchanged. Foreign intervention can therefore weaken the state materially while weakening its domestic opposition politically.",
+   "url": "https://www.nber.org/papers/w36106#fromrss",
+   "published": null,
+   "id": "6a728d51057c",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "26710afef460": {
+   "doi": "",
+   "title": "The Returns to College(s): Evaluating College Value-Added -- by Jack Mountjoy, Brent R. Hickman",
+   "authors": [],
+   "abstract": "We empirically evaluate the prospects of credible value-added measures (VAMs) for individual U.S. colleges. Using linked administrative data spanning the state of Texas, we first estimate a variety of college-specific VAMs using the most prominent observational methods. We then use quasi-experimental enrollment variation from admission discontinuities to evaluate these VAMs. The most popular VAMs, which simply average the outcomes of students from each college, overpredict colleges’ causal impacts on degree completion and earnings by a factor of two. Regression-adjusted VAMs with typical controls like test scores and demographics overpredict degree gains, but accurately predict earnings gains. More stringent VAMs that incorporate application and admission controls accurately predict degree gains, but underpredict earnings gains, especially when comparing students admitted to the same schools. We find that such students who willingly decline a more selective admission offer tend to have unusually high earnings at their less selective choice, consistent with self-selection. These results provide new evidence on college VAM credibility and student selection into colleges.",
+   "url": "https://www.nber.org/papers/w36107#fromrss",
+   "published": null,
+   "id": "26710afef460",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "031805d7c158": {
+   "doi": "",
+   "title": "Interest Rate Caps, Corporate Lending, and Bank Market Power: Evidence from Bangladesh -- by Yusuke Kuroishi, Cameron LaPoint, Yuhei Miyauchi",
+   "authors": [],
+   "abstract": "Why is corporate credit expensive in developing economies? We study banks’ market power using Bangladesh’s 2009 lending rate cap and credit registry data. Using difference-in-differences designs with variation in pre-regulation branch-level interest rates, we find that a one-percentage-point cap-induced rate reduction increased outstanding corporate lending by 36% through increases in the number of loans and average loan balances. We find no statistically significant increase in measured portfolio risk and no pricing spillovers to other product segments. The findings are consistent with banks’ pricing power restricting corporate credit provision and highlight competition among banks as an important margin of financial development.",
+   "url": "https://www.nber.org/papers/w36108#fromrss",
+   "published": null,
+   "id": "031805d7c158",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "ff379fb96347": {
+   "doi": "",
+   "title": "Police can Improve Arrest Rates for Shootings: A Quasi-experimental Evaluation of the Denver FAST Unit -- by Anthony A. Braga, Philip J. Cook, Ajenai Clemmons, Lisa Barao, Aaron Chalfin, John MacDonald, Ben Struhl",
+   "authors": [],
+   "abstract": "For many years, arrest rates for nonfatal shootings in US cities have been disturbingly low, with recent estimates suggesting that only one-third of these incidents are cleared by arrest. In 2020, the Denver Police Department launched the Firearm Assault Shoot Team (FAST), a specialized unit tasked with investigating nonfatal shootings with the same urgency as homicides. We evaluate the impact of this organizational change on the likelihood that nonfatal shootings result in an arrest. We estimate the impact of the FAST unit on the frequency with which nonfatal shootings are cleared by arrest. Using data from the period spanning 2017-2023, we estimate that the FAST unit increased the arrest rate for nonfatal shootings by approximately 19 percentage points, from 26% to 45%. These results are robust to alternative identification strategies, multiple comparison groups – including other gun assaults, homicides and burglaries – and a battery of placebo tests. We also report evidence consistent with an important mechanism underlying these gains – FAST detectives carry sufficiently light caseloads to devote more time to developing witnesses and securing victim cooperation. Our findings suggest that specialized investigative units, coupled with manageable caseloads, can substantially improve clearance rates for nonfatal shootings.",
+   "url": "https://www.nber.org/papers/w36109#fromrss",
+   "published": null,
+   "id": "ff379fb96347",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "f22d0c5261d8": {
+   "doi": "",
+   "title": "Reference Points as Information -- by Mark Dean, Benjamin Enke, Thomas Graeber, Pietro Ortoleva",
+   "authors": [],
+   "abstract": "We develop a model of reference dependence based on the idea that reference points provide comparative information. When people are uncertain how much they value an option, they may still be able to tell whether it is better or worse than a reference point on each dimension, thus obtaining ordinal comparative information. We show that value uncertainty and comparative information generate familiar regularities such as thinking in gain-loss categories; avoiding losses; income targeting and bunching; a preference for advantages over tradeoffs; behavioral attenuation; simultaneous overreaction to small and underreaction to large changes; and---when allowing for caution regarding value uncertainty---the endowment effect. The model predicts that reference effects are generally most pronounced when value uncertainty is high and the reference point well-known. We also develop a theory of endogenous reference point formation in which the reference point is given by the option that delivers the most informative comparison for valuation. This yields several novel predictions, including when the reference point is determined by the status quo, expected outcomes, or similarity-based memory. Finally, we formulate a theory of endogenous choice bracketing, showing narrow brackets can be optimal when they produce sufficiently precise comparative information.",
+   "url": "https://www.nber.org/papers/w36110#fromrss",
+   "published": null,
+   "id": "f22d0c5261d8",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "2f42fea4490e": {
+   "doi": "",
+   "title": "When rates rise, debt structure matters: The floating rate channel in the euro area",
+   "authors": [
+    "Eeva Kerola",
+    "Olli-Matti Laine",
+    "Aleksi Paavola"
+   ],
+   "abstract": "The ECB’s rapid monetary tightening after 2022 raised borrowing costs across the euro area, but not equally to all firms. This column uses loan-level data to examine how firms’ exposure to floating-rate debt shaped their response to the tightening. The authors find that firms with high exposure to floating-rate loans reduced their investment-related borrowing significantly more than firms with predominantly fixed-rate debt. The effect is particularly pronounced for smaller firms and grows over time. They also find substantial differences across euro area countries, suggesting that national lending structures play an important role in determining how monetary policy is transmitted to firms.",
+   "url": "https://cepr.org/voxeu/columns/when-rates-rise-debt-structure-matters-floating-rate-channel-euro-area",
+   "published": "2026-12-07",
+   "id": "2f42fea4490e",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-07"
+  },
+  "f6fb2e1b1bfc": {
+   "doi": "10.1038/s41467-026-79897-5",
+   "title": "Nickel-catalyzed enantioselective C(sp 3 )-C(sp 3 ) cross-coupling of styrenyl aziridines with unactivated olefins",
+   "authors": [
+    "Yunqi Liu",
+    "Yehan Hong",
+    "Yang Gao"
+   ],
+   "abstract": "Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-79897-5 Enantioconvergent C(sp3)–C(sp3) coupling offers efficient access to chiral amines, but aziridine ring-opening with unactivated olefins remains challenging. Here, the authors report a practical Ni-catalyzed asymmetric coupling that converts racemic styrenyl aziridines into diverse phenethylamines with high enantioselectivity and broad functional-group tolerance.",
+   "url": "https://www.nature.com/articles/s41467-026-79897-5",
+   "published": "2026-12-07",
+   "id": "f6fb2e1b1bfc",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "868d6ba2fc38": {
+   "doi": "10.1038/s41467-026-80339-5",
+   "title": "Polymorphic topological retrocycloaddition enables controllable solid-state self-healing",
+   "authors": [
+    "Wenyan Yang",
+    "Jieqiong Xu",
+    "Shengyong Deng",
+    "Peifa Wei"
+   ],
+   "abstract": "Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-80339-5 Controllable reversible and irreversible self-healing in a single crystalline system remains a major challenge. Here the authors report a single-molecule crystalline system that enables dual-mode self-healing through polymorph-dependent photoreactivity and a bond cleavage mechanism’",
+   "url": "https://www.nature.com/articles/s41467-026-80339-5",
+   "published": "2026-12-07",
+   "id": "868d6ba2fc38",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "1201842e5075": {
+   "doi": "10.1038/s41467-026-80290-5",
+   "title": "Global diversity and biogeography of eukaryotic populations in activated sludge from wastewater treatment plants",
+   "authors": [
+    "Yue Huang",
+    "Yuxiang Zhao",
+    "Xuemei Mao",
+    "Tong Zhang"
+   ],
+   "abstract": "Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-80290-5 Microeukaryotes are disproportionately important in wastewater treatment plants. This study constructs a global eukaryotic gene catalogue for activated sludge and reveals their diversity, environmental drivers, biogeography, and community assembly.",
+   "url": "https://www.nature.com/articles/s41467-026-80290-5",
+   "published": "2026-12-07",
+   "id": "1201842e5075",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "a1d4a69b0a17": {
+   "doi": "10.1038/s41467-026-79859-x",
+   "title": "Tumor-selective mRNA translation of mRNA drugs for targeted tumor therapy",
+   "authors": [
+    "Xucong Teng",
+    "Xiangdong Zhang",
+    "Jinghong Li"
+   ],
+   "abstract": "Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-79859-x mRNA drugs hold great promise, but controlling where they are active in the body remains a major safety challenge. Here, the authors show that a reversible chemical cloak on mRNA enables tumor-selective translation, allowing cloaked BAX mRNA to shrink tumors in mice with minimal toxicity.",
+   "url": "https://www.nature.com/articles/s41467-026-79859-x",
+   "published": "2026-12-07",
+   "id": "a1d4a69b0a17",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "dcd16bfde7b2": {
+   "doi": "10.1038/s41467-026-80463-2",
+   "title": "Holocene persistence and variability of bentho-pelagic decoupling in diatom and foraminiferal communities from the Antarctic Peninsula",
+   "authors": [
+    "Giacomo Galli",
+    "Anshuman Swain",
+    "Adam Woodhouse",
+    "Amy Leventer",
+    "Andrej Spiridonov",
+    "Robertas Stankevič",
+    "Kyu-Cheul Yoo",
+    "Sunmi Jeong",
+    "Stefanie Brachfeld",
+    "Scott Ishman",
+    "Simone Moretti",
+    "Caterina Morigi"
+   ],
+   "abstract": "Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-80463-2 Polar marine ecosystems are highly sensitive to climate change, yet their past long-term stability is poorly understood. This study reveals that in the last 9000 years, Antarctic benthic foraminifera and pelagic diatom communities exhibited distinct responses to environmental fluctuations.",
+   "url": "https://www.nature.com/articles/s41467-026-80463-2",
+   "published": "2026-12-07",
+   "id": "dcd16bfde7b2",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "fe97ee3bc3cc": {
+   "doi": "10.1038/s41467-026-79772-3",
+   "title": "A surfactant cocktail overcomes air–water interface artifacts in single-particle cryoEM",
+   "authors": [
+    "S. E. Enos",
+    "B. D. Cook",
+    "H. Rahmani",
+    "S. M. Narehood",
+    "Y. Li",
+    "I. C. Kuschnerus",
+    "H. T. Redford",
+    "P. Dukakis",
+    "D. Ji",
+    "M. J. Bachochin",
+    "F. A. Tezcan",
+    "D. A. Grotjahn"
+   ],
+   "abstract": "Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-79772-3 Here the authors report SurfACT, a surfactant cocktail that improves cryoEM sample preparation by reducing protein interactions with the air–water interface, enabling more reliable structure determination across diverse and challenging biological samples.",
+   "url": "https://www.nature.com/articles/s41467-026-79772-3",
+   "published": "2026-12-07",
+   "id": "fe97ee3bc3cc",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "7daf7b89ac30": {
+   "doi": "10.1038/s41467-026-79657-5",
+   "title": "Gear-based 3D-printed micromachines actuated by optical tweezers enabling multi-directional rotations",
+   "authors": [
+    "Alaa M. Ali",
+    "Gwenn Ulliac",
+    "Edison Gerena",
+    "Abdenbi Mohand-Ousaid",
+    "Sinan Haliyo",
+    "Aude Bolopion",
+    "Muamer Kadic"
+   ],
+   "abstract": "Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-79657-5 The authors demonstrate optically actuated micromachines fabricated by two-photon polymerization. Microgear trains, including spur and bevel gears, enable controlled motion transmission, torque or speed modulation, and out-of-plane rotation, with potential applications in biomedical manipulation.",
+   "url": "https://www.nature.com/articles/s41467-026-79657-5",
+   "published": "2026-12-07",
+   "id": "7daf7b89ac30",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "df6c7972ad84": {
+   "doi": "10.1038/s41467-026-80167-7",
+   "title": "In Situ nanoscale visualization of polarization-driven exsolution in solid oxide cells",
+   "authors": [
+    "Zhongtao Ma",
+    "Francesco Maria Chiabrera",
+    "Shu Wang",
+    "Peter Beck",
+    "Mie Engelbrecht Jensen",
+    "Ivano E. Castelli",
+    "Kristian Speranza Mølhave",
+    "Magnus Björnsson",
+    "Albert Tarancón",
+    "Christodoulos Chatzichristodoulou",
+    "Ming Chen",
+    "John Irvine"
+   ],
+   "abstract": "Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-80167-7 Understanding how nanoscale structural changes occur in solid-state devices is essential for improving their performance. Here, the authors visualize polarization-driven material evolution in situ, revealing how electrical bias induces nanoscale structural changes at high temperature.",
+   "url": "https://www.nature.com/articles/s41467-026-80167-7",
+   "published": "2026-12-07",
+   "id": "df6c7972ad84",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-07"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-06T22:50:36+00:00",
+   "checked": "2026-12-07T08:37:29+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-06T22:50:41+00:00",
+   "checked": "2026-12-07T08:37:36+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-06T22:50:45+00:00",
+   "checked": "2026-12-07T08:37:43+00:00",
    "new": 0,
    "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-06T22:50:49+00:00",
+   "checked": "2026-12-07T08:37:50+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-06T22:50:52+00:00",
+   "checked": "2026-12-07T08:37:58+00:00",
    "new": 0,
    "seen": 0
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-06T22:50:56+00:00",
+   "checked": "2026-12-07T08:38:07+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-06T22:51:00+00:00",
+   "checked": "2026-12-07T08:38:17+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-06T22:51:04+00:00",
+   "checked": "2026-12-07T08:38:23+00:00",
    "new": 0,
-   "seen": 2
+   "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-06T22:51:07+00:00",
+   "checked": "2026-12-07T08:38:30+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-06T22:51:11+00:00",
+   "checked": "2026-12-07T08:38:37+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-06T22:51:15+00:00",
+   "checked": "2026-12-07T08:38:43+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-06T22:51:18+00:00",
+   "checked": "2026-12-07T08:38:51+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-06T22:51:22+00:00",
+   "checked": "2026-12-07T08:38:59+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-06T22:51:25+00:00",
+   "checked": "2026-12-07T08:39:09+00:00",
    "new": 0,
    "seen": 19
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-06T22:51:29+00:00",
+   "checked": "2026-12-07T08:39:19+00:00",
    "new": 0,
    "seen": 82
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-06T22:51:33+00:00",
+   "checked": "2026-12-07T08:39:30+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-06T22:51:36+00:00",
+   "checked": "2026-12-07T08:39:38+00:00",
    "new": 0,
-   "seen": 1
+   "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-06T22:51:40+00:00",
+   "checked": "2026-12-07T08:39:47+00:00",
    "new": 0,
    "seen": 2
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-06T22:51:43+00:00",
+   "checked": "2026-12-07T08:39:54+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-06T22:51:46+00:00",
-   "new": 0,
+   "checked": "2026-12-07T08:39:56+00:00",
+   "new": 25,
    "seen": 25
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-06T22:51:47+00:00",
-   "new": 1,
+   "checked": "2026-12-07T08:39:56+00:00",
+   "new": 0,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-06T22:51:49+00:00",
+   "checked": "2026-12-07T08:40:02+00:00",
    "new": 0,
    "seen": 8
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-06T22:51:51+00:00",
+   "checked": "2026-12-07T08:40:03+00:00",
    "new": 0,
-   "seen": 5
+   "seen": 4
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-06T22:51:52+00:00",
-   "new": 0,
+   "checked": "2026-12-07T08:40:04+00:00",
+   "new": 1,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-06T22:51:52+00:00",
+   "checked": "2026-12-07T08:40:04+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-06T22:51:52+00:00",
+   "checked": "2026-12-07T08:40:04+00:00",
    "new": 0,
    "seen": 32
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-06T22:51:53+00:00",
+   "checked": "2026-12-07T08:40:05+00:00",
    "new": 0,
    "seen": 37
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-06T22:51:57+00:00",
+   "checked": "2026-12-07T08:40:13+00:00",
    "new": 0,
-   "seen": 36
+   "seen": 19
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-06T22:51:59+00:00",
-   "new": 0,
+   "checked": "2026-12-07T08:40:15+00:00",
+   "new": 8,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-06T22:52:02+00:00",
+   "checked": "2026-12-07T08:40:20+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-06T22:52:06+00:00",
+   "checked": "2026-12-07T08:40:26+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-06T22:52:10+00:00",
+   "checked": "2026-12-07T08:40:32+00:00",
    "new": 0,
-   "seen": 2
+   "seen": 0
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-06T22:52:13+00:00",
+   "checked": "2026-12-07T08:40:40+00:00",
    "new": 0,
-   "seen": 4
+   "seen": 2
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-06T22:52:17+00:00",
+   "checked": "2026-12-07T08:40:47+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-06T22:52:18+00:00",
+   "checked": "2026-12-07T08:40:48+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-06T22:52:19+00:00"
+ "updated": "2026-12-07T08:40:49+00:00"
 }
