@@ -1,0 +1,26 @@
+{
+ "id": "f64d686c4249",
+ "role": "flagship",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1093/wber/lhag035",
+  "title": "Impacts of Cash, Food, and Nutrition Behavior Change Communication on Long-Run Child Development: Experimental Evidence from Bangladesh",
+  "authors": [
+   "Ishita Ahmed",
+   "Akhter Ahmed",
+   "John Hoddinott",
+   "Shalini Roy"
+  ],
+  "abstract": "Social protection interventions are a promising platform to improve child development. However, evidence is limited on how different early childhood interventions can improve longer-run child development. We address these knowledge gaps by estimating the impacts of the Transfer Modality Research Initiative (TMRI) on children’s outcomes eight years postprogram. From 2012 to 2014, TMRI used a cluster-randomized controlled trial design to provide cash or food transfers, with or without nutrition behavior change communication (BCC), to mothers of children aged 0–36 months in rural Bangladesh. Eight years after TMRI ended, the cash transfers and BCC led to a statistically significant improvement in children’s behavioral outcomes. Cash or food transfers combined with BCC improved cognitive test scores for females but not males. These impacts appear driven by children who were seven months or younger at baseline. By contrast, cash or food transfers without BCC showed no significant impact on cognitive or behavioral outcomes.",
+  "url": "https://doi.org/10.1093/wber/lhag035",
+  "published": "2026-12-07",
+  "id": "f64d686c4249",
+  "source": "wber",
+  "group": "econ",
+  "first_seen": "2026-12-07"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-08",
+ "written_at": "2026-12-08T15:49:24+00:00"
+}

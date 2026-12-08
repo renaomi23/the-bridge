@@ -21833,218 +21833,562 @@
    "source": "quanta",
    "group": "comm",
    "first_seen": "2026-12-07"
+  },
+  "57a48f85d357": {
+   "doi": "10.1093/restud/rdag133",
+   "title": "Does Speculation in Financial Markets have Real Effects?",
+   "authors": [
+    "Tao Li",
+    "MarK Loewenstein"
+   ],
+   "abstract": "We model investors with recursive preferences who disagree about real productivity and extraneous risks in a production economy with piecewise linear convex adjustment costs. The discontinuous marginal adjustment costs, jointly with disagreement, result in shifts between the “smooth” and “sticky” equilibrium investment phases. Speculation in financial markets, especially on extraneous risk, can decrease or increase real investment and asset prices depending on whether investors’ EIS is less than or greater than 1. Speculation on extraneous risk increases asset (consumption/investment) volatility when equilibrium investment policy is “sticky” (“smooth”). Quantitative studies show that disagreement over extraneous risk can explain variations in aggregate investment, valuation, and volatility of the S&P 500 index, and that model measures of sentiment and disagreement dispersion are highly correlated with their empirical counterparts.",
+   "url": "https://doi.org/10.1093/restud/rdag133",
+   "published": "2026-12-08",
+   "id": "57a48f85d357",
+   "source": "restud",
+   "group": "econ",
+   "first_seen": "2026-12-08"
+  },
+  "e2fde078a692": {
+   "doi": "",
+   "title": "DP22258 Dire Straits? Optimal Monetary-Fiscal Policy When Shocks and Policies Redistribute",
+   "authors": [
+    "Lukasz Rachel",
+    "Morten Ravn"
+   ],
+   "abstract": "We study optimal stabilization policy in a non-Ricardian New Keynesian model with cyclical inequality and nominal debt of arbitrary maturity. When long-term bond prices and inflation drive inequality, policy under commitment responds to cost-push shocks with a dovish monetary stance to stabilize bond prices and a fiscal tightening to contain inflation. Under discretion, debt provides partial commitment; yet controlling inflation requires a hawkish monetary response, driving bond-price volatility, inequality, and welfare losses. With heterogeneous labor income exposure, long-term debt becomes a distributional hedge because bond prices and labor income comove. Simple rules with interest-rate smoothing and cyclical surpluses nearly match commitment without targeting inequality.",
+   "url": "https://cepr.org/publications/dp22258",
+   "published": "2026-12-08",
+   "id": "e2fde078a692",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-08"
+  },
+  "77d266c0753c": {
+   "doi": "",
+   "title": "DP22265 Mixed-Frequency Considerations for Functional VARs",
+   "authors": [
+    "Stephanie Ettmeier",
+    "Chi Hyun Kim",
+    "Frank Schorfheide"
+   ],
+   "abstract": "We extend the functional vector autoregression (fVAR), which models cross-sectional densities jointly with macroeconomic aggregates, to a mixed-frequency setting via state-space methods and distinguish two sources of information loss: low-frequency sampling of the cross-section, and observation of yearly averages in place of period-level outcomes. Using an analytical decomposition, simulation experiments, and German administrative earnings data (SIAB), we show that low-frequency sampling introduces only minor distortions under sufficient shrinkage, whereas temporal aggregation can distort estimated distributions and impulse responses when idiosyncratic volatility is high relative to the heterogeneity of unit-specific means. Under weak shrinkage, low-frequency sampling can induce aliasing: spurious cycles at the sampling frequency. We show how to detect and damp such cycles, document that numerical marginal data density approximations become unreliable under weak shrinkage, and propose two ex-ante diagnostics for temporal aggregation.",
+   "url": "https://cepr.org/publications/dp22265",
+   "published": "2026-12-08",
+   "id": "77d266c0753c",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-08"
+  },
+  "5ceea6e4f89b": {
+   "doi": "",
+   "title": "DP22263 The Mechanics of Recoveries",
+   "authors": [
+    "Antonio Fatás",
+    "Ilian Mihov"
+   ],
+   "abstract": "Business cycles are usually described as alternating recessions and expansions. We split each post-war U.S. expansion into two phases: a recovery, when GDP grows rapidly after the NBER trough, and a mature expansion, when growth settles at a slower pace. We date the transition cycle by cycle, as a break in GDP growth; recoveries last one to seven quarters. The two phases differ sharply. Labor productivity grows at 4.3% a year in recoveries and 1.7% afterward, and real stock prices rise about four times as fast in recoveries as afterward. When the recovery ends, GDP per capita exceeds its pre-recession peak while the employment ratio is still 1.5% lower; labor productivity, 6.4% higher, makes up the difference. This productivity surge mostly reflects factor intensity rather than technology. From firms’ first-order conditions, we build an aggregate measure of capital utilization and labor effort, estimating the effort response from risk-premium variation. The measure tracks Fernald’s industry-based series: it falls sharply in recessions, rebounds in recoveries, changes little in mature expansions, and is back near its pre-recession level by the end of the median recovery. Net of factor intensity, TFP grows no faster in recoveries than in mature expansions. Production functions that omit factor intensity attribute a recession decline and a recovery surge to technology; allowing for utilization and effort removes most of these phase differences, with effort accounting for about half of the correction.",
+   "url": "https://cepr.org/publications/dp22263",
+   "published": "2026-12-08",
+   "id": "5ceea6e4f89b",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-08"
+  },
+  "957a2ee0fcfe": {
+   "doi": "",
+   "title": "DP22264 Debt Overhang versus Liquidity: Equilibrium Transitions in Heterogeneous-Agent Economies",
+   "authors": [
+    "Abdoulaye Ndiaye"
+   ],
+   "abstract": "Macroeconomists routinely compute transition paths after unexpected income or policy shocks, presuming that a unique equilibrium exists. If existence fails, numerical solvers can return discretization artifacts; if uniqueness fails, a single shock yields conflicting impulse responses. I show that in the continuous-time Huggett economy, debt overhang and liquidity govern the existence and uniqueness of equilibrium transition dynamics. With short-term bonds in zero net supply, aggregate consumption must equal output at every instant, and no bond-price drop can absorb a balance-sheet shock. Existence breaks down through two debt-overhang channels: inherited creditor claims can push demand above output at every interest rate, or a recession can require market-clearing rates above the debt-service ceiling that constrained debtors can pay. In a calibrated economy, a layoff wave raising unemployment from 13.0 to 15.3 percent breaks existence. Positive bond supply restores existence whenever a bounded band of rate paths is invariant below the debt-service ceiling; with an elasticity of intertemporal substitution below two, primitive conditions guarantee existence for every horizon and initial distribution. Without borrowing and with an elasticity of at least one, transitions are unique under intertemporal gross substitutes, which I prove at the separation date of candidate equilibria. Because required liquidity far exceeds calibrated levels, closing low-liquidity heterogeneous-agent models after large shocks calls for shock-size bounds or additional balance-sheet margins.",
+   "url": "https://cepr.org/publications/dp22264",
+   "published": "2026-12-08",
+   "id": "957a2ee0fcfe",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-08"
+  },
+  "cdabc318c686": {
+   "doi": "",
+   "title": "DP22260 Robust Bayesian VARs through Power Posteriors",
+   "authors": [
+    "Florian Huber",
+    "Massimiliano Marcellino",
+    "Tobias Scheckel"
+   ],
+   "abstract": "Model misspecification in multivariate econometric models can strongly influence estimates of quantities of interest such as impulse response functions, structural parameters, and forecast distributions, even more so at longer horizons due to parameter convolution. We propose powered Bayesian VARs (pBVARs) to address specification issues. Instead of using the standard posterior, we rely on the power posterior that raises each equation-specific likelihood to a fractional power, which makes posterior inference more robust to unknown misspecification. Equation-specific learning rates are selected automatically from the data for each series. In a comprehensive Monte Carlo study covering a large set of misspecified data-generating processes, pBVARs produce more accurate impulse responses than standard BVARs when the conditional mean is misspecified. Applied to US data, pBVARs yield economically plausible structural impulse responses to a monetary policy shock whose shape is robust to changes in lag length, a form of dynamic misspecification that can substantially distort inference in standard BVARs.",
+   "url": "https://cepr.org/publications/dp22260",
+   "published": "2026-12-08",
+   "id": "cdabc318c686",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-08"
+  },
+  "b23fb0f10d9c": {
+   "doi": "",
+   "title": "DP22262 Imperfect Risk Sharing and Unstable Monetary Unions",
+   "authors": [
+    "Edouard Challe",
+    "Antoine Frech"
+   ],
+   "abstract": "We study monetary-fiscal interactions in a two-country monetary union when risk sharing is imperfect internationally and domestically, i.e., against within-country individual income shocks. Imperfect domestic risk sharing considerably expands the range of policy rules inconsistent with public debt stability, relative to the full within-country insurance benchmark. The culprits are (i) a feedback loop between public debt and interest rates due to domestically incomplete markets, and (ii) its spillovers to the rest of the union due to the substitutability of common-currency bonds in households’ portfolios. As a result, additional debt in one country raises borrowing costs in both, and the fiscal response needed for debt stability in either country depends on the other’s profligacy. Existence of a stationary equilibrium requires all three authorities (the central bank and the two governments) to be jointly sufficiently passive even when individual income shocks are small. Existing models of policy coordination, based on full within-country risk sharing, underestimate the challenges faced by monetary unions.",
+   "url": "https://cepr.org/publications/dp22262",
+   "published": "2026-12-08",
+   "id": "b23fb0f10d9c",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-08"
+  },
+  "ac6aae770cda": {
+   "doi": "",
+   "title": "DP22266 Robust Comparison of Experiments",
+   "authors": [
+    "Ricardo Alonso"
+   ],
+   "abstract": "We study the robust comparison of experiments based on limited data: an analyst observes the prior and a finite menu of calibrated posterior reports, but not their frequencies. We characterize when every feasible experiment based on one menu Blackwell-dominates every feasible experiment based on another. By defining the set of dominated posteriors, we show that convex-hull inclusion in this set is necessary and sufficient for robust comparisons. Robustly more informative menus can be constructed by selecting beliefs ``more extreme'' than the baseline reports. We also develop a theory of guaranteed information from a menu by characterizing common Blackwell lower/upper bounds to feasible experiments on that menu. We apply these results to rating systems, certification, and constrained information design, where label interpretations may be ex ante known but label frequencies are unobserved or endogenous.",
+   "url": "https://cepr.org/publications/dp22266",
+   "published": "2026-12-08",
+   "id": "ac6aae770cda",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-08"
+  },
+  "2c1e371e1d4c": {
+   "doi": "",
+   "title": "DP22261 Monetary Policy Expectations of Sophisticated Investors",
+   "authors": [
+    "Patrick Coggi",
+    "Francesco Franzoni",
+    "Pietro Lazzaretto",
+    "Michael Weber"
+   ],
+   "abstract": "We study how sophisticated investors form monetary policy expectations and how those expectations shape their portfolios and performance. Using a large corpus of hedge fund investor letters, we build a text-based measure of managers' expectations with a fine-tuned large language model. The expectations are consistent with a Taylor rule and respond to identified monetary policy shocks, especially to forward guidance. The aggregate consensus predicts future changes in the yield curve beyond market-implied rates, survey forecasts, and policy rules, and this edge reflects information about the economy to which policy responds, in particular the labor market. Funds whose expectations are more accurate earn higher risk-adjusted returns. Consistent with anticipatory de-risking, a more hawkish consensus is associated with lower stated leverage, a less favorable view of emerging markets, and a stronger preference for the U.S. dollar, and with realized returns that carry less duration and less emerging-market risk. The evidence points to an expectations-based channel of monetary policy transmission through leveraged financial intermediaries.",
+   "url": "https://cepr.org/publications/dp22261",
+   "published": "2026-12-08",
+   "id": "2c1e371e1d4c",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-08"
+  },
+  "404f02dfc6c7": {
+   "doi": "",
+   "title": "DP22259 Convenience Yields as Fiscal Backing in a Currency Union",
+   "authors": [
+    "Sebastian Schmidt"
+   ],
+   "abstract": "I study how convenience yields on government bonds affect price level determination and the distribution of resources in a currency union such as the euro area. I extend the fiscal theory of the price level to a two-country currency union in which one country’s bonds and central bank reserves provide convenience services. Convenience yields generate seigniorage revenues that back the union’s price level, like primary surpluses. For the price level, only total seigniorage matters. But because convenience yields differ across countries, seigniorage also redistributes resources: even when each country’s public debt is fully backed nationally, households in the country issuing convenience bonds enjoy higher consumption, partly financed by seigniorage paid by foreign households. Lower demand for convenience assets raises the price level and redistributes resources across countries. Central bank bond purchases leave the price level unchanged under log utility but move it more generally, and can redistribute resources between national public sectors. A fiscal policy that offsets changes in national seigniorage insulates the price level, but at the cost of larger wealth transfers between households in different member countries.",
+   "url": "https://cepr.org/publications/dp22259",
+   "published": "2026-12-08",
+   "id": "404f02dfc6c7",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-08"
+  },
+  "dbde25b97b33": {
+   "doi": "",
+   "title": "Bangladesh's tax crisis is a political problem, not a technical one",
+   "authors": [
+    "Suvojit Chattopadhyay",
+    "Peter J. Evans"
+   ],
+   "abstract": "In Bangladesh, where tax revenue is among the lowest in the world, a 2025 attempt to reform the national revenue authority collapsed because it ignored who held political power. A compromise negotiated by the newly elected government points to how reform might succeed when it works with the elite bargain rather than against it.",
+   "url": "https://voxdev.org/topic/public-economics/bangladeshs-tax-crisis-political-problem-not-technical-one",
+   "published": "2026-12-08",
+   "id": "dbde25b97b33",
+   "source": "voxdev",
+   "group": "comm",
+   "first_seen": "2026-12-08"
+  },
+  "6dfe7c9b7d4a": {
+   "doi": "10.1038/s41586-026-11508-1",
+   "title": "Author Correction: Estimation and mapping of the missing heritability of human phenotypes",
+   "authors": [
+    "Pierrick Wainschtein",
+    "Yuanxiang Zhang",
+    "Jeremy Schwartzentruber",
+    "Irfahan Kassam",
+    "Julia Sidorenko",
+    "Petko P. Fiziev",
+    "Huanwei Wang",
+    "Jeremy McRae",
+    "Richard Border",
+    "Noah Zaitlen",
+    "Sriram Sankararaman",
+    "Michael E. Goddard"
+   ],
+   "abstract": "Nature, Published online: 08 December 2026; doi:10.1038/s41586-026-11508-1 Author Correction: Estimation and mapping of the missing heritability of human phenotypes",
+   "url": "https://www.nature.com/articles/s41586-026-11508-1",
+   "published": "2026-12-08",
+   "id": "6dfe7c9b7d4a",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "3cb8c30fa0a7": {
+   "doi": "10.1038/s41467-026-80465-0",
+   "title": "Mechanism of the hydrated-electron generation from organic chromophores in bulk and at the air-water interface",
+   "authors": [
+    "Hui Dong",
+    "Hongyang Wang",
+    "Ruisi Chang",
+    "Xiufang Song",
+    "Xinyu Song",
+    "Yuxiang Bu"
+   ],
+   "abstract": "Nature Communications, Published online: 08 December 2026; doi:10.1038/s41467-026-80465-0 Hydrated electrons drive various chemical reactions, but how organic chromophores generate them remains unclear. This study reveals that coupled solute-solvent dynamics governs the delayed charge-transfer-to-solvent and hydrated-electron formation.",
+   "url": "https://www.nature.com/articles/s41467-026-80465-0",
+   "published": "2026-12-08",
+   "id": "3cb8c30fa0a7",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "5f08863d8eed": {
+   "doi": "10.1038/s41467-026-79195-0",
+   "title": "Author Correction: Viruses hijack FPN1 to disrupt iron withholding and suppress host defense",
+   "authors": [
+    "Li Tong",
+    "Jie Wang",
+    "Yunjin Ma",
+    "Chunying Wang",
+    "Yue Fu",
+    "Qi Li",
+    "Chengjiang Gao",
+    "Hui Song",
+    "Ying Qin",
+    "Chunyuan Zhao",
+    "Wei Zhao"
+   ],
+   "abstract": "Nature Communications, Published online: 08 December 2026; doi:10.1038/s41467-026-79195-0 Author Correction: Viruses hijack FPN1 to disrupt iron withholding and suppress host defense",
+   "url": "https://www.nature.com/articles/s41467-026-79195-0",
+   "published": "2026-12-08",
+   "id": "5f08863d8eed",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "a3018dd011fd": {
+   "doi": "10.1038/s41467-026-79840-8",
+   "title": "Single-cell atlas reveals reactivation of chronic toxoplasmosis proceeds through a sequential developmental cascade",
+   "authors": [
+    "Jing Xia",
+    "L. David Sibley"
+   ],
+   "abstract": "Nature Communications, Published online: 08 December 2026; doi:10.1038/s41467-026-79840-8 Single-cell RNA-Seq studies reveal that semi-dormant Toxoplasma gondii bradyzoites reactivate through a sequential developmental pathway that is driven by multiple regulatory factors.",
+   "url": "https://www.nature.com/articles/s41467-026-79840-8",
+   "published": "2026-12-08",
+   "id": "a3018dd011fd",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "96bb5023433c": {
+   "doi": "10.1038/s41467-026-80183-7",
+   "title": "Author Correction: Hydrogen bond mediated oxidation enables sustained oxygen evolution at industrial current densities",
+   "authors": [
+    "Yijie Zhang",
+    "Yixiao Zou",
+    "Yuan Gao",
+    "Yuhan Sun",
+    "Jinping Li",
+    "Xiaopeng Han",
+    "Guang Liu"
+   ],
+   "abstract": "Nature Communications, Published online: 08 December 2026; doi:10.1038/s41467-026-80183-7 Author Correction: Hydrogen bond mediated oxidation enables sustained oxygen evolution at industrial current densities",
+   "url": "https://www.nature.com/articles/s41467-026-80183-7",
+   "published": "2026-12-08",
+   "id": "96bb5023433c",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "3f0068713e9a": {
+   "doi": "10.1038/s41467-026-80501-z",
+   "title": "Publisher Correction: Baseline radiographic and microbiologic predictors of treatment outcomes in a shortened all-oral regimen for MDR/RR-TB",
+   "authors": [
+    "Edmund Q. L. Shen",
+    "Stephane Mpinda",
+    "Llang Maama",
+    "Meseret Tamirat",
+    "Phate Sebakeng",
+    "Lawrence Oyewusi",
+    "Allison LaHood",
+    "Letizia Trevisi",
+    "Matthew Romo",
+    "Elna Osso",
+    "Michael L. Rich",
+    "Carole D. Mitnick"
+   ],
+   "abstract": "Nature Communications, Published online: 08 December 2026; doi:10.1038/s41467-026-80501-z Publisher Correction: Baseline radiographic and microbiologic predictors of treatment outcomes in a shortened all-oral regimen for MDR/RR-TB",
+   "url": "https://www.nature.com/articles/s41467-026-80501-z",
+   "published": "2026-12-08",
+   "id": "3f0068713e9a",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "98d746cb178e": {
+   "doi": "10.1038/s41467-026-80636-z",
+   "title": "Author Correction: The conserved human astrovirus-receptor interface reveals a targetable vulnerability for antiviral development",
+   "authors": [
+    "Wei Wang",
+    "Ying Xu",
+    "Zehou Li",
+    "De Liu",
+    "Ke Ma",
+    "Rui Wang",
+    "Rong Chen",
+    "Bo Shu",
+    "Xiaoman Sun",
+    "Yue Liu",
+    "Xianliang Ke",
+    "Shuijun Zhang"
+   ],
+   "abstract": "Nature Communications, Published online: 08 December 2026; doi:10.1038/s41467-026-80636-z Author Correction: The conserved human astrovirus-receptor interface reveals a targetable vulnerability for antiviral development",
+   "url": "https://www.nature.com/articles/s41467-026-80636-z",
+   "published": "2026-12-08",
+   "id": "98d746cb178e",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "4b1a0e66ce12": {
+   "doi": "10.1038/s41467-026-79811-z",
+   "title": "A mesoscale phase in water-in-salt electrolytes",
+   "authors": [
+    "Xingyi Lyu",
+    "Dewen Hou",
+    "Lucas Trojanowski",
+    "Yuan Zhang",
+    "Xinyi Liu",
+    "Xiaobing Zuo",
+    "Soenke Seifert",
+    "Byeongdu Lee",
+    "Jan Ilavsky",
+    "Lilin He",
+    "Y Z",
+    "Yuzi Liu"
+   ],
+   "abstract": "Nature Communications, Published online: 08 December 2026; doi:10.1038/s41467-026-79811-z Authors show that highly concentrated aqueous electrolytes form mesoscale aggregates approaching 100 nm, providing insights into structural organization and ion transport in concentrated electrolytes.",
+   "url": "https://www.nature.com/articles/s41467-026-79811-z",
+   "published": "2026-12-08",
+   "id": "4b1a0e66ce12",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-08"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-08T02:20:37+00:00",
+   "checked": "2026-12-08T15:42:53+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-08T02:20:41+00:00",
+   "checked": "2026-12-08T15:43:00+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-08T02:20:45+00:00",
+   "checked": "2026-12-08T15:43:08+00:00",
    "new": 0,
    "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-08T02:20:49+00:00",
+   "checked": "2026-12-08T15:43:14+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-08T02:20:53+00:00",
+   "checked": "2026-12-08T15:43:23+00:00",
    "new": 1,
-   "seen": 1
+   "seen": 2
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-08T02:20:57+00:00",
+   "checked": "2026-12-08T15:43:30+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-08T02:21:00+00:00",
+   "checked": "2026-12-08T15:43:37+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-08T02:21:05+00:00",
+   "checked": "2026-12-08T15:43:44+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-08T02:21:09+00:00",
+   "checked": "2026-12-08T15:43:52+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-08T02:21:13+00:00",
+   "checked": "2026-12-08T15:43:58+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-08T02:21:18+00:00",
+   "checked": "2026-12-08T15:44:05+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-08T02:21:23+00:00",
+   "checked": "2026-12-08T15:44:13+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-08T02:21:27+00:00",
+   "checked": "2026-12-08T15:44:21+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-08T02:21:32+00:00",
+   "checked": "2026-12-08T15:44:29+00:00",
    "new": 0,
-   "seen": 19
+   "seen": 18
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-08T02:21:36+00:00",
-   "new": 1,
-   "seen": 83
+   "checked": "2026-12-08T15:44:39+00:00",
+   "new": 0,
+   "seen": 82
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-08T02:21:39+00:00",
-   "new": 1,
+   "checked": "2026-12-08T15:44:48+00:00",
+   "new": 0,
    "seen": 2
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-08T02:21:43+00:00",
+   "checked": "2026-12-08T15:44:56+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-08T02:21:47+00:00",
+   "checked": "2026-12-08T15:45:11+00:00",
    "new": 0,
-   "seen": 2
+   "seen": 1
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-08T02:21:51+00:00",
+   "checked": "2026-12-08T15:45:20+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": false,
-   "checked": "2026-12-08T02:22:44+00:00",
-   "error": "HTTP Error 503: Service Unavailable"
+   "checked": "2026-12-08T15:48:33+00:00",
+   "error": "<urlopen error timed out>"
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-08T02:22:44+00:00",
-   "new": 1,
+   "checked": "2026-12-08T15:48:33+00:00",
+   "new": 9,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-08T02:22:48+00:00",
+   "checked": "2026-12-08T15:48:38+00:00",
    "new": 0,
    "seen": 8
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-08T02:22:49+00:00",
-   "new": 1,
-   "seen": 5
+   "checked": "2026-12-08T15:48:40+00:00",
+   "new": 0,
+   "seen": 2
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-08T02:22:50+00:00",
-   "new": 2,
+   "checked": "2026-12-08T15:48:40+00:00",
+   "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-08T02:22:50+00:00",
+   "checked": "2026-12-08T15:48:41+00:00",
    "new": 1,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-08T02:22:51+00:00",
-   "new": 3,
-   "seen": 12
+   "checked": "2026-12-08T15:48:41+00:00",
+   "new": 1,
+   "seen": 8
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-08T02:22:51+00:00",
+   "checked": "2026-12-08T15:48:42+00:00",
    "new": 0,
    "seen": 37
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-08T02:22:55+00:00",
-   "new": 31,
-   "seen": 50
+   "checked": "2026-12-08T15:48:48+00:00",
+   "new": 0,
+   "seen": 40
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-08T02:22:57+00:00",
-   "new": 5,
+   "checked": "2026-12-08T15:48:50+00:00",
+   "new": 7,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-08T02:23:01+00:00",
+   "checked": "2026-12-08T15:48:54+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-08T02:23:05+00:00",
+   "checked": "2026-12-08T15:49:02+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-08T02:23:10+00:00",
-   "new": 4,
+   "checked": "2026-12-08T15:49:08+00:00",
+   "new": 0,
    "seen": 5
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-08T02:23:15+00:00",
-   "new": 3,
-   "seen": 5
+   "checked": "2026-12-08T15:49:13+00:00",
+   "new": 0,
+   "seen": 4
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-08T02:23:19+00:00",
-   "new": 1,
+   "checked": "2026-12-08T15:49:22+00:00",
+   "new": 0,
    "seen": 1
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-08T02:23:20+00:00",
-   "new": 1,
+   "checked": "2026-12-08T15:49:24+00:00",
+   "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-08T02:23:21+00:00"
+ "updated": "2026-12-08T15:49:24+00:00"
 }

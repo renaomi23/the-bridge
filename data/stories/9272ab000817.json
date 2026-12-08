@@ -1,0 +1,34 @@
+{
+ "id": "9272ab000817",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1073/pnas.2622116123",
+  "title": "Repeated divergence of 13- and 17-year cicada life cycles through nonidentical genomic changes",
+  "authors": [
+   "Yoshifumi Araki",
+   "Satoshi Yamamoto",
+   "Tomochika Fujisawa",
+   "Hiroyuki Tanaka",
+   "Scott T. Small",
+   "Shota Nomura",
+   "Satoshi Kakishima",
+   "Jin Yoshimura",
+   "Atsushi Toyoda",
+   "Takehiko Itoh",
+   "Paul B. Frandsen",
+   "Andrew D. Kern"
+  ],
+  "abstract": "The divergence of 13- and 17-year life cycles in the three sympatric species groups of Magicicada represents a striking example of repeated phenotypic evolution, yet its genetic basis remains unresolved. Here, we investigated the evolutionary history and genomic architecture underlying repeated life-cycle divergence across the exceptionally large (~6.5-Gb) genomes of periodical cicadas. Using species-group-specific reference genomes together with deep whole-genome resequencing (~20×) of all seven Magicicada species, we analyzed genome-wide variation both among species groups and between 13- and 17-year cicadas within species groups. Although the mitochondrial phylogeny showed extensive haplotype sharing between life cycles, genome-wide SNP analyses identified eight phylogenetic groups representing the two life cycles and revealed five life-cycle divergence events, including one ancient divergence and four recent divergences within species groups. Despite broadly similar genomic architecture among species groups, genomic regions associated with life-cycle divergence were largely distinct among the three species groups. These regions were enriched for genes involved in biological processes related to development and morphogenesis, although their roles in life-cycle control remain unclear. We further found almost no correlation among species groups in allele-frequency differences between the two life cycles at orthologous SNP sites across the genome. Together, our results are consistent with the hypothesis that life-cycle divergence has a polygenic basis involving variation in nymphal growth rate and suggest that repeated divergence of 13- and 17-year life cycles has occurred through nonidentical genomic changes in different species groups, potentially under selection favoring synchronized emergence.",
+  "url": "https://doi.org/10.1073/pnas.2622116123",
+  "published": "2026-12-07",
+  "id": "9272ab000817",
+  "source": "pnas",
+  "group": "sci",
+  "first_seen": "2026-12-07"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-08",
+ "written_at": "2026-12-08T15:49:24+00:00"
+}
