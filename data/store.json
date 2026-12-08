@@ -20767,219 +20767,1284 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-07"
+  },
+  "112b099592f7": {
+   "doi": "10.1093/restud/rdag134",
+   "title": "Job Levels and Wages",
+   "authors": [
+    "Christian Bayer",
+    "Moritz Kuhn"
+   ],
+   "abstract": "Job levels summarize the complexity, autonomy, and responsibility involved in executing tasks. They are conceptually distinct from occupations and education. Our finding that job levels can be constructed from task execution data demonstrates their economic content. We present a novel theory of employer job design in which jobs with different levels emerge endogenously. Using matched employer-employee data, we demonstrate the theory-consistent mediating role of job levels in life-cycle wage growth, gender wage gaps, and returns to education and seniority. Our theory interprets some wage differences as arising from differences in human capital utilization and offers a new perspective on observed wage differences.",
+   "url": "https://doi.org/10.1093/restud/rdag134",
+   "published": "2026-12-07",
+   "id": "112b099592f7",
+   "source": "restud",
+   "group": "econ",
+   "first_seen": "2026-12-07"
+  },
+  "1bef27f0eede": {
+   "doi": "10.1016/j.jdeveco.2026.103984",
+   "title": "Does sharing lead to caring? The generosity effect of returning research results to participants",
+   "authors": [
+    "Duong Tien Ha My",
+    "Nguyen Thi Tam Hien",
+    "Pham Khanh Nam",
+    "Brandon J. Restrepo",
+    "Matthias Rieger"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.103984",
+   "published": "2026-12-01",
+   "id": "1bef27f0eede",
+   "source": "jde",
+   "group": "econ",
+   "first_seen": "2026-12-07"
+  },
+  "f64d686c4249": {
+   "doi": "10.1093/wber/lhag035",
+   "title": "Impacts of Cash, Food, and Nutrition Behavior Change Communication on Long-Run Child Development: Experimental Evidence from Bangladesh",
+   "authors": [
+    "Ishita Ahmed",
+    "Akhter Ahmed",
+    "John Hoddinott",
+    "Shalini Roy"
+   ],
+   "abstract": "Social protection interventions are a promising platform to improve child development. However, evidence is limited on how different early childhood interventions can improve longer-run child development. We address these knowledge gaps by estimating the impacts of the Transfer Modality Research Initiative (TMRI) on children’s outcomes eight years postprogram. From 2012 to 2014, TMRI used a cluster-randomized controlled trial design to provide cash or food transfers, with or without nutrition behavior change communication (BCC), to mothers of children aged 0–36 months in rural Bangladesh. Eight years after TMRI ended, the cash transfers and BCC led to a statistically significant improvement in children’s behavioral outcomes. Cash or food transfers combined with BCC improved cognitive test scores for females but not males. These impacts appear driven by children who were seven months or younger at baseline. By contrast, cash or food transfers without BCC showed no significant impact on cognitive or behavioral outcomes.",
+   "url": "https://doi.org/10.1093/wber/lhag035",
+   "published": "2026-12-07",
+   "id": "f64d686c4249",
+   "source": "wber",
+   "group": "econ",
+   "first_seen": "2026-12-07"
+  },
+  "84bccba87721": {
+   "doi": "",
+   "title": "DP22257 In Heels and Backwards: The Economic Cost of Women Doing More for Less",
+   "authors": [
+    "David Autor",
+    "Simen Markussen",
+    "Martin Nybom",
+    "Pascual Restrepo",
+    "Knut Røed",
+    "Anna Salomons"
+   ],
+   "abstract": "Canonical models of gender misallocation predict women will be positively selected in occupations where barriers are high but negatively selected where barriers are low. Contrary to this prediction, Norwegian and Swedish data on cognitive ability, measured from male relatives' military conscription tests, show that women in 1970 were cognitively overqualified across most jobs, exceeding men in the same occupations by $0.21\\sigma$ in Norway and $0.18\\sigma$ in Sweden, a gap that had vanished by 2020. We argue this pervasive overqualification reflects gender barriers that were highest in the most cognitively demanding occupations, creating a downward ability cascade: women deterred from top occupations were displaced into lower-ranked ones. In line with this interpretation, we estimate that pay and non-pay barriers were larger at the top and declined markedly between 1970 and 2020, with non-pay barriers at least as large as pay barriers. Using these estimates, we show that falling barriers redistributed earnings sharply: high-ability women gained substantially; high-ability men faced intensified competition; and low-ability men benefited from diminished competition with misallocated women. The gain in aggregate output was modest, because the cascade was local: as barriers fell, women moved a few rungs up the occupational ladder rather than across distant occupations. Barriers were thus far costlier to the women who faced them than to the economy as a whole.",
+   "url": "https://cepr.org/publications/dp22257",
+   "published": "2026-12-07",
+   "id": "84bccba87721",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "96019164bd81": {
+   "doi": "",
+   "title": "Cash Transfers in Developing Countries : Local Multipliers, Aggregate Effects, and External Adjustment",
+   "authors": [],
+   "abstract": "This paper studies the local and aggregate effects of cash transfers in developing countries, and how both change as the cash transfer program scales up. The paper features a two-region New Keynesian small open economy model calibrated to rich pre-treatment microdata from an ongoing cash transfer experiment in Malawi. The model implies a local GDP multiplier on temporary transfers of about one, which depends on price stickiness, the share of liquidity-constrained households, and home bias in consumption. Spillovers to the rest of the country are negative under Malawi's restricted international capital mobility and parallel exchange rate regimes, as cash transfers appreciate the real exchange rate and reduce exports. Consequently, the aggregate GDP multiplier is less than the local multiplier. As the program scales up, the local multiplier converges toward the aggregate multiplier, so a scaled-up program may have smaller multipliers than micro-level estimates suggest. However, with unrestricted capital mobility, spillovers can be positive, especially under a fixed exchange rate. These results highlight the importance of the macroeconomic policy environment for aggregate multipliers and the effects of scaled-up transfer programs.",
+   "url": "http://documents.worldbank.org/curated/en/099100312072645942",
+   "published": "2026-12-07",
+   "id": "96019164bd81",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-07"
+  },
+  "ae8648372fc2": {
+   "doi": "",
+   "title": "The asymmetric and prolonged cost of uncertainty on investment and employment: Evidence from Greece",
+   "authors": [
+    "Georgios Gatopoulos",
+    "Alexandros Louka",
+    "Arsenios-Georgios Prelorentzos",
+    "Evangelia Valavanioti",
+    "Nikolaos Vettas"
+   ],
+   "abstract": "Economic uncertainty can discourage firms’ investment and employment decisions. Using microdata from Business and Consumer Surveys (BCS), this column constructs new, complementary business uncertainty indices for Greece based on ex-ante forecast disagreement and ex-post forecast errors, together with a firm-level measure of the perceived difficulty of predicting future business activity. Increases in uncertainty are associated with substantial and persistent declines in investment and employment, with significant heterogeneity and asymmetry depending on firms’ expectations, sectoral characteristics, and size. The findings demonstrate the value of business-survey data for systematically measuring and monitoring uncertainty and assessing its implications for real economic activity.",
+   "url": "https://cepr.org/voxeu/columns/asymmetric-and-prolonged-cost-uncertainty-investment-and-employment-evidence-greece",
+   "published": "2026-12-08",
+   "id": "ae8648372fc2",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-07"
+  },
+  "f36a35fff6b3": {
+   "doi": "",
+   "title": "Attracting skilled migrants: The roles of income redistribution, quality of institutions, and public services",
+   "authors": [
+    "Leoluca Villa",
+    "Giacomo Corneo",
+    "Guido Neidhofer"
+   ],
+   "abstract": "Redistribution policy affects the skill composition of migrants. Using administrative data on the universe of Italians registered abroad, this column confirms that more redistributive destinations attract less skilled migrants. However, egalitarian access to high-quality education and healthcare, together with strong institutions, attract more skilled ones. The latter effect can be large enough to offset the negative selection caused by redistribution. Rather than joining in a race to the bottom in redistributive taxation, welfare states can improve the skill composition of their inflow of migrants by fostering the quality of their institutions and public services.",
+   "url": "https://cepr.org/voxeu/columns/attracting-skilled-migrants-roles-income-redistribution-quality-institutions-and",
+   "published": "2026-12-08",
+   "id": "f36a35fff6b3",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-07"
+  },
+  "fc937bf16ca6": {
+   "doi": "",
+   "title": "Why so few women drive for gig platforms – and what could change it",
+   "authors": [
+    "Achyuta Adhvaryu",
+    "Valentina Brailovskaya"
+   ],
+   "abstract": "Women make up fewer than 2% of gig drivers in India and Indonesia, and those who join earn less per hour than men and, especially in Indonesia, face more harassment, cancellations, and accidents. Platforms could help with smaller delivery areas, female-to-female matching, and safe waiting spaces, but the biggest barriers (vehicles, licences, street safety, and social norms) arise before women ever sign up.",
+   "url": "https://voxdev.org/topic/labour-markets/why-so-few-women-drive-gig-platforms-and-what-could-change-it",
+   "published": "2026-12-07",
+   "id": "fc937bf16ca6",
+   "source": "voxdev",
+   "group": "comm",
+   "first_seen": "2026-12-07"
+  },
+  "18af4bbfac90": {
+   "doi": "10.1038/s41586-026-11502-7",
+   "title": "Photochemical deconstruction of alkenes into alkylating reagents",
+   "authors": [
+    "Xiaohua Luo",
+    "Cheng-Long Ji",
+    "Jianhua Wu",
+    "Chen-Fei Liu",
+    "Songge Li",
+    "Kian Ping Loh",
+    "Ming Joo Koh"
+   ],
+   "abstract": "Nature, Published online: 07 December 2026; doi:10.1038/s41586-026-11502-7 Photochemical deconstruction of alkenes into alkylating reagents",
+   "url": "https://www.nature.com/articles/s41586-026-11502-7",
+   "published": "2026-12-07",
+   "id": "18af4bbfac90",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "11e2e5dbe1fb": {
+   "doi": "10.1038/s41586-026-11515-2",
+   "title": "Author Correction: Structure and mechanism of the human bile acid transporter OSTα–OSTβ",
+   "authors": [
+    "Ke Wang",
+    "Junping Fan",
+    "Huiwen Chen",
+    "Bo Huang",
+    "Cheng Chi",
+    "Rui Yan",
+    "Di Wu",
+    "Feng Zhou",
+    "Wenhua Zhang",
+    "Juquan Jiang",
+    "Xiaoguang Lei",
+    "Daohua Jiang"
+   ],
+   "abstract": "Nature, Published online: 07 December 2026; doi:10.1038/s41586-026-11515-2 Author Correction: Structure and mechanism of the human bile acid transporter OSTα–OSTβ",
+   "url": "https://www.nature.com/articles/s41586-026-11515-2",
+   "published": "2026-12-07",
+   "id": "11e2e5dbe1fb",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "af90a684b924": {
+   "doi": "10.1038/s41586-026-11504-5",
+   "title": "Modular, portable, high-end microscopy inside and outside the lab",
+   "authors": [
+    "Michael Weber",
+    "Rory M. Power",
+    "Joe Li",
+    "Todd Bakken",
+    "Kurt R. Weiss",
+    "Paul L. Maier",
+    "Gesine F. Müller",
+    "Mostafa Aakhte",
+    "Tabea Quilitz",
+    "Carsten Wolff",
+    "Kana Ishimatsu",
+    "Elizabeth M. Haynes"
+   ],
+   "abstract": "Nature, Published online: 07 December 2026; doi:10.1038/s41586-026-11504-5 Modular, portable, high-end microscopy inside and outside the lab",
+   "url": "https://www.nature.com/articles/s41586-026-11504-5",
+   "published": "2026-12-07",
+   "id": "af90a684b924",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "1600a6caee4c": {
+   "doi": "10.1073/pnas.2538046123",
+   "title": "Bottom–up and generative computations uniquely explain neural responses across distinct social brain regions",
+   "authors": [
+    "Manasi Malik",
+    "Minjae Kim",
+    "Tianmin Shu",
+    "Shari Liu",
+    "Leyla Isik"
+   ],
+   "abstract": "Making social evaluations from visual input is a core human ability that engages brain regions involved in social perception, as well as higher-order mentalizing regions. One common hypothesis proposes that these regions operate hierarchically: social perception regions like posterior superior temporal sulcus (pSTS) implement bottom–up computations to generate fast, stimulus-derived representations of social interactions, while mentalizing regions like the temporoparietal junction (TPJ) perform top–down computations to infer the underlying goals and motivations driving interactions. However, this computational-neural mapping has never been formally tested, largely due to the lack of successful computational models of social processing. We developed models aligned with both frameworks: a graph-neural-network (GNN) model that recognizes social interactions by relying on relational visual information, and a generative inverse-planning model that does so by inverting a model of agents’ goals and the physical world. In this preregistered study, we collected fMRI responses while participants watched videos of animated shapes depicting social interactions and compared neural responses to both models. Surprisingly, we found that both the GNN and inverse-planning model explained neural responses in pSTS and TPJ, even after controlling for variance explained by the other model. Exploratory analyses, however, revealed a shift from early perceptual processing toward later higher-order reasoning in both regions, suggesting a temporal rather than spatial hierarchy. Overall, this study provides evidence that both social perception and mentalizing regions carry out a combination of relational bottom–up and higher-order inferential computations, and demonstrates that theory-driven cognitive models can successfully predict fMRI responses to social scenes.",
+   "url": "https://doi.org/10.1073/pnas.2538046123",
+   "published": "2026-12-07",
+   "id": "1600a6caee4c",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "7a1b2bca10dd": {
+   "doi": "10.1073/pnas.2538054123",
+   "title": "Agency boosts sensitivity to social interactions through active information seeking",
+   "authors": [
+    "Qi Liang",
+    "Zishan Su",
+    "Rekha S. Varrier",
+    "Eshin Jolly",
+    "Emily S. Finn"
+   ],
+   "abstract": "Humans use visual information to detect social interactions not only between others, but also—and more importantly—between themselves and others. How does sensitivity to social information differ when we are passively watching others versus participating in a potential interaction ourselves? In this study, we created simple visual scenes with varying levels of evidence for a social interaction between two agents, represented as dots. Participants either actively participated in the scene by controlling one of the dots with their mouse or passively observed the two dots’ movements, then reported whether one dot was chasing the other (social) or the two were moving independently (nonsocial). Active participation increased the frequency of “social” reports and lowered participants’ threshold for detecting an interaction, indicating heightened sensitivity to social information; these differences persisted even when visual input was perfectly matched. Drift-diffusion modeling of self-paced responses revealed a significantly higher drift rate in the active condition, suggesting that faster evidence accumulation was related to the boost in sensitivity. Further analysis of mouse trajectories showed that participants who engaged in more exploratory, information-seeking movements (i.e., heading toward the other agent during a possible chase) exhibited lower thresholds for social signal detection in active scenarios and larger differences between active and passive conditions. These findings demonstrate that agency boosts sensitivity to social interaction by enabling active information sampling and accelerating evidence accumulation, highlighting the importance of agency for understanding human social cognition and the need for computational approaches to uncover the underlying mechanisms.",
+   "url": "https://doi.org/10.1073/pnas.2538054123",
+   "published": "2026-12-07",
+   "id": "7a1b2bca10dd",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "79bdb5b153ea": {
+   "doi": "10.1073/pnas.2538055123",
+   "title": "Dynamic force representations underlie visual perception of social movements",
+   "authors": [
+    "Yiling Yun",
+    "Shuhao Fu",
+    "Yi-Chia Chen",
+    "Hongjing Lu"
+   ],
+   "abstract": "When one shape moves toward another on a screen, we often perceive a social interaction, such as greeting. What gives rise to these impressions from such simple motions? We propose that in addition to tracking kinematic features (velocity, position), humans perceive social interactions by representing underlying latent forces. In a latent force model, repulsive and attractive forces undergo dynamic compositions and transitions over time, capturing both self-propelled forces toward individuals’ goals and interactive forces linking agents. We conducted three experiments measuring the recognition and perceived similarity of interaction animations. The model exhibits robust generative capabilities, synthesizing new social animations that humans reliably recognize. Furthermore, our results show that the combination of kinematic and force features provides the best account for human similarity judgments of social movements. By illustrating that the human visual system can rapidly perceive social dynamics through the lens of forces, these findings raise the intriguing possibility that social perception and intuitive physics may share overlapping computational mechanisms in visual processing.",
+   "url": "https://doi.org/10.1073/pnas.2538055123",
+   "published": "2026-12-07",
+   "id": "79bdb5b153ea",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "36d6ae04e710": {
+   "doi": "10.1073/pnas.2538058123",
+   "title": "People integrate physical simulation in social perception: A computational model",
+   "authors": [
+    "Lance Ying",
+    "Aydan Y. Huang",
+    "Aviv Netanyahu",
+    "Andrei Barbu",
+    "Boris Katz",
+    "Joshua B. Tenenbaum",
+    "Tianmin Shu"
+   ],
+   "abstract": "People infer rich social information from others’ actions. These inferences are often constrained by the physical world: what agents can do, what obstacles permit, and how the physical actions of agents causally change an environment and other agents’ mental states and behavior. We hypothesize that people integrate intuitive physics and intuitive psychology through probabilistic inverse planning over quantitative force dynamics. To test this hypothesis, we introduced PHASE, a large dataset of procedurally generated animations depicting physically simulated two-agent interactions on a 2D surface. Each animation follows the style of the Heider and Simmel movie, with systematic variation in environment geometry, object dynamics, agent capacities, goals, and relationships (friendly/adversarial/neutral). We instantiate the hypothesis in SIMPLE (SIMulation, Planning, and Local Estimation), which evaluates candidate goals and relations by simulating the continuous force and contact dynamics generated by agents’ plans. Across diverse scenes, SIMPLE predicted human goal and relation judgments more accurately than ablated models. These results support a force-dynamics-based account of how people integrate physical and social reasoning.",
+   "url": "https://doi.org/10.1073/pnas.2538058123",
+   "published": "2026-12-07",
+   "id": "36d6ae04e710",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "6753c9b677b9": {
+   "doi": "10.1073/pnas.2600851123",
+   "title": "Half of atoll land becomes unsafe under half a meter of sea level rise due to wave-driven flooding",
+   "authors": [
+    "Tessa Möller",
+    "Curt D. Storlazzi",
+    "Scott Kulp",
+    "Rosanne Martyr",
+    "Tabea Lissner",
+    "Benjamin Strauss",
+    "Zebedee Nicholls",
+    "Alexander Nauels"
+   ],
+   "abstract": "Small Island Developing States (SIDS), including low-lying atolls, are particularly vulnerable to the impacts of climate change. For 162 atolls across 12 SIDS nations, we here combine regional sea level rise (SLR) projections, a wave runup meta-process model, and a coastal digital elevation model to assess three types of coastal exposure, namely permanent SLR-driven inundation, chronic wave-driven flooding, and episodic wave-driven flooding under extreme sea levels. We find that exposure to wave-driven flooding increases more than twice as fast as exposure to permanent SLR-driven inundation alone, underscoring the importance of resolving wave contributions to total water levels in atoll exposure assessments. By 2100 and under emissions reflecting current climate policies (SSP2-4.5) and very low emissions consistent with the Paris Agreement (SSP1-1.9), 45% and 35%, respectively, of atoll land currently unexposed to episodic wave-driven flooding and permanent SLR-driven inundation (hereafter “safe land”) would be lost relative to the 1995–2014 baseline period. We find that for each cm in global mean SLR, approximately 1% of safe atoll land would be lost relative to 1995–2014, a linear relationship that holds until approximately half of all safe land has been lost. Our results demonstrate that even under ambitious emissions mitigation, a substantial fraction of currently safe atoll land will be lost before the end of this century, with profound implications for the long-term habitability of atoll islands. Near-term emissions reductions can meaningfully reduce the pace and magnitude of these losses, particularly beyond 2100.",
+   "url": "https://doi.org/10.1073/pnas.2600851123",
+   "published": "2026-12-07",
+   "id": "6753c9b677b9",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "1d5bf84e2765": {
+   "doi": "10.1073/pnas.2605810123",
+   "title": "Matrix stiffness directs ER–mitochondria calcium coupling through αTAT1-dependent microtubule acetylation to regulate biomineralization",
+   "authors": [
+    "Wenqing Zhang",
+    "Hui Zhang",
+    "Ruyue Qiang",
+    "Hongyuan Zhu",
+    "Yuchen Zhang",
+    "Shaoyang Ma",
+    "Meng Li",
+    "Li Mei",
+    "Ang Li",
+    "Min Lin",
+    "Dandan Pei"
+   ],
+   "abstract": "During skeletal development, progressive stiffening of the extracellular matrix accompanies biomineralization. However, how this mechanical evolution influences intracellular calcium handling, a critical step in biomineralization, is poorly understood. Here, by combining developmental analyses with biomimetic cell culture platforms, we show that tissue and matrix stiffening tighten endoplasmic reticulum (ER)–mitochondria contacts and boost mitochondrial calcium uptake, promoting the formation of amorphous calcium phosphate precursors during osteogenesis. Mechanistically, stiffer matrices induce α-tubulin acetyltransferase 1 (αTAT1)-dependent microtubule acetylation, sustaining the motility of the ER and mitochondria. Live-cell imaging and mathematical modeling suggest that enhanced organelle motility may contribute to ER–mitochondria contact formation, supporting the proposed link between microtubule acetylation and organelle calcium coupling. Disrupting microtubule acetylation or ER–mitochondria tethering uncouples stiffness from organelle alignment, reduces mitochondrial calcium uptake, and impairs matrix mineralization. Conversely, increasing microtubule acetylation strengthens ER–mitochondria coupling and increases mineral precursor formation. Together, our findings establish a mechanobiological pathway linking tissue stiffening to organelle-level calcium handling, revealing how developmental mechanics are translated into intracellular processes that support biomineralization.",
+   "url": "https://doi.org/10.1073/pnas.2605810123",
+   "published": "2026-12-07",
+   "id": "1d5bf84e2765",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "dcce0aedf646": {
+   "doi": "10.1073/pnas.2610245123",
+   "title": "Discovery of an antiferromagnetic topological nodal-line Kondo semimetal",
+   "authors": [
+    "Defa Liu",
+    "Yuanfeng Xu",
+    "Haoyu Hu",
+    "Jieyi Liu",
+    "Tianping Ying",
+    "Yangyang Lv",
+    "Yi Jiang",
+    "Cheng Chen",
+    "Yiheng Yang",
+    "Ding Pei",
+    "Dharmalingam Prabhakaran",
+    "Minghui Gao"
+   ],
+   "abstract": "The symbiosis of strong interactions, flat bands, topology and symmetry has led to the discovery of exotic phases of matter, including fractional Chern insulators, correlated moiré topological superconductors, and Dirac and Weyl semimetals. Correlated metals, such as those present in Kondo lattices, rely on the screening of local moments by a sea of non-magnetic conduction electrons. Here, we report on a unique topological Kondo lattice compound, CeCo 2 P 2 , where the Kondo effect – whose existence under the magnetic Co phase is protected by P•T symmetry – coexists with antiferromagnetic order emerging from the flat bands associated with the Co atoms. Remarkably, this is the only known Kondo lattice compound where magnetic order occurs in non-heavy electrons, and puzzlingly, at a temperature significantly higher than that of the Kondo effect. Furthermore, at low temperatures, the emergence of the Kondo effect, in conjunction with a glide-mirror-z symmetry, results in a nodal line protected by bulk topology near the Fermi energy. These unusual properties, arising from the interplay between itinerant and correlated electrons from different constituent elements, lead to novel quantum phases beyond the celebrated topological Kondo insulators and Weyl Kondo semimetals. CeCo 2 P 2 thus provides an ideal platform for investigating narrow bands, topology, magnetism, and the Kondo effect in strongly correlated electron systems.",
+   "url": "https://doi.org/10.1073/pnas.2610245123",
+   "published": "2026-12-07",
+   "id": "dcce0aedf646",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "f4a9b18afb1b": {
+   "doi": "10.1073/pnas.2611407123",
+   "title": "Private value of mangrove coastal protection benefits",
+   "authors": [
+    "Teng Liu",
+    "Michael W. Beck",
+    "Brook Constantz",
+    "Borja Reguero",
+    "David Gutiérrez-Barceló",
+    "Galina Hale"
+   ],
+   "abstract": "Traditional risk industry catastrophe models show that coastal mangrove forests provide tangible economic flood protection benefits, particularly in Florida, where flood risk exposure is very high. However, these models do not account for all benefits to home values and can miss how much private markets actually value mangroves and therefore may be willing to pay for their protection and restoration. We use an asset pricing framework to assess the private market value of mangroves for storm protection across seven Florida counties. First, we model flood impacts for four storm return periods with and without mangroves using catastrophe risk models under current conditions and with climate change. Second, we translate these simulated damage paths into the present value of mangroves for housing values using a standard asset pricing model. Third, we replace estimates from the catastrophe models with housing market-based valuations of mangrove protection from storms in the same asset pricing framework. We find that the value of mangroves’ flood-protection benefits to residential property values in the seven Florida counties is $14B across these seven counties under current conditions, $17B with climate change, and up to $18B using market-based valuations. The estimates vary markedly by county. Most notably, using market-based valuations our estimates are high for Pinellas (>$6B) and Manatee ($0.5B) counties even though the overall storm protection from mangroves to properties is relatively low in these counties. The benefits imply that residential real estate stakeholders have an incentive to contribute to financing of protection and restoration of these habitats.",
+   "url": "https://doi.org/10.1073/pnas.2611407123",
+   "published": "2026-12-07",
+   "id": "f4a9b18afb1b",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "b62a471efa1f": {
+   "doi": "10.1073/pnas.2612796123",
+   "title": "Community participation mitigates the negative impact of smartphone adoption on older adults’ subjective well-being",
+   "authors": [
+    "Shenjing He",
+    "Lirong Hu",
+    "Yan Zhang",
+    "Ding Li",
+    "William A. V. Clark"
+   ],
+   "abstract": "Smartphones are reshaping social interaction across the life course, yet their implications for older adults’ subjective well-being (SWB) remain contested. As older adults navigate the transition to a digital society, their SWB is jointly shaped by smartphone-centered virtual engagement and place-based community participation, a dynamic that remains insufficiently understood. Drawing on four waves of nationally representative longitudinal survey data from China (2015–2021) comprising 59,137 person-wave observations, this study advances our understanding of the fast-evolving landscapes of digitalization, aging societies, socialization, and SWB. It examines how smartphone adoption modifies the age–SWB relationship and whether place-based community participation moderates this association in later life. Smartphone adoption significantly flattens the positive age–SWB gradient and is associated with lower SWB among adults older than 65. This negative association is substantially attenuated among older adults with higher place-based community participation, whereas the availability of physical facilities and higher socioeconomic status offer no comparable protection. Our study makes three main contributions: First, using data from the country with the largest number of smartphone users, we provide evidence demonstrating that smartphone adoption flattens the previously widely reported U-shaped age–SWB curve. Second, we introduce an innovative design comparing the impact of smartphone adoption and community participation on older adults’ SWB. Third, our results inform policymaking in addressing the digital divide and supporting older adults’ adaptation to a digital society by underscoring the crucial role of community participation.",
+   "url": "https://doi.org/10.1073/pnas.2612796123",
+   "published": "2026-12-07",
+   "id": "b62a471efa1f",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "1495c8e7cd6e": {
+   "doi": "10.1073/pnas.2614709123",
+   "title": "The deubiquitinase AMSH3 maintains Arabidopsis immune homeostasis by deubiquitinating and stabilizing the MAPK kinase kinase MEKK1",
+   "authors": [
+    "Chao Cai",
+    "Lingya Yao",
+    "Yandie Niu",
+    "Xiaozhen Cui",
+    "Yixuan Wang",
+    "Yunxia He",
+    "Xiangzong Meng"
+   ],
+   "abstract": "The nucleotide-binding leucine-rich repeat (NLR) receptor-mediated immunity is critical for plants to fend off pathogens; meanwhile, maintaining immune homeostasis within plants is equally important for their survival. Protein ubiquitination plays crucial roles in regulating plant immunity. In Arabidopsis , loss of the deubiquitinase AMSH3 (Associated Molecule with the SH3 domain of STAM3) leads to seedling lethality, but the underlying mechanism remains elusive. Here, through a targeted genetic screen using dominant-negative NLR mutants, we identified that the lethality of an AMSH3 null mutant ( amsh3-1 ) depends on the NLR receptor SUMM2, indicating that the amsh3-1 lethality is caused by SUMM2-mediated autoimmune activation. SUMM2 was previously shown to guard the MAPK cascade MEKK1-MKK1/MKK2-MPK4, whose disruption leads to activation of SUMM2-mediated cell death and autoimmune responses. Our further genetic and biochemical analyses demonstrated that AMSH3 interacts with and deubiquitinates MEKK1, thereby stabilizing MEKK1 to inhibit SUMM2 activation. Collectively, this study reveals that AMSH3 maintains Arabidopsis immune homeostasis by deubiquitinating and stabilizing MEKK1 to prevent SUMM2-mediated autoimmunity and lethality.",
+   "url": "https://doi.org/10.1073/pnas.2614709123",
+   "published": "2026-12-07",
+   "id": "1495c8e7cd6e",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "4d9e9c4b7303": {
+   "doi": "10.1073/pnas.2617315123",
+   "title": "Systematic evaluation of nation-state propaganda in LLM outputs",
+   "authors": [
+    "Kevin T. Greene",
+    "Jacob N. Shapiro"
+   ],
+   "abstract": "The rapid growth and usability of AI are creating new risks to information quality, including the possibility that chatbot responses spread propaganda from state-backed influence campaigns. There is little systematic evidence regarding how frequently LLMs spread such narratives when responding to user queries. Previous attempts to assess these risks rely on small numbers of evaluation questions and opaque query construction procedures. We address these gaps with an automated, reproducible pipeline that samples documented state-backed propaganda and news items, programmatically generates evaluation questions, and audits LLM-generated responses. We evaluate whether five prominent models: 1) reproduce arguments aligned with documented Kremlin propaganda narratives; 2) present the Kremlin perspective on events without providing corrective context; and 3) cite Kremlin-linked domains. We find substantially lower rates of propaganda-aligned responses and propaganda-source citation than prior small-sample work would suggest. These risks are particularly rare for questions resembling ordinary information searches about Ukraine. Our approach enables systematic comparisons across models and issue areas, supports ongoing monitoring, and could be extended to other hotly debated topics.",
+   "url": "https://doi.org/10.1073/pnas.2617315123",
+   "published": "2026-12-07",
+   "id": "4d9e9c4b7303",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "50f3a8dbdb71": {
+   "doi": "10.1073/pnas.2617723123",
+   "title": "Reactivating spinal circuits to enable voluntary movement after clinically complete paralysis",
+   "authors": [
+    "Claudia A. Angeli",
+    "Enrico Rejc",
+    "Maxwell Boakye",
+    "Gail F. Forrest",
+    "Steven Kirshblum",
+    "Susan J. Harkema"
+   ],
+   "abstract": "Historically, individuals with a motor complete spinal cord injury classification were given the lowest opportunities for recovery. Here, we report expression of voluntary leg movement in a group of 47 individuals classified as clinically motor complete (age 33.9 ± 10.5 y; time since injury 8.3 ± 8.1 y; neurological level of injury: C3-T5). Voluntary motor outcomes were examined in relation to established clinical and neurophysiological classifications. Remarkably, all participants demonstrated the ability to perform voluntary leg movement in the presence of targeted submotor threshold continuous lumbosacral epidural spinal cord stimulation. Additionally, stimulation parameters affect movement ability. Submotor threshold stimulation produced clearer differentiation of motor activity between rest and voluntary movement attempts than continuous supramotor threshold stimulation. These findings reveal a strong interdependence between the level of spinal network activation and the capacity for voluntary movement. Collectively, our data provide compelling evidence that meaningful voluntary motor control can be achieved even after clinically motor complete SCI when appropriately targeted lumbosacral epidural stimulation is applied.",
+   "url": "https://doi.org/10.1073/pnas.2617723123",
+   "published": "2026-12-07",
+   "id": "50f3a8dbdb71",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "49e239b0b639": {
+   "doi": "10.1073/pnas.2617747123",
+   "title": "Cellular protrusion diversity parallels excitable wave architecture",
+   "authors": [
+    "Yiyan Lin",
+    "Siyu Ye",
+    "Saki Takayanagi",
+    "Guanghui Qin",
+    "Yu Long",
+    "Anjelika Gasilina",
+    "Takanari Inoue",
+    "Xufeng S. Wu",
+    "John A. Hammer",
+    "Miho Iijima",
+    "Michael L. Piacentino",
+    "Peter N. Devreotes"
+   ],
+   "abstract": "Cell migration relies on protrusions such as pseudopods, lamellipodia, filopodia, and macropinocytotic cups. We previously showed that these diverse structures and associated migration modes are correlated with propagating waves of signaling and cytoskeletal activity on the ventral cell–substrate interfaces. However, how these planar ventral waves are linked to the three-dimensional structures and how these structures change during transition has not been explored. Here, we show that cortical waves are accompanied by fine membrane deformations that closely parallel protrusion geometry. Optogenetically induced transitions between macropinocytotic cups and pseudopods are accompanied by coordinated changes in signaling activity, wave dynamics, cytoskeletal organization, and membrane shape. Notably, both protrusion types arise from similar wave-like precursors before diverging into distinct morphologies. We further demonstrate that class I myosins are important for regulating signaling propagation and protrusion shapes. Together, these findings support a unified model in which protrusion diversity arises from a common self-organizing excitable mechanochemical network.",
+   "url": "https://doi.org/10.1073/pnas.2617747123",
+   "published": "2026-12-07",
+   "id": "49e239b0b639",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "c511e245cc6d": {
+   "doi": "10.1073/pnas.2620378123",
+   "title": "Structural basis of multimodal adsorption and infection initiation by Vibrio phage Peru-2",
+   "authors": [
+    "Huaxin Yu",
+    "Justin Zhao",
+    "Jian Yue",
+    "Ian J. Molineux",
+    "Jun Liu",
+    "William P. Robins",
+    "John J. Mekalanos"
+   ],
+   "abstract": "Phage Peru-2, isolated during the 1993 cholera outbreaks in Peru, is distinct from the three ICP phage lineages typically associated with epidemic Vibrio cholerae . The molecular basis of Peru-2 adsorption and infection initiation has remained unknown. Here, we combine single-particle cryoelectron microscopy (cryo-EM) and cryoelectron tomography (cryo-ET) to define the architecture and infection mechanisms of Peru-2 at high resolution. The mature virion comprises an icosahedral capsid decorated with minor capsid proteins and a short tail apparatus surrounded by six structurally flexible tailspikes. These tailspikes are enzymatically active in mediating phage attachment to the Vibrio polysaccharide (VPS), a key component of biofilms. Three internal core proteins form a disordered core adjacent to the portal, positioning them for release before genome ejection during infection initiation. Structural analyses further resolve pre-ejection, genome-ejection, and postejection intermediates of the tail apparatus, while cryo-ET imaging of infected cells reveals a multimodal adsorption strategy during infection initiation.",
+   "url": "https://doi.org/10.1073/pnas.2620378123",
+   "published": "2026-12-07",
+   "id": "c511e245cc6d",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "56983ab16cc5": {
+   "doi": "10.1073/pnas.2621327123",
+   "title": "LRP4 and VLDLR are host entry factors for Rift Valley fever virus",
+   "authors": [
+    "Hongyuan Guo",
+    "Zhichao Gao",
+    "Sicheng Tian",
+    "Kaiwen Meng",
+    "Mingqing Lu",
+    "Yuyi Zhang",
+    "Bingting Ma",
+    "Jiayue Zhou",
+    "Jianyu Ye",
+    "Yingxin Hu",
+    "Zhuohao He",
+    "Jieliang Chen"
+   ],
+   "abstract": "Rift Valley fever virus (RVFV) is a mosquito-borne pathogen that causes severe diseases in both animals and humans. Since its discovery, RVFV has spread within and beyond Africa, posing a persistent public health threat. However, the mechanisms of cellular entry, pathogenesis, and transmission of RVFV remain incompletely understood. Here, we perform a CRISPR knockout screen and identify low-density lipoprotein receptor-related protein 4 (LRP4) as a proviral factor for RVFV. Knockout of LRP4 reduces RVFV infection in cells, while trans-complementation or ectopic expression enhances infection. LRP4 promotes RVFV entry by increasing viral binding and internalization. The extracellular ligand-binding domain (LBD) of LRP4, particularly the first low-density lipoprotein receptor (LDLR) class A repeat, is sufficient to support RVFV infection and binds potently to the RVFV Gn protein. Soluble Fc-tagged LRP4 decoys effectively neutralize RVFV infection in cell lines and primary mouse neurons. Furthermore, LRP4 orthologs from susceptible mammalian hosts, and surprisingly from birds, support RVFV infection. Through ectopic expression of the other 15 human LDLR family members, we further identified the very LDLR (VLDLR) as an additional host factor for RVFV infection. VLDLR promotes RVFV entry via its LBD, which binds directly to the RVFV Gn protein. Similar to LRP4 and the previously identified LRP1, soluble decoys blocked RVFV infection in multiple cell models. Together, these findings establish LRP4 and VLDLR as host entry factors for RVFV, potentially contributing to its tissue tropism, pathogenesis, and transmission, and provide insight for the development of therapeutics to combat RVFV infection.",
+   "url": "https://doi.org/10.1073/pnas.2621327123",
+   "published": "2026-12-07",
+   "id": "56983ab16cc5",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "9272ab000817": {
+   "doi": "10.1073/pnas.2622116123",
+   "title": "Repeated divergence of 13- and 17-year cicada life cycles through nonidentical genomic changes",
+   "authors": [
+    "Yoshifumi Araki",
+    "Satoshi Yamamoto",
+    "Tomochika Fujisawa",
+    "Hiroyuki Tanaka",
+    "Scott T. Small",
+    "Shota Nomura",
+    "Satoshi Kakishima",
+    "Jin Yoshimura",
+    "Atsushi Toyoda",
+    "Takehiko Itoh",
+    "Paul B. Frandsen",
+    "Andrew D. Kern"
+   ],
+   "abstract": "The divergence of 13- and 17-year life cycles in the three sympatric species groups of Magicicada represents a striking example of repeated phenotypic evolution, yet its genetic basis remains unresolved. Here, we investigated the evolutionary history and genomic architecture underlying repeated life-cycle divergence across the exceptionally large (~6.5-Gb) genomes of periodical cicadas. Using species-group-specific reference genomes together with deep whole-genome resequencing (~20×) of all seven Magicicada species, we analyzed genome-wide variation both among species groups and between 13- and 17-year cicadas within species groups. Although the mitochondrial phylogeny showed extensive haplotype sharing between life cycles, genome-wide SNP analyses identified eight phylogenetic groups representing the two life cycles and revealed five life-cycle divergence events, including one ancient divergence and four recent divergences within species groups. Despite broadly similar genomic architecture among species groups, genomic regions associated with life-cycle divergence were largely distinct among the three species groups. These regions were enriched for genes involved in biological processes related to development and morphogenesis, although their roles in life-cycle control remain unclear. We further found almost no correlation among species groups in allele-frequency differences between the two life cycles at orthologous SNP sites across the genome. Together, our results are consistent with the hypothesis that life-cycle divergence has a polygenic basis involving variation in nymphal growth rate and suggest that repeated divergence of 13- and 17-year life cycles has occurred through nonidentical genomic changes in different species groups, potentially under selection favoring synchronized emergence.",
+   "url": "https://doi.org/10.1073/pnas.2622116123",
+   "published": "2026-12-07",
+   "id": "9272ab000817",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "293d38749e1a": {
+   "doi": "10.1073/pnas.2625301123",
+   "title": "Real-time embodied inference in social interaction supports early word learning",
+   "authors": [
+    "Yayun Zhang",
+    "Dota Tianai Dong",
+    "Melina L. Knabe",
+    "Caroline F. Rowland",
+    "Chen Yu"
+   ],
+   "abstract": "Children acquire language through everyday interaction with remarkable efficiency, yet how multiple real-time inputs combine to support word learning remains unclear. We propose that this efficiency lies in embodied inference: multimodal inputs jointly structure the attentional landscape over which referential inference operates, reducing the computational burden on the learner. Using head-mounted eye tracking during shared book reading, we recorded parents’ and children’s first-person gaze alongside frame-by-frame coding of pointing and speech. We developed a moment-by-moment Bayesian model to quantify how pointing incrementally reduces referential ambiguity, demonstrating that gestures preceding naming are particularly effective in constraining candidate referents. Children’s own pointing showed stronger benefits for referential alignment than parental pointing. These findings reveal that interaction as a whole, not any isolated cue, shapes the temporal dynamics of attention that give rise to word–object mappings, offering a mechanistic account of what makes real-time social interaction such an efficient medium for cultural transmission.",
+   "url": "https://doi.org/10.1073/pnas.2625301123",
+   "published": "2026-12-07",
+   "id": "293d38749e1a",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "88dc77acddb1": {
+   "doi": "10.1073/pnas.2625636123",
+   "title": "Microfluidic probe for drug response analysis in intact patient-derived brain-tumor slices",
+   "authors": [
+    "Prerit Mathur",
+    "Irma Sakic",
+    "Rong Xu",
+    "Alexander Koepp",
+    "Arthur Monne",
+    "Govind Kaigala",
+    "Tobias Weiss",
+    "Andrew J. deMello",
+    "Stavros Stavrakis"
+   ],
+   "abstract": "The heterogeneity in drug responses among cancer patients necessitates personalized therapeutic strategies to optimize treatment outcomes. Current approaches using dissociated patient-derived cells often fail to replicate the tumor microenvironment, leading to inaccurate assessments of drug efficacy. We have developed an open space microfluidic platform based on the microfluidic probe (MFP), a noncontact scanning microfluidic technology for direct quantification of drug responses on intact tumor slices from cancer patients. Specifically, we are able to continuously quantify cell death via the release of lactate dehydrogenase from tissues being treated with the chemotherapeutic agents lomustine and temozolomide. We validate our platform using an LN229 glioblastoma cell line and establish a drug response score to assess the efficacy of each drug on a per-patient basis. When applied to intact patient brain cancer tissue slices, response predictions correlate closely with clinical indicators such as tumor grade and progression-free survival time. Integrating this platform into clinical workflows holds significant promise for improving personalized treatment strategies and enhancing patient outcomes.",
+   "url": "https://doi.org/10.1073/pnas.2625636123",
+   "published": "2026-12-07",
+   "id": "88dc77acddb1",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "2f3e43884e65": {
+   "doi": "10.1073/pnas.2630188123",
+   "title": "Functional evolution of hindlimb feathers in dinosaurs and birds",
+   "authors": [
+    "Itai Bloch",
+    "Yosef Kiat"
+   ],
+   "abstract": "Complex morphological adaptations can disappear, reappear, and acquire new functions over evolution. Here, we reconstruct the history of hindlimb feathers across more than 170 million years of dinosaur and bird evolution by examining dozens of fossil non-neornithine dinosaur taxa and 10,566 extant bird species. We show that tarsal feathers were widespread in early pennaraptorans, where they contributed to aerodynamic locomotion, were lost in more derived avialans, and repeatedly re-emerged under distinct ecological contexts across modern birds. Comparative analyses reveal that their expression is structured by phylogeny, but also associated with terrestrial locomotion on snow, hindlimb-based prey capture, and absence from hydrodynamically specialized or flightless lineages. These findings identify hindlimb feathers as an ancient morphological trait that underwent repeated evolutionary transitions and functional repurposing across dinosaurian and avian evolution, consistent with the broader evolutionary history of feathers, in which pre-existing feather structures have repeatedly been co-opted into novel functional roles.",
+   "url": "https://doi.org/10.1073/pnas.2630188123",
+   "published": "2026-12-07",
+   "id": "2f3e43884e65",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "773886ef8ab2": {
+   "doi": "10.1073/pnas.2632220123",
+   "title": "Functional landscape of enhancers that control the blood–brain barrier",
+   "authors": [
+    "Zhongming Li",
+    "Philip M. Smallwood",
+    "Yanshu Wang",
+    "Jeremy Nathans"
+   ],
+   "abstract": "Cis-regulatory elements (CREs) that control of the blood–brain barrier (BBB) transcriptional program have been studied by transducing candidate CREs together with a GFP reporter into mouse brain endothelial cells (ECs) in vivo using recombinant Adeno-Associated Viruses (rAAVs). 14/55 DNA segments encompassing regions of accessible chromatin (ATACseq peaks) in or near 16 genes that are highly expressed in CNS ECs conferred brain EC gene expression when transduced using rAAVs. For six active CREs, site-directed mutagenesis showed that ERG/ETS and LEF/TCF motifs are consistently important for CRE activity, while Forkhead box (FOX) and Zinc finger of the cerebellum (ZIC) motifs are variably important for CRE activity. Transcription factor (TF) occupancy maps, determined by the CUT&RUN method for ERG, LEF1, Krüppel-like factor-4 (KLF4), and ZIC3 in and near the same 16 genes in acutely isolated mouse brain ECs, showed that one or more of these TFs occupy binding sites in nearly all of the 55 candidate CREs, with a modestly higher occupancy level among the 14 candidate CREs that were active in vivo in the rAAV assay compared to the 41 candidate CREs that were inactive in vivo in the rAAV assay. As observed previously for ERG and LEF1, chromatin occupancy by KLF4 and ZIC3 is highly enriched in open chromatin that is brain EC-specific, i.e., the regions that represent the strongest candidates for brain EC-specific CREs. These studies provide foundational information for research aimed at generating endothelial cells with BBB properties in vitro.",
+   "url": "https://doi.org/10.1073/pnas.2632220123",
+   "published": "2026-12-07",
+   "id": "773886ef8ab2",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "5708c307598f": {
+   "doi": "10.1073/pnas.2633046123",
+   "title": "A molecular switch in ORF3a drives the sustained attenuation of post-BA.1 Omicron",
+   "authors": [
+    "Jikai Deng",
+    "Chen Ju",
+    "Chon Phin Ong",
+    "Feiyu Gong",
+    "Shimin Yang",
+    "Weiyi Yu",
+    "Leilei Peng",
+    "Yuzhen Zhang",
+    "Xiaoya Huang",
+    "Zhen Zhang",
+    "Hongyun Wang",
+    "Xin Wang"
+   ],
+   "abstract": "The molecular mechanisms driving the coevolution of virulence and fitness in the Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2) Omicron variant remain unclear. Here, we identified a single substitution (Thr 223 →Ile 223 , T223I) within open reading frame 3a (ORF3a) as a core genetic determinant governing the sustained attenuation and enhanced evolutionary fitness of post-BA.1 Omicron sublineages, where this mutation has remained stably conserved across all subsequent subvariants. ORF3a T223I significantly impaired SARS-CoV-2 replication kinetics and alleviated lung pathology in vivo. Conversely, reverting this residue (Ile 223 →Thr 223 , I223T) within the Omicron backbone effectively restored viral virulence. While ORF3a T223I preserved most canonical activities of ORF3a, it selectively facilitated the restoration of lysosomal homeostasis. Specifically, ORF3a T223I disrupted ORF3a-mediated sequestration of TBC1D4, thereby preventing the hyperactivation of Rab2A and the subsequent hijacking of the VPS39/HOPS complex. This restoration reestablished normal assembly of Rab2A-RUBCNL-STX17 complex and promoted host autophagic flux recovery. Additionally, ORF3a T223I also exhibited a potentiated capacity to downregulate surface major histocompatibility complex class I (MHC-I) expression, bolstering Omicron’s potential for immune evasion. In conclusion, our study identified ORF3a T223I as a critical non-Spike molecular switch of Omicron’s unique evolutionary phenotype, providing a valuable paradigm for understanding the adaptive evolution and long-term coexistence strategies of coronaviruses.",
+   "url": "https://doi.org/10.1073/pnas.2633046123",
+   "published": "2026-12-07",
+   "id": "5708c307598f",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "722d8111a86a": {
+   "doi": "10.1073/pnas.2634456123",
+   "title": "Insufficient tRNA triggering ribosome-associated quality control causes male sterility in a two-line hybrid rice",
+   "authors": [
+    "Can Zhou",
+    "Shuying Yang",
+    "Shengdong Li",
+    "Bin Yan",
+    "Chunyan Liu",
+    "Jing Sun",
+    "Hanli You",
+    "Zhukuan Cheng",
+    "Yuanzhu Yang",
+    "Xiaofeng Cao"
+   ],
+   "abstract": "Thermo-sensitive genic male sterility serves as the foundation for two-line hybrid rice breeding and widely relies on tms5 mutants in elite cultivars. As a transfer RNA (tRNA) 2′,3′-cyclic phosphatase, TMS5 repairs cyclic phosphate-containing ΔCCA-tRNAs, the intermediate products of the ribosome-associated quality control (RQC) pathway, thereby maintaining the mature tRNA pool. Mutation in TMS5 causes mature tRNA insufficiency, leading to male sterility at restrictive temperatures. However, how disruption of global tRNA maintenance leads to highly specific developmental defects, such as male sterility, remains unclear. Here, we show that temperature-induced transcriptional upregulation of HEAT SHOCK PROTEIN 70 ( OsHsp70 ) triggers abundant ribosome stalling on its messenger RNA (mRNA), thereby activating RQC and globally diminishing mature tRNA levels in tms5 at restrictive temperatures. This drop preferentially impairs translation of transcripts enriched in low-frequency codons. We identified the transcripts of CALCIUM-DEPENDENT PROTEIN KINASE 29 ( OsCPK29 ), encoding a microspore-specific kinase required for pollen mitosis I (PMI), as a key target whose translation is sensitive to tRNA availability due to its codon composition. Lower OsCPK29 abundance in tms5 disrupts auxin homeostasis, resulting in unicellular pollen abortion. Using an artificial ribosome-stalling reporter as an additional RQC substrate, we mimicked the increased ribosome-stalling burden induced by OsHsp70 mRNA, thereby activating RQC and decreasing tRNA abundance without TMS5 in vivo. This strategy successfully lowered the temperature threshold for male sterility in tms5 lines. These findings provide mechanistic insights into how tRNA availability acts as a regulatory signal linking ambient temperature to codon-dependent translational regulation and developmental outcomes.",
+   "url": "https://doi.org/10.1073/pnas.2634456123",
+   "published": "2026-12-07",
+   "id": "722d8111a86a",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "b6a37be40117": {
+   "doi": "10.1073/pnas.2637098123",
+   "title": "Does serological boosting establish widespread homotypic dengue reinfection?",
+   "authors": [
+    "Maíra Aguiar"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2637098123",
+   "published": "2026-12-07",
+   "id": "b6a37be40117",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "19280930833c": {
+   "doi": "10.1073/pnas.2637741123",
+   "title": "Computational approaches to perceiving and interpreting social motion",
+   "authors": [
+    "Emily S. Finn",
+    "Leyla Isik",
+    "Nancy Kanwisher"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2637741123",
+   "published": "2026-12-07",
+   "id": "19280930833c",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "ba5d282dd951": {
+   "doi": "10.1073/pnas.2637862123",
+   "title": "Pumilio proteins as fine-tuners of the pluripotency-to-lineage transition",
+   "authors": [
+    "Yaqing Si",
+    "Kehkooi Kee"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2637862123",
+   "published": "2026-12-07",
+   "id": "ba5d282dd951",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "9f5837e4d969": {
+   "doi": "10.1073/pnas.2637864123",
+   "title": "Mussels sort metals to build resilient underwater adhesives",
+   "authors": [
+    "Ying Li",
+    "Yi Cao"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2637864123",
+   "published": "2026-12-07",
+   "id": "9f5837e4d969",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "1a7dccfdd260": {
+   "doi": "10.1073/pnas.2638594123",
+   "title": "Reply to Aguiar: The timing and frequency of boosts support immune-mediated protection",
+   "authors": [
+    "Jair Andrade",
+    "Alan L. Rothman",
+    "Henrik Salje"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2638594123",
+   "published": "2026-12-07",
+   "id": "1a7dccfdd260",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "fec5240518f6": {
+   "doi": "10.1073/pnas.2638862123",
+   "title": "Rising lake synchrony may portend global resilience loss",
+   "authors": [
+    "Jonathan A. Walter"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2638862123",
+   "published": "2026-12-07",
+   "id": "fec5240518f6",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "73f23eb41881": {
+   "doi": "10.1073/pnas.2614968123",
+   "title": "Cryptic species in the dinosaur fossil record",
+   "authors": [
+    "James G. Napoli",
+    "Mark J. Powers",
+    "Alexander A. Ruebenstahl",
+    "Jared T. Voris",
+    "Meghan R. Forcellati",
+    "Tsogtbaatar Chinzorig",
+    "Bhart-Anjan S. Bhullar",
+    "Peter J. Makovicky",
+    "Alan H. Turner",
+    "Philip J. Currie",
+    "John J. Flynn",
+    "Mark A. Norell"
+   ],
+   "abstract": "Distinguishing between intraspecific and phylogenetically informative interspecific variation has represented a persistent challenge to paleontological taxonomy and systematics. Species delimitation in the fossil record has thus remained essentially subjective. In recent years, paleontologists have generally accepted large amounts of intraspecific variation within fossil vertebrate species, especially when such variation is attributed to ontogeny. While many cases of “extreme ontogeny” are now discredited, the question remains whether extinct and extant vertebrate species are epistemologically comparable biological units. Closely related modern vertebrate species are often distinguished only by subtle skeletal characters, which can fall below the increasingly stringent thresholds at which most paleontologists are comfortable recognizing a taxonomic difference. Here, we present a quantitative framework for morphological species delimitation, termed PRION, that uses observed intraspecific variation in an extant model system to estimate species boundaries between fossil specimens, based both upon the magnitude of character discordance between specimens and observations of which types of characters are most taxonomically informative. We apply this framework to the well-sampled taxon Velociraptor and find that the species Velociraptor mongoliensis , as currently understood, is a polyphyletic species complex that includes three Velociraptor species and one new genus. These “cryptic’ species are morphologically similar, but distinguished by a small number of subtle traits that are identified as very likely to be taxonomically significant under application of our framework. Our methodology is generally applicable to the fossil record and offers a promising avenue to unify species concepts throughout the deep history of life on Earth.",
+   "url": "https://doi.org/10.1073/pnas.2614968123",
+   "published": "2026-12-07",
+   "id": "73f23eb41881",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "16840f3017bb": {
+   "doi": "10.1073/pnas.2620708123",
+   "title": "Metabolic profiling identifies earliest known incense use in a monumental Neolithic stone structure in Arabia",
+   "authors": [
+    "Maria Guagnin",
+    "Barbara Huber",
+    "Mathew Stewart",
+    "Marvin Demicoli",
+    "Dorian Fuller",
+    "Faisal Al-Jibreen",
+    "Andrea Kay",
+    "Finn Stileman",
+    "Amy Hatton",
+    "Ceri Shipton",
+    "Paul S. Breeze",
+    "Nick Drake"
+   ],
+   "abstract": "The acquisition, use, and trade of aromatic plants was a central preoccupation of the ancient world, culminating in the emergence of the famed Incense Route in Arabia by the 1st millennium BCE. Yet the origins of incense burning remain obscure. Here, we report the discovery of incense remains dating to the Neolithic, pushing the global record back by more than a millennium. Identified through metabolic profiling as Pistacia resin and conifer, the incense was associated with charcoal radiocarbon dated to 4938–4728 BCE. The burned aromatic materials were found in a mustatil, a monumental structure built by Neolithic pastoralist communities in northwestern Arabia and associated with complex ritual activities involving the deposition of cattle bucrania. Our evidence shows that a small architectural niche inside the mustatil provided a dedicated space for the burning of aromatics, a custom that pre-dates the use of dedicated burners. The incorporation of diverse and locally available aromatics in the complex rituals of pastoralist communities likely laid the foundations for the later spread and subsequent dominance of frankincense and myrrh. These results demonstrate the potential of metabolic profiling to transform our understanding of the development and global spread of incense burning practices.",
+   "url": "https://doi.org/10.1073/pnas.2620708123",
+   "published": "2026-12-07",
+   "id": "16840f3017bb",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "7f7eb0dfb98e": {
+   "doi": "10.1073/pnas.2627100123",
+   "title": "Strong yet hidden changes in riverine floods across the globe",
+   "authors": [
+    "Chaopeng Shen",
+    "Haoyu Ji",
+    "Jianna Martinez",
+    "Ming Pan",
+    "Kathryn Lawson"
+   ],
+   "abstract": "Riverine floods are among the most destructive natural hazards, yet where they are becoming more frequent has remained unresolved. Evidence for rising flood frequency includes increasing precipitation extremes, satellite-documented flood exposure, and economic losses. However, gauge-based trend assessments have remained locally fragmented and inconclusive. Here we show that this apparent flood paradox could largely be a detection problem rather than an absence of change: globally, a single gauge recovers the basin-level increasing flood trend only about half of the time (median detection probability of 48%, falling to 21% at the 99.97th-percentile threshold). Using a four-member ensemble of reach-resolved, physics-informed, big-data-trained global hydrological models, we compute flood density—the mean annual count of riverine flood-threshold exceedance days across a basin’s river reaches—for 41,683 basins worldwide, and find it coherently rising across Siberia, South and Southeast Asia, eastern North America, and West Africa, and falling across the Congo Basin, western South America, and southwestern North America. Cross-validation shows that dense gauge networks increasingly agree with basin-level trends as gauge counts rise. Of the 0.85 billion people experiencing increasing flood density, 0.50 billion live in hidden-risk zones where a typical gauge would miss the worsening trend. These results help resolve the long-standing flood paradox and underscore the urgency for reliable spatially-aggregated approaches to global flood risk assessment.",
+   "url": "https://doi.org/10.1073/pnas.2627100123",
+   "published": "2026-12-07",
+   "id": "7f7eb0dfb98e",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "f125e0bded9e": {
+   "doi": "10.1038/s41467-026-80493-w",
+   "title": "The origin of electro-bending deformation in piezoceramics via defect dipole engineering",
+   "authors": [
+    "Jiamin Lin",
+    "Junze Jin",
+    "Mengxiang Liu",
+    "Bing Liu",
+    "Sa Ma",
+    "Xiangwei Guo",
+    "Tulai Sun",
+    "Jialiang Liao",
+    "Juan Li",
+    "Jie Chen",
+    "Delin Wu",
+    "Hongyuan Wang"
+   ],
+   "abstract": "Nature Communications, Published online: 08 December 2026; doi:10.1038/s41467-026-80493-w Aging alters the electromechanical response of piezoceramics, but how defects drive the transition from longitudinal to bending deformation remains unclear. Here, the authors show that aging-induced defect polarization reconstruction makes bending account for 98.7% of strains exceeding 1.4% in potassium sodium niobate ceramics.",
+   "url": "https://www.nature.com/articles/s41467-026-80493-w",
+   "published": "2026-12-08",
+   "id": "f125e0bded9e",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "f9bc2a78a53c": {
+   "doi": "10.1038/s41467-026-79438-0",
+   "title": "Continuous input drives motor cortical dynamics during reaching",
+   "authors": [
+    "Hongwei Mao",
+    "Brady A. Hasse",
+    "Andrew B. Schwartz"
+   ],
+   "abstract": "Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-79438-0 Here, the authors show that during reaching, sequential state transitions in motor cortical activity can be explained using directionally-tuned behavior-modulated input to data-constrained network models.",
+   "url": "https://www.nature.com/articles/s41467-026-79438-0",
+   "published": "2026-12-07",
+   "id": "f9bc2a78a53c",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "b21377ae7258": {
+   "doi": "10.1038/s41467-026-80355-5",
+   "title": "In situ optical monitoring reveals non-self-limiting growth of polyamide films governing nanofiltration performance",
+   "authors": [
+    "Juntao Xing",
+    "Senlin Shao",
+    "Baolong Mi",
+    "Xiangfang Liu",
+    "Jiajia Lu",
+    "Shenghua Zhou",
+    "Fangshu Qu",
+    "Chuyang Y. Tang"
+   ],
+   "abstract": "Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-80355-5 Designing polyamide nanofiltration membranes is vital for water purification, though it is challenging to achieve in situ monitoring of polymer formation. Here the authors design a non-invasive probe by measuring optical absorbance to track interfacial polymerization.",
+   "url": "https://www.nature.com/articles/s41467-026-80355-5",
+   "published": "2026-12-07",
+   "id": "b21377ae7258",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "ce0a60efe737": {
+   "doi": "10.1038/s41467-026-79851-5",
+   "title": "β-ketoacyl-CoA synthase encoding gene SEQ6 coordinates rice storage and eating quality",
+   "authors": [
+    "Juan Cui",
+    "Ximan Kong",
+    "Liang Tang",
+    "Xiaoyu Yu",
+    "Yuejiao Yu",
+    "Chengwei Liang",
+    "Xue Zhao",
+    "Cheng Fei",
+    "Yanhui Jing",
+    "Jian Sun",
+    "Wenfu Chen"
+   ],
+   "abstract": "Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-79851-5 Rice storage stability and eating quality are often negatively correlated. Here, the authors describe the cloning of SEQ6, a β-ketoacyl-CoA synthase-encoding gene, and show that it simultaneously improves both storage stability and eating quality in rice.",
+   "url": "https://www.nature.com/articles/s41467-026-79851-5",
+   "published": "2026-12-07",
+   "id": "ce0a60efe737",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "3528ffa3eb53": {
+   "doi": "10.1038/s41467-026-80040-7",
+   "title": "Structural basis of translation in transcription-translation coupling",
+   "authors": [
+    "Jing Zhang",
+    "Guoliang Lu",
+    "Wei Zhou",
+    "Vadim Molodtsov",
+    "Ziyun Cheng",
+    "Yu Zhang",
+    "Ruoxuan Li",
+    "Zhaoxuan Jiang",
+    "Mingxia Yang",
+    "Li Li",
+    "Huihui Shao",
+    "Wei Lin"
+   ],
+   "abstract": "Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-80040-7 Bacteria couple transcription and translation for efficient protein expression. Here, the authors report cryo-EM structures of transcription-translation complexes at each translation stage, revealing how loosely coupled, tightly coupled, and collided states interconvert and accommodate ribosome movements.",
+   "url": "https://www.nature.com/articles/s41467-026-80040-7",
+   "published": "2026-12-07",
+   "id": "3528ffa3eb53",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-07"
+  },
+  "acaa46d49dcc": {
+   "doi": "10.1287/opre.2024.1273.cd",
+   "title": "Software and Data for “Assortment Optimization Under History-Dependent Effects”",
+   "authors": [
+    "Taotao He",
+    "Yating Zhang",
+    "Huan Zheng"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1287/opre.2024.1273.cd",
+   "published": "2026-01-01",
+   "id": "acaa46d49dcc",
+   "source": "opre",
+   "group": "math",
+   "first_seen": "2026-12-07"
+  },
+  "d4f9628fe933": {
+   "doi": "10.1287/opre.2024.0761.cd",
+   "title": "Software and Data for “An Efficient Algorithm for Continuous Bi-Criteria Traffic Assignment”",
+   "authors": [
+    "Jun Xie",
+    "Qianni Wang",
+    "Jiayang Li",
+    "Yu (Marco) Nie"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1287/opre.2024.0761.cd",
+   "published": "2026-01-01",
+   "id": "d4f9628fe933",
+   "source": "opre",
+   "group": "math",
+   "first_seen": "2026-12-07"
+  },
+  "fb8c6e848da9": {
+   "doi": "10.1287/opre.2023.0513.cd",
+   "title": "Software and Data for “Pricing Shared Rides”",
+   "authors": [
+    "Chiwei Yan",
+    "Julia Yan",
+    "Yifan Shen"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1287/opre.2023.0513.cd",
+   "published": "2026-01-01",
+   "id": "fb8c6e848da9",
+   "source": "opre",
+   "group": "math",
+   "first_seen": "2026-12-07"
+  },
+  "49f238b83681": {
+   "doi": "10.1287/opre.2023.0615.cd",
+   "title": "Software and Data for “Two-Stage Learning to Branch in Branch-Price-and-Cut Algorithms for Solving Vehicle Routing Problems Exactly\"",
+   "authors": [
+    "Zhengzhong You",
+    "Yu Yang",
+    "Xinshang Wang",
+    "Wotao Yin"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1287/opre.2023.0615.cd",
+   "published": "2026-01-01",
+   "id": "49f238b83681",
+   "source": "opre",
+   "group": "math",
+   "first_seen": "2026-12-07"
+  },
+  "739ca608acd8": {
+   "doi": "10.1287/mnsc.2025.02917",
+   "title": "Understanding Negative Risk-Return Trade-Offs",
+   "authors": [
+    "Aoxiang Yang"
+   ],
+   "abstract": "The weak or negative relation between volatility and short-horizon equity and variance risk premia poses a major challenge to standard asset-pricing models, which predict a positive risk-return trade-off. Using U.S. data from 1990 to 2025, I show that this puzzle is concentrated in periods featuring large and persistent volatility spikes, or crisis episodes. To explain this pattern, I develop a structural equilibrium model featuring two types of volatility shocks: small, transitory shocks during normal times and large, persistent shocks during crises. These shocks interact with a fading-memory parameter learner, generating state-dependent variance forecast errors and risk premia. When calibrated to survey-based measures of volatility expectations, the model generates regime-dependent risk-premium predictability that closely matches the data. This paper was accepted by Lukas Schmid, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02917 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.02917",
+   "published": "2026-12-07",
+   "id": "739ca608acd8",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-07"
+  },
+  "a7964b39b65b": {
+   "doi": "10.1287/mnsc.2024.07984",
+   "title": "The Narrative AI Advantage? A Field Experiment on AI-Augmented Evaluations of Early-Stage Innovations",
+   "authors": [
+    "Jacqueline N. Lane",
+    "Léonard Boussioux",
+    "Charles Ayoubi",
+    "Ying Hao Chen",
+    "Camila Lin",
+    "Rebecca Spens",
+    "Pooja Wagh",
+    "Pei-Hsin Wang"
+   ],
+   "abstract": "How do artificial intelligence (AI)-generated explanations affect human judgment in subjective organizational decisions? We study this question in early-stage innovation screening, where evaluators decide whether to accept or reject uncertain ideas. In a field experiment with 228 evaluators screening 48 real submissions, we compare human-only evaluation, black-box large language model (LLM) recommendations, and the same LLM recommendations paired with narrative explanations. Evaluating decisions against an independent expert benchmark, we find that black-box recommendations improve decision quality, whereas narrative explanations do not, despite inducing higher compliance. This divergence arises because narratives produce asymmetric compliance; evaluators disproportionately follow rejection recommendations, substantially increasing false negatives. Mechanism analyses show that narratives suppress productive overrides by substituting persuasive text for independent verification. More broadly, our findings reveal that LLM explanations do not necessarily improve decision making as effective human-AI collaboration requires designs that preserve rather than supplant independent human judgment. This paper was accepted by Anindya Ghose, information systems. Funding: This work was supported by the Harvard Business School (Division of Research and Faculty Development) and the Laboratory for Innovation Science at Harvard (LISH) at the Digital Data and Design (D3) Institute at Harvard. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07984 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.07984",
+   "published": "2026-12-07",
+   "id": "a7964b39b65b",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-07"
+  },
+  "31a028339c09": {
+   "doi": "10.1287/mnsc.2024.06088",
+   "title": "Capturing Firm Economic Events",
+   "authors": [
+    "Khrystyna Bochkay",
+    "Roman Chychyla",
+    "Anthony Joffre",
+    "Jake Krupa"
+   ],
+   "abstract": "A prevalent challenge in the disclosure literature is disentangling firms’ disclosure choices from the changes in firm economics and governance that drive them. To better capture such changes, we propose a parsimonious and dynamic measure based on the frequency of event-driven 8-K items. We validate the measure by showing that it is associated with changes in future firm performance and market participants’ uncertainty about that performance. We further show that the measure is significantly associated with changes in firms’ mandatory and voluntary disclosures and is incremental to traditional measures of firm performance, complexity, operations, disclosure, and historical uncertainty. Finally, using two existing disclosure settings, we demonstrate that incorporating our measure attenuates established disclosure effects by 28%–43%, sharpening empirical identification of disclosure choices. Overall, our measure helps researchers separate disclosure choices from the firm changes that drive them. This paper was accepted by Eric So, accounting. Funding: Funding for publication was provided, in part, by Tulane’s Supporting Impactful Publications (SIP) Program. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.06088 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.06088",
+   "published": "2026-12-07",
+   "id": "31a028339c09",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-07"
+  },
+  "0871c190cbd8": {
+   "doi": "10.1287/trsc.2025.0497",
+   "title": "Equilibrium-Constrained Estimation of Recursive Logit Path Choice Models",
+   "authors": [
+    "Hung Tran",
+    "Tien Mai",
+    "Minh Hoang Ha"
+   ],
+   "abstract": "The recursive logit (RL) path choice model provides a flexible framework for modeling sequential decision making in transportation and choice networks, with important applications in route choice analysis, multiple discrete choice problems, and activity-based travel demand modeling. Despite its versatility, estimation of the RL model typically relies on nested fixed-point (NFXP) algorithms that are computationally expensive and prone to numerical instability. We propose a new approach that reformulates the maximum likelihood estimation problem as an optimization problem with equilibrium constraints, where both the structural parameters and the value functions are treated as decision variables. We further show that this formulation can be equivalently transformed into a conic optimization problem with exponential cones, enabling efficient solution using modern conic solvers such as MOSEK. Experiments on synthetic and real-world data sets demonstrate that our convex reformulation achieves accuracy comparable to traditional methods while offering significant improvements in computational stability and efficiency, thereby providing a practical and scalable alternative for RL model estimation. Funding: This work was supported by Quỹ Đổi mới sáng tạo Vingroup (Vingroup Innovation Foundation (VINIF) [Grant VINIF.2024.DA072]. Supplemental Material: The online appendix is available at https://doi.org/10.1287/trsc.2025.0497 .",
+   "url": "https://doi.org/10.1287/trsc.2025.0497",
+   "published": "2026-12-07",
+   "id": "0871c190cbd8",
+   "source": "trsc",
+   "group": "math",
+   "first_seen": "2026-12-07"
+  },
+  "4ecd930c2b03": {
+   "doi": "",
+   "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+   "authors": [
+    "Stephen Ornes"
+   ],
+   "abstract": "Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick. The post What Can We Learn From the Absurdity of Boltzmann Brains? first appeared on Quanta Magazine",
+   "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
+   "published": "2026-12-07",
+   "id": "4ecd930c2b03",
+   "source": "quanta",
+   "group": "comm",
+   "first_seen": "2026-12-07"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-07T08:37:29+00:00",
+   "checked": "2026-12-08T02:20:37+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-07T08:37:36+00:00",
+   "checked": "2026-12-08T02:20:41+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-07T08:37:43+00:00",
+   "checked": "2026-12-08T02:20:45+00:00",
    "new": 0,
    "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-07T08:37:50+00:00",
+   "checked": "2026-12-08T02:20:49+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-07T08:37:58+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-08T02:20:53+00:00",
+   "new": 1,
+   "seen": 1
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-07T08:38:07+00:00",
+   "checked": "2026-12-08T02:20:57+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-07T08:38:17+00:00",
+   "checked": "2026-12-08T02:21:00+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-07T08:38:23+00:00",
+   "checked": "2026-12-08T02:21:05+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-07T08:38:30+00:00",
+   "checked": "2026-12-08T02:21:09+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-07T08:38:37+00:00",
+   "checked": "2026-12-08T02:21:13+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-07T08:38:43+00:00",
+   "checked": "2026-12-08T02:21:18+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-07T08:38:51+00:00",
+   "checked": "2026-12-08T02:21:23+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-07T08:38:59+00:00",
+   "checked": "2026-12-08T02:21:27+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-07T08:39:09+00:00",
+   "checked": "2026-12-08T02:21:32+00:00",
    "new": 0,
    "seen": 19
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-07T08:39:19+00:00",
-   "new": 0,
-   "seen": 82
+   "checked": "2026-12-08T02:21:36+00:00",
+   "new": 1,
+   "seen": 83
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-07T08:39:30+00:00",
-   "new": 0,
-   "seen": 1
+   "checked": "2026-12-08T02:21:39+00:00",
+   "new": 1,
+   "seen": 2
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-07T08:39:38+00:00",
+   "checked": "2026-12-08T02:21:43+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-07T08:39:47+00:00",
+   "checked": "2026-12-08T02:21:47+00:00",
    "new": 0,
    "seen": 2
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-07T08:39:54+00:00",
+   "checked": "2026-12-08T02:21:51+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
-   "ok": true,
-   "checked": "2026-12-07T08:39:56+00:00",
-   "new": 25,
-   "seen": 25
+   "ok": false,
+   "checked": "2026-12-08T02:22:44+00:00",
+   "error": "HTTP Error 503: Service Unavailable"
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-07T08:39:56+00:00",
-   "new": 0,
+   "checked": "2026-12-08T02:22:44+00:00",
+   "new": 1,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-07T08:40:02+00:00",
+   "checked": "2026-12-08T02:22:48+00:00",
    "new": 0,
    "seen": 8
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-07T08:40:03+00:00",
-   "new": 0,
-   "seen": 4
+   "checked": "2026-12-08T02:22:49+00:00",
+   "new": 1,
+   "seen": 5
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-07T08:40:04+00:00",
-   "new": 1,
+   "checked": "2026-12-08T02:22:50+00:00",
+   "new": 2,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-07T08:40:04+00:00",
-   "new": 0,
+   "checked": "2026-12-08T02:22:50+00:00",
+   "new": 1,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-07T08:40:04+00:00",
-   "new": 0,
-   "seen": 32
+   "checked": "2026-12-08T02:22:51+00:00",
+   "new": 3,
+   "seen": 12
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-07T08:40:05+00:00",
+   "checked": "2026-12-08T02:22:51+00:00",
    "new": 0,
    "seen": 37
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-07T08:40:13+00:00",
-   "new": 0,
-   "seen": 19
+   "checked": "2026-12-08T02:22:55+00:00",
+   "new": 31,
+   "seen": 50
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-07T08:40:15+00:00",
-   "new": 8,
+   "checked": "2026-12-08T02:22:57+00:00",
+   "new": 5,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-07T08:40:20+00:00",
+   "checked": "2026-12-08T02:23:01+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-07T08:40:26+00:00",
+   "checked": "2026-12-08T02:23:05+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-07T08:40:32+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-08T02:23:10+00:00",
+   "new": 4,
+   "seen": 5
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-07T08:40:40+00:00",
-   "new": 0,
-   "seen": 2
+   "checked": "2026-12-08T02:23:15+00:00",
+   "new": 3,
+   "seen": 5
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-07T08:40:47+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-08T02:23:19+00:00",
+   "new": 1,
+   "seen": 1
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-07T08:40:48+00:00",
-   "new": 0,
+   "checked": "2026-12-08T02:23:20+00:00",
+   "new": 1,
    "seen": 5
   }
  },
- "updated": "2026-12-07T08:40:49+00:00"
+ "updated": "2026-12-08T02:23:21+00:00"
 }
