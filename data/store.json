@@ -22177,218 +22177,826 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-08"
+  },
+  "67ce958c44cb": {
+   "doi": "10.1016/j.jmoneco.2026.104030",
+   "title": "Identification via heteroskedasticity when attention is endogenous",
+   "authors": [
+    "Alistair Macaulay"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jmoneco.2026.104030",
+   "published": "2026-12-01",
+   "id": "67ce958c44cb",
+   "source": "jme",
+   "group": "econ",
+   "first_seen": "2026-12-08"
+  },
+  "f792b5c79d44": {
+   "doi": "10.1057/s41308-026-00337-x",
+   "title": "Monetary Policy Under Uncertain Expectations in an Emerging Economy",
+   "authors": [
+    "Yang Jiao",
+    "Seunghoon Na",
+    "Anurag Singh"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1057/s41308-026-00337-x",
+   "published": "2026-12-08",
+   "id": "f792b5c79d44",
+   "source": "imfer",
+   "group": "econ",
+   "first_seen": "2026-12-08"
+  },
+  "3090a53934e2": {
+   "doi": "",
+   "title": "Decoding Green Justice : An AI-Assisted Exploration of Indian Environmental Court Rulings over Five Decades",
+   "authors": [],
+   "abstract": "This study demonstrates the potential of large language models to analyze environmental court rulings in India. Using a novel data set of 12,615 environmental court orders spanning five decades, the study evaluates the performance of two large language models—GPT-4o application programming interface and Claude 3 Sonnet—in coding and interpreting judicial decisions. The large language models are tasked with identifying pro-environmental rulings and extracting key case attributes, with their performance benchmarked against human coders who analyzed 1,910 rulings. Both models achieve approximately 70 percent accuracy compared to human coding, with the GPT-4o application programming interface showing slightly better performance in various sub-samples. These findings suggest promising applications for artificial intelligence to improve access to and analysis of legal data, particularly in jurisdictions where administrative records lack standardization.",
+   "url": "http://documents.worldbank.org/curated/en/099125212082630000",
+   "published": "2026-12-08",
+   "id": "3090a53934e2",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-08"
+  },
+  "247e4b9f1122": {
+   "doi": "",
+   "title": "AI advice and the transmission from expectations to economic decisions",
+   "authors": [
+    "Yuriy Gorodnichenko",
+    "Philipp Heil"
+   ],
+   "abstract": "Households increasingly turn to AI assistants like ChatGPT or Claude for advice. This column describes the results of a randomised survey experiment with around 4,000 US households that varied both inflation expectations and access to a conversation with an AI assistant. Households asked the assistant about their own budgets, and it mostly advised them to cut back. We show that this advice changed how expectations translated into planned and actual spending, so the pass-through from beliefs to actions was malleable.",
+   "url": "https://cepr.org/voxeu/columns/ai-advice-and-transmission-expectations-economic-decisions",
+   "published": "2026-12-09",
+   "id": "247e4b9f1122",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-08"
+  },
+  "ff658eb98839": {
+   "doi": "",
+   "title": "Stablecoins and the GENIUS Act: Lessons from monetary history",
+   "authors": [
+    "Michael Bordo",
+    "Carolyn Wilkins"
+   ],
+   "abstract": "Stablecoins could improve cross-border payments, support tokenised financial markets and reinforce the international role of the dollar. Drawing on the history of private money in five countries, this column examines what the GENIUS Act gets right, where vulnerabilities remain, and why dollar dominance depends on much more than payment technology.",
+   "url": "https://cepr.org/voxeu/columns/stablecoins-and-genius-act-lessons-monetary-history",
+   "published": "2026-12-09",
+   "id": "ff658eb98839",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-08"
+  },
+  "e3a6a49a8758": {
+   "doi": "10.1038/s41586-026-11516-1",
+   "title": "One-step azetidine synthesis by C(sp 3 )–H amination of free amines",
+   "authors": [
+    "Yu-Kun Lin",
+    "Mike Donohoe",
+    "Jin-Quan Yu"
+   ],
+   "abstract": "Nature, Published online: 08 December 2026; doi:10.1038/s41586-026-11516-1 One-step azetidine synthesis by C(sp 3 )–H amination of free amines",
+   "url": "https://www.nature.com/articles/s41586-026-11516-1",
+   "published": "2026-12-08",
+   "id": "e3a6a49a8758",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "dd93a2c4fae6": {
+   "doi": "10.1038/s41586-026-11510-7",
+   "title": "A universal log for medical AI",
+   "authors": [
+    "Ayush Noori",
+    "Aaron E. Boussina",
+    "Hai Ho Bich",
+    "James Anibal",
+    "Julia Maslinski",
+    "Manuel Burger",
+    "Martin Faltys",
+    "Adam Rodman",
+    "Alan Karthikesalingam",
+    "Alessandro Blasimme",
+    "Annelia Itwaru",
+    "Ben Kaplan"
+   ],
+   "abstract": "",
+   "url": "https://www.nature.com/articles/s41586-026-11510-7",
+   "published": "2026-12-08",
+   "id": "dd93a2c4fae6",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "abbcb0be457b": {
+   "doi": "10.1073/pnas.2525956123",
+   "title": "Controlled delivery of a neurotrophic factor in the adult mouse brain using engineered microglia",
+   "authors": [
+    "Rohan Johannes Hofland",
+    "Marta Grońska-Pęski",
+    "Hikari Tanaka",
+    "Hiroko Nobuta",
+    "Nicolas Buitrago",
+    "Karan Malhotra",
+    "James L. Routh",
+    "Roger Larken Chang",
+    "Daozheng Yang",
+    "Britta Will",
+    "Jean M. Hébert",
+    "J. Tiago Gonçalves"
+   ],
+   "abstract": "Microglia, the resident immune cells of the central nervous system, have been proposed as vehicles for delivering therapeutic biologics. These cells can be genetically engineered in vitro and transplanted into host animals following ablation of endogenous microglia, enabling repopulation of the brain parenchyma. However, current replacement strategies often rely on radiation or transgenic models, limiting their clinical relevance. Colony stimulating factor 1 receptor (CSF1R) inhibitors offer a more translational approach to microglia ablation, though surviving host cells can compete with transplanted microglia during repopulation. In this study, we successfully ablated endogenous microglia using a CSF1R inhibitor in adult mice and developed a method to transplant engineered microglia expressing brain-derived neurotrophic factor (BDNF) in a doxycycline-inducible manner. We also show that transplanted cells expressing a constitutively active CSF1R mutant (caCSF1R) display enhanced engraftment. Engineered microglia spread through large areas of pharmacologically conditioned host mouse brains after transplantation, displayed similar morphology and transcriptional profile to repopulating host microglia-like cells, and responded to pro-inflammatory stimuli. Treatment with doxycycline resulted in increased BDNF expression and TrkB phosphorylation in the host brain. Expression of caCSF1R provided transplanted cells with a competitive advantage over endogenous repopulating cells, resulting in the accelerated and broader spread of the transplants. Our results are a proof-of-concept for engineered microglia as vehicles for delivering neurotrophic factors to the brain in a controllable manner.",
+   "url": "https://doi.org/10.1073/pnas.2525956123",
+   "published": "2026-12-08",
+   "id": "abbcb0be457b",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "e548edf0a89b": {
+   "doi": "10.1073/pnas.2536189123",
+   "title": "Structure-informed evolutionary analysis of the meiotic recombination machinery",
+   "authors": [
+    "Meret Arter",
+    "Jeffrey Vedanayagam",
+    "Min Lu",
+    "Momar A. Diop",
+    "Kaixian Liu",
+    "Eric C. Lai",
+    "Scott Keeney"
+   ],
+   "abstract": "Despite being essential for fertility, many proteins involved in meiotic homologous recombination have diverged rapidly. The evolutionary forces driving this divergence remain mostly unknown, in part because of challenges in accounting for the interplay of sequence changes with constraints imposed by proteins’ structures and physiological roles. Here, we explore strategies to more sensitively detect signatures of positive or relaxed selection by integrating evolutionary analyses with structural and functional information, using meiotic recombination proteins in four taxa—primates, rodents, birds, and budding yeasts. By mapping selection rate estimates onto predicted protein structures, we characterized protein regions likely to have experienced positive selection. We further identified subtle sequence variation within protein domains that are well conserved generally because of structural constraints. To detect sequence variation masked by these constraints, we analyzed selection at structurally matched residues, comparing homologs across different lineages as well as between meiosis-specific and generalist paralogs. These approaches identified lineage- and paralog-restricted enrichment of nonsynonymous substitutions that may indicate loss of functional constraints and/or adaptive innovation. Finally, we used cross-species complementation experiments in Saccharomyces cerevisiae to show that sequence variation in the pro-crossover factor MSH4 modulates recombination proficiency. We suggest that evolutionary plasticity per se is a key conserved characteristic of the meiotic recombination machinery. More generally, our approach provides a mechanistic framework to analyze protein evolution.",
+   "url": "https://doi.org/10.1073/pnas.2536189123",
+   "published": "2026-12-08",
+   "id": "e548edf0a89b",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "a4ac34bb6b7b": {
+   "doi": "10.1073/pnas.2600875123",
+   "title": "Extrasynaptic GABAergic inhibition scales with extracellular space volume",
+   "authors": [
+    "Paula Giménez Mínguez",
+    "Stefano Calovi",
+    "Cristina Miguélez",
+    "Jan Tønnesen"
+   ],
+   "abstract": "Tonic inhibition through extrasynaptic γ-aminobutyric acid (GABA)-A receptors is a powerful regulator of neuronal and circuit excitability throughout the mammalian brain. In the hippocampus, tonic inhibition emerges primarily from synaptic spillover, from where GABA diffuses to extrasynaptic receptors. Changes in tonic inhibition are currently attributed to altered parameters of the transmitting or receiving neuron, though we hypothesized that an additional key regulator is extracellular space (ECS) volume and geometry, as this will determine the concentrations of GABA reaching extrasynaptic receptors. We base this on the notion that GABA is released into the ECS from point-sources such as synapses, and the resulting concentration will accordingly scale with the local ECS dilution volume. To test this hypothesis, we recorded synaptic and tonic GABAergic inhibition onto CA1 pyramidal neurons in acute mouse brain slices under normal conditions and during volumetric changes of the ECS induced by respective hyper- and hypoosmotic challenges. We found that tonic inhibition scales with ECS volume in a manner consistent with simple volume-dilution of GABA in the ECS. We confirmed this effect is specific to point-source released GABA, and we ruled out altered GABA transporter activity as the cause. Our data thereby support the notion of the ECS as a direct regulator of extrasynaptic tonic inhibition. It adds a regulation mechanism of tonic inhibition that can operate independently of synaptic GABA release, receptors, and transporter activity, and which may be valid for volume transmission in general.",
+   "url": "https://doi.org/10.1073/pnas.2600875123",
+   "published": "2026-12-08",
+   "id": "a4ac34bb6b7b",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "79feeb12a806": {
+   "doi": "10.1073/pnas.2603196123",
+   "title": "Giant magnetocaloric effect in a high-spin Shastry–Sutherland dipolar magnet",
+   "authors": [
+    "Jianjian Gong",
+    "Junsen Wang",
+    "Junsen Xiang",
+    "Zhaojun Mo",
+    "Lei Zhang",
+    "Xinyang Liu",
+    "Xuetong He",
+    "Lu Tian",
+    "Zhixing Ye",
+    "Huicai Xie",
+    "Xucai Kan",
+    "Xinqiang Gao"
+   ],
+   "abstract": "The Shastry–Sutherland (SS) spin lattice is a prototypical frustrated quantum magnet, notable for its exactly solvable dimer-singlet ground state and a wealth of magnetic phenomena under external fields. To date, SS physics has been largely limited to spin-1/2 systems; whether high-spin generalizations with dipolar couplings can be realized in materials and give rise to new phenomena and applications remains an open question. In this work, we investigate the high-spin ( S = 7/2) Eu-based magnet Eu 2 MgSi 2 O 7 (EMSO) using low-temperature magnetothermal measurements and Monte Carlo simulations, revealing a giant magnetocaloric effect (MCE) in this SS compound. The peak value of entropy change is 55.0 J kg −1 K −1 under a field change of μ 0 H = 0 to 4 T, approximately 1.5 times that of the commercial Gd 3 Ga 5 O 12 . Adiabatic demagnetization refrigeration (ADR) achieves a lowest temperature of 151 mK, deeply into the sub-Kelvin regime. Furthermore, a pronounced cooling effect persists below about 1 T, exhibiting a nearly field-independent isentropic curve, a characteristic absent in conventional magnetic coolants. We also observe a 1/3 magnetization pseudo-plateau in the dipolar SS magnet, which can be ascribed to strong frustration effects in the lattice. A dipolar SS spin model with in-plane exchange, interlayer exchange, and dipolar interactions well reproduces all experimental measurements, including the specific heat, magnetization data, magnetic susceptibility, and isentropic curves. Our work establishes EMSO as a platform for exploring dipolar SS physics and for sub-Kelvin ADR.",
+   "url": "https://doi.org/10.1073/pnas.2603196123",
+   "published": "2026-12-08",
+   "id": "79feeb12a806",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "7c78526f9d99": {
+   "doi": "10.1073/pnas.2609981123",
+   "title": "PRISM: A conserved transcription factor module diversifies plant phytoalexin metabolism",
+   "authors": [
+    "Ivan Monsalvo",
+    "Jie Lin",
+    "Aida Shahabi",
+    "Sarah Pullano",
+    "Melissa Ly",
+    "Dasol Wi",
+    "Hyejung Kwon",
+    "Tasnim Al Ammaren",
+    "Zaina Fatima",
+    "Qiaoling Wang",
+    "Ming Luo",
+    "Karl Angelo M. Rodrillo"
+   ],
+   "abstract": "Plants synthesize structurally diverse phytoalexins through both conserved and lineage-specific biosynthetic pathways, yet all are activated by signaling initiated by pathogen-associated molecular patterns. How a single immune input generates divergent metabolic outputs across plant lineages remains unknown. Here, we combine comparative transcriptomics, protein–protein and protein–DNA interaction mapping, motif-level dissection, and functional genetics in soybean and Arabidopsis to reveal a conserved cross-species transcription factor (TF) module that integrates immune signaling with lineage-specific metabolic specialization. We identify Phytoalexin Regulators Integrating Species-specific Metabolism (PRISM), a transcription factor module composed of WRKY33-, MYB15-, ANAC042-, ERF1-, ERF2-, WRKY72-, and JAV1-type regulators that are coinduced with diverse phytoalexin pathways. PRISM genes are likewise coordinately induced during infection of Arabidopsis by Botrytis cinerea and soybean by Phytophthora sojae , demonstrating that the module is activated during authentic host–pathogen interactions. Surprisingly, WRKY33, previously considered a lineage-specific regulator of indolic phytoalexins, also activates monolignols and scopoletin in Arabidopsis and glyceollins in soybean. PRISM converts common immune signals into lineage-specific phytoalexin outputs through combinatorial TF interactions and promoter-class–specific regulation. We identify two conserved motifs, the MYB-family SG2-2 helix and the WRKY33-family KEEP tail, that form a lineage-spanning interaction interface required for activation of glyceollin, camalexin, and scopoletin biosynthesis. These motifs are dispensable for regulating conserved monolignol genes, revealing how ancestral immune-regulatory functions were coopted to control species-specific chemical defenses. We trace the evolutionary origin of this interaction interface to early vascular plants. Together, these findings reveal a conserved transcriptional framework that diversifies lineage-specific plant chemical defenses.",
+   "url": "https://doi.org/10.1073/pnas.2609981123",
+   "published": "2026-12-08",
+   "id": "7c78526f9d99",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "80f6dfe43239": {
+   "doi": "10.1073/pnas.2610278123",
+   "title": "Hybrid human–AI societies balance creativity and diversity",
+   "authors": [
+    "Shota Shiiku",
+    "Raja Marjieh",
+    "Thomas L. Griffiths",
+    "Manuel Anglada-Tort",
+    "Nori Jacoby"
+   ],
+   "abstract": "Rapid advances in generative AI are giving rise to hybrid societies in which humans and machines are deeply interconnected. However, understanding how human–AI interaction shapes collective outcomes such as intelligence and creativity remains a challenge. We conducted large-scale social network experiments with 1,473 human participants and 8,590 AI agents who selected, modified, and transmitted stories from their neighbors over many iterations. We compared networks composed of humans, AI agents, and hybrid human–AI populations. Our results reveal an important trade-off: AI-only populations produced the most creative stories but rapidly departed from the original narrative and failed to sustain collective diversity. Human-only populations showed the opposite pattern, preserving narrative continuity and increasing diversity, but producing less creative outputs. Hybrid human–AI populations combined these strengths, achieving high creativity while preserving diversity and continuity over time. Computational semantic analyses revealed that this advantage emerged from complementary generative strategies, balancing humans’ tendency to preserve semantic structure with novel ideas introduced by AI agents. Exposure to AI-generated content altered human behavior, showing that indirect human–AI interactions can shape collective diversity. Finally, combining AI models (GPT and Claude) within the same networks reproduced some diversity benefits of human–AI populations, despite each model exhibiting low diversity in isolation. Together, these findings show that the collective performance of human–AI societies depends not simply on individual capabilities, but on how distinct generative strategies interact within populations. Diversity in generative strategies may therefore be key to balancing innovation and cultural diversity in human–AI hybrid systems.",
+   "url": "https://doi.org/10.1073/pnas.2610278123",
+   "published": "2026-12-08",
+   "id": "80f6dfe43239",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "54eb37381585": {
+   "doi": "10.1073/pnas.2614139123",
+   "title": "Roles of seeding and memory in fibril formation of serum amyloid A protein",
+   "authors": [
+    "Fiona Mon",
+    "Harrison Reiter",
+    "Seulki Kwon",
+    "Debayan Chakraborty",
+    "John E. Straub",
+    "D. Thirumalai"
+   ],
+   "abstract": "Serum Amyloid A (SAA) is an intrinsically disordered protein (IDP) that can undergo profound structural changes depending on its environment. Accumulation of misfolded SAA proteins may lead to the deposition of SAA-derived amyloid fibrils. Several polymorphic amyloid structures have been resolved for SAA fibrils, which show substantial differences between in vitro and ex vivo fibril morphologies. We employ coarse-grained molecular dynamics simulations to decipher if signatures reminiscent of fibril structures grown in different environments (ex vivo or in vitro) are encoded in the monomer conformational ensemble (MCE). We find that despite being dominated by random coils in the ground state, sparsely populated fibril-like conformations are also present within the MCE. In the spectra of the excited states, the propensity to adopt in vitro fibril-like excited N ∗ conformations is higher than that in ex vivo structures. This suggests that initially less stable ex vivo fibrils should form, transitioning to more stable in vitro fibrils at long times, in accordance with Ostwald’s rule of stages. The free energy of the ex vivo N ∗ is higher than the in vitro fibril monomeric structure, suggesting that seeding with ex vivo fibril should lead to the growth of the latter. However, the transition to the more stable in vitro fibril is inhibited by the high kinetic barrier during templated assembly. Using kinetic arguments, our findings suggest that interconversion between distinct morphologies is slow, thus rationalizing why the memory of a specific morphology is preserved during self-propagation or seeding experiments of SAA fibrils and other fibril-forming IDPs.",
+   "url": "https://doi.org/10.1073/pnas.2614139123",
+   "published": "2026-12-08",
+   "id": "54eb37381585",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "51096a010a4a": {
+   "doi": "10.1073/pnas.2616319123",
+   "title": "USP8 deubiquitinates Neuroligin 2 to control inhibitory synapse stability and autism-like behavior",
+   "authors": [
+    "Zhifang Li",
+    "Haiyun Peng",
+    "Honglei Tian",
+    "Min Wu",
+    "Huaxing Ou",
+    "Haorong Dong",
+    "Yitian Yin",
+    "Yiying Lu",
+    "Yaorong Yang",
+    "Lei Shi",
+    "Tao Luo",
+    "Jun Xia"
+   ],
+   "abstract": "Precise maintenance of excitation–inhibition balance is critical for brain function, and its dysregulation is a core pathophysiological driver of autism spectrum disorder (ASD). While Neuroligin 2 (NL2) orchestrates inhibitory synapse assembly by clustering GABA A receptors, the mechanisms governing its dynamic stability at the membrane remain elusive. Here we show that neuronal activity bidirectionally controls NL2 stability through a precise ubiquitination mechanism. Through unbiased proteomic screening, we identified USP8 as a direct NL2-interacting deubiquitinase. We demonstrate that USP8 specifically antagonizes the activity-dependent ubiquitination of NL2 at a single conserved residue, lysine 749. Consequently, USP8 disruption severely destabilizes NL2, leading to the rapid dispersion of synaptic GABA A receptors and a functional collapse of inhibitory transmission. This molecular deficit drives profound network hyperexcitability, characterized by elevated firing rates and burst frequencies. Strikingly, both genetic ablation and pharmacological inhibition of USP8 in mice precipitate core ASD-related behavioral phenotypes, including profound social deficits and exacerbated anxiety. Together, these findings decode a ubiquitin-mediated regulatory checkpoint essential for inhibitory synaptic homeostasis and highlight the USP8–NL2 pathway as a promising therapeutic intervention point for ASD.",
+   "url": "https://doi.org/10.1073/pnas.2616319123",
+   "published": "2026-12-08",
+   "id": "51096a010a4a",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "95bcebec5a7a": {
+   "doi": "10.1073/pnas.2616794123",
+   "title": "H2AK5 acetylation supports Lgr1 transcription required for male courtship target selectivity in Drosophila",
+   "authors": [
+    "Angyang Sun",
+    "Jie Zheng",
+    "Ju Peng",
+    "Wangfei Shi",
+    "Pengchong Fu",
+    "Kailong Zhuang",
+    "Weiwei Bao",
+    "Zilong Wei",
+    "Ziheng Chen",
+    "Mingyao Wang",
+    "Xuedi Zhang",
+    "Guanjun Gao"
+   ],
+   "abstract": "Histone acetylation is broadly associated with active transcription, yet the in vivo consequences of perturbing an individual histone acetylation site in differentiated neurons remain poorly understood. During broader phenotypic characterization of histone point-mutant animals, we unexpectedly found that Drosophila males carrying a nonacetylatable H2AK5A substitution exhibited elevated male–male courtship while retaining female-directed courtship. Using this phenotype as an entry point, we identified Leucine-rich repeat-containing G protein–coupled receptor 1 (Lgr1) as an H2AK5ac-sensitive transcriptional target in adult neurons. Residue-specific histone replacement, neuronal expression of H2AK5 variants, and perturbation of candidate chromatin enzymes showed that H2AK5 acetylation is maintained in part by the Drosophila CREB-binding protein (CBP)/p300-family acetyltransferase Nejire, together with dTIP60, and is opposed by HDAC3. Reduced H2AK5ac decreased neuronal Lgr1 expression, whereas neuronal depletion or deletion of Lgr1 increased male-directed courtship, phenocopying H2AK5ac reduction. Conversely, Lgr1 reexpression rescued Lgr1 loss-of-function phenotypes and partially suppressed the behavioral effects of reduced H2AK5ac or Nejire depletion. Genetic and cellular assays placed Lgr1 in a glycoprotein-hormone receptor module that receives input from Glycoprotein hormone alpha 2/beta 5 and supports a Gαs–Ac3–cyclic adenosine monophosphate (cAMP)–PKA–CrebB signaling cascade. Downstream, this pathway supported the maintenance of male-specific Fruitless ( fruM ) transcript levels from the fru P1 promoter. Overexpression of the male-specific FruM-A isoform phenotypically suppressed the effects of the upstream chromatin, receptor, and cAMP-pathway perturbations tested here. Together, these findings support a model in which H2AK5ac-dependent transcription helps maintain an adult neuronal Lgr1–cAMP–CrebB–FruM pathway that contributes to normal male courtship target selectivity.",
+   "url": "https://doi.org/10.1073/pnas.2616794123",
+   "published": "2026-12-08",
+   "id": "95bcebec5a7a",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "a15fd90ef076": {
+   "doi": "10.1073/pnas.2618120123",
+   "title": "MRI-based dental maturity in newborns reflects prenatal exposures and predicts timing of primary tooth eruption",
+   "authors": [
+    "Ying Meng",
+    "Thomas G. O’Connor",
+    "Felicitas B. Bidlack",
+    "Scotty A. Simmons",
+    "Jin Xiao",
+    "Justin S. J. Lee",
+    "Jerod M. Rasmussen"
+   ],
+   "abstract": "Primary tooth development is shaped by prenatal experience and has consequences for childhood caries and lifelong oral health. However, evidence linking prenatal conditions to dental development has relied largely on postnatal proxies, such as parent-recalled eruption timing, that conflate prenatal programming with postnatal exposures. Here, we directly phenotype developing dentition in vivo using routinely acquired neonatal brain MRI. Using T2-weighted imaging from the HEALthy Brain and Child Development Study, we trained a 3D U-Net on 98 semiautomatic labels and applied the model to 1,644 quality-controlled neonatal scans. Automated postprocessing extracted quantitative features including tooth volume, mineralization, and arch geometry. These features were used to predict postmenstrual age at MRI and to derive a bias-corrected tooth age gap (TAG), indexing relative dental maturity at birth. The segmentation model achieved mean cross-validated Dice = 0.94. Dental features predicted postmenstrual age with prediction R 2 = 0.28 and mean absolute error = 6.9 d, outperforming standard anthropometric measures (prediction R 2 = 0.21). In adjusted models, TAG varied by infant sex and was associated with gestational age at delivery, and maternal prepregnancy BMI. In infants with longitudinal dental follow-up, greater dental maturity at birth predicted earlier first tooth emergence and more teeth at 1 y. Automated segmentation and age prediction generalized to an independent cohort. These findings establish neonatal dental MRI phenotyping as an objective, scalable index of dental maturation and a potential readout of cumulative prenatal influences measured near birth on a developmental system relevant to lifelong oral health.",
+   "url": "https://doi.org/10.1073/pnas.2618120123",
+   "published": "2026-12-08",
+   "id": "a15fd90ef076",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "bfbcc3eb25e2": {
+   "doi": "10.1073/pnas.2619386123",
+   "title": "Fractional phase slips across the charge-density-wave domain walls in 1 T -TiSe 2",
+   "authors": [
+    "Haotian Zhang",
+    "Jun Shen",
+    "Zihao Song",
+    "Zhongchen Xu",
+    "Jun Shu",
+    "Zhongxu Wei",
+    "Zunming Lu",
+    "Jun Liu",
+    "Zengyi Du",
+    "Jinxing Zhang",
+    "Youguo Shi",
+    "Ge He"
+   ],
+   "abstract": "The microscopic origin of the charge density wave (CDW) in 1 T -TiSe 2 remains controversial, with competing scenarios based on phonon-driven lattice instability and electronically driven excitonic correlations. Here, we combine low-temperature scanning tunneling microscopy with two-dimensional lock-in phase analysis to directly resolve the local CDW phase in real space and track its evolution across individual domain walls. In homogeneous regions, the CDW phase remains uniform; by contrast, across domain walls we uncover a robust and reproducible 2 π /3 phase shift that occurs collectively in all three symmetry-related CDW components. This nontrivial and correlated phase-slip configuration places stringent constraints on the order-parameter manifold and challenges the simplest purely phonon-driven commensurate lock-in picture, which would instead predict a π phase shift. A minimal free-energy model incorporating both electron–phonon and electron-hole interactions reproduces the observed phase behavior and indicates that, within the present model, electronic interactions constitute an essential ingredient in shaping the local phase structure of the CDW order. These results establish domain walls as direct real-space probes of the microscopic interactions underlying multicomponent order and provide a general phase-resolved framework for constraining competing ordering mechanisms in correlated materials.",
+   "url": "https://doi.org/10.1073/pnas.2619386123",
+   "published": "2026-12-08",
+   "id": "bfbcc3eb25e2",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "faab8bc5e7b5": {
+   "doi": "10.1073/pnas.2620858123",
+   "title": "On the origin and adaptation of alkaliphilic bacteria in deep geological time",
+   "authors": [
+    "Lianchun Yi",
+    "A. P. Jason de Koning",
+    "Ruchita Solanki",
+    "Marc Strous"
+   ],
+   "abstract": "Alkaline soda lakes are extreme environments that host unique microorganisms adapted to high pH and salinity. Here, we collected bacterial genomes from soda lake environments worldwide, as well as those of their closest relatives from other environments, totaling 2,644 genomes. The extant alkaliphilic bacteria mainly belong to thirty different bacterial lineages. For each lineage, we inferred habitats of ancestral species and dated habitat transitions based on relative evolutionary divergence. Stochastic character mapping, a probabilistic ancestral-state reconstruction method, showed that alkaliphily is a transient state requiring active maintenance. Ecological transitions in and out of soda lakes were detected only 256 times during the last 4 billion years. The oldest extant lineage of alkaliphilic bacteria, belonging to Gemmatimonadota , dates back to about 2.2 billion years ago. Using ancestral reconstruction of gene content, we show that transition into alkaline soda lakes is associated with acquisition of two specific transporters, a putative sodium-transporting P-type ATPase and a Mrp-subfamily proton/sodium antiporter. Gene-tree/species-tree reconciliation showed that once these transporters were acquired, they were largely propagated through vertical inheritance. Together, our results reveal the recurrent evolution of alkaliphily and the convergent recruitment of Na + -transport systems across diverse bacterial lineages.",
+   "url": "https://doi.org/10.1073/pnas.2620858123",
+   "published": "2026-12-08",
+   "id": "faab8bc5e7b5",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "681a11b9f07b": {
+   "doi": "10.1073/pnas.2623433123",
+   "title": "Can grant evaluation still distinguish scientific excellence?",
+   "authors": [
+    "Martin Bulla",
+    "James Wilsdon",
+    "Peter Mikula"
+   ],
+   "abstract": "Grant peer review increasingly depends on fine-grained numerical scores to rank many formally excellent proposals. In the era of generative and agentic AI, this architecture may be losing resolution. We analyze score-distribution data from European Union Marie Skłodowska-Curie Actions Postdoctoral Fellowships and show sharp compression of evaluation scores in the 2025 call. Compared to 2024, there was a 64.6% increase in the volume of applications received, low-scoring proposals became rare, and ~20% of proposals received evaluation scores of ≥95%. The timing is consistent with AI-assisted optimization, but alternative structural explanations remain possible. Nonetheless, the score compression exposes a structural vulnerability of highly standardized evaluation systems: evaluation precision near the top of the scale may be more apparent than real. We thus propose three testable predictions for cross-funder comparison: compression should be strongest in schemes with explicit scoring rubrics, become more visible after broad diffusion of advanced AI drafting and reasoning tools, and intensify as these tools gain capabilities. Data from Human Frontier Science Program Postdoctoral Fellowships and Research Grants, which first screen short Letters of Intent before inviting selected applicants to submit Full Proposals, show broadly similar score distributions across years, with no comparable compression. Systematic cross-funder score tracking is therefore needed to distinguish scheme-specific disruptions from broader temporal shifts and identify designs that preserve evaluative resolution. If compression is becoming more widespread, funders should reconsider whether fine-grained ranking remains an efficient and fair way to select among many excellent proposals.",
+   "url": "https://doi.org/10.1073/pnas.2623433123",
+   "published": "2026-12-08",
+   "id": "681a11b9f07b",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "a94141171d30": {
+   "doi": "10.1073/pnas.2624745123",
+   "title": "Sulfide is a keystone metabolite for gut immunity and oral immunization",
+   "authors": [
+    "Victor I. Band",
+    "Inta Gribonika",
+    "Apollo Stacy",
+    "Nicolas Bouladoux",
+    "Shreni Mistry",
+    "Andrew S. Burns",
+    "Motoyoshi Nagai",
+    "Vanya Bhushan",
+    "Dominic P. Golec",
+    "Pamela L. Schwartzberg",
+    "Michel Enamorado",
+    "Suchitra K. Hourigan"
+   ],
+   "abstract": "Hydrogen sulfide is a gaseous, reactive molecule specifically enriched in the gastrointestinal tract. Here, we uncover a nonredundant role for sulfide in the control of immune homeostasis of the gut. Notably, depletion of sulfide via both pharmaceutical and dietary interventions led to a profound collapse of CD4 T cells in the ileum of the small intestine lamina propria and their activation state. Gut CD4 T cells after sulfide depletion were less proliferative and had reduced interferon gamma production. As a result, mice with reduced sulfide within the gut were deficient in their ability to mount T cell–dependent antibody responses to oral immunization. Mechanistically, our results suggest that sulfide could act directly on CD4 T cells via enhanced AP-1 activation, leading to heightened proliferation and cytokine production. This study uncovers sulfide as a keystone component in gut ecology and provides mechanistic insight between diet, gut sulfide production, and mucosal immunity.",
+   "url": "https://doi.org/10.1073/pnas.2624745123",
+   "published": "2026-12-08",
+   "id": "a94141171d30",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "2f1fa8d875ae": {
+   "doi": "10.1073/pnas.2625707123",
+   "title": "G proteins of the G 12 family function as key regulators of the activity of mouse AgRP neurons",
+   "authors": [
+    "Dhanush Haspula",
+    "Zhenzhong Cui",
+    "Srinivas Pittala",
+    "Ramón A. Piñol",
+    "Yinghong Cui",
+    "Atef M. Fayed",
+    "Huiyan Lu",
+    "Oksana Gavrilova",
+    "Tsutomu Miwata",
+    "Hidetaka Suga",
+    "Eunsang Hwang",
+    "Jason Ajwani"
+   ],
+   "abstract": "Chronic changes in energy intake and expenditure are of central importance for the development of metabolic diseases such as obesity and type 2 diabetes. Agouti-related peptide (AgRP) neurons of the arcuate nucleus of the hypothalamus play a key role in regulating energy homeostasis. The activity of these neurons is regulated by different functional classes of heterotrimeric G proteins including G q/11 , G i/o , and G s . At present, the potential metabolic relevance of G 12 -type G proteins (G 12 and G 13 ) expressed by AgRP neurons remains unexplored. To address this question, we employed a combined molecular/physiological approach, including chemogenetic strategies and the use of gain- and loss-of-function mutant mouse models. We found that activation of G 12/13 signaling in AgRP neurons stimulated the activity of this class of hypothalamic neurons, resulting in increased food intake, weight gain, and adiposity. Strikingly, we made the surprising observation that ghrelin-mediated activation of AgRP neurons and efficient stimulation of food intake required intact G 12/13 signaling. By using a combination of ex vivo and in vitro approaches, we also identified signaling pathways responsible for mediating these G 12/13 -dependent metabolic effects. These data suggest that drugs targeting G 12/13 signaling in specific hypothalamic neurons may prove useful to reduce food intake in people with obesity.",
+   "url": "https://doi.org/10.1073/pnas.2625707123",
+   "published": "2026-12-08",
+   "id": "2f1fa8d875ae",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "3e2cf31a6db9": {
+   "doi": "10.1073/pnas.2628740123",
+   "title": "Increased US tropical cyclone risk in the wake of a “super” El Niño event",
+   "authors": [
+    "Nicolas Bruneau",
+    "Richard Dixon",
+    "Daniel L. Swain",
+    "Hannah Croad",
+    "Thomas Loridan"
+   ],
+   "abstract": "The El Niño-Southern Oscillation (ENSO) is among the most influential modes of climate variability on Earth, dramatically reshaping global weather patterns. It is therefore a driver of regional extremes and has been recognized as a key risk predictor for a wide range of natural hazards, from drought to wildfire to extreme rainfall. Considerable attention has been paid to the role El Niño plays in suppressing same-season North Atlantic hurricane activity, but relationships at longer lead times have been less studied despite substantial preparedness and planning implications. In June 2026, forecasts indicate a high likelihood of an exceptionally strong El Niño event by boreal autumn, offering a rare opportunity to deliver new insights regarding multiyear hurricane risk with near real-time relevance. Here, we report findings drawn from a tropical cyclone probabilistic event set conditioned by large ensemble climate model simulations (CESM2-LENS). We find that strong El Niño events more than double the baseline likelihood (+120%) of La Niña conditions in the subsequent year and are therefore a year-ahead indicator of increased United States hurricane risk. Based on June 2026 operational ENSO forecasts, we further find that US major hurricane landfall risk in 2027 may be considerably higher than baseline (+23%), following decreased risk in 2026 (−28%) owing to El Niño. These are actionable findings across both public and private sectors, which have expressed growing interest in physically grounded, multiyear risk estimates to inform timely decisions.",
+   "url": "https://doi.org/10.1073/pnas.2628740123",
+   "published": "2026-12-08",
+   "id": "3e2cf31a6db9",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "f9c87f84a8e7": {
+   "doi": "10.1073/pnas.2628855123",
+   "title": "Structural and functional consequences of two Leigh syndrome mutations in respiratory complex I",
+   "authors": [
+    "Daniel Wohlwend",
+    "Emmanuel Gnandt",
+    "Lars Vollmer",
+    "Sebastien Kriegel",
+    "Petra Hellwig",
+    "Stefan Gerhardt",
+    "Thorsten Friedrich"
+   ],
+   "abstract": "Leigh syndrome is a severe neurodegenerative disorder of childhood caused by defects in mitochondrial energy metabolism. Among its molecular causes are mutations that impair NADH:ubiquinone oxidoreductase (respiratory complex I). The Y204C and C206G mutations in subunit NDUFV1, identified in patients with Leigh syndrome, are located near the NADH-binding site. We introduced the corresponding mutations in Escherichia coli complex I and observed shifts in the midpoint potential of the flavin mononucleotide cofactor, diminished protein stability, and decreased catalytic activity. The Y204C variant also exhibited significantly increased reactive oxygen species production. These mutations were also introduced into a fragment of Aquifex aeolicus complex I, enabling structure determination at resolutions better than 2.5 Å. In the Y204C variant, the nicotinamide moiety of NADH was displaced, impeding efficient hydride transfer and permitting oxygen access to the active site. In the C206G variant, discrimination between substrate NADH and the product NAD + was largely lost, thereby impairing electron transfer. These results provide a molecular basis for the complex I dysfunction associated with Leigh syndrome.",
+   "url": "https://doi.org/10.1073/pnas.2628855123",
+   "published": "2026-12-08",
+   "id": "f9c87f84a8e7",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "9a88e7f1d478": {
+   "doi": "10.1073/pnas.2629543123",
+   "title": "Decoding bispecific antibody developability: Design rules and predictive models from a 160-member library",
+   "authors": [
+    "Seth Ritter",
+    "Laura Rand",
+    "Sai Karthick",
+    "Tim Bloomingdale",
+    "Alexander Smith",
+    "Xiang Ao",
+    "Yolaine Pierre",
+    "Blake Harris",
+    "Joshua Moller",
+    "Aanal Bhatt",
+    "Rebecca Bhatt",
+    "Jacob Schwartz"
+   ],
+   "abstract": "Bispecific antibodies deliver functional outcomes that monospecific antibodies cannot, yet emergent self-association, polyreactivity, and aggregation often degrade their developability relative to their parental arms. Whether bispecific developability inherits from the parents or is driven by the format has not been tested at scale. We characterized 160 bispecific antibodies and their 65 parental arms on a uniform knobs-into-holes CrossMab IgG1 scaffold across 10 assays on the PROPHET-Ab high-throughput platform. Bispecific developability separates into three classes of inheritance. Hydrophobicity and surface charge inherit cleanly from the parents (Spearman ρ ≈ 0.85 to 0.95), so parental-level screening predicts bispecific fate. Self-association and polyreactivity inherit partially (ρ ≈ 0.60 to 0.88), with mechanistically interpretable emergent outliers driven in part by the summed parental Fv charge and a parental biophysical ceiling on the hydrophobic interaction chromatography (HIC) x surface-charge heparin affinity chromatography (HAC) plane. Thermostability is poorly predicted from parental antibodies (ρ < 0.4), so it requires bispecific-level testing. The class framework yields actionable selection rules: triage hydrophobicity and charge at the parental level, avoid pairing two high-HIC × high-HAC arms, avoid pairing two arms that both carry high same-sign net Fv charge but revalidate in the intended formulation buffer, and measure thermostability on the bispecific itself. This work charts a tractable path from monospecific sequence to bispecific developability prediction.",
+   "url": "https://doi.org/10.1073/pnas.2629543123",
+   "published": "2026-12-08",
+   "id": "9a88e7f1d478",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "3852b159c9aa": {
+   "doi": "10.1073/pnas.2629795123",
+   "title": "Quantifying AI data center nitrogen oxide (NO x ) emissions from space",
+   "authors": [
+    "Kevin D. Gauld",
+    "Daniel J. Varon",
+    "Nicholas Balasus",
+    "Daniel H. Cusworth"
+   ],
+   "abstract": "AI data center power demand is spurring rapid deployment of on- and near-site natural gas turbines. The resulting nitrogen oxide (NO x ) pollution is a growing concern but has not previously been quantified with atmospheric observations. Here we demonstrate space-based detection and quantification of NO x emissions from the SpaceXAI Colossus 2 power plant in Southaven, Mississippi. Using observations from the geostationary Tropospheric Emissions: Monitoring of Pollution (TEMPO) satellite instrument, we detect a strong increase in local mean NO2 column concentrations after the plant began operations in late 2025. We then use TEMPO to estimate two-week-average NO x source rates from August 2025 to August 2026, calibrating against continuous emission monitoring system data from US power plants. TEMPO first detected NO x emissions in December 2025 at 530 ± 220 kg h −1 . We find that emissions increased through August 2026, averaging 870 ± 165 kg h −1 after February 2026, roughly 19 ± 4 times higher than expected from the facility’s March 2026 permit for 41 turbines operating under best available control technology requirements (∼47 kg h −1 ). Emissions at the expected level would be undetectable by our TEMPO analysis.",
+   "url": "https://doi.org/10.1073/pnas.2629795123",
+   "published": "2026-12-08",
+   "id": "3852b159c9aa",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "aaef7f321783": {
+   "doi": "10.1038/s41467-026-80250-z",
+   "title": "Electrochemical switching of infrared radiative rectification for dynamic unidirectional thermoregulation films",
+   "authors": [
+    "Qingchao Fan",
+    "Zhuwang Shao",
+    "Zaiyuan Zhang",
+    "Yongqiang Guo",
+    "Bingwei Bao",
+    "Xilu Wu",
+    "Yingying Hao",
+    "Yaogang Li",
+    "Qinghong Zhang",
+    "Chengyi Hou",
+    "Kerui Li",
+    "Hongzhi Wang"
+   ],
+   "abstract": "Nature Communications, Published online: 09 December 2026; doi:10.1038/s41467-026-80250-z The authors develop films that use electrochemical switching to control infrared radiative rectification. The films enable dynamic unidirectional thermoregulation by changing the preferred direction of radiative heat transfer.",
+   "url": "https://www.nature.com/articles/s41467-026-80250-z",
+   "published": "2026-12-09",
+   "id": "aaef7f321783",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "fcf221a4ff8f": {
+   "doi": "10.1038/s41467-026-79423-7",
+   "title": "Encoding local error signals by breaking the balance of excitation and inhibition",
+   "authors": [
+    "Julian Rossbroich",
+    "Friedemann Zenke"
+   ],
+   "abstract": "Nature Communications, Published online: 08 December 2026; doi:10.1038/s41467-026-79423-7 Neurons maintain tight excitation-inhibition balance. This article shows how targeted perturbations of this balance can encode local, signed error signals that could drive synaptic plasticity and orchestrate learning in hierarchical neural networks.",
+   "url": "https://www.nature.com/articles/s41467-026-79423-7",
+   "published": "2026-12-08",
+   "id": "fcf221a4ff8f",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-08"
+  },
+  "4536c1dc8974": {
+   "doi": "10.1287/mnsc.2025.03376",
+   "title": "Domestic Climate Policy and Cross-Border Lending",
+   "authors": [
+    "Emanuela Benincasa",
+    "Gazi Kabaş",
+    "Steven Ongena"
+   ],
+   "abstract": "We document that banks respond to higher domestic climate policy stringency by extending relatively more cross-border lending. Using loan fixed effects to control for loan demand, we find that the positive effect increases as the borrower country becomes less stringent and is absent if the borrower country is more stringent, consistent with a race to the bottom. Furthermore, climate policy stringency decreases loan supply to domestic borrowers with high carbon risk while increasing loan supply to high-risk borrowers abroad. Our results suggest that cross-border lending enables lenders to exploit the lack of global coordination in climate policies. This paper was accepted by Caroline Flammer, sustainability. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.03376 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.03376",
+   "published": "2026-12-08",
+   "id": "4536c1dc8974",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-08"
+  },
+  "c5acdab50002": {
+   "doi": "10.1287/mnsc.2024.07720",
+   "title": "Social Media, Music Consumption, and Cross-Platform Spillover Effects",
+   "authors": [
+    "Mimansa Bairathi",
+    "Anja Lambrecht",
+    "Anita Rao"
+   ],
+   "abstract": "Platforms allow users to consume digital content such as music or videos, but at the same time, they may also play a vital role in popularizing content that users consume through other platforms or channels. In this paper, we study the spillover effects of Universal Music Group’s (Universal’s) withdrawal of its licenses from TikTok in early 2024 on consumption of its songs on Spotify. Using as a control group songs by Sony and Warner that continued to be on TikTok, we demonstrate a decline in streams of Universal songs on Spotify. We suggest that this pattern is a result of platform complementarities: users discover songs on TikTok, which then increases streams on Spotify. To support this interpretation, we show that the frequency of identification of Universal songs on Shazam, a music discovery app, declined following the withdrawal and that newer songs, which benefit more from incremental exposure, experienced a stronger decline, both consistent with TikTok serving as a promotional channel. Our results point to the role of platform complementarities in popularizing digital content and demonstrate spillover effects between platforms. This paper was accepted by J. P. Dube, marketing. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07720 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.07720",
+   "published": "2026-12-08",
+   "id": "c5acdab50002",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-08"
+  },
+  "34287374bf8a": {
+   "doi": "10.1287/mnsc.2025.01286",
+   "title": "Approximating Choice Data by Discrete Choice Models",
+   "authors": [
+    "Haoge Chang",
+    "Yusuke Narita",
+    "Kota Saito"
+   ],
+   "abstract": "Random-coefficient discrete choice models, including mixed logit, are commonly used in empirical choice analysis for their ability to capture rich substitution patterns with applications in demand prediction, revenue management, and merger analysis. We ask when these models are sufficiently flexible to approximate any nonparametric random utility model arbitrarily well across choice sets. We show that the necessary and sufficient condition is the affine independence of the characteristic vectors. When the condition fails, we identify strict preference rankings that are difficult to approximate and propose algorithms to quantify the resulting approximation error. Applying the framework to a data set on DVD sales, we show that widely used random-coefficient models substantially restrict substitution patterns and may lead to suboptimal assortment decisions. We offer practical guidance for diagnosing and mitigating these problems. This paper was accepted by Aurelien Baillon, behavioral economics and decision analysis. Funding: K. Saito acknowledges the financial support of the National Science Foundation [Grant SES-1919263]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01286 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.01286",
+   "published": "2026-12-08",
+   "id": "34287374bf8a",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-08"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-08T15:42:53+00:00",
+   "checked": "2026-12-09T01:57:15+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-08T15:43:00+00:00",
+   "checked": "2026-12-09T01:57:19+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-08T15:43:08+00:00",
+   "checked": "2026-12-09T01:57:23+00:00",
    "new": 0,
    "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-08T15:43:14+00:00",
+   "checked": "2026-12-09T01:57:27+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-08T15:43:23+00:00",
-   "new": 1,
+   "checked": "2026-12-09T01:57:32+00:00",
+   "new": 0,
    "seen": 2
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-08T15:43:30+00:00",
+   "checked": "2026-12-09T01:57:36+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-08T15:43:37+00:00",
+   "checked": "2026-12-09T01:57:40+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-08T15:43:44+00:00",
+   "checked": "2026-12-09T01:57:45+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-08T15:43:52+00:00",
+   "checked": "2026-12-09T01:57:49+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-08T15:43:58+00:00",
+   "checked": "2026-12-09T01:57:54+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-08T15:44:05+00:00",
+   "checked": "2026-12-09T01:57:58+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-08T15:44:13+00:00",
+   "checked": "2026-12-09T01:58:03+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-08T15:44:21+00:00",
+   "checked": "2026-12-09T01:58:10+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-08T15:44:29+00:00",
-   "new": 0,
-   "seen": 18
+   "checked": "2026-12-09T01:58:17+00:00",
+   "new": 1,
+   "seen": 19
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-08T15:44:39+00:00",
+   "checked": "2026-12-09T01:58:22+00:00",
    "new": 0,
    "seen": 82
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-08T15:44:48+00:00",
+   "checked": "2026-12-09T01:58:27+00:00",
    "new": 0,
    "seen": 2
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-08T15:44:56+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-09T01:58:32+00:00",
+   "new": 1,
+   "seen": 1
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-08T15:45:11+00:00",
+   "checked": "2026-12-09T01:58:37+00:00",
    "new": 0,
    "seen": 1
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-08T15:45:20+00:00",
+   "checked": "2026-12-09T01:58:41+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": false,
-   "checked": "2026-12-08T15:48:33+00:00",
-   "error": "<urlopen error timed out>"
+   "checked": "2026-12-09T02:01:53+00:00",
+   "error": "The read operation timed out"
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-08T15:48:33+00:00",
-   "new": 9,
+   "checked": "2026-12-09T02:01:55+00:00",
+   "new": 0,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-08T15:48:38+00:00",
+   "checked": "2026-12-09T02:01:59+00:00",
    "new": 0,
    "seen": 8
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-08T15:48:40+00:00",
-   "new": 0,
-   "seen": 2
+   "checked": "2026-12-09T02:02:00+00:00",
+   "new": 1,
+   "seen": 3
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-08T15:48:40+00:00",
-   "new": 0,
+   "checked": "2026-12-09T02:02:00+00:00",
+   "new": 2,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-08T15:48:41+00:00",
-   "new": 1,
+   "checked": "2026-12-09T02:02:01+00:00",
+   "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-08T15:48:41+00:00",
-   "new": 1,
-   "seen": 8
+   "checked": "2026-12-09T02:02:01+00:00",
+   "new": 2,
+   "seen": 9
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-08T15:48:42+00:00",
+   "checked": "2026-12-09T02:02:02+00:00",
    "new": 0,
    "seen": 37
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-08T15:48:48+00:00",
-   "new": 0,
-   "seen": 40
+   "checked": "2026-12-09T02:02:07+00:00",
+   "new": 19,
+   "seen": 59
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-08T15:48:50+00:00",
-   "new": 7,
+   "checked": "2026-12-09T02:02:10+00:00",
+   "new": 2,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-08T15:48:54+00:00",
+   "checked": "2026-12-09T02:02:14+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-08T15:49:02+00:00",
+   "checked": "2026-12-09T02:02:19+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-08T15:49:08+00:00",
+   "checked": "2026-12-09T02:02:25+00:00",
    "new": 0,
    "seen": 5
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-08T15:49:13+00:00",
-   "new": 0,
-   "seen": 4
+   "checked": "2026-12-09T02:02:30+00:00",
+   "new": 3,
+   "seen": 7
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-08T15:49:22+00:00",
+   "checked": "2026-12-09T02:02:34+00:00",
    "new": 0,
    "seen": 1
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-08T15:49:24+00:00",
+   "checked": "2026-12-09T02:02:36+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-08T15:49:24+00:00"
+ "updated": "2026-12-09T02:02:36+00:00"
 }
