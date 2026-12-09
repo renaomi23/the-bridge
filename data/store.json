@@ -22785,218 +22785,1187 @@
    "source": "mnsc",
    "group": "math",
    "first_seen": "2026-12-08"
+  },
+  "b9278cff9ca5": {
+   "doi": "10.1093/restud/rdag120",
+   "title": "Optimal Bailouts in Diversified Financial Networks",
+   "authors": [
+    "Krishna Dasaratha",
+    "Santosh S Venkatesh",
+    "Rakesh Vohra"
+   ],
+   "abstract": "Widespread default involves substantial deadweight costs which could be countered by injecting capital into failing firms. Injections have positive spillovers that can trigger a repayment cascade. But which firms should a regulator bailout so as to maximize total firm value for a given amount of cash? While the problem is, in general, NP-hard, for a wide range of networks that arise from a stochastic block model, we show that the optimal bailout can be implemented by a simple policy that targets firms based on their characteristics and position in the network. Specific examples of the setting include core-periphery networks.",
+   "url": "https://doi.org/10.1093/restud/rdag120",
+   "published": "2026-12-09",
+   "id": "b9278cff9ca5",
+   "source": "restud",
+   "group": "econ",
+   "first_seen": "2026-12-09"
+  },
+  "347430becea9": {
+   "doi": "10.1093/restud/rdag136",
+   "title": "Financial Frictions and the Market for Firms",
+   "authors": [
+    "Rafael Guntin",
+    "Federico Kochen"
+   ],
+   "abstract": "We study and quantify the aggregate implications of the trade of firms in the presence of financial frictions. Empirically, we document that one in four U.S. entrepreneurs purchased their business, with younger, smaller, and higher average revenue product of capital (ARPK) firms having the highest trading rates. After trade, capital outpaces output, reducing firms’ ARPK over time. To explain these findings, we propose a general equilibrium model of entrepreneurship with a frictional market for firms in which firm trade alleviates financial constraints. We show that the predictions of our theory are consistent with the cross-sectional and longitudinal facts. Quantitatively, taxing transactions in the market for firms generates sizable aggregate losses, reflecting the role of this market in improving allocative efficiency. The productivity gains from this market are potentially larger in less financially developed economies.",
+   "url": "https://doi.org/10.1093/restud/rdag136",
+   "published": "2026-12-09",
+   "id": "347430becea9",
+   "source": "restud",
+   "group": "econ",
+   "first_seen": "2026-12-09"
+  },
+  "d3ee4c25aa02": {
+   "doi": "10.1093/restud/rdag137",
+   "title": "Committing to Grow: Employment Targets and Firm Dynamics",
+   "authors": [
+    "Ufuk Akcigit",
+    "Harun Alp",
+    "André Diegmann",
+    "Nicolas Serrano-Velarde"
+   ],
+   "abstract": "We study the firm-level and aggregate effects of government-imposed employment targets. We develop a dynamic general equilibrium model with heterogeneous firms and endogenous productivity growth in which penalties for below-target hiring generate a polarization mechanism: low-productivity firms exit, while others expand employment beyond efficient levels, and firms invest in productivity to avoid future penalties. We test and confirm the model’s firm level predictions using unique contractual data on more than 18,000 employment commitments from the East German privatization, exploiting quasi-random variation in the assignment of privatizers to firms. Quantitatively, employment targets reduce unemployment and raise welfare in the short run, but these effects fade as distorted labor allocations and weakened investment incentives slow aggregate productivity growth, leaving no lasting welfare gains. We also evaluate how alternative designs for employment-protection (e.g., the choice between mandates and subsidies, the structure of targets) impact misallocation and the resulting short- and long-run outcomes.",
+   "url": "https://doi.org/10.1093/restud/rdag137",
+   "published": "2026-12-09",
+   "id": "d3ee4c25aa02",
+   "source": "restud",
+   "group": "econ",
+   "first_seen": "2026-12-09"
+  },
+  "e96a3072fc93": {
+   "doi": "10.1093/wber/lhag041",
+   "title": "Reminders Are Effective When Informative, but Not Overwhelming: an Application to Bednets and Malaria",
+   "authors": [
+    "Eve Miguel",
+    "Hamidou Niangaly",
+    "Benjamin Roche",
+    "Josselin Thuilliez",
+    "Nouhoum Touré"
+   ],
+   "abstract": "We conduct a randomized controlled trial to study how the content and frequency of health reminders affect households’ use of mosquito nets for malaria prevention. The analysis is guided by a behavioral framework that captures the trade-off between the discomfort of repeated net use and the attention costs induced by frequent reminders. The experiment, implemented in Burkina Faso alongside free net distribution, varies both reminder content (general health vs malaria-specific) and frequency. Net use is measured through both self-reports and motion sensors, which reveal contrasting patterns. Malaria-specific reminders boost initial uptake, but higher frequency reduces effectiveness due to attention costs, further amplified by social spillovers. Overall, the findings highlight the importance of balancing reminder content and frequency, and of complementing self-reported measures with objective and high-frequency measures to more accurately capture preventive health behaviors.",
+   "url": "https://doi.org/10.1093/wber/lhag041",
+   "published": "2026-12-09",
+   "id": "e96a3072fc93",
+   "source": "wber",
+   "group": "econ",
+   "first_seen": "2026-12-09"
+  },
+  "ea983a9f04dd": {
+   "doi": "",
+   "title": "Migrating for work",
+   "authors": [
+    "Ahmed Mushfiq Mobarak"
+   ],
+   "abstract": "Moving abroad for work can multiply incomes several times over and moving to a city can raise them substantially, and well-designed policies such as government-to-government agreements, travel subsidies, and well-timed credit can make migration safer, cheaper, and more widely accessible.",
+   "url": "https://voxdev.org/topic/migration-urbanisation/migrating-work",
+   "published": "2026-12-09",
+   "id": "ea983a9f04dd",
+   "source": "voxdev",
+   "group": "comm",
+   "first_seen": "2026-12-09"
+  },
+  "8fd814e3fc05": {
+   "doi": "10.1038/s41586-026-11492-6",
+   "title": "Author Correction: Domain-alteration chimeras rewire oncogenic complexes in prostate cancer",
+   "authors": [
+    "Jie Luo",
+    "Jianzhang Yang",
+    "Jean Ching-Yi Tien",
+    "Mi Wang",
+    "Sumit Das",
+    "Xiaoju Wang",
+    "Eleanor Young",
+    "Jelena Tošović",
+    "Rahul Mannan",
+    "Weiguo Xiang",
+    "Xia Jiang",
+    "Jocelyn Cai"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11492-6 Author Correction: Domain-alteration chimeras rewire oncogenic complexes in prostate cancer",
+   "url": "https://www.nature.com/articles/s41586-026-11492-6",
+   "published": "2026-12-09",
+   "id": "8fd814e3fc05",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "004b5b98de81": {
+   "doi": "10.1038/s41586-026-11364-z",
+   "title": "Superbubble breakout shapes the Milky Way and the Radcliffe Wave",
+   "authors": [
+    "Tao Wang",
+    "Haibo Yuan",
+    "Bingqiu Chen",
+    "Bowen Huang",
+    "Jifeng Liu",
+    "Chao-Wei Tsai",
+    "Shuaicong Wang",
+    "Ruoyi Zhang",
+    "Kai Xiao",
+    "Hongrui Gu"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11364-z A three-dimensional dust map shows that stellar feedback has fragmented the Milky Way into superbubbles, explaining local gas structures, including the Radcliffe Wave.",
+   "url": "https://www.nature.com/articles/s41586-026-11364-z",
+   "published": "2026-12-09",
+   "id": "004b5b98de81",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "ab53b77837a1": {
+   "doi": "10.1038/s41586-026-11383-w",
+   "title": "Lineages leading to European dog breeds diverged by the high Middle Ages",
+   "authors": [
+    "Laura Botigué",
+    "Laura Winkelbach",
+    "Thomas Bertino",
+    "Peter Z. Schall",
+    "Alice Iob",
+    "Oriol Rocabert",
+    "Manuel Piñero",
+    "Valeska Becker",
+    "Sílvia Albizuri",
+    "Jordi Nadal",
+    "Annamária Bárány",
+    "Zsuzsanna Hajnal"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11383-w A palaeogenomic analysis of 51 ancient dog genomes uncovers the genetic history leading to modern dog breeds in Europe, and reveals that some were already well established hundreds of years before the breeds were officially recognized.",
+   "url": "https://www.nature.com/articles/s41586-026-11383-w",
+   "published": "2026-12-09",
+   "id": "ab53b77837a1",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "e42b97a65ac4": {
+   "doi": "10.1038/s41586-026-11404-8",
+   "title": "Paralogue screens reveal RNF19A–RNF19B as redundant suppressors of tumour immunity",
+   "authors": [
+    "Aiping Jiang",
+    "Sarah Y. Kim",
+    "Rohan Shinkre",
+    "Kirill Bersuker",
+    "Rachel Fetterman",
+    "John R. Thorup",
+    "Amanda Damon",
+    "Khanh Nguyen",
+    "Kevin Bi",
+    "Hongyan Xie",
+    "Hai-Tsang Huang",
+    "Xu Zhao"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11404-8 Multiplexed CRISPR screens of paralogue gene pairs identify the E3 ubiquitin ligases RNF19A and RNF19B as functionally redundant tumour suppressors of antitumour immunity.",
+   "url": "https://www.nature.com/articles/s41586-026-11404-8",
+   "published": "2026-12-09",
+   "id": "e42b97a65ac4",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "059774796553": {
+   "doi": "10.1038/s41586-026-11131-0",
+   "title": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice",
+   "authors": [
+    "Jingcheng Zhu",
+    "Zhangyi Luo",
+    "Junchao Xu",
+    "Yao Tong",
+    "Zhiqi Zhang",
+    "Yumei Li",
+    "Junsong Yuan",
+    "Yue Chen",
+    "Korey Patwari",
+    "Ziyi Han",
+    "Zhaoqing Hu",
+    "Ye Zeng"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11131-0 Extracellular vesicles from activated macrophages of young donors enhance mRNA vaccine responses in aged mice by transiently improving dendritic cell function.",
+   "url": "https://www.nature.com/articles/s41586-026-11131-0",
+   "published": "2026-12-09",
+   "id": "059774796553",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "5d6f737ffe9b": {
+   "doi": "10.1038/s41586-026-11362-1",
+   "title": "Age-dependent cGAS–STING activation impairs microglial amyloid clearance",
+   "authors": [
+    "Seoyeon Lee",
+    "Nathan R. Zemke",
+    "Steven F. Grieco",
+    "Xiaoxiao Lin",
+    "Carlos J. Rodriguez-Ortiz",
+    "Bing Yang",
+    "Emily Hsu",
+    "Celina Nguyen",
+    "B. Maximiliano Garduño",
+    "Zhiqun Tan",
+    "Eric Velazquez-Rivera",
+    "Alexandra Samawi"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11362-1 A cGAS–STING–MEF2C regulatory axis links ageing-associated innate immune signalling to impaired clearance of microglial amyloid-β, and targeting cGAS–STING restores protective microglial function in models of Alzheimer’s disease.",
+   "url": "https://www.nature.com/articles/s41586-026-11362-1",
+   "published": "2026-12-09",
+   "id": "5d6f737ffe9b",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "159afad19c91": {
+   "doi": "10.1038/s41586-026-11419-1",
+   "title": "Rapid global growth and intensification of dengue since 1990",
+   "authors": [
+    "Ahyoung Lim",
+    "Kishen Joshi",
+    "Preethi Lakshminarayanan",
+    "Katie M. Susong",
+    "Joseph Clarke",
+    "Jenicca Poongavanan",
+    "Talia M. Quandelacy",
+    "Ewerton Cousin",
+    "Houriiyah Tegally",
+    "Jue Tao Lim",
+    "Jonathan F. Mosser",
+    "Michael A. Johansson"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11419-1 A reconstructed global dengue record shows a 33.9-fold rise in reported cases since 1990, with faster expansion in recently affected regions and increasingly synchronized epidemic cycles worldwide.",
+   "url": "https://www.nature.com/articles/s41586-026-11419-1",
+   "published": "2026-12-09",
+   "id": "159afad19c91",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "1daf27ba369d": {
+   "doi": "10.1038/s41586-026-11296-8",
+   "title": "Perovskite/silicon tandem solar modules for automotive photovoltaics",
+   "authors": [
+    "Zhoucheng Xu",
+    "Xiang Liu",
+    "Zhewei Zhang",
+    "Kaitao Liang",
+    "Yao Li",
+    "Yinheng Ren",
+    "Zheyu Li",
+    "Jie Xu",
+    "Shanyue Hou",
+    "Hao Tian",
+    "Xinru Xu",
+    "Han Yang"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11296-8 A positional-selective molecular enrichment strategy is used to stabilize wide-bandgap perovskites for high-performance perovskite/silicon tandem solar modules, supporting standard-compliant tandem vehicle-integrated photovoltaics as an auxiliary energy route for global sustainable mobility.",
+   "url": "https://www.nature.com/articles/s41586-026-11296-8",
+   "published": "2026-12-09",
+   "id": "1daf27ba369d",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "dbc272dfac82": {
+   "doi": "10.1038/s41586-026-11402-w",
+   "title": "Microscopic light-emitting diode integration by fluidic self-assembly",
+   "authors": [
+    "Alper K. Soydan",
+    "Nishchay A. Isaac",
+    "Guru A. Kambala",
+    "Christoph Baumer",
+    "Katharina Freiberg",
+    "Mohammad S. B. Arif",
+    "Soumya Biswas",
+    "Arka Mukherjee",
+    "Stephanie Lippmann",
+    "Andreas Bund",
+    "Heiko O. Jacobs"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11402-w The use of fluidic self-assembly is described for the manufacture of microscopic light-emitting diodes on molten-solder-based receptor arrays, achieving record-high yields and demonstrating massively parallel assembly of microscopic chiplets at previously inaccessible scales.",
+   "url": "https://www.nature.com/articles/s41586-026-11402-w",
+   "published": "2026-12-09",
+   "id": "dbc272dfac82",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "3de1eee0a4c1": {
+   "doi": "10.1038/s41586-026-11407-5",
+   "title": "Collateral mutagenesis funnels varied DNA damage types into signature SBS5",
+   "authors": [
+    "Natanael Spisak",
+    "Marc de Manuel",
+    "Molly Przeworski"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11407-5 The rate of SBS5, a single-base substitution signature, increases with proxies of DNA damage and covaries with repair rates along the genome, indicating that it is the footprint of errors in DNA synthesis triggered by distinct types of DNA lesions.",
+   "url": "https://www.nature.com/articles/s41586-026-11407-5",
+   "published": "2026-12-09",
+   "id": "3de1eee0a4c1",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "f0d545018b51": {
+   "doi": "10.1038/s41586-026-11374-x",
+   "title": "The safety and scalability trade-off over 20 years of autonomous driving",
+   "authors": [
+    "Henry X. Liu",
+    "Zhong Cao",
+    "Xintao Yan",
+    "Shuo Feng",
+    "Qiujing Lu",
+    "Alberto Broggi",
+    "Matt Cragun",
+    "Shinpei Kato"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11374-x Over 20 years of autonomous driving development provides a mature case study from which to examine the pursuit of safe and scalable autonomy.",
+   "url": "https://www.nature.com/articles/s41586-026-11374-x",
+   "published": "2026-12-09",
+   "id": "f0d545018b51",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "45b2147be9a4": {
+   "doi": "10.1038/s41586-026-11414-6",
+   "title": "Diffusion-limited redox catalysis in covalently constrained protein interfaces",
+   "authors": [
+    "Wonseok Lee",
+    "Dongjoon Im",
+    "Ryan A. Herold",
+    "David C. Grills",
+    "Dmitry E. Polyansky",
+    "Paul H. Oyala",
+    "Jeonguk Park",
+    "Seok-Hoon Lee",
+    "Jihyun Jang",
+    "Sangsu Bae",
+    "William A. Goddard III",
+    "Tae Su Choi"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11414-6 A minimal design strategy is used to construct two disulfide-linked, dimeric copper proteins in which the placement of histidine-rich motifs relative to the disulfide controls the coordination geometry and conformational strain of interfacial copper centres, enabling diffusion-limited catalysis in one of the designs.",
+   "url": "https://www.nature.com/articles/s41586-026-11414-6",
+   "published": "2026-12-09",
+   "id": "45b2147be9a4",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "f2075e39fc24": {
+   "doi": "10.1038/s41586-026-11386-7",
+   "title": "The oldest known elephant butchery event",
+   "authors": [
+    "David R. Braun",
+    "Niguss G. Baraki",
+    "Jonathan S. Reeves",
+    "Vera Aldeias",
+    "Shannon P. McPherron",
+    "Jessica C. Thompson",
+    "Christopher J. Campisano",
+    "Tilahun A. Abrha",
+    "J. Ramón Arrowsmith",
+    "Ephrem Assefa",
+    "Sarah A. Bender",
+    "Pauline Coster"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11386-7 Around 2.6 million years ago, hominins in present-day Ethiopia transported stones to the site of a large elephant carcass, knapped tools at the carcass itself and used these tools to butcher it, while fending off other carnivores.",
+   "url": "https://www.nature.com/articles/s41586-026-11386-7",
+   "published": "2026-12-09",
+   "id": "f2075e39fc24",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "2977595e65cd": {
+   "doi": "10.1038/s41586-026-11400-y",
+   "title": "Phosphatidylethanolamine lipids secreted by CD8 + T cells mediate cytotoxic immunity",
+   "authors": [
+    "Zhaolin Cheng",
+    "Xinyu Ke",
+    "Xi Chen",
+    "Wei Wu",
+    "Kexin Cao",
+    "Haolin Xiong",
+    "Zhihan Zhang",
+    "Weijia Zhang",
+    "Maceler Aldrovandi",
+    "Bernhard Henkelmann",
+    "Ziyue Ma",
+    "Caiwan Xiong"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11400-y Cone-shaped phosphatidylethanolamine lipids are a class of immune effectors with broad cytotoxic functions against tumour and infected cells.",
+   "url": "https://www.nature.com/articles/s41586-026-11400-y",
+   "published": "2026-12-09",
+   "id": "2977595e65cd",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "9310efe84e1f": {
+   "doi": "10.1038/s41586-026-11389-4",
+   "title": "The contribution of animal pollinators to world crops",
+   "authors": [
+    "Diana Obregon",
+    "Jules K. Davis",
+    "Kaitlin R. Deutsch",
+    "Laura L. Figueroa",
+    "Grace Pederson",
+    "Jim Morris-Knower",
+    "Katherine R. Urban-Mead",
+    "Heather Grab"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11389-4 A global meta-analysis of 893 studies across 80 countries shows that animal pollinators enhance yield or quality in nearly 90% of crops, contributing 13.4% of production and disproportionately benefiting regional crops.",
+   "url": "https://www.nature.com/articles/s41586-026-11389-4",
+   "published": "2026-12-09",
+   "id": "9310efe84e1f",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "f23700d4c48a": {
+   "doi": "10.1038/s41586-026-11344-3",
+   "title": "Electric and magnetic multipoles in g -wave altermagnet CrSb",
+   "authors": [
+    "Ryo Misawa",
+    "Rikuto Oiwa",
+    "Shunsuke Kitou",
+    "Tatsuya Miki",
+    "Motohiko Ezawa",
+    "Weiyi Yun",
+    "Rinsuke Yamada",
+    "Chihaya Koyama",
+    "J. Alberto Rodríguez Velamazán",
+    "Ryota Nakano",
+    "Kamil K. Kolincio",
+    "Navid Qureshi"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11344-3 An integrated approach is used to directly observe electric and magnetic multipoles in the canonical g-wave altermagnet chromium antimonide (CrSb), providing a real-space fingerprint of altermagnetism.",
+   "url": "https://www.nature.com/articles/s41586-026-11344-3",
+   "published": "2026-12-09",
+   "id": "f23700d4c48a",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "1954ab4d6b2d": {
+   "doi": "10.1038/s41586-026-11377-8",
+   "title": "Multiscale wrinkling and folding dynamics in epithelial shells",
+   "authors": [
+    "Nimesh Chahare",
+    "Adam Ouzeri",
+    "Thomas Wilson",
+    "Pradeep K. Bal",
+    "Tom Golde",
+    "Guillermo Vilanova",
+    "Özge Özgüç",
+    "Pau Pujol-Vives",
+    "Pere Roca-Cusachs",
+    "Xavier Trepat",
+    "Marino Arroyo"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11377-8 Cytoskeletal contractility, viscoelasticity and geometry govern the multiscale wrinkling and folding of epithelial tissues, linking subcellular mechanics to tissue-scale morphogenesis.",
+   "url": "https://www.nature.com/articles/s41586-026-11377-8",
+   "published": "2026-12-09",
+   "id": "1954ab4d6b2d",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "f9d983f91956": {
+   "doi": "10.1038/s41586-026-11412-8",
+   "title": "Polo-like kinase 3 restricts HIV-1 translation in resting CD4 + T cells",
+   "authors": [
+    "Li Zhao",
+    "Xiaowan Yin",
+    "Jiasen Yang",
+    "Jingjing Zhang",
+    "Shumei Wang",
+    "Nuanyang Lv",
+    "Lin Li",
+    "Chenbo Yang",
+    "Na Li",
+    "Lin Bai",
+    "Xiaofan Luo",
+    "Jiayue Ouyang"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11412-8 PLK3 is a key host regulator of HIV-1 translation in resting CD4+ T cells and is a potential therapeutic target for reservoir eradication.",
+   "url": "https://www.nature.com/articles/s41586-026-11412-8",
+   "published": "2026-12-09",
+   "id": "f9d983f91956",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "fd5983a69e98": {
+   "doi": "10.1038/s41586-026-11384-9",
+   "title": "Trans -branching controls polyubiquitin chain signalling in DNA replication",
+   "authors": [
+    "Kirill Petriukov",
+    "Christian Renz",
+    "Abhik Thapa",
+    "Virender Kumar Sharma",
+    "Markus S. Schraft",
+    "Ivan Mikicic",
+    "Ulrike Seeburg",
+    "Nils C. Krapoth",
+    "Jia-Xuan Chen",
+    "Petra Beli",
+    "Helle D. Ulrich"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11384-9 Branching of PCNA-associated polyubiquitin chains imposes a hierarchy of ubiquitin signals that orchestrates the response to replication stress and provides a mechanistic explanation for BRCA1–USP1 synthetic lethality.",
+   "url": "https://www.nature.com/articles/s41586-026-11384-9",
+   "published": "2026-12-09",
+   "id": "fd5983a69e98",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "f1e7d129ab78": {
+   "doi": "10.1038/s41586-026-11408-4",
+   "title": "Ordered Pyrin inflammasome assembly is licensed by regulated condensation",
+   "authors": [
+    "Luochen Liu",
+    "Julian F. Ehrmann",
+    "Shouya Feng",
+    "Man Wu",
+    "Nilimesh Das",
+    "Wonyong Lee",
+    "Tapas Paul",
+    "Audrey S. Lessing",
+    "Julian Mintseris",
+    "Steven P. Gygi",
+    "Seth L. Masters",
+    "Daniel L. Kastner"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11408-4 Pyrin inflammasome activation involves the formation of dynamic protein condensates following 14-3-3 dissociation, promoting filament assembly and recruitment of signalling proteins to initiate inflammatory immune responses.",
+   "url": "https://www.nature.com/articles/s41586-026-11408-4",
+   "published": "2026-12-09",
+   "id": "f1e7d129ab78",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "66c6e348590c": {
+   "doi": "10.1038/s41586-026-11415-5",
+   "title": "FGF induces reversible oligodendrocyte disease states and myelin damage",
+   "authors": [
+    "Maya K. Weigel",
+    "Madeline H. Cooper",
+    "Mattia Zaghi",
+    "Caldwell M. Bridges",
+    "Jayakrishnan Gopakumar",
+    "Peggy P. Ho",
+    "Michael Schoof",
+    "Ugne Klibaite",
+    "Stacey Pedraza",
+    "Eneritz Agirre",
+    "George Tilton-Low",
+    "Nadine Bestard-Cuche"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11415-5 FGF1 and FGF2 signalling drives reversible disease-associated oligodendrocyte states that cause myelin disruption, promotes pathology in multiple sclerosis models, and may represent a targetable mechanism for limiting or reversing demyelination.",
+   "url": "https://www.nature.com/articles/s41586-026-11415-5",
+   "published": "2026-12-09",
+   "id": "66c6e348590c",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "79d7e9448784": {
+   "doi": "10.1038/s41586-026-11387-6",
+   "title": "Attosecond interferometry of electron recollision in solutions",
+   "authors": [
+    "Angana Mondal",
+    "Nicolas Tancogne-Dejean",
+    "George Trenins",
+    "Sona Achotian",
+    "Meng Han",
+    "Tadas Balčiūnas",
+    "Zhong Yin",
+    "Angel Rubio",
+    "Mariana Rossi",
+    "Ofer Neufeld",
+    "Hans Jakob Wörner"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11387-6 A method for measuring consistent energy-dependent electron recollision timing for water, ethanol and aqueous solutions on the attosecond timescale is demonstrated, establishing high-harmonic spectroscopy as an attosecond-resolved probe of electronic processes in liquids and solutions.",
+   "url": "https://www.nature.com/articles/s41586-026-11387-6",
+   "published": "2026-12-09",
+   "id": "79d7e9448784",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "ea54ca4cccca": {
+   "doi": "10.1038/s41586-026-11441-3",
+   "title": "Bridging the surgical gap in an FDA IDE transcontinental telesurgery trial",
+   "authors": [
+    "Vipul Patel",
+    "Silvia Lutucuta",
+    "Apolineo Paxi",
+    "Felix Direito",
+    "Kenneth Palmer",
+    "Cathy Corder",
+    "Jeff Marquinez",
+    "Peter Carnegie",
+    "Timesh Dhanji",
+    "Belmira Luís",
+    "Giovana Barani",
+    "Alberto Matos"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11441-3 A US Food and Drug Administration (FDA)-regulated Investigational Device Exemption (IDE) clinical trial of transcontinental robotic surgery demonstrates the safety and reproducibility of operations between the USA and Angola under a structured framework of technical monitoring and clinical safeguards.",
+   "url": "https://www.nature.com/articles/s41586-026-11441-3",
+   "published": "2026-12-09",
+   "id": "ea54ca4cccca",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "33d19e9aab14": {
+   "doi": "10.1038/s41586-026-11130-1",
+   "title": "Lipid kinase PI5P4Kγ suppresses dendritic cell-driven anti-tumour immunity",
+   "authors": [
+    "Karen O. Dixon",
+    "Markus A. Schramm",
+    "Johannes Mofors",
+    "Xiaokai Ding",
+    "Mingxing Teng",
+    "Laura M. Mateyka",
+    "Elisa Preto",
+    "Irene Fusi",
+    "Ira Pillai",
+    "Gonzalo Fernandez Lahore",
+    "Hyesoek Shim",
+    "Yuxiang Zheng"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11130-1 PI5P4Kγ loss in dendritic cells strengthens effector T cell responses and reduces tumour burden, and a selective degrader similarly enhances anti-tumour immunity, establishing PI5P4Kγ as a promising therapeutic target.",
+   "url": "https://www.nature.com/articles/s41586-026-11130-1",
+   "published": "2026-12-09",
+   "id": "33d19e9aab14",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "9666045ec9aa": {
+   "doi": "10.1038/s41586-026-11361-2",
+   "title": "AMOC weakening unlikely to cool large parts of Europe in a warming climate",
+   "authors": [
+    "Eduardo Alastrué de Asenjo",
+    "Felix Schaumann"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11361-2 End-of-century Atlantic Meridional Overturning Circulation weakening is unlikely to cool most European regions below preindustrial temperatures, although Ireland and Britain could experience net cooling under medium weakening.",
+   "url": "https://www.nature.com/articles/s41586-026-11361-2",
+   "published": "2026-12-09",
+   "id": "9666045ec9aa",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "3e698e1c346e": {
+   "doi": "10.1038/s41586-026-11307-8",
+   "title": "Reaction-generated Zn 3 (OH) 3 –Cu interfaces for CO 2 hydrogenation to methanol",
+   "authors": [
+    "Yunjian Ling",
+    "Wenjie Liao",
+    "Jun Cai",
+    "Weipeng Shao",
+    "Jiayu Lv",
+    "Xiangxue Luo",
+    "Ruochen Liu",
+    "Yihui Ren",
+    "Yuxi Huang",
+    "Shui Lin",
+    "Xiaofan Yu",
+    "Tao Zhang"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11307-8 An integrated approach shows that water in CO2 hydrogenation to methanol converts Zn in a CuZn catalyst surface into mobile Zn3(OH)3 motifs, forming a Zn3(OH)3–Cu interface as the active site.",
+   "url": "https://www.nature.com/articles/s41586-026-11307-8",
+   "published": "2026-12-09",
+   "id": "3e698e1c346e",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "d7310e9cb946": {
+   "doi": "10.1038/s41586-026-11444-0",
+   "title": "Origin of Earth’s volatiles from mercury isotopes in Ryugu and Bennu",
+   "authors": [
+    "Frédéric Moynier",
+    "Jiubin Chen",
+    "Paul S. Savage",
+    "Julien Siebert",
+    "Zhen Shi",
+    "James M. D. Day"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11444-0 Mercury elemental and isotopic measurements from samples of the Ryugu and Bennu asteroids reveal differences between non-carbonaceous and carbonaceous meteorites, which can be used to trace the origin and evolution of Earth’s volatile inventory.",
+   "url": "https://www.nature.com/articles/s41586-026-11444-0",
+   "published": "2026-12-09",
+   "id": "d7310e9cb946",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "f3a1e72d81a4": {
+   "doi": "10.1038/s41586-026-11397-4",
+   "title": "Gene therapy improves phenotypes in a SHANK3 marmoset model of autism",
+   "authors": [
+    "William Menegas",
+    "Xian Gao",
+    "Erin Corbett",
+    "Kimberly Beliard",
+    "Kirsten Levandowski",
+    "Ken Y. Chan",
+    "Atsushi Takahashi",
+    "Haoran Xu",
+    "Frederico A. C. Azevedo",
+    "Jitendra Sharma",
+    "Peimin Qi",
+    "Qun Liu"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11397-4 A single injection of a miniaturized SHANK3 transgene reduced behavioural and neural abnormalities in mouse and marmoset models of autism spectrum disorder.",
+   "url": "https://www.nature.com/articles/s41586-026-11397-4",
+   "published": "2026-12-09",
+   "id": "f3a1e72d81a4",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "55a7874a1317": {
+   "doi": "10.1038/s41586-026-11385-8",
+   "title": "High-temperature superconductivity in Nd 0.85 Sr 0.15 NiO 2 membranes under pressure",
+   "authors": [
+    "Yonghun Lee",
+    "Mengnan Wang",
+    "Xin Wei",
+    "Dongzhou Zhang",
+    "Stella Chariton",
+    "Vitali B. Prakapenka",
+    "Yijun Yu",
+    "Wendy L. Mao",
+    "Yu Lin",
+    "Harold Y. Hwang"
+   ],
+   "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11385-8 High-pressure measurements of freestanding infinite-layer nickelate membranes show a linear increase in superconducting transition temperature.",
+   "url": "https://www.nature.com/articles/s41586-026-11385-8",
+   "published": "2026-12-09",
+   "id": "55a7874a1317",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "8d069ac7ca65": {
+   "doi": "10.1038/s41467-026-80012-x",
+   "title": "Experimental observation of milliradian-resolved metasurface angular multiplexing",
+   "authors": [
+    "Yanjun Bao",
+    "Zhijun Tang",
+    "Zehao Dong",
+    "Zhengjie Liang",
+    "Baojun Li"
+   ],
+   "abstract": "Nature Communications, Published online: 09 December 2026; doi:10.1038/s41467-026-80012-x Using two cascaded metasurfaces, researchers switch holographic images with incidence angle steps of about 2 milliradians and encode 121 independent images within a narrow angular window, greatly expanding angle-multiplexed optical capacity.",
+   "url": "https://www.nature.com/articles/s41467-026-80012-x",
+   "published": "2026-12-09",
+   "id": "8d069ac7ca65",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "d30b860469e2": {
+   "doi": "10.1038/s41467-026-80100-y",
+   "title": "Dual inhibition of radical generation enables durable diatomic catalysts for acidic oxygen reduction",
+   "authors": [
+    "Hong Huang",
+    "Xinyi Li",
+    "Xiaoyuan Sun",
+    "Jizheng Feng",
+    "Jingming Gao",
+    "Shunlong Liu",
+    "Xiao Zhao"
+   ],
+   "abstract": "Nature Communications, Published online: 09 December 2026; doi:10.1038/s41467-026-80100-y Radical damage limits the durability of iron-cobalt catalysts for acidic oxygen reduction. Here, the authors report that iron oxide clusters suppress hydrogen peroxide formation and radical generation, improving the durability of iron-cobalt dual-atom catalysts in practical fuel cells.",
+   "url": "https://www.nature.com/articles/s41467-026-80100-y",
+   "published": "2026-12-09",
+   "id": "d30b860469e2",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "8b928cc8c94b": {
+   "doi": "10.1038/s41467-026-80156-w",
+   "title": "DYRK1A lactylation-driven feedback loop promotes chemotherapy resistance in esophageal cancer",
+   "authors": [
+    "Simin Zhao",
+    "Xiangyu Wang",
+    "Chengjuan Zhang",
+    "Haibo Sun",
+    "Yanzhi Mi",
+    "Zhuo Pan",
+    "Ting Wang",
+    "Feifei Liu",
+    "Zihan Zhang",
+    "Rui Wang",
+    "Xiaodan Shi",
+    "Yueming He"
+   ],
+   "abstract": "Nature Communications, Published online: 09 December 2026; doi:10.1038/s41467-026-80156-w Metabolic changes can enable esophageal tumors to resist neoadjuvant chemotherapy. Here, the authors show that lactylation of the kinase DYRK1A promotes glycolysis and treatment resistance, while targeting this pathway improve therapeutic response in mouse models and help predict patient outcomes.",
+   "url": "https://www.nature.com/articles/s41467-026-80156-w",
+   "published": "2026-12-09",
+   "id": "8b928cc8c94b",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "d77e76570d48": {
+   "doi": "10.1038/s41467-026-79868-w",
+   "title": "Kinetic stabilization of weakly-coordinating inks toward industrial-scale fabrication of lead halide perovskites",
+   "authors": [
+    "Hongyu Wang",
+    "Chong Liu",
+    "Qing Zhang",
+    "Lingyuan Wang",
+    "Yu Zhao",
+    "Hengyu Zhang",
+    "Wei Gong",
+    "Yiping Li",
+    "Lin Gui",
+    "Hongxing Tian",
+    "Shijian Chen",
+    "Shaohang Wu"
+   ],
+   "abstract": "Nature Communications, Published online: 09 December 2026; doi:10.1038/s41467-026-79868-w Perovskite solar cells benefit from solution processing, but precursor colloids are unstable in weakly coordinating solvents. Wang et al. used trace polyvinylpyrrolidone to prevent aggregation, enabling stable solutions for efficient large modules with better flexibility in manufacturing.",
+   "url": "https://www.nature.com/articles/s41467-026-79868-w",
+   "published": "2026-12-09",
+   "id": "d77e76570d48",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "f62d26ad7e8f": {
+   "doi": "10.1038/s41467-026-80769-1",
+   "title": "Synergizing strength and ductility via graded interfaces in machine-learning-selected eutectic alloys",
+   "authors": [
+    "Z. Q. Chen",
+    "X. T. Li",
+    "S. Zhang",
+    "H. B. Lou",
+    "S. J. Hu",
+    "Z. X. Li",
+    "X. D. Liu",
+    "Q. S. Zeng",
+    "Y. Fan",
+    "P. F. Guan",
+    "Y. Yang"
+   ],
+   "abstract": "Nature Communications, Published online: 09 December 2026; doi:10.1038/s41467-026-80769-1 The work reports a machine-learning-guided strategy to create unique graded interfaces in eutectic alloys. This architecture enables simultaneous dislocation hardening and stress alleviation, successfully yielding both high strength and exceptional plasticity in a Cr-based eutectic alloy at room temperature.",
+   "url": "https://www.nature.com/articles/s41467-026-80769-1",
+   "published": "2026-12-09",
+   "id": "f62d26ad7e8f",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "c98477b1ce17": {
+   "doi": "10.1038/s41467-026-79983-8",
+   "title": "Asymmetric synthesis of P -chiral phosphonates through copper(I)-catalyzed allylation",
+   "authors": [
+    "Jia-Wei Jiang",
+    "Ying Liang",
+    "Hu Tian",
+    "Long Wang",
+    "Liang Yin"
+   ],
+   "abstract": "Nature Communications, Published online: 09 December 2026; doi:10.1038/s41467-026-79983-8 Efficient synthetic methodologies for the construction of P-chiral phosphonates via catalytic C-P bond formation remain limited. Herein, the authors report a copper(I)-catalyzed allylation of phosphoramidite with a broad range of allyl bromides in THF, which affords P-chiral phosphonamidates with high to excellent linear/branched selectivity and diastereoselectivity.",
+   "url": "https://www.nature.com/articles/s41467-026-79983-8",
+   "published": "2026-12-09",
+   "id": "c98477b1ce17",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "77f62447eeee": {
+   "doi": "10.1038/s41467-026-80215-2",
+   "title": "Multiple routes to red-shifted chlorophyll d -based photosynthesis",
+   "authors": [
+    "Himanshu S. Mehra",
+    "Nikki Cecil M. Magdaong",
+    "David A. Flesher",
+    "Gaozhong Shen",
+    "Nikea J. Ulrich",
+    "Christian M. Brininger",
+    "Dariusz M. Niedzwiedzki",
+    "Scott R. Miller",
+    "Christopher J. Gisriel"
+   ],
+   "abstract": "Nature Communications, Published online: 09 December 2026; doi:10.1038/s41467-026-80215-2 This study shows that different strains of a far-red-light-using cyanobacterium can tune Photosystem I in multiple ways to harvest low-energy light, revealing unexpected flexibility in how photosynthesis adapts near its energetic limit.",
+   "url": "https://www.nature.com/articles/s41467-026-80215-2",
+   "published": "2026-12-09",
+   "id": "77f62447eeee",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "d3c36e048944": {
+   "doi": "10.1038/s41467-026-80123-5",
+   "title": "Decoding structural dynamics of the reversible butterfly-to-crown isomerization in atomically precise Au 9 clusters",
+   "authors": [
+    "Zhaoxian Qin",
+    "Zeqiang Li",
+    "Yigui Wang",
+    "Sarvesh Manoj Jadhav",
+    "Junhui Wang",
+    "Kaifeng Wu",
+    "Zhaohui Tong",
+    "Dequan Xiao",
+    "Gao Li"
+   ],
+   "abstract": "Nature Communications, Published online: 09 December 2026; doi:10.1038/s41467-026-80123-5 The isomerization of ligand-protected metal clusters poses a challenge due to synthetic obstacles and limited understanding of structural dynamics. Here, the authors demonstrate the structural dynamics of a fully reversible, multistep isomerization pathway in [Au₉(PPh₃)₈]³⁺ clusters.",
+   "url": "https://www.nature.com/articles/s41467-026-80123-5",
+   "published": "2026-12-09",
+   "id": "d3c36e048944",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-09"
+  },
+  "7dfe7fbe4b41": {
+   "doi": "10.1287/opre.2023.0447",
+   "title": "Leveraging Reviews: Learning to Price with Buyer and Seller Uncertainty",
+   "authors": [
+    "Wenshuo Guo",
+    "Nika Haghtalab",
+    "Kirthevasan Kandasamy",
+    "Ellen Vitercik"
+   ],
+   "abstract": "Pricing When Buyers Learn from Each Other’s Reviews In online marketplaces, buyers increasingly rely on reviews from people such as themselves, filtering by attributes such as skin or body type, to estimate how much a product is worth to them. But when a buyer belongs to a less common group, there may be too few relevant reviews to inspire confidence, making that buyer reluctant to purchase at a high price. This creates a fundamental trade-off for sellers: higher prices increase revenue per sale, but they can also suppress early purchases and slow the accumulation of the reviews that future buyers need. This paper studies this two-sided learning problem, in which both the seller and the buyers face uncertainty. It presents a no-regret pricing algorithm that strategically starts with lower prices to encourage purchases and generate informative reviews and then adapts over time to charge higher prices as those reviews accumulate. It also provides matching lower bounds, showing that the algorithm is essentially optimal up to lower order terms.",
+   "url": "https://doi.org/10.1287/opre.2023.0447",
+   "published": "2026-09-01",
+   "id": "7dfe7fbe4b41",
+   "source": "opre",
+   "group": "math",
+   "first_seen": "2026-12-09"
+  },
+  "9e3e05c57ffe": {
+   "doi": "",
+   "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+   "authors": [
+    "Charlie Wood"
+   ],
+   "abstract": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem first appeared on Quanta Magazine",
+   "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+   "published": "2026-12-09",
+   "id": "9e3e05c57ffe",
+   "source": "quanta",
+   "group": "comm",
+   "first_seen": "2026-12-09"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-09T01:57:15+00:00",
+   "checked": "2026-12-09T18:04:41+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-09T01:57:19+00:00",
+   "checked": "2026-12-09T18:04:45+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-09T01:57:23+00:00",
+   "checked": "2026-12-09T18:04:49+00:00",
    "new": 0,
    "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-09T01:57:27+00:00",
+   "checked": "2026-12-09T18:04:53+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-09T01:57:32+00:00",
-   "new": 0,
-   "seen": 2
+   "checked": "2026-12-09T18:04:57+00:00",
+   "new": 3,
+   "seen": 5
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-09T01:57:36+00:00",
+   "checked": "2026-12-09T18:05:01+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-09T01:57:40+00:00",
+   "checked": "2026-12-09T18:05:06+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-09T01:57:45+00:00",
+   "checked": "2026-12-09T18:05:10+00:00",
    "new": 0,
-   "seen": 1
+   "seen": 0
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-09T01:57:49+00:00",
+   "checked": "2026-12-09T18:05:15+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-09T01:57:54+00:00",
+   "checked": "2026-12-09T18:05:21+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-09T01:57:58+00:00",
+   "checked": "2026-12-09T18:05:24+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-09T01:58:03+00:00",
+   "checked": "2026-12-09T18:05:28+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-09T01:58:10+00:00",
+   "checked": "2026-12-09T18:05:32+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-09T01:58:17+00:00",
-   "new": 1,
-   "seen": 19
+   "checked": "2026-12-09T18:05:35+00:00",
+   "new": 0,
+   "seen": 20
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-09T01:58:22+00:00",
+   "checked": "2026-12-09T18:05:39+00:00",
    "new": 0,
-   "seen": 82
+   "seen": 81
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-09T01:58:27+00:00",
-   "new": 0,
+   "checked": "2026-12-09T18:05:43+00:00",
+   "new": 1,
    "seen": 2
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-09T01:58:32+00:00",
-   "new": 1,
+   "checked": "2026-12-09T18:05:47+00:00",
+   "new": 0,
    "seen": 1
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-09T01:58:37+00:00",
+   "checked": "2026-12-09T18:05:50+00:00",
    "new": 0,
    "seen": 1
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-09T01:58:41+00:00",
+   "checked": "2026-12-09T18:05:55+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": false,
-   "checked": "2026-12-09T02:01:53+00:00",
+   "checked": "2026-12-09T18:09:06+00:00",
    "error": "The read operation timed out"
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-09T02:01:55+00:00",
+   "checked": "2026-12-09T18:09:07+00:00",
    "new": 0,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-09T02:01:59+00:00",
+   "checked": "2026-12-09T18:09:10+00:00",
    "new": 0,
-   "seen": 8
+   "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-09T02:02:00+00:00",
-   "new": 1,
-   "seen": 3
+   "checked": "2026-12-09T18:09:11+00:00",
+   "new": 0,
+   "seen": 2
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-09T02:02:00+00:00",
-   "new": 2,
+   "checked": "2026-12-09T18:09:12+00:00",
+   "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-09T02:02:01+00:00",
-   "new": 0,
+   "checked": "2026-12-09T18:09:12+00:00",
+   "new": 1,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-09T02:02:01+00:00",
-   "new": 2,
-   "seen": 9
+   "checked": "2026-12-09T18:09:13+00:00",
+   "new": 29,
+   "seen": 34
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-09T02:02:02+00:00",
+   "checked": "2026-12-09T18:09:13+00:00",
    "new": 0,
    "seen": 37
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-09T02:02:07+00:00",
-   "new": 19,
-   "seen": 59
+   "checked": "2026-12-09T18:09:17+00:00",
+   "new": 0,
+   "seen": 50
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-09T02:02:10+00:00",
-   "new": 2,
+   "checked": "2026-12-09T18:09:19+00:00",
+   "new": 8,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-09T02:02:14+00:00",
+   "checked": "2026-12-09T18:09:22+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-09T02:02:19+00:00",
+   "checked": "2026-12-09T18:09:27+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-09T02:02:25+00:00",
-   "new": 0,
-   "seen": 5
+   "checked": "2026-12-09T18:09:31+00:00",
+   "new": 1,
+   "seen": 6
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-09T02:02:30+00:00",
-   "new": 3,
-   "seen": 7
+   "checked": "2026-12-09T18:09:35+00:00",
+   "new": 0,
+   "seen": 6
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-09T02:02:34+00:00",
+   "checked": "2026-12-09T18:09:39+00:00",
    "new": 0,
    "seen": 1
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-09T02:02:36+00:00",
-   "new": 0,
+   "checked": "2026-12-09T18:09:40+00:00",
+   "new": 1,
    "seen": 5
   }
  },
- "updated": "2026-12-09T02:02:36+00:00"
+ "updated": "2026-12-09T18:09:41+00:00"
 }

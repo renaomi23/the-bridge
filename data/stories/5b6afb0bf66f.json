@@ -1,0 +1,21 @@
+{
+ "id": "5b6afb0bf66f",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "",
+  "title": "Equality of Opportunity vs Equality of Outcomes: A Theory of Optimal Predistribution -- by Raj Chetty, Henrik Kleven, Damián Vergara, Danny Yagan",
+  "authors": [],
+  "abstract": "We generalize the Mirrleesian framework to incorporate two features central to public policy debates: (i) the use of “predistributive” policies, such as public education, that reduce inequality before individuals enter the labor market and (ii) social preferences for equality of opportunity. In our model, income inequality arises from heterogeneity in two dimensions: preferences for work and family background. The government accepts inequality arising from preferences, but seeks to offset inequality arising from family background. Taxes and transfers redistribute income regardless of the source of income differences, whereas predistributive policies affect skills based solely on family background. We derive simple policy rules in terms of estimable parameters, providing a normative framework for interpreting the empirical literature on economic mobility. Governments optimally place greater weight on predistribution relative to redistribution when the earnings elasticity with respect to taxes is large and when the earnings elasticity with respect to education is large. Predistribution is also favored when income inequality is driven primarily by preference heterogeneity, because predistribution targets background disadvantage while preserving preference-driven differences. Calibrations based on existing empirical estimates suggest that, relative to the Mirrleesian benchmark, optimal policy is more progressive overall, but the tax and transfer system is less progressive.",
+  "url": "https://www.nber.org/papers/w36090#fromrss",
+  "published": null,
+  "id": "5b6afb0bf66f",
+  "source": "nber",
+  "group": "wp",
+  "first_seen": "2026-12-07"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-09",
+ "written_at": "2026-12-09T18:09:41+00:00"
+}
