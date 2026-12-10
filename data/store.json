@@ -23754,218 +23754,801 @@
    "source": "quanta",
    "group": "comm",
    "first_seen": "2026-12-09"
+  },
+  "f38537a08091": {
+   "doi": "10.1016/j.jdeveco.2026.103970",
+   "title": "Learning and selection in the sorting of households across sectors",
+   "authors": [
+    "Jean-François Gauthier",
+    "Teresa Molina",
+    "Anant Nyshadham"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.103970",
+   "published": "2026-12-01",
+   "id": "f38537a08091",
+   "source": "jde",
+   "group": "econ",
+   "first_seen": "2026-12-10"
+  },
+  "5761fbc2fde2": {
+   "doi": "10.1057/s41308-026-00327-z",
+   "title": "Dollar Funding Fragility and Non-US Global Banks",
+   "authors": [
+    "Philippe Bacchetta",
+    "J. Scott Davis",
+    "Eric van Wincoop"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1057/s41308-026-00327-z",
+   "published": "2026-12-09",
+   "id": "5761fbc2fde2",
+   "source": "imfer",
+   "group": "econ",
+   "first_seen": "2026-12-10"
+  },
+  "ea83542a671a": {
+   "doi": "",
+   "title": "DP22268 Trade Policy Cooperation under the World Trade Organisation: 1995 -- 2019",
+   "authors": [
+    "Meredith A. Crowley",
+    "Pauline Wibaux"
+   ],
+   "abstract": "Trade policy cooperation between the world's two largest economies collapsed in 2018–2019 when the United States and China raised tariffs in breach of their WTO commitments. Subsequently, the United States shut down the WTO's Appellate Body for dispute resolution. We investigate systematic aspects of WTO dispute settlement from 1995-2019 to identify factors underpinning trade policy cooperation and disagreement. Our analysis examines how twelve major economies applied contingent protection over imports under WTO rules, with a focus on possible use of tariffs to reduce the (export) income of foreign trading partners. We find broad evidence that antidumping and safeguards were applied in response to import surges in sectors with relatively elastic export supply. That is, on average, the cost of contingent protection fell heavily upon domestic consumers rather than foreign exporters. Most contingent import restrictions were never challenged at the WTO. WTO disputes arose disproportionately over import restrictions in sectors where export supply was relatively inelastic, implying exporters in dispute-filing countries suffered real income losses under the challenged trade policies.",
+   "url": "https://cepr.org/publications/dp22268",
+   "published": "2026-12-10",
+   "id": "ea83542a671a",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-10"
+  },
+  "456341176920": {
+   "doi": "",
+   "title": "DP22269 When Non-Natives Compete for Top Schools: Displacement and Attainment in Primary Education",
+   "authors": [
+    "Elisa Facchetti",
+    "Francesco Fasani",
+    "Elisabetta Pasini",
+    "Barbara Petrongolo"
+   ],
+   "abstract": "We study how migration-induced demand shocks affect natives' access to public schools by examining competition for primary-school places in England after the 2004 EU enlargement. The post-enlargement inflow was large and concentrated among Polish migrants, who were disproportionately likely to satisfy faith-based admissions criteria, intensifying competition for high-performing public Catholic schools. We instrument post-2004 Polish settlement with the location and capacity of post-World War II Polish resettlement camps, and use administrative data covering all public primary-school pupils to estimate the causal effects of non-native exposure at school entry. We find that higher non-native exposure displaces native pupils from Catholic to non-faith schools, and toward closer schools with weaker performance and a less advantaged pupil intake. It also lowers natives' test scores at the end of primary school. Leveraging sibling-priority rules and within-school or within-family designs, we show that these attainment effects are driven primarily by displacement across schools rather than by adverse within-school interactions.",
+   "url": "https://cepr.org/publications/dp22269",
+   "published": "2026-12-10",
+   "id": "456341176920",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-10"
+  },
+  "84f68cd84157": {
+   "doi": "",
+   "title": "DP22267 Electricity Generation, Carbon Pricing, and Air Quality: Evidence from the EU ETS",
+   "authors": [
+    "Nico Lukas Kasparetz",
+    "Laure de Preux",
+    "Ulrich Wagner"
+   ],
+   "abstract": "We develop an integrated framework to quantify the short-run impacts of carbon pricing on climate and air pollution externalities in the electricity sector. Combining machine learning and chemical transport modeling, we track policy impacts all the way from electricity dispatch and emissions of CO2 and air pollutants at the generating unit to formation of secondary PM2.5, population exposure and associated premature deaths. Using hourly data from 732 fossil generating units in 13 European countries, we estimate that carbon pricing under the European Union Emissions Trading System (EU ETS) reduced CO2 emissions by 5.7% between 2016 and 2021. The abatement channel is coal-to-gas substitution which occurs within and between interconnected electricity markets. Carbon pricing reduced PM2.5-related mortality due to co-emissions by 8.9%. Monetized health co-benefits exceed the incremental generation costs by more than €5 billion, implying a net welfare increase in Europe on top of global climate benefits. Counterfactual analyses reveal that net co-benefits per tonne amount to 60% of what is feasible with socially optimal pollution taxes, and that marginal co-benefits are weakly decreasing in the permit price. Overall, our results reinforce the role of cap-and-trade as an efficient policy instrument to internalize both carbon and air pollution externalities of power generation.",
+   "url": "https://cepr.org/publications/dp22267",
+   "published": "2026-12-09",
+   "id": "84f68cd84157",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-10"
+  },
+  "4208fec0814c": {
+   "doi": "",
+   "title": "Household Enterprise Dynamics in Sub-Saharan Africa : Evidence from High-Frequency Phone Surveys",
+   "authors": [],
+   "abstract": "Household enterprises play a vital role in the economies of developing countries, accounting for a large share of employment and providing livelihoods for millions of households. Yet, their prevalence and dynamics remain poorly understood, largely because traditional surveys provide limited snapshots of business activity and cannot capture short-term changes. This paper uses harmonized data from the largest high-frequency, nationally representative survey programs in Sub-Saharan Africa to document the scale, fluidity, and correlates of household business activity. The data set includes 73 rounds of high-frequency phone surveys with a household business module collected between 2020 and 2024, tracking more than 17,000 households across six African countries. The results document a highly dynamic business landscape. While 81 percent of households operated a household business at some point during the study period, only 42 percent did so across all rounds. Business closures are widespread: nearly two-thirds of businesses permanently close within four years, with substantial variation across countries. Poorer, less educated, and female-headed households face a higher risk of permanent business closure, with household characteristics explaining a substantial share of the variation in closure rates. Finally, the analysis shows that closure rarely represents a transition into better employment opportunities; instead, many households cycle back into entrepreneurship. These findings call for policies that recognize the dynamic nature of household businesses and tailor support to both the entrepreneurs who can benefit from growth-oriented interventions and the households for whom entrepreneurship remains a fragile livelihood strategy.",
+   "url": "http://documents.worldbank.org/curated/en/099140412092616383",
+   "published": "2026-12-09",
+   "id": "4208fec0814c",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-10"
+  },
+  "403c3cffe99c": {
+   "doi": "",
+   "title": "Pricing climate risks in European sovereign credit ratings and borrowing costs",
+   "authors": [
+    "Szilard Erhart",
+    "András Bethlendi",
+    "Kornél Erhart"
+   ],
+   "abstract": "Across Europe, sovereign borrowing costs have risen substantially following post-pandemic inflation spikes and monetary policy tightening. As fiscal authorities contend with elevated debt service burdens, attention has turned to structural determinants of long-term yields. While debt ratios and growth expectations dominate standard debt sustainability analyses, this column highlights how non-traditional drivers – specifically, physical and transition climate risks – are increasingly entering the conversation among investors, supervisors, and fiscal authorities.",
+   "url": "https://cepr.org/voxeu/columns/pricing-climate-risks-european-sovereign-credit-ratings-and-borrowing-costs",
+   "published": "2026-12-10",
+   "id": "403c3cffe99c",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-10"
+  },
+  "03c40ca27dd4": {
+   "doi": "",
+   "title": "The US economy’s changing vulnerability to oil shocks",
+   "authors": [
+    "Danilo Leiva-León",
+    "Giovanni Olivei",
+    "Ara Patvakanian",
+    "Jenny Tang",
+    "Egon Zakrajšek"
+   ],
+   "abstract": "Historically, oil price shocks have raised costs and depressed real activity in the US economy. However, domestic oil production in the US has since increased and the oil intensity of economic activity has declined. This column shows that the associations between oil price increases and both inflation and employment growth have weakened over the past five decades. Supply-driven oil price shocks also raise employment and house prices more in oil-producing states than non-producing states, consistent with regional offsets. The findings suggest US monetary policymakers may need to worry less about the employment drag that historically accompanied oil shocks.",
+   "url": "https://cepr.org/voxeu/columns/us-economys-changing-vulnerability-oil-shocks",
+   "published": "2026-12-10",
+   "id": "03c40ca27dd4",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-10"
+  },
+  "c9a84def620c": {
+   "doi": "",
+   "title": "Preparing children for an AI world starts with computational thinking",
+   "authors": [
+    "Emma Näslund-Hadley",
+    "Juan Hernández-Agramonte"
+   ],
+   "abstract": "An experiment in Paraguay finds that a robotics programme improved young children's computational thinking, made girls more open to STEM, and boosted teachers’ use of classroom technology.",
+   "url": "https://voxdev.org/topic/education/preparing-children-ai-world-starts-computational-thinking",
+   "published": "2026-12-10",
+   "id": "c9a84def620c",
+   "source": "voxdev",
+   "group": "comm",
+   "first_seen": "2026-12-10"
+  },
+  "f3a44666c8b1": {
+   "doi": "10.1073/pnas.2608076123",
+   "title": "Diet-induced MASH liver fibrosis promoted by EphB2 can be targeted by a small-molecule tetramerization inhibitor",
+   "authors": [
+    "Severin Donald Kamdem",
+    "Masaaki Yoshigi",
+    "Hanghang Wang",
+    "Amav Khambete",
+    "Frances Sprouse",
+    "Ernest M. Kameni",
+    "Estelle Atiogue",
+    "Ajay K. Yadav",
+    "Sarah Pellizzari",
+    "Kimberley J. Evason",
+    "My N. Helms",
+    "Michael Goodman"
+   ],
+   "abstract": "The EphB2 receptor tyrosine kinase is thought to participate in numerous fibroinflammatory disorders. In metabolic dysfunction-associated steatohepatitis (MASH), EphB2 is strongly upregulated and hyperactive in hepatic stellate cells (HSCs) from both patients with MASH and in mice fed high fat diets that induce liver injury. Genetic deletion of EphB2 or inactivation of its tyrosine kinase catalytic domain suppressed diet-induced MASH fibrosis, while a kinase overactive point mutant resulted in exacerbated steatosis and hepatic damage. Silencing EPHB2 in primary human HSCs dampened the ability of TGF-β/SMAD signals to stimulate the transdifferentiation of HSCs into profibrotic myofibroblasts, and HSC-specific deletion of this receptor (but not hepatocyte deletion of EPHB2) reduced liver scarring in several mouse models of MASH, even after fibrosis was established. Finally, a small-molecule tetramerization inhibitor, A20, targeting EphB2-Ephrin receptor–ligand interactions effectively blunts inflammation and fibrosis in chemical and diet-induced liver injury models, demonstrating that therapeutically targeting EphB2 can counter MASH fibrosis.",
+   "url": "https://doi.org/10.1073/pnas.2608076123",
+   "published": "2026-12-09",
+   "id": "f3a44666c8b1",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "b483529069ad": {
+   "doi": "10.1073/pnas.2614794123",
+   "title": "A conserved type III effector protein modulates pathogen-associated organ abscission in apple and Arabidopsis",
+   "authors": [
+    "Xiaochen Yuan",
+    "Suzanne M. Slack",
+    "Jeffrey K. Schachterle",
+    "Ping Wang",
+    "Hongqing Guo",
+    "Yanhai Yin",
+    "George W. Sundin"
+   ],
+   "abstract": "Successful infection requires bacterial pathogens to maintain access to host tissues, yet plants can limit disease by shedding infected organs through abscission. Whether pathogens actively modulate this response has remained unclear. Here, we show that bacterial type III effectors (T3Es) manipulate pathogen-associated abscission in apple and Arabidopsis . In apple, infection by Erwinia amylovora prevented flower abscission under both field and controlled conditions, whereas deletion of hopPtoC Ea triggered premature shedding, enhanced host defense responses, and increased expression of candidate IDA / IDA-like and ADPG1/2-like abscission-pathway genes. The related Pseudomonas syringae T3E HopC1 functionally substituted for HopPtoC Ea in apple and, together with HopPtoC Ea , delayed pathogen-induced cauline leaf abscission in Arabidopsis . In Arabidopsis , these effectors delayed induction of ADPG2 , a downstream cell-wall remodeling gene, without broadly suppressing transcript accumulation of upstream IDA / IDL or HAE/HSL2 pathway components. Expression of either T3E in P. syringae also enhanced bacterial proliferation in Arabidopsis , supporting organ shedding as an antibacterial defense. In addition, two independent AtGALK2 T-DNA insertion mutants showed strongly reduced pathogen-induced cauline leaf abscission, identifying AtGALK2 as a host component required for full activation of this defense response. Together, these findings show that bacterial T3Es can modulate conserved abscission-associated pathways to delay organ shedding and promote disease.",
+   "url": "https://doi.org/10.1073/pnas.2614794123",
+   "published": "2026-12-09",
+   "id": "b483529069ad",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "5d9e5205dc58": {
+   "doi": "10.1073/pnas.2615019123",
+   "title": "The Gγ subunit AGG1 modulates phosphate starvation responses through the SPX4–PHR1 module",
+   "authors": [
+    "Shiyuan Guo",
+    "Huiling Gao",
+    "Junyu Chen",
+    "Yilin Xia",
+    "Linyue Zhang",
+    "Yingge Wang",
+    "Kaibo Bai",
+    "Cun Wang"
+   ],
+   "abstract": "Phosphorus, an essential macronutrient for plant growth and development, represents one of the major limiting factors for sustainable agricultural productivity. Although heterotrimeric GTP-binding proteins (G proteins) are well established as crucial signal transduction modules, their potential role in regulating phosphate (Pi) deficiency signaling remains largely unexplored. In this study, we identify that the Gγ subunit mutant agg1 exhibits enhanced tolerance to Pi deficiency. Genetic and protein interaction analyses demonstrate that AGG1 interacts with SPX proteins and the central regulator PHR1, cooperatively modulating Pi homeostasis. Furthermore, Pi deficiency triggers AGG1 protein accumulation, which promotes its interaction with SPX4 and subsequently stabilizes the SPX4 protein. Collectively, our results reveal that AGG1 modulates Pi homeostasis through a dual regulatory mechanism: directly, AGG1 interacts with PHR1, which inhibits the binding of PHR1 to the P1BS motif; indirectly, by stabilizing SPX4 to enhance SPX4–PHR1 interaction, thereby fine-tuning Pi signaling. This bifurcated mechanism enables plants during Pi starvation stress to precisely balance Pi deficiency responses with normal growth, serving as a safeguard that fine-tunes the response and prevents transcriptional hyperreaction.",
+   "url": "https://doi.org/10.1073/pnas.2615019123",
+   "published": "2026-12-09",
+   "id": "5d9e5205dc58",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "3ea0305ac70e": {
+   "doi": "10.1073/pnas.2615830123",
+   "title": "Programmable symbiotic 3D biointerfaces for volumetric tissue interrogation",
+   "authors": [
+    "Jiaxiang Wang",
+    "Chenyang Zhou",
+    "Yahui Li",
+    "Han Ren",
+    "Haozhe Wen",
+    "Fengming Ye",
+    "Mengqiu Li",
+    "Zhiyuan Hu",
+    "Yangtao Yu",
+    "Tie Li",
+    "Xiaolin Wang",
+    "Zhuoqing Yang"
+   ],
+   "abstract": "The development of bioelectronic interfaces capable of seamless, volumetric integration with soft biological tissues is critical for advancing personalized medicine and tissue engineering. However, reliable interrogation of these systems remains challenging: existing devices are either limited to surface recordings or require invasive insertion, which disrupts fragile tissue architecture and compromises stable tissue–device integration. Here we report a programmable, symbiotic three-dimensional (3D) bioelectronic interface for volumetric interrogation of engineered tissues. Central to our approach is a surrogate-assisted inverse-design framework that couples physics-based modeling with data-driven optimization to achieve target 3D deformation while reducing peak structural stress and device footprint. The optimized designs are realized by transforming planar precursors into morphable 3D networks through stress-engineered microfabrication, forming an inorganic thin-film scaffold with nanoporous gold electrodes. Compared with unoptimized structures, the inverse-designed architecture reduces stress concentration and improves structural integrity during tissue culture. Using engineered cardiac tissues derived from human induced pluripotent stem cell cardiomyocytes, the symbiotic interface supports in situ tissue assembly and stable multichannel electrophysiological recording throughout the tissue volume, with improved signal-to-noise ratio over planar interfaces. Pharmacological studies with isoproterenol and verapamil demonstrate bidirectional modulation of cardiac activity. More broadly, this work establishes a mechanics-informed inverse-design framework for tailoring 3D bioelectronic architectures to tissue-specific geometries while minimizing structural stress.",
+   "url": "https://doi.org/10.1073/pnas.2615830123",
+   "published": "2026-12-09",
+   "id": "3ea0305ac70e",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "a02371205311": {
+   "doi": "10.1073/pnas.2617464123",
+   "title": "Exact online learning of deep spatiotemporal neural networks via decoupled and scalable dependency traces",
+   "authors": [
+    "Yujie Wu",
+    "Siyuan Ding",
+    "Lihao Wang",
+    "Zitong Yan",
+    "Hanle Zheng",
+    "Ling Liang",
+    "Lei Deng"
+   ],
+   "abstract": "Spatiotemporal neural networks are fundamental to modeling both artificial and biological intelligence. However, the real-time adaptation of these models to streaming data, ubiquitous in embodied machines, is restricted by the difficulty of efficiently computing exact spatiotemporal credit assignment across deep architectures. To address this challenge, we propose a real-time exact spatiotemporal (REST) online learning framework through decoupled dependency tracing. We further make these traces scalable by utilizing complementary structural co-optimization and unbiased sampling, which maintain controllable resource overheads across deep architectures and diverse neuron models. Evaluated on sequential and neuromorphic datasets, REST outperforms prior online learning algorithms and matches the accuracy of offline backpropagation through time with a memory footprint independent of sequence length. Furthermore, we demonstrate that REST remains effective for modern backbones from large models over long-range sequences exceeding 1,000 time steps and supports the fine-grained simulation of sub-millisecond neural dynamics of the mouse brain cortex. This work suggests that exact online learning can be efficiently enabled in practice, even scaling to diverse deep spatiotemporal neural networks.",
+   "url": "https://doi.org/10.1073/pnas.2617464123",
+   "published": "2026-12-09",
+   "id": "a02371205311",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "8f717d1cd92f": {
+   "doi": "10.1073/pnas.2618942123",
+   "title": "Digital literacy alters engagement with emotionally manipulative political content on social media",
+   "authors": [
+    "Kristina Aleksandrovna Pedersen",
+    "Ferdinand Geissler",
+    "Felix Hartmann",
+    "Johannes Giesecke",
+    "Macartan Humphreys",
+    "Heike Klüver"
+   ],
+   "abstract": "Emotionally charged political content thrives in short-form video environments optimized for attention and rapid interaction. Can digital literacy interventions alter how individuals respond to such content? We conducted a preregistered online experiment during the 2025 German election in which over 4,400 participants were randomly assigned to an interactive workshop on recognizing emotional manipulation and then exposed to a TikTok-like social media platform containing authentic political and entertainment videos. The intervention reduced liking and increased reporting of emotionally manipulative political posts in the short term, but not in the longer term. Treated participants also watched longer and skipped less, consistent with greater attention to content. Our findings provide behavioral evidence that brief, scalable interventions can alter observed engagement with emotionally manipulative political content, at least in the short run.",
+   "url": "https://doi.org/10.1073/pnas.2618942123",
+   "published": "2026-12-09",
+   "id": "8f717d1cd92f",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "8387c5e55973": {
+   "doi": "10.1073/pnas.2619662123",
+   "title": "Kinetically and thermodynamically driven spontaneous formation of PtCu-based core–shell nano-octahedra for enhanced oxygen reduction",
+   "authors": [
+    "Can Li",
+    "Xiaobo Chen",
+    "Rui Zhang",
+    "Anthony J. Woolson",
+    "Di Zhang",
+    "Shaojie Jiang",
+    "Ming Zhou",
+    "Jinfong Pan",
+    "Joseph Delgado",
+    "Anna Dennett",
+    "Prabhu Bharathan",
+    "Shaohui Yan"
+   ],
+   "abstract": "To reduce Pt utilization while maintaining high oxygen reduction reaction (ORR) activity, Pt-based octahedral nanoalloys exposing {111} facets are among the most active and Pt-efficient ORR catalysts. However, extending these architectures to multicomponent systems via a one-pot synthesis, particularly in ternary and core–shell configurations, remains challenging. Here, we report a one-pot synthesis of ~7 nm monodisperse ternary PtCu@PtM (M = Co, Ni, and Fe) core–shell nano-octahedra with well-defined {111} facets. Temperature-resolved structural and compositional analyses reveal the spontaneous formation of a PtCu-rich core and PtM-enriched shell arising from coupled thermodynamic and kinetic effects. Combined with the stronger chemical affinities and cohesive energies of Pt–Cu and Cu–Cu pairs relative to the corresponding Pt–M and M–M pairs, this kinetic disparity generates surface lattice strain within the facet-controlled core–shell structure, thereby promoting ORR activity. A volcano-type relationship between ORR activity and nearest-neighbor metal–metal bond length is observed across PtCu@PtM, PtCu, and Pt/C catalysts, identifying an optimal structural balance for peak performance. Notably, PtCu@PtCo nano-octahedra deliver a mass activity of 2.94 A/mg Pt with competitive stability, outperforming analogous octahedral nanocatalysts and commercial Pt/C. By integrating three-electrode electrochemical measurements, density functional theory calculations, and single-cell fuel cell testing, we establish a comprehensive structure–property–performance relationship. Ultimately, we identify atomic-scale geometric and electronic structure modulation as key design principles for advanced ORR electrocatalysts.",
+   "url": "https://doi.org/10.1073/pnas.2619662123",
+   "published": "2026-12-09",
+   "id": "8387c5e55973",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "f4d88113c97f": {
+   "doi": "10.1073/pnas.2619762123",
+   "title": "How fault-zone damage geometry controls earthquake rupture regimes",
+   "authors": [
+    "Sauparna Ghosh",
+    "Gopala Krishna Rodda",
+    "Yuval Tal"
+   ],
+   "abstract": "Crustal faults are commonly surrounded by fracture-dominated damage zones that reduce seismic wave speeds and alter the mechanical properties of surrounding rocks. Although theoretical and numerical studies have suggested that such damage zones can influence earthquake rupture dynamics and may sustain supershear rupture in large earthquakes, direct experimental constraints remain limited. Here, we present laboratory earthquake experiments of dynamic rupture propagation along faults embedded in off-fault damage zones with systematically varied geometry, observed using ultra-high-speed photography and digital image correlation. We find that damage-zone width governs rupture dynamics, with sufficiently wide damage zones promoting a transition to supershear rupture, whereas narrower zones preserve sub-Rayleigh, pulse-like propagation and reduce rupture speed. This behavior is consistent with rupture-generated seismic waves repeatedly interacting with wide damage zones, providing dynamic feedback that promotes supershear rupture. Crack orientation plays a secondary role by modulating the supershear transition distance. These results provide direct experimental constraints on how fault-zone damage controls earthquake rupture regimes and suggest that progressive damage accumulation over multiple earthquake cycles may shift faults toward conditions favoring supershear rupture and its associated strong ground motion.",
+   "url": "https://doi.org/10.1073/pnas.2619762123",
+   "published": "2026-12-09",
+   "id": "f4d88113c97f",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "ee33ba0e15e7": {
+   "doi": "10.1073/pnas.2622392123",
+   "title": "Fissiogenic xenon reveals extensive degassing of Earth’s deep mantle",
+   "authors": [
+    "Alan M. Seltzer",
+    "Peter H. Barry",
+    "David V. Bekaert",
+    "Rūta Karolytė",
+    "Frankie Pavia",
+    "Rebecca L. Tyne",
+    "Katelyn McPaul",
+    "Grace Brown",
+    "David J. Byrne",
+    "Christopher Ballentine",
+    "Bernard Marty",
+    "Michael W. Broadley"
+   ],
+   "abstract": "Xenon isotopes provide unique constraints on the evolution of Earth’s volatile reservoirs, recording isotope enrichments produced by radiogenic decay and spontaneous fission within the solid Earth. The prevailing view of an isolated, undegassed deep mantle is largely based on noble-gas signatures in mantle plume settings, including high 3 He/ 4 He ratios and fissiogenic xenon isotope anomalies attributed to extinct 244 Pu. However, the scarcity and limited precision of xenon measurements in plume-derived materials have hindered definitive tests of the origin of deep-mantle fissiogenic xenon. Here we report sub-per-mil precision xenon isotope measurements from high 3 He/ 4 He gas emissions in the Yellowstone caldera. These data demonstrate that nearly all fissiogenic xenon derives from 238 U rather than 244 Pu, challenging the paradigm of an undegassed deep mantle. Reconciling preserved primordial light noble gas signatures with an extensively degassed deep mantle implies that helium and neon in deep mantle reservoirs may be sustained by exchange with Earth’s core.",
+   "url": "https://doi.org/10.1073/pnas.2622392123",
+   "published": "2026-12-09",
+   "id": "ee33ba0e15e7",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "69a61111deef": {
+   "doi": "10.1073/pnas.2623361123",
+   "title": "Optimal interactions for addressable self-assembly",
+   "authors": [
+    "Tighe McAsey",
+    "Sushrut Tadwalkar",
+    "Ali Fele-Paranj",
+    "Miranda Holmes-Cerfon"
+   ],
+   "abstract": "Addressable self-assembly asks that each building block assemble into a particular location in a target structure. Although particles may all be distinct, achieving high yield is a challenge because of monomer depletion: more target structures can nucleate than there are building blocks for, so they form partial fragments which cannot complete growth. We ask how to design the interactions between building blocks to achieve the highest yield in a given time. Using reaction equations describing all the intermediate steps of assembly, combined with numerical optimization, we show that the optimal interactions are such that i) all bonds are either very strong or very weak, and ii) the strong bonds form a spanning tree of the target structure. We then prove that when interactions form a spanning tree, monomer depletion cannot occur: assembly can always proceed downhill in energy space, with no kinetic traps. This result is a combinatorial property of the underlying interaction graph, and does not depend on the particular model for the kinetics. It suggests a robust design principle: create a network of strong interactions that has no loops, and make all other interactions much weaker. We validate this principle in numerical simulations of larger structures, and we further show that spanning trees that are more compact typically have higher yield. Our results suggest a framework for understanding monomer depletion and addressable self-assembly, which may be applied to DNA nanotechnology and which may give insight into the assembly pathways of certain multiprotein complexes.",
+   "url": "https://doi.org/10.1073/pnas.2623361123",
+   "published": "2026-12-09",
+   "id": "69a61111deef",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "ad4178f4b992": {
+   "doi": "10.1073/pnas.2625588123",
+   "title": "Protease-driven remodeling of stabilization networks during adenovirus assembly",
+   "authors": [
+    "José Gallardo",
+    "Roberto Marabini",
+    "Marta Martínez",
+    "Carmen San Martín"
+   ],
+   "abstract": "At least thirteen different proteins form the adenovirus virion, including those bound to the dsDNA genome in the core. To produce infectious particles, the adenovirus protease (AVP) cleaves many of these proteins during genome packaging, using the viral genome as a cofactor. Here, we determine high-resolution structures of two types of adenovirus particles devoid of genome and core proteins and stalled at different AVP processing stages. We find that the N-terminal regions of penton base and internal minor coat protein IIIa are disordered when the core is absent and uncleaved packaging protein L1 52/55 kDa is present. Assignment of previously unmodeled densities reveals that proteins IIIa and VIII form long-range bridges linking vertex capsomers to the facet center before proteolytic maturation. Cleavage by AVP remodels these connections, diminishing capsid-wide stabilizing interactions and promoting the metastable state that prepares the mature virion for uncoating.",
+   "url": "https://doi.org/10.1073/pnas.2625588123",
+   "published": "2026-12-09",
+   "id": "ad4178f4b992",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "3192dfcc0f28": {
+   "doi": "10.1073/pnas.2625598123",
+   "title": "Inducible activation of small GTPases reveals direct effector recruitment and signaling dynamics",
+   "authors": [
+    "Swati Singh",
+    "Marilyn Goudreault",
+    "Matthew J. Smith"
+   ],
+   "abstract": "RAS GTPases regulate cellular activity through the selective activation of effectors, yet identifying proteins directly recruited by small GTPases in cells remains challenging. Current approaches rely on extracellular stimulation or prolonged expression of constitutively active mutants, which trigger secondary signaling and negative feedback pathways. Most of the RAS superfamily also lack known upstream activators, limiting investigation of their biological functions. Here we develop Sequestered Protein activation through RAS-tobacco etch virus (TEV) actuation (SPaRTa), an inducible system in which activated GTPases are maintained in a sequestered state by tethered effector-binding domains that can be released by rapamycin-induced reconstitution of split-TEV protease. We first applied SPaRTa to KRAS, as despite being one of the most intensely studied proteins in biology fundamental questions regarding its effector engagement remain unresolved. KRAS became activated within minutes of proteolytic release and stimulated rapid MAPK activity. Direct visualization of effector recruitment revealed distinct responses: BRAF was rapidly recruited to the plasma membrane (PM), whereas AFDN and RASSF5 accumulated gradually. In contrast, PI3Kα and SHOC2 were not recruited despite robust KRAS activation, though epidermal growth factor stimulation efficiently relocalized PI3Kα to the PM. This suggests that activation of KRAS alone is insufficient to stimulate PI3Kα. Sequestration shapes signaling as both AFDN and RASSF5 are subcellularly partitioned in the nucleus, and only prolonged KRAS activation relocated these effectors to the membrane. Inducible activation of a designed RHOG SPaRTa resulted in ELMO1 recruitment and robust lamellipodia formation. Our system thus provides a broadly applicable platform for defining direct GTPase–effector interactions and signaling dynamics in cells.",
+   "url": "https://doi.org/10.1073/pnas.2625598123",
+   "published": "2026-12-09",
+   "id": "3192dfcc0f28",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "ad1187fc10ef": {
+   "doi": "10.1073/pnas.2627256123",
+   "title": "Boosting plastid transgene expression with a rare self-cleaving ribozyme as an RNA-stabilizing element",
+   "authors": [
+    "Chunmei Jiang",
+    "Qinglin Qiu",
+    "Kai Xia",
+    "Yong Wang",
+    "Dianlin Lv",
+    "Qiqi Sun",
+    "Zitong Guo",
+    "Jinqiu Fu",
+    "Ling Chang",
+    "Jiang Zhang"
+   ],
+   "abstract": "Plastid mRNA maturation involves a complex series of RNA processing steps including trimming, intron splicing, editing, and intercistronic cleavage, which convert polycistronic precursors into monocistronic or oligocistronic transcripts. While native plastid intercistronic expression elements (IEEs) can facilitate this processing, their function typically depends on RNA-binding proteins such as pentatricopeptide repeat (PPR) proteins, which can lead to competition with native gene expression and potential growth penalties. In this work, we report that a hepatitis delta virus ribozyme (HDVR) can efficiently and precisely cleave transcript sequences within plastids, generating stem-loop structures in the 5′UTR of a green fluorescence protein ( gfp ) reporter gene, thereby protecting transcripts from exonucleases degradation. This strategy dramatically enhanced GFP accumulation, reaching up to 21.9% and 22.8% of total soluble protein (TSP) in monocistronic and dicistronic configurations, respectively. Notably, HDVR-mediated processing also significantly boosted GFP expression in nonphotosynthetic roots, accumulating to ~0.3% TSP. In sum, our findings establish HDVR as an efficient, protein-independent RNA processing element for plastid transgene expression, offering a versatile and competitive toolbox for synthetic biology and engineering of plastid genomes.",
+   "url": "https://doi.org/10.1073/pnas.2627256123",
+   "published": "2026-12-09",
+   "id": "ad1187fc10ef",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "9e180f3c0829": {
+   "doi": "10.1073/pnas.2627945123",
+   "title": "Self-targeting hydrophobic tagging degrader for STEAP1 in prostate cancer therapy",
+   "authors": [
+    "Libin Yang",
+    "Jie Li",
+    "Jinmeng Jia",
+    "Yang Liu",
+    "Bowen Li",
+    "Kang Wu",
+    "Hexiang Bai",
+    "Hedong Qi",
+    "Jiawei Huo",
+    "Baoli Zhang",
+    "Xuehui Chen",
+    "Yijun Wang"
+   ],
+   "abstract": "Six-transmembrane epithelial antigen of the prostate 1 (STEAP1) is an attractive therapeutic target overexpressed in prostate cancer, especially in metastatic castration-resistant prostate cancer (mCRPC), but remains difficult to drug with small molecules. Here, we identify the amphiphilic fullerene derivative tetra[4-(carboxyl)piperidin-1-yl]C 60 epoxide (TCPC) as a first-in-class self-targeting hydrophobic tagging degrader (SHyTD) that induces HSP70-associated, proteasome-dependent degradation of STEAP1. TCPC binds STEAP1 with high affinity through multivalent interactions between its carboxylate groups and an intracellular region of STEAP1 that includes F150, M158, W247, H251, and S255. Its exposed hydrophobic fullerene cage may induce local hydrophobic perturbation, promoting HSP70 recognition and proteasome-dependent STEAP1 degradation. This strategy provides an alternative approach for degrading transmembrane oncoproteins that are difficult to address with conventional Proteolysis Targeting Chimera designs. In addition, TCPC forms a serum-induced, transferrin (Tf)-enriched protein corona that contributes to tumor targeting through the Tf–TfR1 axis. TCPC sensitivity is positively associated with STEAP1 expression across cancer cell lines and patient-derived organoids, and TCPC elicited marked tumor growth inhibition in STEAP1-high mCRPC patient-derived xenograft models. TCPC treatment downregulates proliferation- and migration-associated regulators downstream of STEAP1, including c-Myc, CCND1, N-cadherin, and MMP-9, and induces G0/G1 cell-cycle arrest. Single-cell RNA sequencing further supports the translational relevance of TCPC in STEAP1-high mCRPC. This work identifies a promising candidate for STEAP1-high mCRPC therapy and establishes SHyTD as a potential strategy for targeting challenging transmembrane oncoproteins.",
+   "url": "https://doi.org/10.1073/pnas.2627945123",
+   "published": "2026-12-09",
+   "id": "9e180f3c0829",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "f7b9cc91f4fe": {
+   "doi": "10.1073/pnas.2632785123",
+   "title": "A plant virus–derived circular RNA promotes viral accumulation and is associated with attenuation of hormone-mediated responses in rice",
+   "authors": [
+    "Yingqi Fan",
+    "Jiashan Cai",
+    "Ruiling Yan",
+    "Xin Pan",
+    "Sipei Xu",
+    "Guohui Zhou",
+    "Tong Zhang",
+    "Xin Yang"
+   ],
+   "abstract": "Virus-derived circular RNAs have emerged as important regulatory molecules in animal viral systems, yet their roles in plant–virus interactions remain largely unexplored. Here, we comprehensively profiled both host- and virus-derived circRNAs during rice stripe mosaic virus (RSMV) infection in rice. CircRNA sequencing revealed substantial changes in host circRNA expression in response to RSMV infection. Notably, we identified a highly abundant RSMV-derived circRNA, RSMV-circL(+)125, which exhibits RNase R resistance, cytoplasmic localization, and progressive accumulation during infection. Functional analysis using an RSMV antigenomic minireplicon system in Nicotiana benthamiana indicated that RSMV-circL(+)125 promotes minireplicon RNA accumulation. Consistently, transgenic overexpression of RSMV-circL(+)125 in rice increased RSMV accumulation and was associated with attenuation of hormone-mediated responses. To our knowledge, this study provides the functional evidence for a plant virus–derived circRNA that promotes viral accumulation and is associated with attenuation of hormone-mediated responses. These findings reveal a previously unrecognized role for viral circRNAs in plant–virus interactions and identify a potential molecular target for antiviral crop protection.",
+   "url": "https://doi.org/10.1073/pnas.2632785123",
+   "published": "2026-12-09",
+   "id": "f7b9cc91f4fe",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "589b8595189a": {
+   "doi": "10.1073/pnas.2637349123",
+   "title": "Profile of Francis Halzen: 2026 Nobel laureate in Physics",
+   "authors": [
+    "Péter Mészáros"
+   ],
+   "abstract": "Francis Halzen is a Belgian-American theoretical physicist who after his PhD spent several years at various major research centers before becoming a professor at the University of Wisconsin-Madison. He is known for his work in elementary particle theory and phenomenology, as well as for developing the concept and leading the building of the cubic kilometer high energy neutrino detector IceCube * in Antarctica. This led to the discovery of the diffuse high energy neutrino background, for which he received the 2026 Physics Nobel Prize.",
+   "url": "https://doi.org/10.1073/pnas.2637349123",
+   "published": "2026-12-09",
+   "id": "589b8595189a",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "3cdfb08fd384": {
+   "doi": "10.1073/pnas.2641327123",
+   "title": "Science diplomacy games help researchers prepare for an increasingly complex world",
+   "authors": [
+    "Adam Mann"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2641327123",
+   "published": "2026-12-09",
+   "id": "3cdfb08fd384",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "a05992a5c622": {
+   "doi": "10.1073/pnas.2620391123",
+   "title": "Weaving Indigenous sciences and social–ecological governance through adaptive interscientific networks",
+   "authors": [
+    "Rafael L. G. Raimundo",
+    "Carolina Levis",
+    "Silvio S. Barreto",
+    "Bárbara N. Flores Borum-Kren",
+    "Victor J. L. Felix",
+    "Justino Sarmento Rezende",
+    "Francy Baniwa",
+    "Elizângela C. A. Silva",
+    "Aline Rochedo Pachamama (Churiah Puri)",
+    "Cristina Caldas",
+    "Mariana F. Cassino",
+    "Alyne Costa"
+   ],
+   "abstract": "Accelerating climate and biodiversity crises require governance engaging diverse scientific traditions to strengthen global adaptive capacity. Indigenous territories support much of Earth’s biodiversity, forest carbon, and ecosystem functions, yet Indigenous knowledges are often treated as supplementary data for academic theories. We propose a framework repositioning Indigenous knowledges as autonomous scientific systems with distinct ontologies, epistemologies, methods, technologies, governance structures, and validation and dissemination processes. Through complexity and pluriversality, we conceptualize the contact zone between Indigenous sciences and Western natural sciences as the adaptive backbone of interscientific networks, a relational space where knowledge systems can negotiate, exchange, and coadapt. A conceptual network model with six interconnected dimensions shows how Indigenous and academic sciences can interact while remaining autonomous. Adaptive rewiring across the contact zone recombines elements from both traditions into new methodological and epistemological constructs and generates emergent interscientific dynamics rather than absorbing Indigenous knowledge into Western frameworks. Experiences from Brazilian Indigenous territories illustrate how such rewiring already produces social–ecological solutions that require both systems, and the challenges it faces at the governance interface. We call for social–ecological governance to evolve into networks that connect Indigenous and Western worlds, and we identify central connections among these worlds that can strengthen its diversity, resilience, legitimacy, polycentricity, and responsiveness under accelerating global change.",
+   "url": "https://doi.org/10.1073/pnas.2620391123",
+   "published": "2026-12-09",
+   "id": "a05992a5c622",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "20a2bd0a4127": {
+   "doi": "10.1038/s41467-026-79835-5",
+   "title": "Dynamic resource allocation orchestrates physical simulation in the human brain",
+   "authors": [
+    "Ling Long",
+    "Qiyue Wang",
+    "Qianli Yang",
+    "Le Chang"
+   ],
+   "abstract": "Nature Communications, Published online: 10 December 2026; doi:10.1038/s41467-026-79835-5 The study reveals how the brain predicts physical events by simulating object dynamics, combining real-time tracking with early prediction to efficiently allocate cognitive resources.",
+   "url": "https://www.nature.com/articles/s41467-026-79835-5",
+   "published": "2026-12-10",
+   "id": "20a2bd0a4127",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "d4158711ab20": {
+   "doi": "10.1038/s41467-026-80262-9",
+   "title": "Accelerated investigation of complex reaction cascades via programmable aerosol chemistry coupled to online mass spectrometry",
+   "authors": [
+    "Zehua Li",
+    "S. Hessam M. Mehr"
+   ],
+   "abstract": "Nature Communications, Published online: 10 December 2026; doi:10.1038/s41467-026-80262-9 The study of molecular self-assembly is complicated by the inability to interrogate intermediates in their native state, poor observability due to insoluble products, and reaction conditions incompatible with real-time monitoring. Here the authors present a programmable platform combining aerosol chemistry with online mass spectrometry that radically simplifies the observation of molecular self-assembly.",
+   "url": "https://www.nature.com/articles/s41467-026-80262-9",
+   "published": "2026-12-10",
+   "id": "d4158711ab20",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "387b58ea60c0": {
+   "doi": "10.1038/s41467-026-80060-3",
+   "title": "hnRNP H1-Mediated Recruitment of Influenza Virus mRNAs to the Nuclear Export Pathway",
+   "authors": [
+    "Dongqi Xie",
+    "Sadaf Aslam",
+    "Sudeshi M. Abedeera",
+    "Srinivasa Penumutchu",
+    "Merve Yilmaz",
+    "Tolga Cagatay",
+    "Yi Ren",
+    "Jerry W. Shay",
+    "Kristen W. Lynch",
+    "Yihu Xie",
+    "Lily Jun-shen Huang",
+    "Blanton S. Tolbert"
+   ],
+   "abstract": "Nature Communications, Published online: 10 December 2026; doi:10.1038/s41467-026-80060-3 Here, the authors show that host factor hnRNP H1 binds the splicing factor SF3B1 and mRNA export complex THO to mediate nuclear export of key influenza virus mRNAs. These mRNAs have hnRNP H1 binding sites accessible to hnRNP H1. This is critical for viral gene expression and replication.",
+   "url": "https://www.nature.com/articles/s41467-026-80060-3",
+   "published": "2026-12-10",
+   "id": "387b58ea60c0",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "afc51f14a431": {
+   "doi": "10.1038/s41467-026-79665-5",
+   "title": "Workload composition smooths aggregate power demand but leaves short-horizon ramping elevated in AI data centers",
+   "authors": [
+    "Subir Majumder",
+    "Minlan Yu",
+    "Le Xie"
+   ],
+   "abstract": "Nature Communications, Published online: 10 December 2026; doi:10.1038/s41467-026-79665-5 A trace-calibrated model links batch and inference workload arrivals and scheduling in shared graphics processor systems to power variability, showing that queued batch jobs smooth aggregate power fluctuations at mixed workload shares, while short-horizon ramps peak at intermediate inference shares due to larger inference-driven ramps and capacity limits.",
+   "url": "https://www.nature.com/articles/s41467-026-79665-5",
+   "published": "2026-12-10",
+   "id": "afc51f14a431",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-10"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-09T18:04:41+00:00",
+   "checked": "2026-12-10T08:55:35+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-09T18:04:45+00:00",
+   "checked": "2026-12-10T08:55:41+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-09T18:04:49+00:00",
+   "checked": "2026-12-10T08:55:49+00:00",
    "new": 0,
    "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-09T18:04:53+00:00",
+   "checked": "2026-12-10T08:55:55+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-09T18:04:57+00:00",
-   "new": 3,
+   "checked": "2026-12-10T08:56:04+00:00",
+   "new": 0,
    "seen": 5
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-09T18:05:01+00:00",
+   "checked": "2026-12-10T08:56:12+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-09T18:05:06+00:00",
+   "checked": "2026-12-10T08:56:20+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-09T18:05:10+00:00",
+   "checked": "2026-12-10T08:56:28+00:00",
    "new": 0,
    "seen": 0
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-09T18:05:15+00:00",
+   "checked": "2026-12-10T08:56:35+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-09T18:05:21+00:00",
+   "checked": "2026-12-10T08:56:44+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-09T18:05:24+00:00",
+   "checked": "2026-12-10T08:56:50+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-09T18:05:28+00:00",
+   "checked": "2026-12-10T08:56:58+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-09T18:05:32+00:00",
+   "checked": "2026-12-10T08:57:08+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-09T18:05:35+00:00",
+   "checked": "2026-12-10T08:57:17+00:00",
    "new": 0,
-   "seen": 20
+   "seen": 21
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-09T18:05:39+00:00",
-   "new": 0,
-   "seen": 81
+   "checked": "2026-12-10T08:57:28+00:00",
+   "new": 1,
+   "seen": 83
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-09T18:05:43+00:00",
-   "new": 1,
+   "checked": "2026-12-10T08:57:36+00:00",
+   "new": 0,
    "seen": 2
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-09T18:05:47+00:00",
-   "new": 0,
-   "seen": 1
+   "checked": "2026-12-10T08:57:47+00:00",
+   "new": 1,
+   "seen": 2
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-09T18:05:50+00:00",
+   "checked": "2026-12-10T08:57:56+00:00",
    "new": 0,
-   "seen": 1
+   "seen": 2
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-09T18:05:55+00:00",
+   "checked": "2026-12-10T08:58:04+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
-   "ok": false,
-   "checked": "2026-12-09T18:09:06+00:00",
-   "error": "The read operation timed out"
+   "ok": true,
+   "checked": "2026-12-10T08:58:05+00:00",
+   "new": 0,
+   "seen": 0
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-09T18:09:07+00:00",
-   "new": 0,
+   "checked": "2026-12-10T08:58:06+00:00",
+   "new": 3,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-09T18:09:10+00:00",
+   "checked": "2026-12-10T08:58:13+00:00",
    "new": 0,
    "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-09T18:09:11+00:00",
-   "new": 0,
-   "seen": 2
+   "checked": "2026-12-10T08:58:14+00:00",
+   "new": 1,
+   "seen": 3
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-09T18:09:12+00:00",
-   "new": 0,
+   "checked": "2026-12-10T08:58:15+00:00",
+   "new": 2,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-09T18:09:12+00:00",
+   "checked": "2026-12-10T08:58:15+00:00",
    "new": 1,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-09T18:09:13+00:00",
-   "new": 29,
+   "checked": "2026-12-10T08:58:16+00:00",
+   "new": 0,
    "seen": 34
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-09T18:09:13+00:00",
+   "checked": "2026-12-10T08:58:16+00:00",
    "new": 0,
    "seen": 37
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-09T18:09:17+00:00",
-   "new": 0,
-   "seen": 50
+   "checked": "2026-12-10T08:58:26+00:00",
+   "new": 18,
+   "seen": 68
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-09T18:09:19+00:00",
-   "new": 8,
+   "checked": "2026-12-10T08:58:27+00:00",
+   "new": 4,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-09T18:09:22+00:00",
+   "checked": "2026-12-10T08:58:33+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-09T18:09:27+00:00",
+   "checked": "2026-12-10T08:58:41+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-09T18:09:31+00:00",
-   "new": 1,
+   "checked": "2026-12-10T08:58:48+00:00",
+   "new": 0,
    "seen": 6
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-09T18:09:35+00:00",
+   "checked": "2026-12-10T08:58:55+00:00",
    "new": 0,
    "seen": 6
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-09T18:09:39+00:00",
+   "checked": "2026-12-10T08:59:03+00:00",
    "new": 0,
    "seen": 1
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-09T18:09:40+00:00",
-   "new": 1,
+   "checked": "2026-12-10T08:59:04+00:00",
+   "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-09T18:09:41+00:00"
+ "updated": "2026-12-10T08:59:04+00:00"
 }

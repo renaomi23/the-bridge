@@ -1,0 +1,25 @@
+{
+ "id": "b9278cff9ca5",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1093/restud/rdag120",
+  "title": "Optimal Bailouts in Diversified Financial Networks",
+  "authors": [
+   "Krishna Dasaratha",
+   "Santosh S Venkatesh",
+   "Rakesh Vohra"
+  ],
+  "abstract": "Widespread default involves substantial deadweight costs which could be countered by injecting capital into failing firms. Injections have positive spillovers that can trigger a repayment cascade. But which firms should a regulator bailout so as to maximize total firm value for a given amount of cash? While the problem is, in general, NP-hard, for a wide range of networks that arise from a stochastic block model, we show that the optimal bailout can be implemented by a simple policy that targets firms based on their characteristics and position in the network. Specific examples of the setting include core-periphery networks.",
+  "url": "https://doi.org/10.1093/restud/rdag120",
+  "published": "2026-12-09",
+  "id": "b9278cff9ca5",
+  "source": "restud",
+  "group": "econ",
+  "first_seen": "2026-12-09"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-10",
+ "written_at": "2026-12-10T08:59:04+00:00"
+}
