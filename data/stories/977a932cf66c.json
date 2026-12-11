@@ -1,0 +1,21 @@
+{
+ "id": "977a932cf66c",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "",
+  "title": "Electricity Pricing and Building Energy Code Enforcement : Cross-Country Evidence on What Drives Passive Design Enforcement Mandates",
+  "authors": [],
+  "abstract": "Passive design provisions in building energy codes remain unevenly enforced globally, yet the reasons behind this enforcement gap are poorly understood. This paper examines whether electricity costs predict the extent to which enforcement mechanisms for passive design requirements—such as mandatory thermal transmittance and solar heat gain calculations—are embedded in law. The analysis uses the World Bank’s Building Green Global Dataset, which covers 88 countries, and ordered logit analysis of 54 economies with complete data. In the preferred parsimonious specification, electricity cost is the only statistically significant predictor of passive design enforcement. A $0.10 per kilowatt-hour increase in electricity cost raises the odds of moving to a higher enforcement level by approximately 65 percent. Further analysis reveals that this relationship is selective. Electricity costs are strongly associated with legally mandated technically oriented requirements, such as thermal transmittance and solar heat gain calculations, but not with procedurally oriented measures, including checklists, shading requirements, and air barrier standards. This pattern suggests that electricity pricing activates enforcement of mechanisms whose economic value is directly tied to electricity costs, while procedurally oriented mechanisms may require different policy instruments. These findings challenge the dominant governance-capacity narrative for weak building code enforcement, suggesting instead that economic incentives created by electricity pricing are a primary enabling condition. The results have implications for electricity subsidy reform, building electrification strategies, and development assistance priorities in the building sector.",
+  "url": "http://documents.worldbank.org/curated/en/099031212102674427",
+  "published": "2026-12-10",
+  "id": "977a932cf66c",
+  "source": "wbprwp",
+  "group": "wp",
+  "first_seen": "2026-12-10"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-11",
+ "written_at": "2026-12-11T06:01:24+00:00"
+}

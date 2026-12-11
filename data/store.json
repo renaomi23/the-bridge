@@ -24336,219 +24336,1480 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-10"
+  },
+  "721ddbe40b13": {
+   "doi": "",
+   "title": "DP22270 An Automated Pipeline for Building Family Trees from Scanned Chinese Genealogies",
+   "authors": [
+    "Yue Yu",
+    "Carol Shiue",
+    "Wolfgang Keller"
+   ],
+   "abstract": "Chinese genealogies are among the longest continuous records of families available for any historical population. Although tens of thousands of these books survive, many covering fifteen or twenty generations, only a small fraction have been used in quantitative research. The challenge is not simply one of transcription. Genealogies typically express kinship relationships between individuals spatially in page layouts, and biographical entries of close relatives may extend across pages, sometimes in different sections of the volume, requiring individuals to be identified from references scattered throughout the book. We develop an automated end-to-end pipeline that addresses these problems by combining layout-specific reading with the extraction of structured records, and finally the reconstruction of intergenerational links. Applied to a random sample of 120 genealogies, our pipeline recovers information on more than 250,000 men. Comparison with a manually transcribed genealogy shows agr eement on 97 percent of father–son links, including differences arising from adoption conventions. Additional checks using information within each book and comparisons with historical demographic evidence provide further evidence of reliability. Beyond Chinese genealogies, the approach offers a framework for recovering structured and relational information from sources in which the organization of the original documents carries information that ordinary transcription cannot preserve.",
+   "url": "https://cepr.org/publications/dp22270",
+   "published": "2026-12-10",
+   "id": "721ddbe40b13",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-10"
+  },
+  "977a932cf66c": {
+   "doi": "",
+   "title": "Electricity Pricing and Building Energy Code Enforcement : Cross-Country Evidence on What Drives Passive Design Enforcement Mandates",
+   "authors": [],
+   "abstract": "Passive design provisions in building energy codes remain unevenly enforced globally, yet the reasons behind this enforcement gap are poorly understood. This paper examines whether electricity costs predict the extent to which enforcement mechanisms for passive design requirements—such as mandatory thermal transmittance and solar heat gain calculations—are embedded in law. The analysis uses the World Bank’s Building Green Global Dataset, which covers 88 countries, and ordered logit analysis of 54 economies with complete data. In the preferred parsimonious specification, electricity cost is the only statistically significant predictor of passive design enforcement. A $0.10 per kilowatt-hour increase in electricity cost raises the odds of moving to a higher enforcement level by approximately 65 percent. Further analysis reveals that this relationship is selective. Electricity costs are strongly associated with legally mandated technically oriented requirements, such as thermal transmittance and solar heat gain calculations, but not with procedurally oriented measures, including checklists, shading requirements, and air barrier standards. This pattern suggests that electricity pricing activates enforcement of mechanisms whose economic value is directly tied to electricity costs, while procedurally oriented mechanisms may require different policy instruments. These findings challenge the dominant governance-capacity narrative for weak building code enforcement, suggesting instead that economic incentives created by electricity pricing are a primary enabling condition. The results have implications for electricity subsidy reform, building electrification strategies, and development assistance priorities in the building sector.",
+   "url": "http://documents.worldbank.org/curated/en/099031212102674427",
+   "published": "2026-12-10",
+   "id": "977a932cf66c",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-10"
+  },
+  "bc4b943cd993": {
+   "doi": "",
+   "title": "The AI capability gap: Why national readiness is not enough",
+   "authors": [
+    "Nordine Abidi",
+    "Mehdi El-Herradi",
+    "Sahra Sakha"
+   ],
+   "abstract": "Governments are racing to publish AI strategies, but whether AI lifts productivity will depend on how far it spreads through ordinary firms. This column uses World Bank Enterprise Surveys covering over 100,000 firms in 158 economies to show that explicit AI-related innovation is still rare – about 0.6% of firms explicitly mention AI in their innovation descriptions. Firms' capacity to absorb new technologies varies far more, across regions and especially within countries. National AI preparedness accounts for less than half of cross-country differences in this capacity, and firms that score higher on it grow faster and are less likely to suffer large contractions.",
+   "url": "https://cepr.org/voxeu/columns/ai-capability-gap-why-national-readiness-not-enough",
+   "published": "2026-12-11",
+   "id": "bc4b943cd993",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-10"
+  },
+  "9d7cfebd0ef2": {
+   "doi": "",
+   "title": "The illiberal penalty: What political pressure does to science",
+   "authors": [
+    "Luc Paluskiewicz",
+    "Raphaël Wargon"
+   ],
+   "abstract": "Academic freedom is under threat even in long-established democracies. Using evidence from Hungary after Viktor Orbán’s election in 2010, this column shows how political pressure reduces the productivity of targeted researchers, disrupts scientific networks, and induces self-censorship and emigration. Hungarian researchers published more after 2010, but this hides a decline in research quality and a growing isolation of Hungarian science from the international academic community.",
+   "url": "https://cepr.org/voxeu/columns/illiberal-penalty-what-political-pressure-does-science",
+   "published": "2026-12-11",
+   "id": "9d7cfebd0ef2",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-10"
+  },
+  "189d1d5c42d9": {
+   "doi": "10.1038/s41586-026-11471-x",
+   "title": "Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
+   "authors": [
+    "Stephane Ferretti",
+    "Jacques Hamon",
+    "Ruben de Kanter",
+    "Clemens Scheufler",
+    "Rita Andraos-Rey",
+    "Stephanie Barbe",
+    "Elisabeth Bechter",
+    "Jutta Blank",
+    "Vincent Bordas",
+    "Ernesta Dammassa",
+    "Andrea Decker",
+    "Noemi Di Nanni"
+   ],
+   "abstract": "Nature, Published online: 10 December 2026; doi:10.1038/s41586-026-11471-x Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
+   "url": "https://www.nature.com/articles/s41586-026-11471-x",
+   "published": "2026-12-10",
+   "id": "189d1d5c42d9",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "a298f3434a32": {
+   "doi": "10.1038/s41586-026-11529-w",
+   "title": "Author Correction: Food systems transformation would reshape global agriculture",
+   "authors": [
+    "Matthew Gibson",
+    "Marina Sundiang",
+    "Daniel Mason-D’Croz",
+    "Thais Diniz Oliveira",
+    "Felicitas Beier",
+    "Lauren Benavidez",
+    "Astrid Bos",
+    "Maksym Chepeliev",
+    "Jonathan Doelman",
+    "Shahnila Dunston",
+    "Shinichiro Fujimori",
+    "Tomoko Hasegawa"
+   ],
+   "abstract": "Nature, Published online: 10 December 2026; doi:10.1038/s41586-026-11529-w Author Correction: Food systems transformation would reshape global agriculture",
+   "url": "https://www.nature.com/articles/s41586-026-11529-w",
+   "published": "2026-12-10",
+   "id": "a298f3434a32",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "5ec36dbf68ad": {
+   "doi": "10.1126/science.ael6226",
+   "title": "Simulation theory goes to space",
+   "authors": [
+    "Matthew Kleban"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.ael6226?af=R",
+   "published": "2026-12-10",
+   "id": "5ec36dbf68ad",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "72b4d75d0286": {
+   "doi": "10.1126/science.aej0110",
+   "title": "Animating Earth",
+   "authors": [
+    "Nathaniel Comfort"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aej0110?af=R",
+   "published": "2026-12-10",
+   "id": "72b4d75d0286",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "9c8210ba8680": {
+   "doi": "10.1126/science.adz5646",
+   "title": "A martian meteorite that formed ≳4.1 billion years ago samples Mars’ early crust and mantle",
+   "authors": [
+    "Yang Liu",
+    "Lee M. Saper",
+    "Elizabeth Ann Bell",
+    "Chi Ma",
+    "Haoyu Li",
+    "Jinping Hu",
+    "Yunbin Guan",
+    "Hayward Melton",
+    "Alicia M. Cruz-Uribe",
+    "Teng Ee Yap",
+    "François L. H. Tissot",
+    "Claire E. Bucholz"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.adz5646?af=R",
+   "published": "2026-10-29",
+   "id": "9c8210ba8680",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "ee20f2f32051": {
+   "doi": "10.1126/science.aed1271",
+   "title": "A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers",
+   "authors": [
+    "Xupeng Yang",
+    "Chen Yang",
+    "Yingcheng Wu",
+    "Wenying Xu",
+    "Haoyu Zhang",
+    "Bozhi Luo",
+    "Xifu Cheng",
+    "Jiaqiang Ma",
+    "Yanan Xu",
+    "Yuanzhou Zhang",
+    "Jingying Hu",
+    "Ningzhe Li"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aed1271?af=R",
+   "published": "2026-12-10",
+   "id": "ee20f2f32051",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "a1bb36c17cb0": {
+   "doi": "10.1126/science.aed2894",
+   "title": "Cytoplasmic NLP7 nitrate sensor activates Ca2+-CPK-TOR circuitry to remodel shoot growth",
+   "authors": [
+    "Yongqi Yu",
+    "Ziwei Lin",
+    "Aping Guo",
+    "Zhuoran Lin",
+    "Di Liu",
+    "Ruiyuan Zhang",
+    "Jinwoo Shin",
+    "Lin Shi",
+    "Yue Wu",
+    "Matthew McCormack",
+    "Lei Li",
+    "Jen Sheen"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aed2894?af=R",
+   "published": "2026-12-10",
+   "id": "a1bb36c17cb0",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "4344b860e1d8": {
+   "doi": "10.1126/science.aed6509",
+   "title": "Early-life conditions shape lifetime reproductive outcomes in a wild mammal",
+   "authors": [
+    "Lauren Petrullo",
+    "David M. Delaney",
+    "Stan Boutin",
+    "Jeffrey E. Lane",
+    "Andrew G. McAdam",
+    "Ben Dantzer"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aed6509?af=R",
+   "published": "2026-12-10",
+   "id": "4344b860e1d8",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "d933e79f4f0e": {
+   "doi": "10.1126/science.aee1827",
+   "title": "Uniformly strained stable phase-pure FAPbI3 perovskite photovoltaics",
+   "authors": [
+    "Mostafa Othman",
+    "Austin G. Kuba",
+    "Madhubanti Mukherjee",
+    "Victor Boureau",
+    "Deniz Türkay",
+    "Chiara Ongaro",
+    "Vladislav Slama",
+    "Anaël Jaffrès",
+    "Virginia Carnevali",
+    "Julian A. Steele",
+    "Eduardo Solano",
+    "Jonathan S. Austin"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aee1827?af=R",
+   "published": "2026-12-10",
+   "id": "d933e79f4f0e",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "585a4dce9df3": {
+   "doi": "10.1126/science.aee9865",
+   "title": "Multidisciplinary approach reveals archaeological Indigenous breads in the Amazon",
+   "authors": [
+    "Laura Pereira Furquim",
+    "Kelly Brandão",
+    "Deepak Kumar Jha",
+    "Daniel Cangussu",
+    "Jennifer Watling",
+    "Sadie Weber",
+    "Ximena Villagran",
+    "André Strauss",
+    "Carlos Augusto da Silva",
+    "Valérie F. Schwab",
+    "Gerd Gleixner",
+    "Ricardo Fernandes"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aee9865?af=R",
+   "published": "2026-12-10",
+   "id": "585a4dce9df3",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "74f8a0fd2cac": {
+   "doi": "10.1126/science.aef3421",
+   "title": "CO2-driven chemical recycling of dynamic polymers",
+   "authors": [
+    "Ru Qiao",
+    "Hongxi Luo",
+    "Zhi-Qiang Wang",
+    "Yuanxin Deng",
+    "Da-Hui Qu",
+    "He Tian",
+    "Ben L. Feringa",
+    "Qi Zhang"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aef3421?af=R",
+   "published": "2026-12-10",
+   "id": "74f8a0fd2cac",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "16d3a4a48274": {
+   "doi": "10.1126/science.aeh5125",
+   "title": "Neural correlates of combinatorial reasoning in the dorsolateral prefrontal cortex",
+   "authors": [
+    "Tao Hong",
+    "William R. Stauffer"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeh5125?af=R",
+   "published": "2026-12-10",
+   "id": "16d3a4a48274",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "eb16a60b94d1": {
+   "doi": "10.1126/science.aei0873",
+   "title": "Coupling of electron-bifurcation modules powers aromatic ring reduction",
+   "authors": [
+    "Lena Appel",
+    "Anuj Kumar",
+    "Davide Tamborrini",
+    "Tomas C. Pascoa",
+    "Kanwal Kayastha",
+    "Ulrich Ermler",
+    "Tim Kettler",
+    "Stefan Bohn",
+    "Tristan Reif-Trauttmansdorff",
+    "Benjamin D. Engel",
+    "Jan M. Schuller",
+    "Matthias Boll"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aei0873?af=R",
+   "published": "2026-12-10",
+   "id": "eb16a60b94d1",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "9838cf6a80c5": {
+   "doi": "10.1126/science.aei8587",
+   "title": "Androgen deprivation induces prostate epithelial ferroptosis",
+   "authors": [
+    "Weiping Li",
+    "Jing-Bo Zhou",
+    "Zejian Wang",
+    "Fereshteh Zandkarimi",
+    "Sviatlana N. Samovich",
+    "Tal Hirschhorn",
+    "Teresa A. Milner",
+    "Shouhong Xuan",
+    "John R. Christin",
+    "Caroline J. Laplaca",
+    "Andrew S. Greenberg",
+    "John P. Chute"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aei8587?af=R",
+   "published": "2026-12-10",
+   "id": "9838cf6a80c5",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "801580b3c56c": {
+   "doi": "10.1126/science.aej0828",
+   "title": "Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease",
+   "authors": [
+    "James T. Okoh",
+    "Jacqunae L. Mays",
+    "Dasol Han",
+    "Emily Brumley",
+    "Jin Park",
+    "Sudha Janaki-Raman",
+    "Edward D. Kantz",
+    "Isabella Biscocho",
+    "Lingjie He",
+    "Ping J. Zhu",
+    "Jillian L. Waters",
+    "Sean W. Dooling"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aej0828?af=R",
+   "published": "2026-12-10",
+   "id": "801580b3c56c",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "5a55e9857d35": {
+   "doi": "10.1126/science.aej9101",
+   "title": "Geometric-phase resonators",
+   "authors": [
+    "Daria Smirnova",
+    "Yuma Kawaguchi",
+    "Filipp Komissarenko",
+    "Daria Kafeeva",
+    "Dmitry Yasnov",
+    "Svetlana Kiriushechkina",
+    "Anton Vakulenko",
+    "Andrea Alù",
+    "Jeffery Allen",
+    "Monica Allen",
+    "Alexander B. Khanikaev"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aej9101?af=R",
+   "published": "2026-12-10",
+   "id": "5a55e9857d35",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "50265df9ef70": {
+   "doi": "10.1126/science.aeg1460",
+   "title": "Meta–decision-making in hierarchical planning",
+   "authors": [
+    "Tianyuan Teng",
+    "Peter Dayan"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeg1460?af=R",
+   "published": "2026-12-10",
+   "id": "50265df9ef70",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "3d8eb2518222": {
+   "doi": "10.1126/science.aeg6262",
+   "title": "Mechanically assisted symmetry reconstruction for extraordinary piezoelectricity",
+   "authors": [
+    "Jinhui Fan",
+    "Xiaoyan Lu",
+    "Chonghe Wang",
+    "Yunpeng Ma",
+    "Zijian Hong",
+    "Yuzhao Qi",
+    "Yanzhe Dong",
+    "Xiaoyue Zhang",
+    "Chuchu Yang",
+    "Yongchun Zou",
+    "Xu Zheng",
+    "Jiemei Yang"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeg6262?af=R",
+   "published": "2026-12-10",
+   "id": "3d8eb2518222",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "1af4562e13f8": {
+   "doi": "10.1126/science.aeg9760",
+   "title": "Petroseismic evidence for eruptible magma underneath Toba",
+   "authors": [
+    "F. Magrini",
+    "L. De Siena",
+    "F. Forni",
+    "G. Diaferia",
+    "N. Riel",
+    "B. J. P. Kaus"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeg9760?af=R",
+   "published": "2026-12-03",
+   "id": "1af4562e13f8",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "5024231ab4d7": {
+   "doi": "10.1126/science.aea1196",
+   "title": "Ancient evolution of human pathogens",
+   "authors": [
+    "Charlotte J. Houldcroft",
+    "Christina Warinner"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aea1196?af=R",
+   "published": "2026-12-10",
+   "id": "5024231ab4d7",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "3de7f56f1bc7": {
+   "doi": "10.1126/science.aeo8540",
+   "title": "Without a permission slip",
+   "authors": [
+    "Navid B. Saleh"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeo8540?af=R",
+   "published": "2026-12-10",
+   "id": "3de7f56f1bc7",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "5d72230dc273": {
+   "doi": "10.1126/science.aen2301",
+   "title": "The X-factor for breaking down carbon rings",
+   "authors": [
+    "John W. Peters",
+    "Nishya Mohamed-Raseek"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aen2301?af=R",
+   "published": "2026-12-10",
+   "id": "5d72230dc273",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "54981ec9cdeb": {
+   "doi": "10.1126/science.aen2719",
+   "title": "GATOR aid to the rescue",
+   "authors": [
+    "David M. Feliciano"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aen2719?af=R",
+   "published": "2026-12-10",
+   "id": "54981ec9cdeb",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "a7775d75937b": {
+   "doi": "10.1126/science.aen3292",
+   "title": "Prostate cancer death by ferroptosis",
+   "authors": [
+    "Sophia Manukian",
+    "Scott J. Dixon"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aen3292?af=R",
+   "published": "2026-12-10",
+   "id": "a7775d75937b",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "ace9706e9dfd": {
+   "doi": "10.1126/science.aen3852",
+   "title": "How cancer recruits the brain",
+   "authors": [
+    "Frank Winkler"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aen3852?af=R",
+   "published": "2026-12-10",
+   "id": "ace9706e9dfd",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "2deb62265bea": {
+   "doi": "10.1126/science.aem8406",
+   "title": "Add Arctic amphibians to conservation plans",
+   "authors": [
+    "Amaël Borzée",
+    "Irina V. Maslova"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aem8406?af=R",
+   "published": "2026-12-10",
+   "id": "2deb62265bea",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "7bb668ea6550": {
+   "doi": "10.1126/science.aek8712",
+   "title": "Closing the HBCU research capacity gap",
+   "authors": [
+    "M. C. Brown"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aek8712?af=R",
+   "published": "2026-12-10",
+   "id": "7bb668ea6550",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "b1b220a34ea8": {
+   "doi": "10.1126/science.aem6771",
+   "title": "Upgrade tiger corridors in India",
+   "authors": [
+    "Sandeep Sharma",
+    "Trishna Dutta"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aem6771?af=R",
+   "published": "2026-12-10",
+   "id": "b1b220a34ea8",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "8b97af3553ca": {
+   "doi": "10.1126/science.aeo8962",
+   "title": "Power struggle",
+   "authors": [
+    "Catherine Offord"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeo8962?af=R",
+   "published": "2026-12-10",
+   "id": "8b97af3553ca",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "d8b108edde02": {
+   "doi": "10.1126/science.aeo8976",
+   "title": "Researchers unlock new rules of blood-brain barrier",
+   "authors": [
+    "Jennie Erin Smith"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeo8976?af=R",
+   "published": "2026-12-10",
+   "id": "d8b108edde02",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "10c119bf7309": {
+   "doi": "10.1126/science.aeo8977",
+   "title": "A workhorse of quantum computing gets a long-overdue makeover",
+   "authors": [
+    "Zack Savitsky"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeo8977?af=R",
+   "published": "2026-12-10",
+   "id": "10c119bf7309",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "d4683880599b": {
+   "doi": "10.1126/science.aeo8978",
+   "title": "HHS proposal would ease ethical oversight of some human studies",
+   "authors": [
+    "Sara Reardon"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeo8978?af=R",
+   "published": "2026-12-10",
+   "id": "d4683880599b",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "10d428af958d": {
+   "doi": "10.1126/science.aeo8979",
+   "title": "A 1977 pandemic killed 700,000 people, right? No, it didn’t",
+   "authors": [
+    "Kai Kupferschmidt"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeo8979?af=R",
+   "published": "2026-12-10",
+   "id": "10d428af958d",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "5b4d70743673": {
+   "doi": "10.1126/science.aeo8980",
+   "title": "Sulfur may supercharge horses’ athletic prowess",
+   "authors": [
+    "Erik Stokstad"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeo8980?af=R",
+   "published": "2026-12-10",
+   "id": "5b4d70743673",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "1678a99b7a74": {
+   "doi": "10.1126/science.aeo8981",
+   "title": "NIH plans mandate to post papers as preprints",
+   "authors": [
+    "Jeffrey Brainard"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeo8981?af=R",
+   "published": "2026-12-10",
+   "id": "1678a99b7a74",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "4e15806d2ae8": {
+   "doi": "10.1126/science.aeo8982",
+   "title": "Human ancestors butchered an elephant 2.6 million years ago",
+   "authors": [
+    "Ann Gibbons"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeo8982?af=R",
+   "published": "2026-12-10",
+   "id": "4e15806d2ae8",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "7d381ae0cbdf": {
+   "doi": "10.1126/science.aeo9273",
+   "title": "U.S. rollout of ultraprocessed food definition baffles researchers",
+   "authors": [
+    "Dan Charles"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeo9273?af=R",
+   "published": "2026-12-10",
+   "id": "7d381ae0cbdf",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "9ca462ed4b6c": {
+   "doi": "10.1126/science.aen6220",
+   "title": "Answering biology’s biggest questions requires mesoscale exploration",
+   "authors": [
+    "Qionghai Dai"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aen6220?af=R",
+   "published": "2026-12-10",
+   "id": "9ca462ed4b6c",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "0a387b0c2db3": {
+   "doi": "10.1126/science.aen8879",
+   "title": "The science of social media in court",
+   "authors": [
+    "Jay J. Van Bavel"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aen8879?af=R",
+   "published": "2026-12-10",
+   "id": "0a387b0c2db3",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "c14194029369": {
+   "doi": "10.1126/science.aej1866",
+   "title": "Research to improve the psychological well-being of dogs",
+   "authors": [
+    "Kafui Dzirasa",
+    "Margaret Gruen",
+    "Jean Mary Zarate",
+    "Ishmail Abdus-Saboor",
+    "Raag Airan",
+    "David Anderson",
+    "Sharon Campbell",
+    "David E. Carlson",
+    "Frances Chen",
+    "Tonya Cherukuri",
+    "Latasha Crawford",
+    "Gail C. Golab"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aej1866?af=R",
+   "published": "2026-12-10",
+   "id": "c14194029369",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "6baf597e6060": {
+   "doi": "10.1126/science.aeo8538",
+   "title": "In Science Journals",
+   "authors": [
+    "Michael Funk",
+    "Keith T. Smith",
+    "Phil Szuromi",
+    "Sacha Vignieri",
+    "Angela Hessler",
+    "Jake S. Yeston",
+    "Ian S. Osborne",
+    "John Foley",
+    "Mattia Maroso",
+    "Leoma Bere",
+    "Corinne Simonti",
+    "Michael A. Funk"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeo8538?af=R",
+   "published": "2026-12-10",
+   "id": "6baf597e6060",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "f02a9b152582": {
+   "doi": "10.1073/pnas.2610358123",
+   "title": "Novelty-driven explorer entry fuels the collective acceleration of innovation",
+   "authors": [
+    "Alessandro Bellina",
+    "Gabriele Di Bona",
+    "Giordano De Marzo",
+    "Vittorio Loreto"
+   ],
+   "abstract": "Innovation records often exhibit “hockey-stick” patterns of abrupt, near-singular growth at the collective level. However, this macroscopic explosiveness stands in stark contrast to individual discovery, which remains bounded by cognitive and temporal constraints and follows slow, sublinear accumulation laws. Here, we provide a microscopic foundation for collective discovery by introducing a minimal multiscale model that links the growth of the explorer population, long recognized in growth theory as a driver of aggregate acceleration, to individual discovery. Building on the Theory of the Adjacent Possible and the Urn Model with Triggering, we model how discoveries that expand the space of possibilities generate explorer entry through a self-reinforcing “gold-rush” branching process. This expansion induces a nonlinear mapping between intrinsic time (individual discovery events) and natural time (calendar years). It effectively reparameterizes steady individual trajectories into accelerating system-level dynamics. We validate this framework using 40 years of data from large-scale patent (European Patent Office) and scientific publication (OpenAlex) datasets. Our results show that the model accurately reproduces stable per-capita productivity alongside exponential aggregate growth. By providing a quantitative link between individual behavior and collective takeoffs, this work offers a unified framework for understanding the statistical structure and temporal evolution of innovation ecosystems. The results have significant implications for forecasting technological shifts and informing R&D policy.",
+   "url": "https://doi.org/10.1073/pnas.2610358123",
+   "published": "2026-12-10",
+   "id": "f02a9b152582",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "f2ef8180a30e": {
+   "doi": "10.1073/pnas.2611696123",
+   "title": "Minimally disturbed terrestrial ecosystems continued to function as carbon sinks during 2000–2024",
+   "authors": [
+    "Cheng Meng",
+    "Xiangming Xiao",
+    "Yuan Yao",
+    "Chenchen Zhang",
+    "Baihong Pan",
+    "Weile Wang"
+   ],
+   "abstract": "Terrestrial ecosystems play a critical role in mitigating climate change. To investigate whether the minimally disturbed terrestrial ecosystems function as carbon sinks since 2000, we analyzed the net ecosystem exchange (NEE) of CO 2 between terrestrial ecosystems and the atmosphere, gross primary productivity (GPP), and ecosystem respiration (ER) data from 68 eddy covariance (EC) tower sites spanning eight biomes in the world during 2000–2024. Most of these minimally disturbed ecosystem sites, including old-growth forests, functioned as carbon sinks during 2000–2024. Substantial interannual variations of annual NEE were also observed, primarily driven by large climate variability and asymmetric responses of GPP and ER to hydrothermal stresses. Annual NEE had the largest anomaly in the compound heatwave and drought years. Annual NEE estimates from simulations of the vegetation photosynthesis and ecosystem respiration model with climate data derived from the land component of the fifth-generation reanalysis (ERA5) produced by the European Centre for Medium-Range Weather Forecasts and imagery from the Moderate Resolution Imaging Spectroradiometer (MODIS), which had good agreement with those from the EC tower sites, also show most of these sites function as carbon sinks during 2000–2024. As the minimally disturbed terrestrial ecosystems function as carbon sinks and help offset carbon losses from disturbances and deforestation, it is important to conserve the minimally disturbed terrestrial ecosystems, which could have important implications for nature-based climate solutions and the carbon–climate feedback and interaction.",
+   "url": "https://doi.org/10.1073/pnas.2611696123",
+   "published": "2026-12-10",
+   "id": "f2ef8180a30e",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "e4343b7eecee": {
+   "doi": "10.1073/pnas.2612587123",
+   "title": "Synergistic action of tandem RRM domains directs tethered repetitive binding of hnRNPA1 on telomeric ssDNA for the RPA-to-POT1 switch",
+   "authors": [
+    "Lishuang Chen",
+    "Xiaoxuan Song",
+    "Xintian Ma",
+    "Xiang Li",
+    "Zhiyun Ren",
+    "Yanling Bao",
+    "Meng Hu",
+    "Bingkai Cheng",
+    "Hao Yang",
+    "Yi Zhao",
+    "Shaojuan Wu",
+    "Yuting Zhang"
+   ],
+   "abstract": "Telomere maintenance involves two single-stranded DNA (ssDNA) binding proteins (SSBs), replication protein A (RPA) and protection of telomeres 1 (POT1), to timely share the telomeric ssDNA for replication and telomere “capping,” respectively. This requires an RPA-to-POT1 switch on ssDNA that is critically aided by a nucleic acid-binding protein, heterogeneous nuclear ribonucleoprotein A1 (hnRNPA1). Here, through reconstituting the hnRNPA1-mediated SSB exchange at the single-molecule level, we decipher the underlying molecular mechanism. We find that a single hnRNPA1 protein adopts a tethered repetitive binding mechanism, allowing it to outcompete RPA while sharing telomeric ssDNA with POT1. Intriguingly, the tandem RNA recognition motifs (RRMs) of hnRNPA1 function distinctively in the repetitive binding, wherein RRM1 firmly holds onto ssDNA and yet RRM2 preferentially swings to adjacent telomeric repeats to challenge bound RPA. Compared to RPA, POT1 is much less dynamic on telomeric ssDNA and thus can tolerate the repetitive binding, leading to its coexistence with hnRNPA1. Our findings explain how hnRNPA1 facilitates the handover of telomeric ssDNA and offer mechanistic insights into protein exchange on nucleic acids.",
+   "url": "https://doi.org/10.1073/pnas.2612587123",
+   "published": "2026-12-10",
+   "id": "e4343b7eecee",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "421f392b0081": {
+   "doi": "10.1073/pnas.2614647123",
+   "title": "Flapping wings amplify pitch stability: Insights from a robotic bird",
+   "authors": [
+    "Rónán Gissler",
+    "Kenneth S. Breuer"
+   ],
+   "abstract": "Using a flapping robot in a wind tunnel, we show that flapping faster amplifies existing longitudinal static stability (focusing on the pitch stiffness) and can even make an unstable flier stable. We show that stability for a flapper is not just a function of the static margin, but also the Strouhal number (St). Experimental data from measurements over a wide range of frequencies and wind speeds show good agreement with a quasi-steady blade-element (QSBE) model and a low-order approximation of the QSBE model. The increase in pitch stiffness at higher St can primarily be explained by the increase in the mean effective wind speed. If wingbeat amplitude was allowed to vary, the model suggests that the pitch stiffness would increase with amplitude at high St but decrease with amplitude at low St. Despite using simplified wingbeat kinematics and a restricted analysis of stability, these results provide insight into how altering wingbeat kinematics can affect the passive stability of flying animals and ornithopters.",
+   "url": "https://doi.org/10.1073/pnas.2614647123",
+   "published": "2026-12-10",
+   "id": "421f392b0081",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "523842e1168f": {
+   "doi": "10.1073/pnas.2617222123",
+   "title": "A cluster-level rheological mechanism for flow-accelerated α -synuclein fibrillation",
+   "authors": [
+    "Yuria Mukai",
+    "Junya Fukuno",
+    "Tomomi Takahashi",
+    "Takashi Nonaka",
+    "Rei Kurita"
+   ],
+   "abstract": "Fibrillation of α -synuclein is a central pathological hallmark of Parkinson’s disease and related synucleinopathies, yet the physical factors that trigger fibril formation under biological conditions remain poorly understood. In vitro, α -synuclein fibrillation is commonly accelerated by shaking, but this effect has often been treated as an empirical agitation protocol and interpreted in terms of enhanced molecular collisions or flow-induced deformation of individual proteins. Here, we show that these monomer-level pictures are insufficient under weak-flow conditions and identify a cluster-level rheological mechanism for flow-accelerated fibrillation. Using thioflavin-T assays and small-angle X-ray scattering, we found that α -synuclein forms mesoscopic precursor clusters above a critical concentration of approximately 80 μ M, and that the onset of fibrillation acceleration coincides with this cluster-forming regime. Once these clusters are present, weak mechanical stress generated by shaking markedly shortens the fibrillation lag time and induces an increase in low- q SAXS intensity, indicating flow-induced enrichment of the clustered state. This behavior is consistent with stress–diffusion coupling described by the two-fluid model, in which deformation flow can concentrate slow, viscoelastic clusters even when it cannot appreciably deform or advect individual protein molecules. We therefore propose that α -synuclein fibrillation is promoted not by a direct action of flow on monomers, but by mechanically induced local concentration enhancement of preexisting mesoscopic clusters, which lowers the barrier for conversion into fibrils. This rheological mechanism may be broadly relevant to intrinsically disordered proteins and opens a framework for reconsidering amyloid fibrillation from the perspective of flow and mechanics in the brain.",
+   "url": "https://doi.org/10.1073/pnas.2617222123",
+   "published": "2026-12-10",
+   "id": "523842e1168f",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "21bb273cd952": {
+   "doi": "10.1073/pnas.2618223123",
+   "title": "Active displacement: A mechanism for peptide self-editing by major histocompatibility complex class I molecules",
+   "authors": [
+    "Steven Turner",
+    "Rachel Darley",
+    "Aleksandra Dzhoneva",
+    "Bevin Gangadharan",
+    "Max N. Quastel",
+    "Latthapol Akkaraprud",
+    "Eleni Adamopoulou",
+    "Malcolm J. W. Sim",
+    "Jonathan W. Essex",
+    "Andy van Hateren",
+    "Tim Elliott"
+   ],
+   "abstract": "Highly polymorphic major histocompatibility complex class I molecules (MHC-I) vary in their ability to edit their peptide repertoire without the assistance of the peptide editing molecule tapasin, but the mechanism(s) for tapasin-independent peptide editing are unknown. Here, we used enhanced sampling molecular dynamics simulations of peptide-deficient MHC-I to investigate tapasin-independent peptide editing. Our simulations revealed dynamic hydrogen bond interactions within the MHC-I peptide binding groove that are likely to transiently disrupt hydrogen bonds between MHC and the peptide backbone and could allow for peptide editing, via a process we term “active displacement.” Destabilization of interactions with the peptide backbone necessitates sequence-specific sidechain interactions to maintain peptide binding. Our active displacement model of tapasin-independent peptide editing is consistent with the levels at which multiple MHC-I allotypes are expressed at the surface of tapasin-deficient cells, was experimentally validated via mutagenesis, and its physiological relevance exemplified by the presentation of an immunogenic mutant KRAS-G12D neoepitope by HLA-C*08:02, but not by closely related HLA-C*05:01. Together, our data provide a molecular mechanism for tapasin-independent MHC-I peptide editing, influencing the surface immunopeptidome and antitumor immunity.",
+   "url": "https://doi.org/10.1073/pnas.2618223123",
+   "published": "2026-12-10",
+   "id": "21bb273cd952",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "d6c87f5f20eb": {
+   "doi": "10.1073/pnas.2620332123",
+   "title": "Arrested order propagation in amorphous assemblies of anisometric colloids",
+   "authors": [
+    "Yeonseo Joo",
+    "Kyungwon Seo",
+    "Hyosung An",
+    "Daeyeon Lee",
+    "Hyerim Hwang"
+   ],
+   "abstract": "Amorphous materials derive unique properties from structural disorder unavailable in crystalline counterparts, yet the precise mechanisms by which disorder becomes stabilized remain unresolved. While geometric incompatibility is widely recognized to frustrate crystallization, direct observation of how local ordering fails to develop into long-range crystalline order has remained inaccessible in atomic systems. Here, we use evaporation-driven assembly of colloidal silica particles confined within water-in-oil emulsion droplets as a model system to visualize the emergence of amorphous states with single-particle resolution. By directly observing particle assembly inside individual droplets using real-time confocal microscopy and structural and topological analyses, we show that particle nonuniformity does not eliminate local ordering. Instead, locally ordered hexagonal motifs readily form but fail to propagate across neighboring coordination shells. This arrested order propagation is consistent with geometric constraints on the spatial extension of local order and is accompanied by persistent pentagonal and heptagonal environments. In contrast, spherical particles exhibit hierarchical propagation of order from local to long-range length scales, culminating in crystallization. These findings reveal that amorphous states are stabilized not by the absence of local order, but by the inability of that order to spread. More broadly, these findings link particle-level geometric irregularity to persistent amorphous structure and provide a physical framework for engineering amorphous materials through controlled particle nonuniformity.",
+   "url": "https://doi.org/10.1073/pnas.2620332123",
+   "published": "2026-12-10",
+   "id": "d6c87f5f20eb",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "cd143154ceeb": {
+   "doi": "10.1073/pnas.2620906123",
+   "title": "Global nonlinear thresholds and seasonal timing of urban vegetation cooling",
+   "authors": [
+    "Baoling Gui",
+    "Josep Peñuelas",
+    "James A. Voogt",
+    "Anshuman Bhardwaj",
+    "Lydia Sam",
+    "Xiaobo Yin",
+    "Dev Niyogi",
+    "J. Marshall Shepherd",
+    "Qihao Weng"
+   ],
+   "abstract": "Urban vegetation mitigates heat, but its cooling return may vary nonlinearly with greenness, climate background, and seasonal timing. Using multiyear satellite observations from 100 global cities, we trained a machine-learning model and systematically varied vegetation conditions within the fitted model to quantify the associated changes in daytime land surface temperature (LST). We find that daytime LST decreases with increasing vegetation level, but the marginal cooling capacity weakens across a broad transition range of enhanced vegetation index (EVI) ≈ 0.3 to 0.5. Cooling sensitivity is strongly climate-conditioned: hot, dry, and high shortwave radiation backgrounds approximately double the vegetation cooling response relative to humid or low-energy settings. Despite this potential, 70 to 85% of urban cores remain below the greenness levels associated with stronger cooling responses, suggesting substantial but uneven opportunity for targeted greening. EVI–LST lag diagnostics show that rapid daytime LST warming generally precedes rapid vegetation activation. Across the 99 cities with valid estimates, the year-balanced cross-city median lag was approximately −34.5 d. Model-based phenology-shift experiments suggest that advancing spring vegetation activity modestly reduces the 95th percentile of daytime LST and cumulative heat exposure in warm seasons, with effects approaching approximately 0.15 to 0.19 °C and 3 to 4 °C·d under larger timing shifts, while delaying the seasonal LST peak by several days. These results show that urban vegetation cooling depends on marginal greenness returns, atmospheric demand, and seasonal alignment, providing a basis for climate-sensitive greening strategies.",
+   "url": "https://doi.org/10.1073/pnas.2620906123",
+   "published": "2026-12-10",
+   "id": "cd143154ceeb",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "d70c20c7f3a0": {
+   "doi": "10.1073/pnas.2621107123",
+   "title": "Activation of KCNQ4 reveals a peripheral inhibitory mechanism for visceral pain",
+   "authors": [
+    "Long Wang",
+    "Man Xu",
+    "Demin Ma",
+    "Zhiyong Gu",
+    "Wuheng Dong",
+    "Xiaoxiao Li",
+    "Haiyan Xu",
+    "Qianbei Guo",
+    "Jing Chen",
+    "Yongjie Cai",
+    "Jun Chang",
+    "Yueming Zheng"
+   ],
+   "abstract": "Visceral pain lacks safe and durable analgesics. Here we identify potassium channel KCNQ4 as a peripheral control node for visceral nociception. Genetic deletion of Kcnq4 significantly amplifies innocuous colorectal mechanosensitivity, a pathophysiologically relevant feature of visceral allodynia, and exacerbates inflammation-associated visceral hypersensitivity relevant to inflammatory bowel disease. Pharmacological activation with K354a, a small-molecule activator we developed with strong functional selectivity for KCNQ4, suppresses afferent excitability, reduces spontaneous colonic contractility, and produces robust analgesia in multiple acute and chronic models of visceral pain. These pharmacological effects are markedly attenuated in Kcnq4 –/– mice, establishing target relevance in vivo. Cryogenic electron microscopy and molecular dynamics reveal that K354a engages the fenestration pocket yet uniquely drives pore–C-terminal domain remodeling to stabilize an open-state architecture, whereas a nonproductive pose in KCNQ2 is enforced by subtype-specific pocket geometry. Together, our study provides a KCNQ4-selective chemical probe, defines a structural basis for subtype selectivity, and supports peripheral KCNQ4 activation as a strategy for visceral analgesia.",
+   "url": "https://doi.org/10.1073/pnas.2621107123",
+   "published": "2026-12-10",
+   "id": "d70c20c7f3a0",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "712241e6669e": {
+   "doi": "10.1073/pnas.2621954123",
+   "title": "Uncovering the cryptic dual-anchor mechanism underlying exceptional membrane stability of α-hemolysin",
+   "authors": [
+    "Ziyi Wang",
+    "Guobin Song",
+    "Guojin Tang",
+    "Ruishi Wang",
+    "Yinying Meng",
+    "Fang Tian",
+    "Xuan Ding",
+    "Shuo Huang",
+    "Peng Zheng"
+   ],
+   "abstract": "α-Hemolysin (αHL) is a pore-forming toxin that withstands temperatures near 100 °C and chemical denaturation, a robustness that underpins its important application in biotechnology as a nanopore. Yet how this heptameric protein achieves such stability has remained puzzling: The known transmembrane β-barrel stem domain accounts for only a small portion of its mass, and static crystal structures provide no evidence of further membrane anchorage. Here, using single-molecule force spectroscopy (SMFS), we directly probe the nanomechanical forces that tether αHL to lipid membranes. Combined with atomic force microscopy (AFM), molecular dynamics (MD) simulations, and protein engineering, we uncover a cryptic dual-anchor mechanism. AFM-SMFS reveals six sequential unfolding intermediates, and remarkably, half of them originate not from the β-barrel but from two membrane-interacting regions of the rim domain. MD simulations confirm that these rim regions make considerable contact with the lipid bilayer. Targeted glycine mutations within these regions lower the unfolding free energy barrier significantly, demonstrating their direct contribution to stability. Even upon extensive truncation of the β-barrel, the rim anchor maintains membrane attachment, establishing a cooperative interplay between the two domains. This finding complements the classical stem-centric view of αHL stability and provides a blueprint for engineering robust nanopores through modulation of cryptic membrane anchors.",
+   "url": "https://doi.org/10.1073/pnas.2621954123",
+   "published": "2026-12-10",
+   "id": "712241e6669e",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "3fa68fef30bd": {
+   "doi": "10.1073/pnas.2623763123",
+   "title": "Federated attention for collective intelligence in large language models",
+   "authors": [
+    "Xiumei Deng",
+    "Zehui Xiong",
+    "H. Vincent Poor",
+    "Binbin Chen",
+    "Dong In Kim",
+    "Merouane Debbah"
+   ],
+   "abstract": "Collective intelligence increasingly depends on large language models (LLMs) working together, yet such collaboration poses a choice between pooling private inputs in a central model and reasoning from isolated fragments. We address this tension by federating the attention mechanism itself (FedAttn) for collaborative inference. Each participant reasons locally over its own input, projecting tokens into queries that seek relevant context and key-value (KV) pairs that carry contextual representations. By periodically synchronizing these KVs, participants attend to one another’s context without pooling their raw inputs. In this light, FedAttn is an inference-time dual of federated learning, where private datasets, local parameter optimization, and model aggregation correspond to private inputs, local contextual refinement, and KV synchronization. Through this duality, we characterize how far FedAttn departs from its centralized counterpart and predict that early and dense KV synchronization reproduces it most faithfully. Yet experiments on mathematical reasoning and cooperative driving reveal a gap between fidelity and utility. Sparsifying and deferring KV synchronization can move FedAttn further from its centralized counterpart while improving answer quality. Approximating centralized inference is therefore not the same as optimizing collaborative inference. These findings suggest a principle of selective coupling, under which participants preserve local evidence, prioritize contributions by task relevance, and incorporate remote KVs after further local contextual refinement. More broadly, collaborative LLM inference need not run through a single central model but can unfold across a network of private contexts coupled through attention, a foundation for collective intelligence under communication and computation constraints.",
+   "url": "https://doi.org/10.1073/pnas.2623763123",
+   "published": "2026-12-10",
+   "id": "3fa68fef30bd",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "a92b042a4829": {
+   "doi": "10.1073/pnas.2630328123",
+   "title": "Unlocking the potential of rice ratooning for sustainable global rice supply",
+   "authors": [
+    "Xing Yu",
+    "Kenneth G. Cassman",
+    "Jagdish K. Ladha",
+    "Hanqin Tian",
+    "Jiada Huang",
+    "Yifan Fu",
+    "Wensu Hao",
+    "Yongfa You",
+    "Guangbing Zhang",
+    "Ying Xu",
+    "Xiaojian Ren",
+    "Chengwei Li"
+   ],
+   "abstract": "Feeding growing population with limited land and water resources requires sustainable solutions that accelerate crop production increases on existing farmland. Here we investigate whether modern rice ratooning, an ancient practice that produces a second rice crop without reseeding, can provide such a boost. Traditional ratooning is not widely practiced due to low and variable ratoon yield. Recent research identified new varieties and optimal agronomic practices to alleviate these constraints in China, the world’s largest rice producer. Rapid ratoon adoption in the past decade provided an opportunity to evaluate the environmental and economic performance of modern ratoon systems on a large scale. Field experiments combined with farm survey and machine learning found that ratoon rice expansion in China could increase production by 42 ± 3 Mt (+25%) and farm profits by US$19 ± 1 billion (+79%), while reducing greenhouse gas emissions by 26 ± 3 Mt CO 2 e (−15%). Assessment of existing global rice area for ratoon rice suitability identified that even when restricted to suitable areas under single rice cropping, ratoon rice expansion could increase harvested area by 78 ± 5 Mha and global rice supply by 32% (234 ± 12 Mt). Currently, approximately 74% of these potential production areas have favorable climatic conditions, while the remainder face risks from temperature extremes, drought, or excess rainfall. By the 2050s, climate change could further increase favorable rice land areas for ratooning. Rice ratooning offers a scalable pathway to adequate global rice supply without further land clearing, through ecological intensification.",
+   "url": "https://doi.org/10.1073/pnas.2630328123",
+   "published": "2026-12-10",
+   "id": "a92b042a4829",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "8c149aaeba63": {
+   "doi": "10.1038/s41467-026-79762-5",
+   "title": "Hepatocyte SERPINE2 attenuates hepatic ischemia-reperfusion injury through E2F1-TRIM28-mediated NRF2 stabilization",
+   "authors": [
+    "Ruiqi Sun",
+    "Suchen Bian",
+    "Zhi Liang",
+    "Jing Zhao",
+    "Ning Wang",
+    "Yating Zhao",
+    "Longjie Yu",
+    "Wentao Zhao",
+    "Xinyu Tong",
+    "Cifeng Cai",
+    "Shiyu Zhang",
+    "Zhe Yang"
+   ],
+   "abstract": "Nature Communications, Published online: 11 December 2026; doi:10.1038/s41467-026-79762-5 Ischemia-reperfusion injury can impair liver graft function. Here, the authors show that hepatocyte SERPINE2 limits this injury in mice by stabilizing NRF2 through E2F1 and TRIM28, sustaining antioxidant defence.",
+   "url": "https://www.nature.com/articles/s41467-026-79762-5",
+   "published": "2026-12-11",
+   "id": "8c149aaeba63",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "3c324e8472e6": {
+   "doi": "10.1038/s41467-026-79768-z",
+   "title": "Scattering-induced mode chirality in ring resonators",
+   "authors": [
+    "Haochen Yan",
+    "Xu Guo",
+    "Arghadeep Pal",
+    "Xiaoyuan Huang",
+    "Alekhya Ghosh",
+    "Lewis Hill",
+    "Shuangyou Zhang",
+    "Nivedita Vishnukumar",
+    "Toby Bi",
+    "Masoud Kheyri",
+    "Jianming Mai",
+    "Hao Zhang"
+   ],
+   "abstract": "Nature Communications, Published online: 11 December 2026; doi:10.1038/s41467-026-79768-z Scatterers near a ring resonator usually split its resonances in both transmission and reflection. Here, the authors position two scatterers so the splitting appears only in reflection, a tunable effect promising for light routing and sensing.",
+   "url": "https://www.nature.com/articles/s41467-026-79768-z",
+   "published": "2026-12-11",
+   "id": "3c324e8472e6",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "3ef0866c6065": {
+   "doi": "10.1038/s41467-026-80173-9",
+   "title": "Listening to disorder: acoustic physical unclonable functions for audio-enabled secure authentication",
+   "authors": [
+    "Ying-Hao Fu",
+    "Zi-Ting Wang",
+    "Xin-Yu Cheng",
+    "Tao Wang",
+    "Yu Wang",
+    "Yan-Qing Lu"
+   ],
+   "abstract": "Nature Communications, Published online: 10 December 2026; doi:10.1038/s41467-026-80173-9 Sound remains an unestablished viable physical layer for hardware security. Here, the authors develop an acoustic physical unclonable function that leverages stochastic sound-matter interactions to generate high-entropy, hardware-bound signatures.",
+   "url": "https://www.nature.com/articles/s41467-026-80173-9",
+   "published": "2026-12-10",
+   "id": "3ef0866c6065",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "333a64b7bc3f": {
+   "doi": "10.1038/s41467-026-79927-2",
+   "title": "Intrabody-guided synapse proteomics defines pyramidal neuron input architecture and remodeling in disease",
+   "authors": [
+    "Dan Dascenco",
+    "Gabriele Marcassa",
+    "Anastasia Mallopoulou",
+    "Jeroen Vandensteen",
+    "Lars Lefever",
+    "Elke Leysen",
+    "Malou Reverendo",
+    "Ine Vlaeminck",
+    "Blanca Lorente-Echeverría",
+    "Artemis Koumoundourou",
+    "Danie Daaboul",
+    "Joris Vandenbempt"
+   ],
+   "abstract": "Nature Communications, Published online: 10 December 2026; doi:10.1038/s41467-026-79927-2 Dascenco et al. develop a method to map proteins at nerve cell connections, revealing distinct molecular profiles of inputs to hippocampal neurons and early changes in synaptic protein composition in a mouse model of Alzheimer’s disease.",
+   "url": "https://www.nature.com/articles/s41467-026-79927-2",
+   "published": "2026-12-10",
+   "id": "333a64b7bc3f",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "b27b3e1c251f": {
+   "doi": "10.1038/s41467-026-80050-5",
+   "title": "Structure and active site configuration of the hovlinc ribozyme",
+   "authors": [
+    "Allison N. Brink",
+    "Michael Disare",
+    "David P. Gonia",
+    "Anna Lewicka",
+    "James R. Fuller",
+    "Nan-Sheng Li",
+    "Nataliia Voloshchuk",
+    "Shuichi Hoshika",
+    "Steven A. Benner",
+    "Joseph A. Piccirilli"
+   ],
+   "abstract": "Nature Communications, Published online: 10 December 2026; doi:10.1038/s41467-026-80050-5 The hovlinc ribozyme is a recently discovered motif with self-cleavage activity located in a human vlincRNA. Here, the authors obtain structures for the inactive and active forms of the ribozyme and perform mutational assays to determine a catalytically relevant active site configuration.",
+   "url": "https://www.nature.com/articles/s41467-026-80050-5",
+   "published": "2026-12-10",
+   "id": "b27b3e1c251f",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "1e680584ca3a": {
+   "doi": "10.1038/s41467-026-80107-5",
+   "title": "Dynamic interlayer stretching and angstrom-scale confinement in a 2D Co-MOF for enhanced Fenton-like catalysis",
+   "authors": [
+    "Xiao-Hang Xu",
+    "Xiao-Hong Yi",
+    "Fei Wang",
+    "Yu-Lin Li",
+    "Wei-Jian Yu",
+    "Xuchun Qiu",
+    "Jian-Feng Wang",
+    "Peng Wang",
+    "Hongliang Huang",
+    "Chong-Chen Wang"
+   ],
+   "abstract": "Nature Communications, Published online: 10 December 2026; doi:10.1038/s41467-026-80107-5 Flexible 2D Co-MOF (BUC-99), through interlayer stretchability and angstrom-scale confinement, facilitates dual-site peroxymonosulfate adsorption and O–O bond elongation, thereby promoting singlet oxygen generation for boosted antibiotic degradation.",
+   "url": "https://www.nature.com/articles/s41467-026-80107-5",
+   "published": "2026-12-10",
+   "id": "1e680584ca3a",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-10"
+  },
+  "c4d896d347ab": {
+   "doi": "10.1287/opre.2024.1565",
+   "title": "An Algorithm for the Assignment Game Beyond Additive Valuations",
+   "authors": [
+    "Eric Balkanski",
+    "Christopher En",
+    "Yuri Faenza"
+   ],
+   "abstract": "The assignment game, introduced by Shapley and Shubik (1971), is a classic model for two-sided matching markets between buyers and sellers. In the original assignment game, it is assumed that payments lead to transferable utility and that buyers have unit-demand valuations for items. Two important and mostly independent lines of work have studied more general settings with imperfectly transferable utility and gross substitutes valuations. Multiple efficient algorithms have been proposed for computing a competitive equilibrium, the standard solution concept in assignment games, in these two settings. Our main result is an efficient algorithm for computing competitive equilibria in a setting with both imperfectly transferable utility and gross substitutes valuations. Our algorithm combines augmenting tree techniques from maximum matching and algorithms for matroid intersection. We also show that, in two mild generalizations of our model, computing a competitive equilibrium is NP-hard.",
+   "url": "https://doi.org/10.1287/opre.2024.1565",
+   "published": "2026-12-10",
+   "id": "c4d896d347ab",
+   "source": "opre",
+   "group": "math",
+   "first_seen": "2026-12-10"
+  },
+  "7374ff84453b": {
+   "doi": "10.1287/opre.2025.2572",
+   "title": "A Finite Time Analysis of Quantile Temporal Difference Algorithm for Distributional Reinforcement Learning",
+   "authors": [
+    "Lan Wang"
+   ],
+   "abstract": "Quantile temporal difference (QTD) learning estimates return quantiles under a fixed policy, providing a distributional view of performance. We present a finite-time analysis of QTD covering both synchronous sampling from a generative model and asynchronous sampling along a single Markovian trajectory. We formulate QTD as a nonlinear stochastic approximation to a quantile Bellman equation. Under an interior growth condition on the return cumulative distribution functions, we show that the synchronous population update is a strict descent direction for the supremum-norm error whenever this error exceeds an explicit threshold. For asynchronous updates along a single trajectory, we derive an expected Lyapunov drift bound under geometric mixing. By controlling excursions outside the return support, we bound the expected squared \\(\\ell_\\infty\\) error of the unprojected last iterate and translate this bound into a distributional guarantee. For a fixed model, when the interior CDF growth rate is uniformly bounded away from zero, \\(\\widetilde O(\\epsilon^{-2})\\) transitions suffice in either setting to achieve an expected maximum \\(1\\)-Wasserstein distance of at most \\(\\epsilon\\) across states.",
+   "url": "https://doi.org/10.1287/opre.2025.2572",
+   "published": "2026-12-10",
+   "id": "7374ff84453b",
+   "source": "opre",
+   "group": "math",
+   "first_seen": "2026-12-10"
+  },
+  "f960554f9ecd": {
+   "doi": "10.1287/opre.2024.1051",
+   "title": "Online Learning for Equilibrium Pricing in Markets under Incomplete Information",
+   "authors": [
+    "Haoyuan Sun",
+    "Devansh Jalota",
+    "Navid Azizan"
+   ],
+   "abstract": "The computation of equilibrium prices at which the supply of goods matches their demand typically relies on complete information on agents’ private attributes, e.g., suppliers’ cost functions, which are often unavailable in practice. Motivated by this practical consideration, we consider the problem of learning equilibrium prices over a horizon of $T$ periods in the incomplete information setting wherein a market operator seeks to satisfy the customer demand for a commodity (e.g., energy in electricity markets) by purchasing it from competing suppliers with cost functions unknown to the operator. We first consider the setting when suppliers’ cost functions are fixed and develop algorithms that, on three pertinent regret metrics, achieve a regret of $O(1)$ when the customer demand is constant over time, and $O(\\sqrt{T})$ when the demand varies over time. In the setting when suppliers’ cost functions vary over time, we demonstrate that, in general, no online algorithm can achieve sublinear regret on all three metrics. Thus, we consider an augmented setting wherein the operator has access to hints/contexts that reflect the variation in the cost functions and propose an algorithm with sublinear regret in this setting. Finally, we present numerical experiments that validate our results and discuss model extensions.",
+   "url": "https://doi.org/10.1287/opre.2024.1051",
+   "published": "2026-12-10",
+   "id": "f960554f9ecd",
+   "source": "opre",
+   "group": "math",
+   "first_seen": "2026-12-10"
+  },
+  "c32a7b5e973e": {
+   "doi": "10.1287/opre.2024.1065",
+   "title": "Robustness of Online Inventory Balancing to Inventory Shocks",
+   "authors": [
+    "Yiding Feng",
+    "Rad Niazadeh",
+    "Amin Saberi"
+   ],
+   "abstract": "In classic adversarial online resource allocation problems, such as matching, AdWords, or assortment planning, customers (demand) arrive online, while products (supply) are given offline with a fixed initial inventory. To ensure acceptable revenue guarantees given the uncertainty in future customer arrivals, the decision maker must balance consumption across different products. Motivated by this, the famous policy—inventory balancing (IB) is introduced and studied in the literature and has proved to be optimal or near-optimal competitive in almost all classic settings. However, an important feature that these classic models do not capture are various forms of possible \\emph{inventory shocks} on the supply side, which plays an important role in several real-world applications of online assortment and could significantly impact the revenue performance of the IB algorithm. Motivated by this paradigm, we introduce and study a new variant of online assortment planning with inventory shocks. Our model considers both adversarial exogenous shocks (where supply increases over time in unpredictable fashion) and allocation-coupled endogenous shocks (where an inventory reduction is triggered by the algorithms and is re-adjusted after a usage duration)—combination of which can cause non-monotonic inventory fluctuations. As our main result, we show the robustness of the inventory balancing strategy against inventory shocks and such fluctuations by designing a new family of optimal competitive IB-type algorithms, called Batched Inventory Balancing (BIB). We develop a novel randomized primal-dual method to bound the competitive ratio of our BIB algorithm against any feasible policy. We show that with the proper choice of a certain parameter, this competitive ratio is asymptotically optimal and converges to (1-1/e) as the initial inventories converge to infinity—in contrast to the original IB which no longer achieves the optimal competitive ratio in this new model. Moreover, we characterize BIB’s competitive ratio in its general form (parametric by the penalty function it uses) and show that it matches exactly the competitive ratio of IB in the special case without shocks. To this end, we use a refined analysis that reduces the dual construction to a combinatorial problem called the “interval assignment problem.” Our solution to this problem is algorithmic and might be of independent interest.",
+   "url": "https://doi.org/10.1287/opre.2024.1065",
+   "published": "2026-12-10",
+   "id": "c32a7b5e973e",
+   "source": "opre",
+   "group": "math",
+   "first_seen": "2026-12-10"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-10T08:55:35+00:00",
+   "checked": "2026-12-11T05:59:28+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-10T08:55:41+00:00",
+   "checked": "2026-12-11T05:59:32+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-10T08:55:49+00:00",
+   "checked": "2026-12-11T05:59:36+00:00",
    "new": 0,
    "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-10T08:55:55+00:00",
+   "checked": "2026-12-11T05:59:39+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-10T08:56:04+00:00",
+   "checked": "2026-12-11T05:59:45+00:00",
    "new": 0,
    "seen": 5
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-10T08:56:12+00:00",
+   "checked": "2026-12-11T05:59:48+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-10T08:56:20+00:00",
+   "checked": "2026-12-11T05:59:52+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-10T08:56:28+00:00",
+   "checked": "2026-12-11T05:59:55+00:00",
    "new": 0,
    "seen": 0
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-10T08:56:35+00:00",
+   "checked": "2026-12-11T06:00:00+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-10T08:56:44+00:00",
+   "checked": "2026-12-11T06:00:06+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-10T08:56:50+00:00",
+   "checked": "2026-12-11T06:00:11+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-10T08:56:58+00:00",
+   "checked": "2026-12-11T06:00:15+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-10T08:57:08+00:00",
+   "checked": "2026-12-11T06:00:19+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-10T08:57:17+00:00",
+   "checked": "2026-12-11T06:00:23+00:00",
    "new": 0,
    "seen": 21
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-10T08:57:28+00:00",
-   "new": 1,
+   "checked": "2026-12-11T06:00:28+00:00",
+   "new": 0,
    "seen": 83
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-10T08:57:36+00:00",
+   "checked": "2026-12-11T06:00:33+00:00",
    "new": 0,
    "seen": 2
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-10T08:57:47+00:00",
-   "new": 1,
+   "checked": "2026-12-11T06:00:36+00:00",
+   "new": 0,
    "seen": 2
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-10T08:57:56+00:00",
+   "checked": "2026-12-11T06:00:41+00:00",
    "new": 0,
    "seen": 2
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-10T08:58:04+00:00",
+   "checked": "2026-12-11T06:00:44+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-10T08:58:05+00:00",
+   "checked": "2026-12-11T06:00:46+00:00",
    "new": 0,
    "seen": 0
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-10T08:58:06+00:00",
-   "new": 3,
+   "checked": "2026-12-11T06:00:46+00:00",
+   "new": 1,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-10T08:58:13+00:00",
+   "checked": "2026-12-11T06:00:49+00:00",
    "new": 0,
    "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-10T08:58:14+00:00",
+   "checked": "2026-12-11T06:00:52+00:00",
    "new": 1,
-   "seen": 3
+   "seen": 4
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-10T08:58:15+00:00",
+   "checked": "2026-12-11T06:00:52+00:00",
    "new": 2,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-10T08:58:15+00:00",
-   "new": 1,
+   "checked": "2026-12-11T06:00:53+00:00",
+   "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-10T08:58:16+00:00",
-   "new": 0,
-   "seen": 34
+   "checked": "2026-12-11T06:00:53+00:00",
+   "new": 2,
+   "seen": 33
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-10T08:58:16+00:00",
-   "new": 0,
-   "seen": 37
+   "checked": "2026-12-11T06:00:53+00:00",
+   "new": 39,
+   "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-10T08:58:26+00:00",
-   "new": 18,
-   "seen": 68
+   "checked": "2026-12-11T06:00:58+00:00",
+   "new": 12,
+   "seen": 80
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-10T08:58:27+00:00",
-   "new": 4,
+   "checked": "2026-12-11T06:00:59+00:00",
+   "new": 6,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-10T08:58:33+00:00",
+   "checked": "2026-12-11T06:01:04+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-10T08:58:41+00:00",
+   "checked": "2026-12-11T06:01:08+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-10T08:58:48+00:00",
-   "new": 0,
-   "seen": 6
+   "checked": "2026-12-11T06:01:12+00:00",
+   "new": 4,
+   "seen": 10
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-10T08:58:55+00:00",
+   "checked": "2026-12-11T06:01:17+00:00",
    "new": 0,
    "seen": 6
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-10T08:59:03+00:00",
+   "checked": "2026-12-11T06:01:22+00:00",
    "new": 0,
    "seen": 1
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-10T08:59:04+00:00",
+   "checked": "2026-12-11T06:01:24+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-10T08:59:04+00:00"
+ "updated": "2026-12-11T06:01:24+00:00"
 }

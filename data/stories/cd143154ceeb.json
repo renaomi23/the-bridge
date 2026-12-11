@@ -1,0 +1,31 @@
+{
+ "id": "cd143154ceeb",
+ "role": "flagship",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1073/pnas.2620906123",
+  "title": "Global nonlinear thresholds and seasonal timing of urban vegetation cooling",
+  "authors": [
+   "Baoling Gui",
+   "Josep Peñuelas",
+   "James A. Voogt",
+   "Anshuman Bhardwaj",
+   "Lydia Sam",
+   "Xiaobo Yin",
+   "Dev Niyogi",
+   "J. Marshall Shepherd",
+   "Qihao Weng"
+  ],
+  "abstract": "Urban vegetation mitigates heat, but its cooling return may vary nonlinearly with greenness, climate background, and seasonal timing. Using multiyear satellite observations from 100 global cities, we trained a machine-learning model and systematically varied vegetation conditions within the fitted model to quantify the associated changes in daytime land surface temperature (LST). We find that daytime LST decreases with increasing vegetation level, but the marginal cooling capacity weakens across a broad transition range of enhanced vegetation index (EVI) ≈ 0.3 to 0.5. Cooling sensitivity is strongly climate-conditioned: hot, dry, and high shortwave radiation backgrounds approximately double the vegetation cooling response relative to humid or low-energy settings. Despite this potential, 70 to 85% of urban cores remain below the greenness levels associated with stronger cooling responses, suggesting substantial but uneven opportunity for targeted greening. EVI–LST lag diagnostics show that rapid daytime LST warming generally precedes rapid vegetation activation. Across the 99 cities with valid estimates, the year-balanced cross-city median lag was approximately −34.5 d. Model-based phenology-shift experiments suggest that advancing spring vegetation activity modestly reduces the 95th percentile of daytime LST and cumulative heat exposure in warm seasons, with effects approaching approximately 0.15 to 0.19 °C and 3 to 4 °C·d under larger timing shifts, while delaying the seasonal LST peak by several days. These results show that urban vegetation cooling depends on marginal greenness returns, atmospheric demand, and seasonal alignment, providing a basis for climate-sensitive greening strategies.",
+  "url": "https://doi.org/10.1073/pnas.2620906123",
+  "published": "2026-12-10",
+  "id": "cd143154ceeb",
+  "source": "pnas",
+  "group": "sci",
+  "first_seen": "2026-12-10"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-11",
+ "written_at": "2026-12-11T06:01:24+00:00"
+}
