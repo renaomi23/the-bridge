@@ -24785,7 +24785,7 @@
     "Xu Zheng",
     "Jiemei Yang"
    ],
-   "abstract": "",
+   "abstract": "Active crystal symmetry and phase control in relaxor ferroelectrics were achieved through mechanically assisted poling guided by thermodynamics and phase-field modeling. This approach yielded extraordinary piezoelectric coefficients (about 5000 and 11,700 picometers per volt at 24° and 54°C, respectively), together with approximately 65% optical transmittance in a classic relaxor ferroelectric, Pb(Mg1/3Nb2/3)O3-PbTiO3. Mechanical suppression of undesirable phases stabilized a reconstructed symmetry with highly ordered domains, as verified by multiple characterization techniques. The strategy was validated across several distinct ferroelectric systems. To demonstrate its practical utility, we fabricated a transparent, dual-modal, wearable sensor integrating continuous blood pressure monitoring through piezoelectricity with photoplethysmographic peripheral oxygen saturation detection, enabling high-fidelity physiological tracking.",
    "url": "https://www.science.org/doi/abs/10.1126/science.aeg6262?af=R",
    "published": "2026-12-10",
    "id": "3d8eb2518222",
@@ -26342,218 +26342,446 @@
    "source": "quanta",
    "group": "comm",
    "first_seen": "2026-12-11"
+  },
+  "974698af66b0": {
+   "doi": "10.1093/ej/ueag154",
+   "title": "Choosing What’s Familiar: Information Inequality in College Major Choices",
+   "authors": [
+    "Xinyao Qiu"
+   ],
+   "abstract": "I study disparities in college major choices across socioeconomic backgrounds and their implications for intergenerational mobility. Using administrative data from China’s centralised college application system, I document that students from low socioeconomic backgrounds are 3.13 percentage points (21.4%) more likely to choose majors that are familiar to them from high school, even though these majors have lower labour-market returns on average. I present evidence from a survey experiment and from spillovers among high school classmates that is consistent with unequal access to information contributing to this disparity. I also discuss alternative explanations.",
+   "url": "https://doi.org/10.1093/ej/ueag154",
+   "published": "2026-12-12",
+   "id": "974698af66b0",
+   "source": "ej",
+   "group": "econ",
+   "first_seen": "2026-12-12"
+  },
+  "a85907d8a1fd": {
+   "doi": "10.1016/j.jinteco.2026.104362",
+   "title": "Trading around geopolitics",
+   "authors": [
+    "Giancarlo Corsetti",
+    "Banu Demir",
+    "Beata Javorcik"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jinteco.2026.104362",
+   "published": "2026-12-01",
+   "id": "a85907d8a1fd",
+   "source": "jie",
+   "group": "econ",
+   "first_seen": "2026-12-12"
+  },
+  "ffbf9501bd8f": {
+   "doi": "",
+   "title": "DP22277 The Age of Unrealized Uncertainty",
+   "authors": [
+    "Francesco Bianchi",
+    "Sydney Ludvigson",
+    "Sai Ma",
+    "Bill Shu"
+   ],
+   "abstract": "Statistical uncertainty measures, estimated from realized forecast errors, are silent on how decision-makers perceive uncertainty. News-based measures, by contrast, are by construction measures of human perception. We document that, since the global financial crisis, news-based measures have increasingly diverged from statistical ones. Specifically, they have remained elevated when realized uncertainty is low, trended upward, and grown more right-skewed. We call this divergence \"unrealized uncertainty.\" To study this phenomenon, we specify and estimate a model of beliefs and find decision-makers have grown increasingly worried about economic adversity. We present evidence that unrealized uncertainty is priced in stock market fluctuations.",
+   "url": "https://cepr.org/publications/dp22277",
+   "published": "2026-12-12",
+   "id": "ffbf9501bd8f",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-12"
+  },
+  "0ddc04102ca2": {
+   "doi": "",
+   "title": "DP22278 Two Shades of Institutional Investors: Quants vs. Traditional",
+   "authors": [
+    "Ron Kaniel",
+    "Gideon Saar",
+    "Sheridan Titman",
+    "Pingle Wang"
+   ],
+   "abstract": "This paper distinguishes the trading behavior of quantitative and traditional institutional investors using a unique NYSE dataset. Quants exhibit positive-feedback trading, while traditional institutions are contrarian. Around earnings announcements, traditional institutions increase trading and reduce agreement, consistent with heterogeneous interpretations of private information, whereas quants reduce activity until new information is incorporated into their models. Traditional institutions also buy before high-uncertainty FOMC announcements, while quants reduce exposure afterward. Trading by quants and traditional institutions also predict returns. Specifically, heavy quant (traditional) trading predicts negative (positive) future returns. Moreover, crowded quant trading predicts return reversals, while uncrowded trading predicts continuation.",
+   "url": "https://cepr.org/publications/dp22278",
+   "published": "2026-12-12",
+   "id": "0ddc04102ca2",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-12"
+  },
+  "5c9f3c3a8e1f": {
+   "doi": "",
+   "title": "DP22276 Cities and Peers: How Governments Can(not) Lead Collective Effort Against Climate Change",
+   "authors": [
+    "Jakob Famulok",
+    "Michael Kosfeld",
+    "Christine Laudenbach"
+   ],
+   "abstract": "Mitigating climate change requires coordinated action by governments and individuals. In an experiment with a random sample of city residents drawn from the population register, we show that information about city-led climate initiatives crowds out incentivized donations to carbon offsetting among residents who expected little municipal engagement. Responses to information about peers differ significantly and point in the opposite direction. Our results suggest that cities, and governments more generally, may do better to turn the spotlight on their citizens rather than on themselves.",
+   "url": "https://cepr.org/publications/dp22276",
+   "published": "2026-12-12",
+   "id": "5c9f3c3a8e1f",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-12"
+  },
+  "172a7b64746c": {
+   "doi": "10.1038/s41467-026-79755-4",
+   "title": "Seeing through randomness with topological light",
+   "authors": [
+    "Cade Peters",
+    "Kelsey Everts",
+    "Tatjana Kleine",
+    "Pedro Ornelas",
+    "Andrew Forbes"
+   ],
+   "abstract": "Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-79755-4 Researchers show that optical topologies can transmit information through complex, random media that distort spatially varying amplitude, phase and polarization, without active correction, enabling robust information transfer for imaging, sensing and communication.",
+   "url": "https://www.nature.com/articles/s41467-026-79755-4",
+   "published": "2026-12-12",
+   "id": "172a7b64746c",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-12"
+  },
+  "42de503f3ba1": {
+   "doi": "10.1038/s41467-026-81062-x",
+   "title": "Author Correction: Hierarchical regulation of oxygen-sensing through coupled transducers in Arabidopsis thaliana",
+   "authors": [
+    "Isabel Manrique-Gil",
+    "Charlene Dambire",
+    "Susana Ubeda-Tomás",
+    "Gunjan Sharma",
+    "Mohamad Abbas",
+    "Cristina Sousa Correia",
+    "Andrea Bombana",
+    "Ranjan Swarup",
+    "Nicholas J. Mitchell",
+    "Neil J. Oldham",
+    "Michael J. Holdsworth"
+   ],
+   "abstract": "Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-81062-x Author Correction: Hierarchical regulation of oxygen-sensing through coupled transducers in Arabidopsis thaliana",
+   "url": "https://www.nature.com/articles/s41467-026-81062-x",
+   "published": "2026-12-12",
+   "id": "42de503f3ba1",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-12"
+  },
+  "d743b9194fe0": {
+   "doi": "10.1038/s41467-026-79757-2",
+   "title": "Tip-sample junction states govern atomic-resolution contrast formation in conductive AFM of graphite",
+   "authors": [
+    "Yeongyu Kim",
+    "Seungbum Hong"
+   ],
+   "abstract": "Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-79757-2 Contrast in atomic force microscopy images arises from the contact between the tip and the sample surface. Here, the authors show that the atomic current contrast of graphite reflects a junction-dependent redistribution of atomic conductance, rather than simple image blurring.",
+   "url": "https://www.nature.com/articles/s41467-026-79757-2",
+   "published": "2026-12-12",
+   "id": "d743b9194fe0",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-12"
+  },
+  "b3ff291a8500": {
+   "doi": "10.1038/s41467-026-80267-4",
+   "title": "A spatially organized dual-metal catalyst enables efficient and long-lived H 2 -driven enzymatic hydrogenation",
+   "authors": [
+    "Chaosheng Peng",
+    "Heyi Fan",
+    "Yifei Zhang"
+   ],
+   "abstract": "Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-80267-4 Efficient NAD(P)H recycling is essential for diverse enzymatic reductive transformations, but conventional approaches often rely on costly sacrificial substrates, generate undesired byproducts, or are difficult to scale-up. Here, the authors report a rationally designed covalent organic framework catalyst spatially incorporating platinum nanoparticles and a rhodium complex that efficiently regenerate NAD(P)H under mild conditions using H2",
+   "url": "https://www.nature.com/articles/s41467-026-80267-4",
+   "published": "2026-12-12",
+   "id": "b3ff291a8500",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-12"
+  },
+  "987c4257ccad": {
+   "doi": "10.1038/s41467-026-79960-1",
+   "title": "Leveraging lignocellulosic biomass as photocatalysts to promote plant photosynthesis",
+   "authors": [
+    "Mohamed H. Shaker",
+    "Xiao Liu",
+    "Hairong Gao",
+    "Heba Hassan",
+    "Chenwei Zhang",
+    "Yizhong Lei",
+    "Hongwei Lei",
+    "Zuojun Tan",
+    "Guangsheng Zhou",
+    "Song Wei",
+    "Xin Wang",
+    "Qiang Li"
+   ],
+   "abstract": "Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-79960-1 Existing carbon- and metal-based nanomaterials can improve plant light utilization but often cause ROS accumulation, disrupt nutrient uptake, and pose environmental risks. Here, the authors address these limitations by using lignin nanoparticles derived from crop straw and wood as photocatalysts to enhance photosynthesis.",
+   "url": "https://www.nature.com/articles/s41467-026-79960-1",
+   "published": "2026-12-12",
+   "id": "987c4257ccad",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-12"
+  },
+  "33520550902a": {
+   "doi": "10.1038/s41467-026-79583-6",
+   "title": "GigaHeart: a cardiac-specific CT foundation model for heart sizing",
+   "authors": [
+    "Hanwen Xu",
+    "Addie Woicik",
+    "Sanaz Asadian",
+    "Junbo Shen",
+    "Zhengyan Zhang",
+    "Ali Nabipoor",
+    "J. Peter Musi",
+    "Jeffrey Keenan",
+    "Maziar Khorsandi",
+    "Bassel Al-Alao",
+    "Ioannis Dimarakis",
+    "Hamid Chalian"
+   ],
+   "abstract": "Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-79583-6 Researchers developed a chest CT foundation model called Gigaheart, which achieves the best performance on multiple classification tasks and finetuned it for heart transplant size matching.",
+   "url": "https://www.nature.com/articles/s41467-026-79583-6",
+   "published": "2026-12-12",
+   "id": "33520550902a",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-12"
+  },
+  "1eecf6e0287d": {
+   "doi": "10.1038/s41467-026-80319-9",
+   "title": "Akkermansia muciniphila extracellular vesicles protect mice with depleted microbiota from Salmonella Enteritidis via RARα activation",
+   "authors": [
+    "Wei Rao",
+    "Xingrui Xu",
+    "Tenglong Miao",
+    "Zhenzhen Ning",
+    "Chongyang Lyu",
+    "Boyuan Wang",
+    "Yongjin Dai",
+    "Junsheng Sheng",
+    "Xinqi Yang",
+    "Duomin Li",
+    "Wanling Li",
+    "Yang Dong"
+   ],
+   "abstract": "Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-80319-9 Akkermansia muciniphilaextracellular vesicles enhance retinoic acid–RARα signaling to preserve the gut barrier and restore immune balance, protecting both conventional and microbiota-depleted mice from Salmonella Enteritidis infection.",
+   "url": "https://www.nature.com/articles/s41467-026-80319-9",
+   "published": "2026-12-12",
+   "id": "1eecf6e0287d",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-12"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-12T01:40:52+00:00",
+   "checked": "2026-12-12T19:52:26+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-12T01:41:01+00:00",
+   "checked": "2026-12-12T19:52:32+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-12T01:41:10+00:00",
-   "new": 1,
+   "checked": "2026-12-12T19:52:35+00:00",
+   "new": 0,
    "seen": 1
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-12T01:41:17+00:00",
-   "new": 1,
+   "checked": "2026-12-12T19:52:39+00:00",
+   "new": 0,
    "seen": 1
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-12T01:41:24+00:00",
+   "checked": "2026-12-12T19:52:43+00:00",
    "new": 0,
-   "seen": 5
+   "seen": 4
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-12T01:41:32+00:00",
+   "checked": "2026-12-12T19:52:47+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-12T01:41:39+00:00",
+   "checked": "2026-12-12T19:52:51+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-12T01:41:46+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-12T19:52:54+00:00",
+   "new": 1,
+   "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-12T01:41:56+00:00",
+   "checked": "2026-12-12T19:52:58+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-12T01:42:07+00:00",
+   "checked": "2026-12-12T19:53:02+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-12T01:42:18+00:00",
+   "checked": "2026-12-12T19:53:06+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-12T01:42:28+00:00",
+   "checked": "2026-12-12T19:53:10+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-12T01:42:37+00:00",
+   "checked": "2026-12-12T19:53:13+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-12T01:42:44+00:00",
+   "checked": "2026-12-12T19:53:18+00:00",
    "new": 0,
    "seen": 23
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-12T01:42:54+00:00",
-   "new": 1,
-   "seen": 85
+   "checked": "2026-12-12T19:53:22+00:00",
+   "new": 0,
+   "seen": 84
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-12T01:43:03+00:00",
+   "checked": "2026-12-12T19:53:26+00:00",
    "new": 0,
-   "seen": 2
+   "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-12T01:43:13+00:00",
+   "checked": "2026-12-12T19:53:30+00:00",
    "new": 0,
    "seen": 2
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-12T01:43:24+00:00",
-   "new": 0,
-   "seen": 2
+   "checked": "2026-12-12T19:53:34+00:00",
+   "new": 1,
+   "seen": 3
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-12T01:43:35+00:00",
+   "checked": "2026-12-12T19:53:38+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": false,
-   "checked": "2026-12-12T01:44:44+00:00",
-   "error": "HTTP Error 504: Target not responding"
+   "checked": "2026-12-12T19:56:50+00:00",
+   "error": "<urlopen error timed out>"
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-12T01:44:45+00:00",
-   "new": 5,
+   "checked": "2026-12-12T19:56:51+00:00",
+   "new": 3,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-12T01:44:51+00:00",
-   "new": 5,
+   "checked": "2026-12-12T19:56:55+00:00",
+   "new": 0,
    "seen": 5
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-12T01:44:52+00:00",
-   "new": 2,
-   "seen": 6
+   "checked": "2026-12-12T19:56:57+00:00",
+   "new": 0,
+   "seen": 5
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-12T01:44:52+00:00",
-   "new": 3,
+   "checked": "2026-12-12T19:56:58+00:00",
+   "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-12T01:44:53+00:00",
-   "new": 2,
+   "checked": "2026-12-12T19:56:58+00:00",
+   "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-12T01:44:53+00:00",
-   "new": 1,
+   "checked": "2026-12-12T19:56:58+00:00",
+   "new": 0,
    "seen": 33
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-12T01:44:54+00:00",
+   "checked": "2026-12-12T19:56:59+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-12T01:45:04+00:00",
-   "new": 9,
-   "seen": 89
+   "checked": "2026-12-12T19:57:03+00:00",
+   "new": 0,
+   "seen": 58
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-12T01:45:06+00:00",
-   "new": 8,
+   "checked": "2026-12-12T19:57:05+00:00",
+   "new": 7,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-12T01:45:16+00:00",
+   "checked": "2026-12-12T19:57:09+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-12T01:45:23+00:00",
+   "checked": "2026-12-12T19:57:13+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-12T01:45:33+00:00",
-   "new": 2,
-   "seen": 12
+   "checked": "2026-12-12T19:57:17+00:00",
+   "new": 0,
+   "seen": 7
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-12T01:45:43+00:00",
+   "checked": "2026-12-12T19:57:21+00:00",
    "new": 0,
-   "seen": 6
+   "seen": 3
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-12T01:45:54+00:00",
+   "checked": "2026-12-12T19:57:25+00:00",
    "new": 0,
-   "seen": 1
+   "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-12T01:45:56+00:00",
-   "new": 1,
+   "checked": "2026-12-12T19:57:26+00:00",
+   "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-12T01:45:56+00:00"
+ "updated": "2026-12-12T19:57:27+00:00"
 }

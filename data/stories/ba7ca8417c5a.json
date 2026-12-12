@@ -1,0 +1,25 @@
+{
+ "id": "ba7ca8417c5a",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1073/pnas.2623677123",
+  "title": "Wind farms as sensor arrays of turbulent boundary layer spatiotemporal flow structure",
+  "authors": [
+   "Manuel Ayala",
+   "Dennice F. Gayme",
+   "Charles Meneveau"
+  ],
+  "abstract": "Temporal fluctuations in wind-farm power arise from interactions between atmospheric turbulence, turbine response, and array geometry. These fluctuations affect turbine loading, farm-level power quality, and ancillary-service requirements, yet their accurate prediction remains challenging. Here, we develop an analytical framework for predicting the temporal spectrum of wind-farm power fluctuations and evaluate it against large-eddy simulations of a wind farm operating within a conventionally neutral atmospheric boundary layer. The framework combines three established elements of turbulent boundary-layer physics: a spatiotemporal turbulence spectrum that accounts for mean advection and random sweeping by large eddies; a top-down model of the fully developed wind-farm boundary layer that provides the required mean-flow and turbulence scales; and a spatial sampling kernel that represents turbine locations and finite rotor extent, also capturing vertical filtering of turbulent fluctuations across the rotor. Using only atmospheric, turbine, and layout parameters, the model accurately predicts the aggregate power spectrum as measured from high-fidelity, large-eddy-simulation data of flow over a wind farm in flat terrain. The model reproduces peaks associated with advection between turbine rows, the attenuation of inertial-range fluctuations by rotor averaging, and spectra for multiple turbine arrangements, including staggered and randomly selected clusters. The framework also clarifies how convection velocity, turbulence intensity, rotor size, and turbine spacing independently control spectral peak locations, amplitudes, and broadening across conditions. These results show that established fluid-dynamic theory can provide fully a priori predictions of wind-farm power variability and may support improved wind-farm design, grid integration, and assessment of balancing, and maintenance requirements.",
+  "url": "https://doi.org/10.1073/pnas.2623677123",
+  "published": "2026-12-11",
+  "id": "ba7ca8417c5a",
+  "source": "pnas",
+  "group": "sci",
+  "first_seen": "2026-12-11"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-12",
+ "written_at": "2026-12-12T19:57:27+00:00"
+}

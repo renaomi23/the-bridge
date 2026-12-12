@@ -1,0 +1,23 @@
+{
+ "id": "974698af66b0",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1093/ej/ueag154",
+  "title": "Choosing What’s Familiar: Information Inequality in College Major Choices",
+  "authors": [
+   "Xinyao Qiu"
+  ],
+  "abstract": "I study disparities in college major choices across socioeconomic backgrounds and their implications for intergenerational mobility. Using administrative data from China’s centralised college application system, I document that students from low socioeconomic backgrounds are 3.13 percentage points (21.4%) more likely to choose majors that are familiar to them from high school, even though these majors have lower labour-market returns on average. I present evidence from a survey experiment and from spillovers among high school classmates that is consistent with unequal access to information contributing to this disparity. I also discuss alternative explanations.",
+  "url": "https://doi.org/10.1093/ej/ueag154",
+  "published": "2026-12-12",
+  "id": "974698af66b0",
+  "source": "ej",
+  "group": "econ",
+  "first_seen": "2026-12-12"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-12",
+ "written_at": "2026-12-12T19:57:27+00:00"
+}
