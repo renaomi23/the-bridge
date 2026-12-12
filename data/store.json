@@ -25597,219 +25597,963 @@
    "source": "opre",
    "group": "math",
    "first_seen": "2026-12-10"
+  },
+  "0b481ee3e122": {
+   "doi": "10.1086/743916",
+   "title": "Strategic Wishful Thinking: Implications for Forecasts",
+   "authors": [
+    "Snehal Banerjee",
+    "Jesse Davis",
+    "Naveen Gondhi"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1086/743916",
+   "published": "2026-12-11",
+   "id": "0b481ee3e122",
+   "source": "jpe",
+   "group": "econ",
+   "first_seen": "2026-12-11"
+  },
+  "503c40204aa3": {
+   "doi": "10.1093/qje/qjag063",
+   "title": "The Impact of Secondary School Subsidies on Skills, Education, and Labor Market Outcomes: Experimental Evidence from Ghana",
+   "authors": [
+    "Esther Duflo",
+    "Pascaline Dupas",
+    "Michael Kremer"
+   ],
+   "abstract": "In 2008, we randomly awarded scholarships to a third of approximately 2,000 Ghanaian youths who qualified for secondary school but could not afford enrollment. Drawing on 15 years of follow-up data, we examine effects on education, skills, and labor market outcomes. Scholarships increased the probability of secondary school graduation from 45% to 73%, added 1.3 years of schooling, improved knowledge and skills, and raised the probability of tertiary enrollment from 18% to 25%. Labor market entry was slow as secondary school graduates repeatedly sought tertiary admission. By 2023, labor market participation was high, scholarship recipients were more likely to work for a wage, more likely to hold a public sector job (12.6% vs. 8.7% in the control group), and earned 11% more overall. The implied return to education is similar to the ordinary least squares estimate for one extra year of schooling in the control group (10%), though the experimental estimate is noisier. Effects on secondary attainment, skills, and self-employment are similar for men and women, but impacts on tertiary education and public-sector employment are significantly larger for women. Impacts on well-being diverge sharply: relative to the control group, life satisfaction is significantly higher among women who won a scholarship but lower among men.",
+   "url": "https://doi.org/10.1093/qje/qjag063",
+   "published": "2026-12-11",
+   "id": "503c40204aa3",
+   "source": "qje",
+   "group": "econ",
+   "first_seen": "2026-12-11"
+  },
+  "fe6734b8a9be": {
+   "doi": "10.1016/j.jdeveco.2026.103983",
+   "title": "Decentralisation, political inclusion, and healthcare utilisation: Evidence from India’s PESA reform",
+   "authors": [
+    "Bharti Nandwani",
+    "Ishita Varma"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.103983",
+   "published": "2026-12-01",
+   "id": "fe6734b8a9be",
+   "source": "jde",
+   "group": "econ",
+   "first_seen": "2026-12-11"
+  },
+  "8b2e6c828c3b": {
+   "doi": "",
+   "title": "DP22273 The Macroeconomic Effects of a Crypto Winter",
+   "authors": [
+    "Francesco Bianchi",
+    "Guillermo Ordoñez",
+    "David Rappoport"
+   ],
+   "abstract": "The cryptocurrency market reached $4.31 trillion in total market capitalization in October 2025, about 14 percent of US GDP, and by December 2026 Bitcoin had lost almost 70 percent of its peak value. We quantify the macroeconomic impact of a 70 percent decline in the price of Bitcoin and the accompanying crypto winter through three channels: direct wealth effects on household consumption and firms’ capital expenditures; financial spillovers that tighten credit supply and depress consumption and investment further; and a macroeconomic multiplier that amplifies the aggregate demand shortfall. Our baseline estimate is a GDP decline of $76 billion per year (0.25 percent of GDP). A two-tier reverse stress test finds that the ecosystem must reach approximately $17 trillion before the output cost of a 70 percent decline reaches 1 percent of GDP, and $33 trillion before it reaches 2 percent of GDP. Ownership diffusion of crypto assets amplifies the direct impact on consumption and reduces these thresholds, whereas Fed liquidity support to ease funding pressures from large crypto deposit withdrawals attenuates the financial spillover and raises them.",
+   "url": "https://cepr.org/publications/dp22273",
+   "published": "2026-12-11",
+   "id": "8b2e6c828c3b",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-11"
+  },
+  "39643b267813": {
+   "doi": "",
+   "title": "DP22274 Empire Building, Wages and Output",
+   "authors": [
+    "Francesco Caselli"
+   ],
+   "abstract": "When managers derive non-pecuniary benefits from firm size (empire building), wages are higher than when managers only care about profits. When managers are residual claimants to the entirety of firm profits, empire building always weakly reduces output by (i) distorting the allocation of workers to managers with different talent, and (ii) distorting the occupational choice between being a manager and a worker. However the decline in output is second order for small amounts of empire building. When managers share profits with external owners, empire building can increase output, because the occupational choice is distorted in the absence of empire building. However, numerical experiments for plausible sets of parameter values always find minimal quantitative impacts on output, while wage effects are large. Therefore, at a macroeconomic level empire building is largely a distributional phenomenon rather than an allocative one.",
+   "url": "https://cepr.org/publications/dp22274",
+   "published": "2026-12-11",
+   "id": "39643b267813",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-11"
+  },
+  "673b6b7ff9c2": {
+   "doi": "",
+   "title": "DP22271 Inflation Volatility and Forecast Passthrough",
+   "authors": [
+    "Isaac Baley",
+    "Javier Turen",
+    "Felipe Bordini"
+   ],
+   "abstract": "How does inflation volatility change what professional forecasters believe and when they revise their reported forecasts? Using professional forecasts of US inflation, we document more frequent and larger forecast revisions, larger forecast errors, and greater disagreement during volatile periods. Our estimates point to stronger pass-through of monetary policy and oil shocks to reported forecasts in volatile years, with the clearest evidence for oil supply surprises. We interpret these facts with a forecasting model in which the current inflation state is observed, forecasters hold heterogeneous house views, and changing a reported forecast entails a fixed cost. In the calibrated model, reports incorporate about 70% of the immediate desired forecast response to realized inflation news in tranquil states and 88% in volatile states. The results highlight how reporting decisions affect the timing and state dependence of measured expectations.",
+   "url": "https://cepr.org/publications/dp22271",
+   "published": "2026-12-11",
+   "id": "673b6b7ff9c2",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-11"
+  },
+  "af3c81d9d9e2": {
+   "doi": "",
+   "title": "DP22272 Stablecoin 101",
+   "authors": [
+    "Gianluca Benigno",
+    "Boris Hofmann"
+   ],
+   "abstract": "When a dollar becomes a stablecoin, it does not vanish: it lands on some balance sheet, and which one depends on what the issuer is allowed to hold against the token. In this paper we follow the issuance of one stablecoin through the balance sheets of households, banks, dealers, money-market funds, the treasury, and the central bank under the regulatory frameworks of the United States, the European Union, and the United Kingdom. Four results follow. First, regulation decides who absorbs stablecoin growth, because the asset the issuer must hold against the token determines whose balance sheet the user's dollar ends up on. When that asset is a Treasury bill, issuance leaves the monetary base, the stock of government debt, and total bank deposits unchanged; its only effect is to move a bill from an investor who would sell it if its yield fell to an issuer that must hold it regardless. Second, the issuer's bill purchase need not add to the demand for bills. Two things offset it: bills the buyer sold to raise the cash, and bills the treasury issues in response. The sum of the two per dollar issued, a single offset ratio, is all that is needed to measure the net pressure on the bill market, and that ratio reaches one, so that the market feels nothing, when the cash comes from a money-market fund that sells bills or from a foreign central bank that sells its reserves. Third, foreign demand for dollar stablecoins falls unevenly on the two countries: when the user's own central bank supplies the dollars, deposits in the user country shrink, the central bank forgoes reserve income, and US deposits are unchanged; when private intermediaries supply them, user-country deposits survive, US deposits can rise, and no public body loses an identifiable income. Fourth, when stablecoins replace banknotes, the public sector loses the interest on whatever liability replaces the note, so backing by unremunerated central-bank deposits removes that cost in proportion to its share. The choice of regulatory regime is, in substance, a choice of macroeconomic incidence.",
+   "url": "https://cepr.org/publications/dp22272",
+   "published": "2026-12-11",
+   "id": "af3c81d9d9e2",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-11"
+  },
+  "ecb95080741c": {
+   "doi": "",
+   "title": "DP22275 Shifting Influence? China and the 2025 U.S. Aid Retrenchment",
+   "authors": [
+    "Andreas Fuchs",
+    "Valentin Lang",
+    "Andrea Presbitero",
+    "Johannes Rosenbusch"
+   ],
+   "abstract": "When a hegemon withdraws, how does its main rival react? We study the 2025 suspension of most U.S. foreign aid to examine whether China filled the void. Using high-frequency customs data and a difference-in-differences design, we find no increase in Chinese aid to countries more exposed to the U.S. withdrawal. The null is precisely estimated: each dollar of pre-shock U.S. aid is associated with at most 1.2 cents of additional Chinese aid. Yet this aggregate null masks selective reallocation toward exposed recipients where China had a meaningful, though smaller, presence alongside the United States, consistent with strategic competition for influence.",
+   "url": "https://cepr.org/publications/dp22275",
+   "published": "2026-12-11",
+   "id": "ecb95080741c",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-11"
+  },
+  "94e9948e89f2": {
+   "doi": "10.5089/9798229068307.001",
+   "title": "Managing the Macroeconomic Implications of the Energy Transition in the Caribbean",
+   "authors": [
+    "Camilo Tovar Mora",
+    "Peter Nagle",
+    "Hou Wang",
+    "Christoph Duenwald"
+   ],
+   "abstract": "Many Caribbean economies rely heavily on costly and volatile oil imports, which can lead to macroeconomic imbalances and vulnerabilities. These challenges are further compounded by aging and inefficient energy infrastructure. This paper examines the macroeconomic implications of transitioning to renewable energy while using existing infrastructure more efficiently. Drawing together evidence across Caribbean economies, the paper provides a regional perspective and highlights how structural differences, particularly between energy-importing and energy-exporting countries, shape the opportunities and challenges associated with the energy transition. The energy transition offers a pathway to reduce vulnerabilities, enhance energy security, and improve competitiveness. For Caribbean energy exporters, the transition poses a distinct set of risks and opportunities that must be managed. The paper also discusses how this shift affects growth, fiscal sustainability, external balances, and labor markets, and highlights the role of macroeconomic frameworks, the private sector, and international support in fostering more resilient and efficient Caribbean economies.",
+   "url": "https://doi.org/10.5089/9798229068307.001",
+   "published": "2026-12-01",
+   "id": "94e9948e89f2",
+   "source": "imfwp",
+   "group": "wp",
+   "first_seen": "2026-12-11"
+  },
+  "e917069ee87f": {
+   "doi": "10.5089/9798229068697.001",
+   "title": "A Distributional View of Uncovered Interest Parity",
+   "authors": [
+    "Mouhamadou Sy",
+    "Hamid Tabarraei"
+   ],
+   "abstract": "Using a panel of 21 advanced and emerging market economies, we show that larger 3-month interbank rate differentials with Japan or the United States are associated with greater bilateral exchange rate volatility, higher kurtosis, and more negative skewness. A simple two-state theoretical model explains these patterns by linking interest differentials to the risk of unusually large exchange rate movements. Panel quantile regressions indicate that wider interest rate differentials have a modest effect on typical exchange rate changes but a much larger effect on sharp depreciations in the upper tail. These findings suggest that exchange rate adjustments vary substantially across the conditional distribution, helping reconcile the forward premium puzzle with uncovered interest parity.",
+   "url": "https://doi.org/10.5089/9798229068697.001",
+   "published": "2026-12-01",
+   "id": "e917069ee87f",
+   "source": "imfwp",
+   "group": "wp",
+   "first_seen": "2026-12-11"
+  },
+  "b9f03cc40fcb": {
+   "doi": "10.5089/9798229068536.001",
+   "title": "Combining Traditional and Machine-Learning Models in a Data-Rich Environment for GDP Nowcasting",
+   "authors": [
+    "Adina Popescu",
+    "Chan Kim",
+    "Iyke Maduako"
+   ],
+   "abstract": "This paper develops a modular, replicable mixed-frequency framework for nowcasting GDP in data-constrained small open economies, applied to North Macedonia. The hybrid approach extracts factors from about 60 domestic, external, and satellite indicators and feeds them into twelve econometric and machine-learning models. A small number of factors suffices, as parsimony outperforms complexity in short samples. Relative performance is regime-dependent: bridge and Beta-MIDAS models track the pandemic shock most closely, whereas machine-learning models perform better in the more stable post-2021 recovery. Satellite indicators improve machine-learning nowcasts early in the quarter, when conventional data are scarce, but add little once contemporaneous macroeconomic information becomes available.",
+   "url": "https://doi.org/10.5089/9798229068536.001",
+   "published": "2026-12-01",
+   "id": "b9f03cc40fcb",
+   "source": "imfwp",
+   "group": "wp",
+   "first_seen": "2026-12-11"
+  },
+  "01bbc74a3808": {
+   "doi": "10.5089/9798229068093.001",
+   "title": "A Crisis of Trust? Systemic Banking Crises, Trust in Banks, and Participation in the Financial System",
+   "authors": [
+    "Nicolas Magud",
+    "Samuel Pienknagura"
+   ],
+   "abstract": "In the context of the literature on lived experiences, using individual-level survey data for a large number of advanced economies and emerging markets and developing economies, we show that cohorts with higher exposure to banking crises express more mistrust in banks. This link is stronger for low income individuals, those with left-leaning political views, and when banking crises hit individuals in the latter part of their working-age. Exchange rate depreciation, sudden stops, and limited fiscal space amplify the legacy of banking crises, while higher international reserves, better institutions, more developed democracies, financial stability, stronger deposit insurance mechanisms, and strong banking regulation dampen it. Importantly, we show that, through their effect on mistrust, past banking crises can affect individuals' decisions to participate in the banking sector. Further, we show that bank mistrust can exacerbate deposit dollarization at the aggregate level. This highlights the role past experiences play in shaping in contemporaneous financial decisions.",
+   "url": "https://doi.org/10.5089/9798229068093.001",
+   "published": "2026-12-01",
+   "id": "01bbc74a3808",
+   "source": "imfwp",
+   "group": "wp",
+   "first_seen": "2026-12-11"
+  },
+  "5c1cb78da718": {
+   "doi": "10.5089/9798229068581.001",
+   "title": "Unpacking Macroeconomic Impacts of Climate Events and Monetary Policy Implications in the Philippines",
+   "authors": [
+    "Jean Christine Armas",
+    "Margaux MacDonald",
+    "Nicholas Ari Sander",
+    "Jeongwon Son",
+    "Sihwan Yang"
+   ],
+   "abstract": "The Philippines’ high exposure to natural disasters makes climate change a structural macroeconomic risk. Using a combination of local projections method and the IMF’s Global Dynamic Network (GDN) model, our study provides evidence that the occurrence of multiple, consecutive, and most intense typhoons within a year can become macro-critical. The results show that typhoon shocks reduce aggregate output and raise inflation through food price pressures and supply chain disruptions. These findings present important implications for monetary policy, highlighting the need for a careful balance between anchoring inflation expectations and supporting post-disaster economic recovery.",
+   "url": "https://doi.org/10.5089/9798229068581.001",
+   "published": "2026-12-01",
+   "id": "5c1cb78da718",
+   "source": "imfwp",
+   "group": "wp",
+   "first_seen": "2026-12-11"
+  },
+  "1425817d4f87": {
+   "doi": "",
+   "title": "What's in a Name ? Implications of Extensive Margin Mismeasurement in International Trade",
+   "authors": [],
+   "abstract": "The proliferation of firm-level and firm-to-firm microdata has transformed the empirical study of international trade. Commercial trade data platforms, now widely used in academic and policy research, assign firm identifiers through proprietary name-matching algorithms. This paper shows that these identifiers often assign several identifiers to one firm, so that the same firm is not tracked consistently across transactions and over time. The paper builds alternative identifiers from the firm names alone, combining record-linkage methods with open-weight language models: similarity measures select candidate pairs of names, a language model judges each pair, and a grouping rule combines the judgments into firms. The identifiers are validated against pairs of names checked by hand, administrative tax identifiers, and customs-agency data. Relative to these alternative identifiers, platform identifiers yield more exporters and importers, smaller average firm size, lower concentration of trade among firms, and higher rates of entry into and exit from international markets. Firm-to-firm trade networks built with platform identifiers appear more fragmented and more volatile. These differences matter for measuring the firm-level dynamics of international trade and the structure of cross-border buyer-supplier relationships. The findings show the importance of accurate identification of firms in trade data.",
+   "url": "http://documents.worldbank.org/curated/en/099011212112639179",
+   "published": "2026-12-11",
+   "id": "1425817d4f87",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-11"
+  },
+  "8c7e9772c099": {
+   "doi": "",
+   "title": "Does Typhoon Exposure Build Stronger Housing ? Two Decades of Typhoon Exposure, Poverty, and Governance in the Philippines",
+   "authors": [],
+   "abstract": "Build Back Better assumes that repeated disasters lead to stronger housing and reduce future damage. This paper tests this assumption in the Philippines using a municipal panel linking five census waves (2000–20) with modeled typhoon wind exposure, small-area poverty estimates, two measures of local government capacity, and housing damage records for 57 typhoon events. The findings show that this process occurs only partly and is constrained by poverty. Typhoon exposure is followed by improvements in housing materials, but the timing and extent differ between roofs and walls. Roofs are upgraded relatively quickly and across municipalities, whereas improvements in walls appear three to five years after exposure and become smaller as poverty rises. Stronger materials also reduce the increase in damage associated with higher wind speeds, but this protection is weaker in poorer municipalities and does not eliminate damage. Even at full adoption, a 10 percent increase in peak gust raises the damage rate by 0.66 percentage points with strong walls and 2.26 percentage points with strong roofs, with the weaker roof protection largely associated with galvanized iron sheet. Poorer municipalities therefore experience both smaller improvements in the more protective wall materials and weaker protection from the stronger materials they adopt. Fiscal capacity is difficult to distinguish from poverty, while higher administrative quality is associated with greater protection from stronger roofs. Post-typhoon housing support should therefore target poor households while improving construction quality, combining inspection-linked grants with affordable finance and practical measures such as stronger roof fastening, supported by stronger local construction oversight.",
+   "url": "http://documents.worldbank.org/curated/en/099952412112629528",
+   "published": "2026-12-11",
+   "id": "8c7e9772c099",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-11"
+  },
+  "57a5752b8bf5": {
+   "doi": "",
+   "title": "Forecaster networks and the inflation expectations central banks read",
+   "authors": [
+    "Francesco Grigoli",
+    "Bertrand Gruss"
+   ],
+   "abstract": "Conflicts move inflation expectations in countries far from the fighting. This column shows that how central banks read those expectations in their professional-forecaster consensus depends on who produces it. Across eight conflict episodes between 2014 and 2026, forecasters who already cover the conflict country revise their inflation forecasts for other countries by 0.2 to 0.3 percentage points less than forecasters who do not. Because coverage of any given conflict country is thin and unevenly distributed, the consensus can inherit an upward bias after such episodes, largest where bilateral exposure is high and coverage is thinnest. Taken at face value, it would point to more tightening than the underlying shock warrants.",
+   "url": "https://cepr.org/voxeu/columns/forecaster-networks-and-inflation-expectations-central-banks-read",
+   "published": "2026-12-12",
+   "id": "57a5752b8bf5",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-11"
+  },
+  "94899371107f": {
+   "doi": "",
+   "title": "The effects of commodity price shocks and cycles on fiscal policy in commodity exporters",
+   "authors": [
+    "Francisco Arroyo Marioli",
+    "Bram Gootjes",
+    "Garima Vasishtha"
+   ],
+   "abstract": "Commodity prices have become more volatile, and around two-thirds of emerging market and developing economies depend on fiscal revenue from commodity exports. This column analyses how fiscal policy responds to global commodity price swings. A 1% rise in commodity prices increases government revenues by about 0.3% in the same year, while spending catches up over five years, turning fiscal policy procyclical. Sovereign wealth funds and fiscal rules help restrain spending over longer commodity cycles but do less to stop governments spending windfalls after short-lived price shocks. Fiscal frameworks need to be better designed and more strongly enforced.",
+   "url": "https://cepr.org/voxeu/columns/effects-commodity-price-shocks-and-cycles-fiscal-policy-commodity-exporters",
+   "published": "2026-12-12",
+   "id": "94899371107f",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-11"
+  },
+  "015057a0e661": {
+   "doi": "",
+   "title": "The Europe We Want",
+   "authors": [],
+   "abstract": "Nobody gets into a modern car without typing in a destination. Yet Europe, says Beatrice Weder di Mauro, often travels by deciding at every corner whether left or right looks better. Weder di Mauro (CEPR, Geneva Graduate Institute) is one of four conveners of CEPR's Europe 2050 project, with Olivier Blanchard, Pascal Lamy and Enrico Letta. Their new white paper, The Europe We Want 2050, draws on 60 contributions, starts at the destination instead. Much of the plan to get there already exists, she tells Tim Phillips - but to implement it, Europe needs to become a different type of animal. The first of five VoxTalks Economics episodes on Europe 2050, recorded at the CEPR Annual Symposium in Paris.",
+   "url": "https://cepr.org/multimedia/europe-we-want",
+   "published": "2026-12-11",
+   "id": "015057a0e661",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-11"
+  },
+  "c386c14f6fb0": {
+   "doi": "",
+   "title": "Why rapid urbanisation in sub-Saharan Africa isn't creating enough jobs, and how to fix it",
+   "authors": [
+    "Mark Roberts",
+    "Emily Owen"
+   ],
+   "abstract": "Rapid urbanisation across sub-Saharan Africa has delivered little growth in much of the region so far, because cities lack dense job clusters, their peripheries are under-prepared for expansion, and small towns lag far behind. Policies tailored to each type of area, along with stronger and better-funded local governments, could help the region create the jobs its fast-growing workforce needs. The policies are area-based redevelopment allied with better transport and land-use planning in cities, road grids and land pooling on the periphery, and investment matched to each town's potential.",
+   "url": "https://voxdev.org/topic/migration-urbanisation/why-rapid-urbanisation-sub-saharan-africa-isnt-creating-enough-jobs",
+   "published": "2026-12-11",
+   "id": "c386c14f6fb0",
+   "source": "voxdev",
+   "group": "comm",
+   "first_seen": "2026-12-11"
+  },
+  "664e10e27f06": {
+   "doi": "",
+   "title": "There is no perfect policy",
+   "authors": [
+    "Ricardo Hausmann",
+    "Oliver Hanney"
+   ],
+   "abstract": "",
+   "url": "https://voxdev.org/topic/institutions-political-economy/there-no-perfect-policy",
+   "published": "2026-12-08",
+   "id": "664e10e27f06",
+   "source": "voxdev",
+   "group": "comm",
+   "first_seen": "2026-12-11"
+  },
+  "612c9317a18a": {
+   "doi": "10.1038/s41586-026-11528-x",
+   "title": "Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
+   "authors": [
+    "Jian Zhao",
+    "Peixuan Ji",
+    "Yaqi Li",
+    "Rui Li",
+    "Kaimin Zhang",
+    "Hao Tian",
+    "Kaicheng Yu",
+    "Boyue Bian",
+    "Luzhen Hao",
+    "Xue Xiao",
+    "Will Griffin",
+    "Noel Dudeck"
+   ],
+   "abstract": "Nature, Published online: 11 December 2026; doi:10.1038/s41586-026-11528-x Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
+   "url": "https://www.nature.com/articles/s41586-026-11528-x",
+   "published": "2026-12-11",
+   "id": "612c9317a18a",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-11"
+  },
+  "22b90f631e57": {
+   "doi": "10.1073/pnas.2619494123",
+   "title": "Field-controlled dissipationless transport in bilayer M 2 X 3 : A route to topological transistors",
+   "authors": [
+    "Jingshen Yan",
+    "Siyuan Wang",
+    "Qiang Xu",
+    "Shu-Shen Lyu",
+    "Kaixuan Chen"
+   ],
+   "abstract": "The central challenge for low-power topological electronics lies in achieving robust control over dissipationless transport states using external electric fields. Here, we demonstrate a viable pathway toward this goal by identifying bilayer M 2 X 3 (M = V, Nb, Ta; X = O, S) Kagome lattices—an intrinsic magnetic topological systems with large band gaps ( ∼ 200 meV )—as a tunable platform. Using a neural-network-optimized Slater–Koster model combined with density functional theory calculations, we show that an external electric field precisely switches the quantum anomalous Hall phase. Specifically, bilayer V 2 O 3 and Nb 2 O 3 undergo a transition from a high Chern number state ( C = 2 ) to a trivial insulator at critical fields of 0.08 V/Å and 0.04 V/Å, respectively, driven by the lifting of layer (pseudospin) degeneracy. The combination of large topological gaps and high Curie temperatures establishes these materials as promising candidates for electrically tunable topological devices, while our model provides a foundation for exploring richer quantum phenomena in M 2 X 3 -based moiré systems. This work highlights a concrete material platform for realizing dissipation-free, high-speed topological field-effect transistors.",
+   "url": "https://doi.org/10.1073/pnas.2619494123",
+   "published": "2026-12-11",
+   "id": "22b90f631e57",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-11"
+  },
+  "3b63d9d648f9": {
+   "doi": "10.1073/pnas.2623381123",
+   "title": "Phenotypic noise drives evolutionary dynamics in adapting populations",
+   "authors": [
+    "Vaibhav Mohanty",
+    "Anna Sappington",
+    "Eugene I. Shakhnovich",
+    "Bonnie Berger"
+   ],
+   "abstract": "Diffusion approximations, along with discrete Wright–Fisher and related models, have provided foundational models in classical population genetics for decades. However, the stochastic differential equations arising from such diffusion approximations typically ignore phenotype heterogeneity and noise, which are ubiquitous in biological systems from bacteria to cancers. Here, we develop a mathematical framework for evolutionary dynamics with phenotypic noise which generalizes quasispecies and Kimura models, and we theoretically study the rich dynamics that arise from the infinite population limit and introduce a Wright–Fisher-like numerical algorithm to study the fully stochastic process. We revisit the long-studied problem of valley crossing in rugged fitness landscapes, showing with our framework that low-probability, high-fitness “phenotypic bridges” can substantially accelerate fitness valley crossing. Our theory also explains “phenotypic buoying,” whereby low-fitness, low-probability phenotypes can persist at long times with high prevalence due to phenotypically noisy replication of genetically similar high-fitness phenotypes. Phenotypic buoying uncovers complex phase diagrams of simultaneous rank ordering in the coexistence of genotype–phenotype pairs, which we derive analytically and verify numerically. Because the standard Wright–Fisher branching process is unsuitable for probabilistic phenotype numerics, we develop a more general, experimentally inspired discrete-time simulation algorithm, Probabilistic Serial Dilution (ProSeD) , which allows for overlapping generations, phenotypic noise, and stochastic phenotype switching. Finally, we show that our modified diffusion limit of population genetics recapitulates experimentally observed resuscitation and partitioning dynamics of bacterial persister cells. Our theory offers promise for describing and predicting the evolutionary dynamics of cancers, which have been empirically observed to exploit phenotypic uncertainty to evade treatment.",
+   "url": "https://doi.org/10.1073/pnas.2623381123",
+   "published": "2026-12-11",
+   "id": "3b63d9d648f9",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-11"
+  },
+  "ba7ca8417c5a": {
+   "doi": "10.1073/pnas.2623677123",
+   "title": "Wind farms as sensor arrays of turbulent boundary layer spatiotemporal flow structure",
+   "authors": [
+    "Manuel Ayala",
+    "Dennice F. Gayme",
+    "Charles Meneveau"
+   ],
+   "abstract": "Temporal fluctuations in wind-farm power arise from interactions between atmospheric turbulence, turbine response, and array geometry. These fluctuations affect turbine loading, farm-level power quality, and ancillary-service requirements, yet their accurate prediction remains challenging. Here, we develop an analytical framework for predicting the temporal spectrum of wind-farm power fluctuations and evaluate it against large-eddy simulations of a wind farm operating within a conventionally neutral atmospheric boundary layer. The framework combines three established elements of turbulent boundary-layer physics: a spatiotemporal turbulence spectrum that accounts for mean advection and random sweeping by large eddies; a top-down model of the fully developed wind-farm boundary layer that provides the required mean-flow and turbulence scales; and a spatial sampling kernel that represents turbine locations and finite rotor extent, also capturing vertical filtering of turbulent fluctuations across the rotor. Using only atmospheric, turbine, and layout parameters, the model accurately predicts the aggregate power spectrum as measured from high-fidelity, large-eddy-simulation data of flow over a wind farm in flat terrain. The model reproduces peaks associated with advection between turbine rows, the attenuation of inertial-range fluctuations by rotor averaging, and spectra for multiple turbine arrangements, including staggered and randomly selected clusters. The framework also clarifies how convection velocity, turbulence intensity, rotor size, and turbine spacing independently control spectral peak locations, amplitudes, and broadening across conditions. These results show that established fluid-dynamic theory can provide fully a priori predictions of wind-farm power variability and may support improved wind-farm design, grid integration, and assessment of balancing, and maintenance requirements.",
+   "url": "https://doi.org/10.1073/pnas.2623677123",
+   "published": "2026-12-11",
+   "id": "ba7ca8417c5a",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-11"
+  },
+  "ba95dcf650f9": {
+   "doi": "10.1073/pnas.2627298123",
+   "title": "Beyond the flat-band paradigm: Open orbits as a route to correlated states in dispersive moiré minibands",
+   "authors": [
+    "Zihao Wang",
+    "Pablo M. Perez-Piskunow",
+    "Calvin Pei Yu Wong",
+    "Matthew Holwill",
+    "Hao Sun",
+    "Jiawei Liu",
+    "Wei Fu",
+    "Junxiong Hu",
+    "Zheng Yuntian",
+    "Zhang Xuanrui",
+    "T. Taniguchi",
+    "K. Watanabe"
+   ],
+   "abstract": "The realization of fractional Chern insulators has predominantly relied on the engineering of isolated flat bands in complex bilayer or multilayer moiré systems with ideal quantum geometry. Whether such strongly correlated topological phases can emerge in theoretically more tractable systems with genuinely dispersive energy bands, and by what mechanism, remains a fundamental open question. Here, we propose a mechanism for magnetic-field-induced strong correlations in the highly dispersive bands of a monolayer graphene–hexagonal boron nitride superlattice. Operating in the low-field classical-to-quantum crossover regime of the second moiré miniband, we demonstrate that the interplay between the moiré potential and weak magnetic fields ( B < 1.5 T) profoundly alters electron dynamics. Saddle-point van Hove singularities give rise to extended open orbits that strongly suppress carrier propagation in magnetic fields, potentially favoring a regime in which Coulomb interactions become comparatively more important, while the weak magnetic field lifts valley degeneracy and trigonal warping redistributes Berry curvature. Through high-resolution magnetotransport and temperature-dependent measurements, we observe fractional-slope transport features together with signatures of interaction-driven incompressibility in this dispersive-band system. Because the Hall conductivity is not fully quantized and the longitudinal resistance remains finite, we refer to this phenomenology as incipient fractional Chern insulator (FCI) behavior: transport signatures consistent with the developing fractional Chern insulating state, without claiming a fully developed FCI phase established by complete Hall quantization and vanishing longitudinal resistance. Our results support a possible fermiology-driven route toward correlated topological states in dispersive bands in the classical-to-quantum crossover regime, distinct from the conventional flat-band scenario.",
+   "url": "https://doi.org/10.1073/pnas.2627298123",
+   "published": "2026-12-11",
+   "id": "ba95dcf650f9",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-11"
+  },
+  "f66694ff45ef": {
+   "doi": "10.1073/pnas.2631923123",
+   "title": "Heterogeneity of immune escape mechanisms in adult de novo acute myeloid leukemia",
+   "authors": [
+    "Tiankai Yin",
+    "Michael D. Bern",
+    "Rachel L. Baits",
+    "Nicole A. Dallas",
+    "Mark M. Li",
+    "Hunter C. Cochran",
+    "David Bernal",
+    "Sharon E. Heath",
+    "Michael H. Kramer",
+    "Nichole M. Helton",
+    "Daniel R. George",
+    "Sai Mukund Ramakrishnan"
+   ],
+   "abstract": "The mechanisms contributing to the immune escape of Acute Myeloid Leukemia (AML) at presentation remain unclear. To better understand immune escape in this disease—and why checkpoint blockade has largely been ineffective—we utilized 42-marker Cytometry by Time of Flight to characterize the lymphoid phenotypes in the bone marrow samples (BM) of 59 adult de novo AML patients at presentation, and 12 healthy donor BM samples. We identified substantial lymphoid heterogeneity in the AML samples: the majority were enriched for CD8+ T effector memory cells re-expressing CD45RA (“TEMRA”), hereafter referred to as “TEMRA-hi”, but a subset of patients had predominantly naïve-like T cells (referred to as “TEMRA-lo”). We compared bulk DNA and RNA sequencing data from the AML cells of TEMRA-hi vs. TEMRA-lo marrows, to define their AML-associated mutations and transcriptional phenotypes. AML cells from TEMRA-lo marrows usually expressed high levels of VSIR , which encodes V-domain Ig Suppressor of T-cell Activation/Programmed Death-1 Homolog (VISTA/PD-1H), a cell surface protein that suppresses T cell activation. High VSIR expression was associated with AMLs with NPM1 c mutations. Inactivation of Vsir facilitated the in vivo immune clearance of murine AMLs initiated by Dnmt3a R878H and Npm1 cA . AML cells from marrows enriched for TEMRA-hi cells consistently expressed low levels of interferon gamma receptor 2, suggesting that interferon gamma receptor-expressing AML cells may be selected against in this IFNG-rich environment. VISTA overexpression and IFNG receptor loss may therefore represent two unique mechanisms of immune escape in AML at presentation, reflecting different mutational and transcriptional features of AML cells that influence how T cells respond to them.",
+   "url": "https://doi.org/10.1073/pnas.2631923123",
+   "published": "2026-12-11",
+   "id": "f66694ff45ef",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-11"
+  },
+  "fa509a82b1fb": {
+   "doi": "10.1073/pnas.2632969123",
+   "title": "An ancestral mitochondrial DNA insertion disrupts RNAi and enables persistence of a novel mycovirus in Cryptococcus neoformans",
+   "authors": [
+    "Jun Huang",
+    "Connor J. Larmore",
+    "Timothy C. Davenport",
+    "Anna Floyd Averette",
+    "Yeseul Choi",
+    "Humberto Debat",
+    "Purav Gupta",
+    "Artem Babaian",
+    "Marc D. Meneghini",
+    "Sheng Sun",
+    "Joseph Heitman"
+   ],
+   "abstract": "RNA interference (RNAi) is a conserved genome-defense mechanism that protects eukaryotes against viruses and transposons. We previously showed that RNAi loss can lead to hypermutation and antifungal drug resistance in the human fungal pathogen Cryptococcus neoformans , highlighting its clinical relevance. Here, we identified another function of RNAi in C. neoformans : mycovirus restriction. By screening RNAi-deficient C. neoformans isolates, we identified a novel dsRNA mycovirus named CnTV1. We detected CnTV1 in three additional RNAi-deficient isolates. All CnTV1-positive isolates shared an ancestral nuclear mitochondrial DNA segment insertion that disrupts Argonaute (Ago1). Restoration of RNAi in sexually produced zygotes prevented CnTV1 inheritance by progeny. RNAi rescue by allele exchange eliminated CnTV1 during vegetative growth, demonstrating RNAi is sufficient for mycoviral control. Loss of the RNA helicase Ski2 or the exoribonuclease Xrn1 increased CnTV1 abundance, revealing RNAi-independent restriction of the virus. Restoration of RNAi cleared the virus without Ski2 or Xrn1, indicating a dominant role for RNAi in antiviral defense. To investigate the impacts of CnTV1 infection, we developed a cytoplasmic-mixing approach and generated isogenic strain pairs in an RNAi-deficient background that differ only in viral infection status. Leveraging these strains, we show that CnTV1 infection leads to coordinated, low-magnitude transcriptomic changes and that strains lacking the mycovirus were moderately less virulent in a murine infection model. Our findings reveal that RNAi serves as a dominant antiviral defense system in C. neoformans . This work highlights mycovirus persistence as a consequence of RNAi loss in this WHO-designated critical priority fungal pathogen.",
+   "url": "https://doi.org/10.1073/pnas.2632969123",
+   "published": "2026-12-11",
+   "id": "fa509a82b1fb",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-11"
+  },
+  "5945a0f61525": {
+   "doi": "10.1073/pnas.2626088123",
+   "title": "Peripheral viral infections ameliorate amyloid-beta pathology in an Alzheimer’s disease mouse model",
+   "authors": [
+    "Pavle Boskovic",
+    "Abigail Vanderheiden",
+    "Hailey Vernon",
+    "Joshua Yakubov",
+    "Jay Cao",
+    "Jonathan Kipnis",
+    "Michael S. Diamond",
+    "Jasmin Herz"
+   ],
+   "abstract": "Although peripheral viral infections can influence neurological symptoms and the progression of neurodegenerative disease, how systemic antiviral immune responses affect brain pathology is poorly understood. Here, we investigated the consequences of peripheral viral infections on amyloid-beta (Aβ) dynamics in 5xFAD mice, a model of Alzheimer’s disease-related amyloidosis. Infection with lymphocytic choriomeningitis virus remodeled the brain immune landscape and was associated with reduced Aβ plaque burden. Similarly, infection with Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), a respiratory virus, reduced Aβ burden in the cerebral cortex and hippocampus, which was accompanied by a transient improvement in memory. These effects occurred without detectable virus in the brain parenchyma or dura. Methoxy-X04 pulse-labeling showed reduced burden of preexisting plaques without a change in their growth. Plaque reduction was accompanied by altered microglial states and increased expression of phagocytosis-associated transcriptional programs. Together, these findings demonstrate that peripheral viral infections can transiently reshape immune responses in the brain and reduce Aβ plaque burden, revealing an unexpected connection between systemic antiviral immunity and Aβ plaque dynamics.",
+   "url": "https://doi.org/10.1073/pnas.2626088123",
+   "published": "2026-12-11",
+   "id": "5945a0f61525",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-11"
+  },
+  "7d69f78658d9": {
+   "doi": "10.1073/pnas.2637488123",
+   "title": "Combinatorial small matrix path integral: Exciton–vibration dynamics with thousands of coupled molecular units",
+   "authors": [
+    "Nancy Makri"
+   ],
+   "abstract": "Direct solution of the Schrödinger equation for a system coupled to a macroscopic environment is computationally intractable. The small matrix path integral (SMatPI) methodology allows iterative calculation of an open system’s reduced density matrix (RDM) without the need for any assumptions or uncontrolled approximations. All effects arising from interactions with (one or many) zero- or finite-temperature non-Markovian harmonic baths are captured analytically through an influence functional, leading to fully quantum mechanical, numerically exact results with effort that scales linearly with propagation time. The SMatPI propagation matrices are designed to reproduce the exact discretized path integral expression and have minimal size, equal to that of the system’s RDM. This work introduces the combinatorial path sum (combPS), a graph-based approach for computing the SMatPI matrices of charge– or exciton–vibration Hamiltonians that eliminates the explicit treatment of system paths, dramatically lowering the cost and allowing calculations with thousands of system states. Further, the combPS algorithm can be used to calculate the RDM at several temperatures and bath parameters with the effort of a single calculation, and is readily compatible with numerically available influence functionals, allowing the treatment of some anharmonic environments. Applications to exciton diffusion in perfect and disordered 1,024-site chains, excitation energy transfer in a seven-generation Cayley-tree dendrimer, and two-dimensional helical models of chlorosomes illustrate the combPS algorithm’s ability to treat systems of extraordinary size and complexity.",
+   "url": "https://doi.org/10.1073/pnas.2637488123",
+   "published": "2026-12-11",
+   "id": "7d69f78658d9",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-11"
+  },
+  "d105127233e6": {
+   "doi": "10.1073/pnas.2624518123",
+   "title": "Random hydrophobic–polar chains collapse and catalyze: Implications for origins of life",
+   "authors": [
+    "Samuel D. Owoso",
+    "Ronald N. Zuckermann",
+    "Ken A. Dill",
+    "Donghui Zhang"
+   ],
+   "abstract": "The biophysical origins of life are unknown. The recent foldcat hypothesis proposes that short, random hydrophobic–polar (HP) polymer sequences could spontaneously fold, catalyze, and snowball into chains that are longer and more persistent. Here, we test this experimentally using HP peptoids, which are protein-like molecules that are readily studied by polymer methods. Our small-angle X-ray scattering analyses show that large regions of whole random HP sequence spaces collapse into single-chain compact structures in water (including chains as short as 12-mers); denature in organic solvents; have folding free energies comparable to those of modern proteins; and promote peptide bond formation of up to 60-mers under continuous monomer feeding and pH cycling, acting as diverse supportive microenvironments. In short, it suggests a route to biology from chemistry could come from whole haystacks, not just needles in them, based on the simple oil water physics of random HP copolymers.",
+   "url": "https://doi.org/10.1073/pnas.2624518123",
+   "published": "2026-12-11",
+   "id": "d105127233e6",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-11"
+  },
+  "ed500c85b753": {
+   "doi": "10.1038/s41467-026-80776-2",
+   "title": "Confined homogenization strategy unlocks exceptional energy storage in lead-free multilayer capacitors",
+   "authors": [
+    "Jianhua Wu",
+    "Ke Xu",
+    "Tiantian Zhang",
+    "Ningning Sun",
+    "Ye Zhao",
+    "Jinhua Du",
+    "Yong Li",
+    "Pei Han",
+    "Liwen Zhang",
+    "Jiaqi Liu",
+    "Houbing Huang"
+   ],
+   "abstract": "Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-80776-2 Future electronics need lead-free multilayer ceramic capacitors for high-density energy storage. Here, the authors show that a strategy called confined homogenization improves breakdown electric field and reduces energy loss, achieving an energy density of 20.38 J cm−3 and 84.74% efficiency.",
+   "url": "https://www.nature.com/articles/s41467-026-80776-2",
+   "published": "2026-12-12",
+   "id": "ed500c85b753",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-11"
+  },
+  "97ce3a3f75fb": {
+   "doi": "10.1038/s41467-026-79893-9",
+   "title": "Olaparib and durvalumab before neoadjuvant chemotherapy in triple-negative or estrogen receptor-low breast cancer: the MEDIOLA window of opportunity trial",
+   "authors": [
+    "Jiwon Koh",
+    "Kyung-Hun Lee",
+    "Dae-Won Lee",
+    "Ahrum Min",
+    "Han Suk Ryu",
+    "David Joon Ho",
+    "Hai Cao Truong Nguyen",
+    "Jinyong Kim",
+    "Yoon-Jung Shin",
+    "Yu-Jin Kim",
+    "Changhee Park",
+    "Won-Woo Lee"
+   ],
+   "abstract": "Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-79893-9 PARP inhibition can enhance anti-tumor immunity and response to immune checkpoint inhibitors. Here the authors report results of a window of opportunity trial of the PARP inhibitor olaparib in combination with anti-PD-L1 durvalumab (followed by standard neoadjuvant chemotherapy) in patients with triple-negative or estrogen receptor (ER)-low breast cancer.",
+   "url": "https://www.nature.com/articles/s41467-026-79893-9",
+   "published": "2026-12-12",
+   "id": "97ce3a3f75fb",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-11"
+  },
+  "ef16f7df36ba": {
+   "doi": "10.1038/s41467-026-80092-9",
+   "title": "Effects of iron combined with prebiotics or lactoferrin on anaemia and the gut microbiome in Kenyan infants: a randomized controlled trial",
+   "authors": [
+    "S. Nyilima",
+    "A. Giorgetti",
+    "A. Geirnaert",
+    "E. Mwasi",
+    "F. Constancias",
+    "Z. Jin",
+    "Y. Ren",
+    "S. Karanja",
+    "NU Stoffel",
+    "C. Lacroix",
+    "GM Brittenham",
+    "H. Li"
+   ],
+   "abstract": "Nature Communications, Published online: 11 December 2026; doi:10.1038/s41467-026-80092-9 Here, in a trial in Kenyan infants, the authors show that adding galacto-oligosaccharides and lactoferrin to low-dose iron micronutrient powders improves selected gut bacteria measures and reduces anaemia compared with iron alone.",
+   "url": "https://www.nature.com/articles/s41467-026-80092-9",
+   "published": "2026-12-11",
+   "id": "ef16f7df36ba",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-11"
+  },
+  "17f222615e0a": {
+   "doi": "10.1038/s41467-026-80446-3",
+   "title": "Reciprocal dependence between heterochromatic silencing factors promotes pollen germination under heat stress",
+   "authors": [
+    "Lei Li",
+    "Qianqian Hu",
+    "Yi Zhao",
+    "Huaihao Yang",
+    "Xiaoyi Chen",
+    "Zhilin Li",
+    "Yu Zhang",
+    "Binglian Zheng"
+   ],
+   "abstract": "Nature Communications, Published online: 11 December 2026; doi:10.1038/s41467-026-80446-3 Pollen silences most transposable elements despite its loosely packed chromatin, but how this is achieved is unclear. Here, the authors show that ARID1 and HDA6 depend on each other to maintain basal heterochromatin in pollen and support pollen germination under heat stress.",
+   "url": "https://www.nature.com/articles/s41467-026-80446-3",
+   "published": "2026-12-11",
+   "id": "17f222615e0a",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-11"
+  },
+  "a5544bfd7490": {
+   "doi": "10.1038/s41467-026-80149-9",
+   "title": "Capacitive hysteresis in (Bi 0.5 Na 0.5 )TiO 3 -based relaxor ferroelectric ceramics",
+   "authors": [
+    "Xuhai Shi",
+    "Dong-Xu Li",
+    "Zhaonian Zhou",
+    "Zong-Yang Shen",
+    "Zhipeng Li",
+    "Chongwen Yu",
+    "Xiaokun Huang",
+    "Xiaojun Zeng",
+    "Chaoqun Chen",
+    "Zhengqian Fu",
+    "Fangfang Xu"
+   ],
+   "abstract": "Nature Communications, Published online: 11 December 2026; doi:10.1038/s41467-026-80149-9 Hysteresis is common in ferroelectric materials, where it usually limits device applications. Herein, the authors show that defect-engineered Bi0.5Na0.5TiO3 relaxor ferroelectric ceramics exhibit a capacitive hysteresis, widening the permittivity stability window.",
+   "url": "https://www.nature.com/articles/s41467-026-80149-9",
+   "published": "2026-12-11",
+   "id": "a5544bfd7490",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-11"
+  },
+  "cd86af7c124f": {
+   "doi": "10.1038/s41467-026-80500-0",
+   "title": "Rptor /mTORC1 controls cortical size and promotes postnatal cell-type-specific neuronal survival",
+   "authors": [
+    "Ana Villalba",
+    "Robert Beattie",
+    "Florian M. Pauler",
+    "Carmen Streicher",
+    "Osvaldo A. Miranda",
+    "Thomas Krausgruber",
+    "Martin Senekowitsch",
+    "Matthias Farlik",
+    "Christoph Bock",
+    "Thomas Rülicke",
+    "Simon Hippenmeyer"
+   ],
+   "abstract": "Nature Communications, Published online: 11 December 2026; doi:10.1038/s41467-026-80500-0 In this study, the authors use mosaic and global genetic ablation of Rptor to investigate the role of mTORC1 signaling during corticogenesis. They find that cortical microcephaly is driven by tissue-wide effects, whereas projection neuron survival depends on cell-autonomous Rptor function in a cell-type-specific manner.",
+   "url": "https://www.nature.com/articles/s41467-026-80500-0",
+   "published": "2026-12-11",
+   "id": "cd86af7c124f",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-11"
+  },
+  "b264bdb03605": {
+   "doi": "10.1038/s41467-026-80651-0",
+   "title": "Human iPSC models reveal APOE4 -induced microglial remodeling and extracellular vesicle dysregulation in AD pathogenesis",
+   "authors": [
+    "Yang You",
+    "Son N. Nguyen",
+    "Sean D. Mann Jr",
+    "Prakruthi Vadakattu",
+    "Takahisa Kanekiyo",
+    "Zhengrong Zhang",
+    "Nibedita Basu Ray",
+    "Angela Duong",
+    "Tony Tuck",
+    "Julia TCW",
+    "Alison M. Goate",
+    "Celeste M. Karch"
+   ],
+   "abstract": "Nature Communications, Published online: 11 December 2026; doi:10.1038/s41467-026-80651-0 The study shows that APOE4 reshapes protein profiles in human microglia and the extracellular vesicles they release, disrupting neuronal function and increasing tau pathology, while NF-κB inhibition attenuates these effects.",
+   "url": "https://www.nature.com/articles/s41467-026-80651-0",
+   "published": "2026-12-11",
+   "id": "b264bdb03605",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-11"
+  },
+  "a3a9e4640222": {
+   "doi": "10.1038/s41467-026-80142-2",
+   "title": "ER fusogens maintain membrane reservoir to ensure brain function",
+   "authors": [
+    "Hanchi Miao",
+    "Yuqi Wang",
+    "Yingying Huang",
+    "Haoyang Zhang",
+    "Lexin Zheng",
+    "Xin Zhou",
+    "Xiaoqun Wang",
+    "Dongmei Tang",
+    "Qing Xie",
+    "Lei Xue",
+    "Junjie Hu"
+   ],
+   "abstract": "Nature Communications, Published online: 11 December 2026; doi:10.1038/s41467-026-80142-2 Why would the endoplasmic reticulum (ER) need to become a web of membranes? Hu and colleagues report that the ER fusogen ATL, by generating the network, allows lipid synthesis sufficient to support cerebellar development and synaptic transmission.",
+   "url": "https://www.nature.com/articles/s41467-026-80142-2",
+   "published": "2026-12-11",
+   "id": "a3a9e4640222",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-11"
+  },
+  "dc5956709b98": {
+   "doi": "10.1287/opre.2024.1330",
+   "title": "Pricing Probabilistic Services: Allocation-Dependent versus Fixed Pricing",
+   "authors": [
+    "Kaili Li",
+    "Pengfei Guo",
+    "Yulan Wang",
+    "Jintao Ke"
+   ],
+   "abstract": "We examine a firm’s optimal pricing decisions when it offers both dedicated service options and a probabilistic service option, where customers can simultaneously select multiple services upfront and may eventually be served by one of them. Customers are heterogeneous in their preferences for different services. We consider two pricing schemes for the probabilistic service: allocation-dependent pricing, where customers pay based on the service they eventually receive, and fixed pricing, where customers pay a preset price regardless of the service type they receive. We model the service system as a loss system and characterize customers’ equilibrium choices and the firm’s optimal pricing decisions under both schemes. Our findings indicate that introducing a probabilistic service always increases firm profit and improves both service efficiency and service quality by enabling finer customer segmentation and exploiting the pooling effect across service facilities. In contrast to fixed pricing, our analysis reveals that, under allocation-dependent pricing: (i) all customers can obtain positive utility; (ii) expanding service capacity does not always benefit the firm and may even reduce its profit; and (iii) providing only the probabilistic service—that is, offering fewer service options to customers—can benefit the firm. Compared with the no-probabilistic-service baseline, introducing a probabilistic service increases firm profit under both pricing schemes but has contrasting implications for customers: it improves customer welfare under allocation-dependent pricing while reducing customer welfare under fixed pricing.",
+   "url": "https://doi.org/10.1287/opre.2024.1330",
+   "published": "2026-12-11",
+   "id": "dc5956709b98",
+   "source": "opre",
+   "group": "math",
+   "first_seen": "2026-12-11"
+  },
+  "edaf87ce275f": {
+   "doi": "10.1287/opre.2025.1759",
+   "title": "On the Existence of Envy-Free Allocations Beyond Additive Valuations",
+   "authors": [
+    "Gerdus Benadè",
+    "Daniel Halpern",
+    "Alexandros Psomas",
+    "Paritosh Verma"
+   ],
+   "abstract": "We study the problem of fairly allocating $m$ indivisible items among $n$ agents. Envy-free allocations, wherein each agent prefers her bundle to the bundle of every other agent, need not exist in the worst case. However, when agents have additive preferences and each agent’s value for each item is drawn independently from a distribution, envy-free allocations exist with high probability when $m \\in \\Omega( n \\log n / \\log \\log n )$. In this paper, we study the existence of envy-free allocations under stochastic valuations far beyond the additive setting. We introduce a new stochastic model where each agent’s valuation is sampled by first fixing a worst-case function, and then drawing a uniformly random renaming of the items, independently for each agent; this generalizes various known models. We prove that this random renaming is sufficient to ensure that envy-free allocations exist with high probability in very general settings. For entirely arbitrary valuations and two agents, we prove that envy-free allocations exist with high probability. When valuations are non-negative and “order-consistent,” a class that generalizes additive, budget-additive, unit-demand, and single-minded agents, we show SD-envy-free allocations exist for $m \\in \\omega(n^2)$ when $n$ divides $m$, and SD-EFX allocations exist for all $m \\in \\omega(n^2)$.",
+   "url": "https://doi.org/10.1287/opre.2025.1759",
+   "published": "2026-12-11",
+   "id": "edaf87ce275f",
+   "source": "opre",
+   "group": "math",
+   "first_seen": "2026-12-11"
+  },
+  "6372549b903f": {
+   "doi": "",
+   "title": "The AI Avalanche Continues to Sweep Over Math",
+   "authors": [
+    "Konstantin Kakaes"
+   ],
+   "abstract": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta Magazine",
+   "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+   "published": "2026-12-11",
+   "id": "6372549b903f",
+   "source": "quanta",
+   "group": "comm",
+   "first_seen": "2026-12-11"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-11T05:59:28+00:00",
+   "checked": "2026-12-12T01:40:52+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-11T05:59:32+00:00",
+   "checked": "2026-12-12T01:41:01+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-11T05:59:36+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-12T01:41:10+00:00",
+   "new": 1,
+   "seen": 1
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-11T05:59:39+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-12T01:41:17+00:00",
+   "new": 1,
+   "seen": 1
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-11T05:59:45+00:00",
+   "checked": "2026-12-12T01:41:24+00:00",
    "new": 0,
    "seen": 5
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-11T05:59:48+00:00",
+   "checked": "2026-12-12T01:41:32+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-11T05:59:52+00:00",
+   "checked": "2026-12-12T01:41:39+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-11T05:59:55+00:00",
+   "checked": "2026-12-12T01:41:46+00:00",
    "new": 0,
    "seen": 0
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-11T06:00:00+00:00",
+   "checked": "2026-12-12T01:41:56+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-11T06:00:06+00:00",
+   "checked": "2026-12-12T01:42:07+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-11T06:00:11+00:00",
+   "checked": "2026-12-12T01:42:18+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-11T06:00:15+00:00",
+   "checked": "2026-12-12T01:42:28+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-11T06:00:19+00:00",
+   "checked": "2026-12-12T01:42:37+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-11T06:00:23+00:00",
+   "checked": "2026-12-12T01:42:44+00:00",
    "new": 0,
-   "seen": 21
+   "seen": 23
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-11T06:00:28+00:00",
-   "new": 0,
-   "seen": 83
+   "checked": "2026-12-12T01:42:54+00:00",
+   "new": 1,
+   "seen": 85
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-11T06:00:33+00:00",
+   "checked": "2026-12-12T01:43:03+00:00",
    "new": 0,
    "seen": 2
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-11T06:00:36+00:00",
+   "checked": "2026-12-12T01:43:13+00:00",
    "new": 0,
    "seen": 2
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-11T06:00:41+00:00",
+   "checked": "2026-12-12T01:43:24+00:00",
    "new": 0,
    "seen": 2
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-11T06:00:44+00:00",
+   "checked": "2026-12-12T01:43:35+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
-   "ok": true,
-   "checked": "2026-12-11T06:00:46+00:00",
-   "new": 0,
-   "seen": 0
+   "ok": false,
+   "checked": "2026-12-12T01:44:44+00:00",
+   "error": "HTTP Error 504: Target not responding"
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-11T06:00:46+00:00",
-   "new": 1,
+   "checked": "2026-12-12T01:44:45+00:00",
+   "new": 5,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-11T06:00:49+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-12T01:44:51+00:00",
+   "new": 5,
+   "seen": 5
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-11T06:00:52+00:00",
-   "new": 1,
-   "seen": 4
+   "checked": "2026-12-12T01:44:52+00:00",
+   "new": 2,
+   "seen": 6
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-11T06:00:52+00:00",
-   "new": 2,
+   "checked": "2026-12-12T01:44:52+00:00",
+   "new": 3,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-11T06:00:53+00:00",
-   "new": 0,
+   "checked": "2026-12-12T01:44:53+00:00",
+   "new": 2,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-11T06:00:53+00:00",
-   "new": 2,
+   "checked": "2026-12-12T01:44:53+00:00",
+   "new": 1,
    "seen": 33
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-11T06:00:53+00:00",
-   "new": 39,
+   "checked": "2026-12-12T01:44:54+00:00",
+   "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-11T06:00:58+00:00",
-   "new": 12,
-   "seen": 80
+   "checked": "2026-12-12T01:45:04+00:00",
+   "new": 9,
+   "seen": 89
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-11T06:00:59+00:00",
-   "new": 6,
+   "checked": "2026-12-12T01:45:06+00:00",
+   "new": 8,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-11T06:01:04+00:00",
+   "checked": "2026-12-12T01:45:16+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-11T06:01:08+00:00",
+   "checked": "2026-12-12T01:45:23+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-11T06:01:12+00:00",
-   "new": 4,
-   "seen": 10
+   "checked": "2026-12-12T01:45:33+00:00",
+   "new": 2,
+   "seen": 12
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-11T06:01:17+00:00",
+   "checked": "2026-12-12T01:45:43+00:00",
    "new": 0,
    "seen": 6
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-11T06:01:22+00:00",
+   "checked": "2026-12-12T01:45:54+00:00",
    "new": 0,
    "seen": 1
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-11T06:01:24+00:00",
-   "new": 0,
+   "checked": "2026-12-12T01:45:56+00:00",
+   "new": 1,
    "seen": 5
   }
  },
- "updated": "2026-12-11T06:01:24+00:00"
+ "updated": "2026-12-12T01:45:56+00:00"
 }
