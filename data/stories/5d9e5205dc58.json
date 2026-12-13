@@ -1,0 +1,30 @@
+{
+ "id": "5d9e5205dc58",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1073/pnas.2615019123",
+  "title": "The Gγ subunit AGG1 modulates phosphate starvation responses through the SPX4–PHR1 module",
+  "authors": [
+   "Shiyuan Guo",
+   "Huiling Gao",
+   "Junyu Chen",
+   "Yilin Xia",
+   "Linyue Zhang",
+   "Yingge Wang",
+   "Kaibo Bai",
+   "Cun Wang"
+  ],
+  "abstract": "Phosphorus, an essential macronutrient for plant growth and development, represents one of the major limiting factors for sustainable agricultural productivity. Although heterotrimeric GTP-binding proteins (G proteins) are well established as crucial signal transduction modules, their potential role in regulating phosphate (Pi) deficiency signaling remains largely unexplored. In this study, we identify that the Gγ subunit mutant agg1 exhibits enhanced tolerance to Pi deficiency. Genetic and protein interaction analyses demonstrate that AGG1 interacts with SPX proteins and the central regulator PHR1, cooperatively modulating Pi homeostasis. Furthermore, Pi deficiency triggers AGG1 protein accumulation, which promotes its interaction with SPX4 and subsequently stabilizes the SPX4 protein. Collectively, our results reveal that AGG1 modulates Pi homeostasis through a dual regulatory mechanism: directly, AGG1 interacts with PHR1, which inhibits the binding of PHR1 to the P1BS motif; indirectly, by stabilizing SPX4 to enhance SPX4–PHR1 interaction, thereby fine-tuning Pi signaling. This bifurcated mechanism enables plants during Pi starvation stress to precisely balance Pi deficiency responses with normal growth, serving as a safeguard that fine-tunes the response and prevents transcriptional hyperreaction.",
+  "url": "https://doi.org/10.1073/pnas.2615019123",
+  "published": "2026-12-09",
+  "id": "5d9e5205dc58",
+  "source": "pnas",
+  "group": "sci",
+  "first_seen": "2026-12-10"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-13",
+ "written_at": "2026-12-13T08:51:41+00:00"
+}

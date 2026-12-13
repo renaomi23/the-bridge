@@ -26570,218 +26570,422 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-12"
+  },
+  "f633c4543396": {
+   "doi": "10.1093/qje/qjag064",
+   "title": "Crisis and Absolutism: A Design-Based Analysis of the Thirty Years War",
+   "authors": [
+    "Luis Bosshart",
+    "Matthias Weigand"
+   ],
+   "abstract": "We examine how the Thirty Years’ War (1618–48), the largest conflict in pre-modern Europe, contributed to the rise of absolutism. We use planned troop movements from secret military communications to estimate the effect of town-level troop presence on the expansion of ruler-controlled fiscal and military capacity and the dismantling of parliaments. During the war, troop presence increased the value of delegating resource mobilization to rulers. After the war, rulers used this capacity, in collaboration with landed elites, to weaken parliaments. Courts and city leagues limited parliamentary decline by reducing contracting frictions in resource mobilization. With parliaments eliminated, militarized absolutist regimes persisted for centuries. Our findings highlight a dynamic trade-off in the concentration of executive power during states of emergency.",
+   "url": "https://doi.org/10.1093/qje/qjag064",
+   "published": "2026-12-12",
+   "id": "f633c4543396",
+   "source": "qje",
+   "group": "econ",
+   "first_seen": "2026-12-13"
+  },
+  "8a8c18e0b721": {
+   "doi": "",
+   "title": "Women’s representation and influence in hiring committees",
+   "authors": [
+    "Jonas Radbruch",
+    "Amelie Schiprowski"
+   ],
+   "abstract": "Gender quotas have increased women’s presence on boards and hiring committees, but their effects on decisions have often been small. Using data from a large firm that records interviewers’ individual recommendations before committee deliberation, this column shows that when interviewers disagree, women’s recommendations are about 13% less likely than men’s to be reflected in the final hiring decision. The gap widens with disagreement and under male majorities, and disappears when women form the majority. A lone woman on a committee does not narrow the gender gap in job offers.",
+   "url": "https://cepr.org/voxeu/columns/womens-representation-and-influence-hiring-committees",
+   "published": "2026-12-13",
+   "id": "8a8c18e0b721",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-13"
+  },
+  "fd07849cde2f": {
+   "doi": "10.1038/s41467-026-80222-3",
+   "title": "A Synthetic Platform for Systematic Acyl-Group Remodeling to Optimize Terpenoid Bioactivity",
+   "authors": [
+    "Hiromu Kakizawa",
+    "Hiroaki Itoh",
+    "Naoki Kishimoto",
+    "Tae Yasutake",
+    "Kotaro Biwa",
+    "Shogo Misumi",
+    "Masayuki Inoue"
+   ],
+   "abstract": "Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80222-3 The authors developed a synthetic platform that enables rapid generation of tigilanol tiglate analogues through selective modification of its two acyl groups, producing a library of 100 compounds. Structure-activity relationship studies identified analogues with up to 9-fold higher anticancer activity and 6-fold greater HIV latency-reversing activity, highlighting the potential of this approach for terpenoid drug development.",
+   "url": "https://www.nature.com/articles/s41467-026-80222-3",
+   "published": "2026-12-13",
+   "id": "fd07849cde2f",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-13"
+  },
+  "ca01d5da12c3": {
+   "doi": "10.1038/s41467-026-80771-7",
+   "title": "Gapless telomere-to-telomere genome of allopolyploid Abelmoschus esculentus provides insights into its origin, evolution, and divergence",
+   "authors": [
+    "Tianyu Pan",
+    "Weixia Liu",
+    "Shangkun Jin",
+    "Xinxue Li",
+    "Dan Zhu",
+    "Wenjie Ding",
+    "Xin Shen",
+    "Zesheng Rui",
+    "Lu He",
+    "Qi Mou",
+    "Yan Hu",
+    "Zhiyuan Zhang"
+   ],
+   "abstract": "Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80771-7 Okra (Abelmoschus esculentus) is an important vegetable crop in the Malvaceae family. Here, the authors assemble T2T genome of the cultivar Rekui 52 and resequence 267 accessions to reveal origin, evolution and divergence of allopolyploid okra.",
+   "url": "https://www.nature.com/articles/s41467-026-80771-7",
+   "published": "2026-12-13",
+   "id": "ca01d5da12c3",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-13"
+  },
+  "d35bf4c7d1ac": {
+   "doi": "10.1038/s41467-026-78956-1",
+   "title": "Kerr soliton generation in ultra-compact photonic devices",
+   "authors": [
+    "Garrett J. Beals",
+    "Yun Zhao",
+    "Sai Kanth Dacha",
+    "James Eckstein",
+    "Karl McNulty",
+    "Michal Lipson",
+    "Alexander L. Gaeta"
+   ],
+   "abstract": "Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-78956-1 Thermal instabilities are a major hurdle to deployable integrated nonlinear photonics. A technique is demonstrated to deterministically generate, stabilize, and control Kerr solitons in microresonators in the presence of strong thermal nonlinearities.",
+   "url": "https://www.nature.com/articles/s41467-026-78956-1",
+   "published": "2026-12-13",
+   "id": "d35bf4c7d1ac",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-13"
+  },
+  "77c39a6f7a4c": {
+   "doi": "10.1038/s41467-026-79946-z",
+   "title": "High-dose HDM exposure promotes type 2 memory B-cell IgG4 production in allergic rhinitis tonsil organoids",
+   "authors": [
+    "Baoyi Chen",
+    "Feiliu Liu",
+    "Xianzhen Chen",
+    "Xin Li",
+    "Junyang Huang",
+    "Shaojie Xue",
+    "Zhaoxia Huang",
+    "Haiyu Hong",
+    "Shoudeng Chen"
+   ],
+   "abstract": "Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-79946-z Intratonsillar immunotherapy (ITIT) has been shown to be a potential therapy for allergic rhinitis. In this study, the authors culture in vitro human tonsillar organoids with HDM allergen and analyse single-cell and B cell responses to show that therapeutically relevant high-dose HDM exposure induces a tolerogenic microenvironment and redirects type 2 memory B cells toward IgG4-producing plasmablasts, supporting local allergen desensitization.",
+   "url": "https://www.nature.com/articles/s41467-026-79946-z",
+   "published": "2026-12-13",
+   "id": "77c39a6f7a4c",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-13"
+  },
+  "e4ab6952d7be": {
+   "doi": "10.1038/s41467-026-80133-3",
+   "title": "Graph-based data-driven discovery of interpretable symbolic models for corona-induced noise and radio interference in high-voltage transmission lines",
+   "authors": [
+    "Hao Xu",
+    "Yuntian Chen",
+    "Chongqing Kang",
+    "Dongxiao Zhang"
+   ],
+   "abstract": "Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80133-3 A graph-based model discovery framework with monotonicity constraints discovers compact formulas from experimental data, improving predictions of audible noise and radio interference from high-voltage transmission lines.",
+   "url": "https://www.nature.com/articles/s41467-026-80133-3",
+   "published": "2026-12-13",
+   "id": "e4ab6952d7be",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-13"
+  },
+  "ce20b4e54473": {
+   "doi": "10.1038/s41467-026-79548-9",
+   "title": "A quantitative approach to characterize and predict cell death and cell population recovery from β-lactam treatments",
+   "authors": [
+    "Virgile Andreani",
+    "Viktoriia Gross",
+    "Angelica Frusteri Chiacchiera",
+    "Lingchong You",
+    "Philippe Glaser",
+    "Imane El Meouche",
+    "Gregory Batt"
+   ],
+   "abstract": "Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-79548-9 Understanding the relative contributions of the numerous escape mechanisms to β-lactam treatments is difficult. Here, using a few simple assumptions, the authors propose a mechanistic model that identifies non-trivial optimal treatments, even when calibrated only on simple optical-density data.",
+   "url": "https://www.nature.com/articles/s41467-026-79548-9",
+   "published": "2026-12-13",
+   "id": "ce20b4e54473",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-13"
+  },
+  "a2aa72636134": {
+   "doi": "10.1038/s41467-026-80496-7",
+   "title": "Risk-aware optimization reconciles productivity and sustainability in China’s wheat systems",
+   "authors": [
+    "Huimin Zhuang",
+    "Zhao Zhang",
+    "Jialu Xu",
+    "Liangliang Zhang",
+    "Xinyu Wu",
+    "Zongliang Zhang",
+    "Han Wang",
+    "Jichong Han",
+    "Shaokun Li",
+    "Sichang Li",
+    "Shan Jin",
+    "Fulu Tao"
+   ],
+   "abstract": "Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80496-7 Wheat farming must balance food production with environmental health, yet farmers’ reluctance to accept yield losses is often ignored. A risk-aware optimization framework suggests that modest yield sacrifices can cut nitrogen leaching by ~90% and fertilizer use by up to 41% in China.",
+   "url": "https://www.nature.com/articles/s41467-026-80496-7",
+   "published": "2026-12-13",
+   "id": "a2aa72636134",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-13"
+  },
+  "32c95898d735": {
+   "doi": "10.1038/s41467-026-79984-7",
+   "title": "Nutritional intervention alleviates impaired ovarian reserve and suppressed mTORC1 signaling caused by Wdr24 deficiency in mice",
+   "authors": [
+    "Bingying Xu",
+    "Yu Qi",
+    "Shuning Zhuang",
+    "Shuya Liu",
+    "Shuyan Tang",
+    "Hanni Ke",
+    "Chunmei Zhang",
+    "Xin Liang",
+    "Xiaowei Wu",
+    "Xue Jiao",
+    "Shidou Zhao",
+    "Daimin Wei"
+   ],
+   "abstract": "Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-79984-7 Here, the authors demonstrate a role of the WDR24 gene in the pathogenesis of premature ovarian insufficiency and show that BCAA supplementation may offer a promising strategy to alleviate ovarian dysfunction caused by WDR24 deficiency.",
+   "url": "https://www.nature.com/articles/s41467-026-79984-7",
+   "published": "2026-12-13",
+   "id": "32c95898d735",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-13"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-12T19:52:26+00:00",
+   "checked": "2026-12-13T08:45:32+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-12T19:52:32+00:00",
+   "checked": "2026-12-13T08:45:39+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-12T19:52:35+00:00",
+   "checked": "2026-12-13T08:45:46+00:00",
    "new": 0,
    "seen": 1
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-12T19:52:39+00:00",
-   "new": 0,
-   "seen": 1
+   "checked": "2026-12-13T08:45:52+00:00",
+   "new": 1,
+   "seen": 2
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-12T19:52:43+00:00",
+   "checked": "2026-12-13T08:45:58+00:00",
    "new": 0,
-   "seen": 4
+   "seen": 3
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-12T19:52:47+00:00",
+   "checked": "2026-12-13T08:46:05+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-12T19:52:51+00:00",
+   "checked": "2026-12-13T08:46:12+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-12T19:52:54+00:00",
-   "new": 1,
+   "checked": "2026-12-13T08:46:18+00:00",
+   "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-12T19:52:58+00:00",
+   "checked": "2026-12-13T08:46:24+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-12T19:53:02+00:00",
+   "checked": "2026-12-13T08:46:32+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-12T19:53:06+00:00",
+   "checked": "2026-12-13T08:46:41+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-12T19:53:10+00:00",
+   "checked": "2026-12-13T08:46:48+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-12T19:53:13+00:00",
+   "checked": "2026-12-13T08:46:53+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-12T19:53:18+00:00",
+   "checked": "2026-12-13T08:47:00+00:00",
    "new": 0,
    "seen": 23
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-12T19:53:22+00:00",
+   "checked": "2026-12-13T08:47:07+00:00",
    "new": 0,
    "seen": 84
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-12T19:53:26+00:00",
+   "checked": "2026-12-13T08:47:15+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-12T19:53:30+00:00",
+   "checked": "2026-12-13T08:47:22+00:00",
    "new": 0,
-   "seen": 2
+   "seen": 1
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-12T19:53:34+00:00",
-   "new": 1,
+   "checked": "2026-12-13T08:47:28+00:00",
+   "new": 0,
    "seen": 3
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-12T19:53:38+00:00",
+   "checked": "2026-12-13T08:47:34+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": false,
-   "checked": "2026-12-12T19:56:50+00:00",
+   "checked": "2026-12-13T08:50:46+00:00",
    "error": "<urlopen error timed out>"
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-12T19:56:51+00:00",
-   "new": 3,
+   "checked": "2026-12-13T08:50:47+00:00",
+   "new": 0,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-12T19:56:55+00:00",
+   "checked": "2026-12-13T08:50:53+00:00",
    "new": 0,
    "seen": 5
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-12T19:56:57+00:00",
+   "checked": "2026-12-13T08:50:56+00:00",
    "new": 0,
-   "seen": 5
+   "seen": 4
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-12T19:56:58+00:00",
-   "new": 0,
+   "checked": "2026-12-13T08:50:56+00:00",
+   "new": 1,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-12T19:56:58+00:00",
+   "checked": "2026-12-13T08:50:56+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-12T19:56:58+00:00",
+   "checked": "2026-12-13T08:50:57+00:00",
    "new": 0,
    "seen": 33
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-12T19:56:59+00:00",
+   "checked": "2026-12-13T08:50:57+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-12T19:57:03+00:00",
+   "checked": "2026-12-13T08:51:06+00:00",
    "new": 0,
-   "seen": 58
+   "seen": 39
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-12T19:57:05+00:00",
-   "new": 7,
+   "checked": "2026-12-13T08:51:08+00:00",
+   "new": 8,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-12T19:57:09+00:00",
+   "checked": "2026-12-13T08:51:14+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-12T19:57:13+00:00",
+   "checked": "2026-12-13T08:51:20+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-12T19:57:17+00:00",
+   "checked": "2026-12-13T08:51:27+00:00",
    "new": 0,
    "seen": 7
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-12T19:57:21+00:00",
+   "checked": "2026-12-13T08:51:32+00:00",
    "new": 0,
-   "seen": 3
+   "seen": 0
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-12T19:57:25+00:00",
+   "checked": "2026-12-13T08:51:38+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-12T19:57:26+00:00",
+   "checked": "2026-12-13T08:51:40+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-12T19:57:27+00:00"
+ "updated": "2026-12-13T08:51:40+00:00"
 }
