@@ -1,0 +1,25 @@
+{
+ "id": "759d67b3b45d",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1073/pnas.2616111123",
+  "title": "Personalized advice from whole-farm optimization helps smallholders improve profitability and raise income",
+  "authors": [
+   "Junji Koide",
+   "Cassamo Sumila",
+   "Guenwoo Lee"
+  ],
+  "abstract": "Resource misallocation stalls agricultural development: Smallholders worldwide face complex trade-offs in allocating scarce resources across competing demands under heterogeneous constraints. However, agricultural policies and advisory services often remain one-size-fits-all or focus on a single lever (an input, a crop, or a practice), leaving misalignment and allocative trade-offs—and their consequences for household outcomes—largely unaddressed. We help close this gap by operationalizing whole-farm optimization—long confined to model-based simulation—as a personalized extension tool and demonstrating its practical value through a randomized field experiment with smallholders in Mozambique. Treated households received farm-wide allocation plans generated entirely from their own data and designed to maximize total net crop income subject to resource, subsistence, and livelihood constraints. The intervention increased net crop income as well as crop profit after valuing family labor. Behavioral evidence indicates reallocation toward model-recommended crops. We found no evidence of deterioration in nutrition, livestock assets, or nonfarm earnings; the crop income gains translated into higher total household income. These findings highlight the promise of turning whole-farm planning into empirically grounded decision support to improve profitability and raise income among smallholders.",
+  "url": "https://doi.org/10.1073/pnas.2616111123",
+  "published": "2026-12-14",
+  "id": "759d67b3b45d",
+  "source": "pnas",
+  "group": "sci",
+  "first_seen": "2026-12-14"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-14",
+ "written_at": "2026-12-14T21:19:12+00:00"
+}

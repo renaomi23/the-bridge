@@ -1,0 +1,26 @@
+{
+ "id": "b4486c817598",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "",
+  "title": "DP22283 Rising Gaps, Falling Inequality: Wealth in Sweden, 1999–2020",
+  "authors": [
+   "Olle Hammar",
+   "Paula Roth",
+   "Felicia Stokke",
+   "Daniel Waldenström"
+  ],
+  "abstract": "We study the wealth distribution in Sweden between 1999 and 2020, using new population-wide administrative data linked to national accounts. Wealth rose sharply across most of the distribution. While absolute gaps between the top and middle widened, overall wealth inequality declined: the Gini coefficient fell from 0.87 to 0.77 and the top decile wealth share from 67 to 57 percent. Funded pension wealth contributed to lower inequality, whereas business wealth increased concentration at the top. Top-share growth mainly reflected turnover in top wealth ranks, liquid wealth became more concentrated, asset poverty declined, and younger cohorts became wealthier than earlier ones.",
+  "url": "https://cepr.org/publications/dp22283",
+  "published": "2026-12-14",
+  "id": "b4486c817598",
+  "source": "cepr",
+  "group": "wp",
+  "first_seen": "2026-12-14"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-14",
+ "written_at": "2026-12-14T21:19:12+00:00"
+}

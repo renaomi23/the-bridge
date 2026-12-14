@@ -26783,7 +26783,7 @@
     "Martin Paul Jr. Tabe-Ojong",
     "Kibrom A. Abay"
    ],
-   "abstract": "",
+   "abstract": "We investigate the impacts of climate change on sectoral labor allocation in Africa. We also examine potential heterogeneous impacts by gender, age, educational attainment, and market access. Combining census data covering 12 African countries and four decades (1974–2013) with gridded temperature and precipitation data, we show that a 1 °C increase in decadal temperature increases the share of employment in agriculture by about 6 percentage points. This triggers a comparable decline in the share of employment in nonagricultural sectors primarily driven by reductions in the service sector, which is inherently non-tradable. We also document substantial heterogeneities in the impact of climate change and show that women, youth, and individuals with low education experience larger effects in their sectoral labor allocations, suggesting that climate change can aggravate existing inequities in society. For example, climate change disproportionately limits the mobility of these marginalized groups (women, youth and less educated individuals) out of agriculture. Although these insights are widespread across our sample regions (and countries), they are more prevalent in less integrated (rural) districts and tend to be attenuated in districts with greater road connectivity. We also provide suggestive evidence on potential mechanisms, including impacts on labor force participation. These findings provide additional insights on the direct and distributive implications of climate change on sectoral labor allocation in Africa.",
    "url": "https://doi.org/10.1016/j.jdeveco.2026.103982",
    "published": "2026-12-01",
    "id": "14340949f75f",
@@ -27027,218 +27027,1076 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-13"
+  },
+  "68957598034b": {
+   "doi": "10.1093/restud/rdag135",
+   "title": "Markups, Labor Market Inequality and the Nature of Work",
+   "authors": [
+    "Greg Kaplan",
+    "Piotr Zoch"
+   ],
+   "abstract": "We study how changes in markups affect the distribution of labor income. We distinguish between production and expansionary uses of labor and demonstrate that an increase in markups redistributes earnings away from production labor toward expansionary labor, with ambiguous effects on the overall labor share, depending on the balance of these activities in the economy. Using data on the co-movement of occupational income shares with markup-induced changes in the labor share, we estimate that approximately one-fifth of U.S. labor income compensates expansionary activities and that occupations with the largest expansionary content have also experienced the fastest wage and employment growth since 1980. Our framework can be applied more generally to study the distributional implications of shocks, policies and secular forces that affect the economy by changing markups.",
+   "url": "https://doi.org/10.1093/restud/rdag135",
+   "published": "2026-12-14",
+   "id": "68957598034b",
+   "source": "restud",
+   "group": "econ",
+   "first_seen": "2026-12-14"
+  },
+  "9ec24119188f": {
+   "doi": "10.1093/jeea/jvag080",
+   "title": "From Taxation to Fighting for the Nation: Historical Fiscal Capacity and Military Draft Evasion during WWI,",
+   "authors": [
+    "Luca Bagnato"
+   ],
+   "abstract": "Do strong states affect the culture and actions of their citizens in a persistent way? And if so, does the capacity to tax, by itself, have a role in this effect? I study how the historical capacity of a state to collect taxes affects a citizen’s decision to evade the mandatory military draft. I focus on Italy during World War I and identify quasi-exogenous variation in tax collection induced by the administrative structure of Piedmont during 1814–1870. Using newly collected individual data on the universe of the 1899 cohort drafted in the province of Turin, I find that citizens born in towns with lower historical fiscal capacity were more likely to evade the military draft, and that culture is a channel through which the effect persists. Placebo estimates confirm that the effect can be attributed to fiscal capacity and is not confounded by legal capacity. Additional results on voter turnout and better access to schools are consistent with higher fiscal capacity leading to higher expected returns to participation and differential provision of public goods.",
+   "url": "https://doi.org/10.1093/jeea/jvag080",
+   "published": "2026-12-14",
+   "id": "9ec24119188f",
+   "source": "jeea",
+   "group": "econ",
+   "first_seen": "2026-12-14"
+  },
+  "7e7c2d2148e3": {
+   "doi": "10.1093/jeea/jvag079",
+   "title": "Currency Wars and Trade,",
+   "authors": [
+    "Kris James Mitchener",
+    "Kirsten Wandschneider"
+   ],
+   "abstract": "The early 1930s are the canonical case of a widespread currency war, with more than 80 economies devaluing their currencies relative to gold by 1936. What were the currency war’s effects on trade flows? We use newly-compiled, high-frequency bilateral trade data and gravity models that account for when and whether trade partners had devalued to identify the effects of the currency war on global trade. Our empirical estimates show that bilateral trade fell by more than 22% between trade partners whose monetary regimes diverged, one on gold and the other off, relative to pairs whose regimes remained aligned, either jointly on gold or jointly off. This negative and statistically significant effect suggests that the currency war destroyed the trade-enhancing benefits of a common monetary standard, disrupting bilateral exchange-rate relationships and increasing trade costs between misaligned partners.",
+   "url": "https://doi.org/10.1093/jeea/jvag079",
+   "published": "2026-12-14",
+   "id": "7e7c2d2148e3",
+   "source": "jeea",
+   "group": "econ",
+   "first_seen": "2026-12-14"
+  },
+  "d46f724f1e22": {
+   "doi": "",
+   "title": "DP22281 Time Pressure and Heterogeneous Coordination in the Stag Hunt Game",
+   "authors": [
+    "Marianna Belloc",
+    "Ennio Bilancini",
+    "Leonardo Boncinelli",
+    "Simone D'Alessandro"
+   ],
+   "abstract": "Previous research (Belloc, Bilancini, Boncinelli, and D’Alessandro 2019) shows that, in a laboratory stag hunt game, individuals under time pressure are more likely than those free to deliberate to coordinate on the payoff-dominant action (stag), consistent with the Social Heuristics Hypothesis (SHH) extended to a pure-coordination setting. Using data from the same experiment, this paper goes beyond the average effect and asks when, and for whom, time pressure shapes behavior. We show that the effect of time pressure is not uniform: it is concentrated among participants with little previous experience with lab experiments or game theory, and it tends to be weaker when the payoff-dominant action is relatively attractive. Overall, the results are consistent with time pressure capturing a tension between social heuristics and case-by-case reasoning, whose behavioral impact depends on how costly deliberation is for a given individual in a given decision environment.",
+   "url": "https://cepr.org/publications/dp22281",
+   "published": "2026-12-14",
+   "id": "d46f724f1e22",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-14"
+  },
+  "4a620a914cf7": {
+   "doi": "",
+   "title": "DP22284 Inference for Macroeconomic Policy Counterfactuals",
+   "authors": [
+    "Daniel Lewis",
+    "Utso Pal Mustafi"
+   ],
+   "abstract": "Recent innovations (Barnichon and Mesters 2023; McKay and Wolf 2023) have generated considerable interest in policy counterfactuals based on macroeconometric tools. Computation of these counterfactuals constitutes a ``regression in impulse response space'' that resembles an instrumental variables regression. We use this platform to develop a suite of tools for frequentist inference about policy counterfactuals, including a bias-based test for weak identification, a test for whether a counterfactual can be implemented in the data, and methods for inference on the counterfactual responses under both weak and strong identification. To confront the challenge of weak identification, we provide a disciplined approach to select horizons that contain as much information as possible for the counterfactual of interest. These tools provide insights to help applied researchers tailor specifications for counterfactual analysis. Our proposals largely confirm the empirical findings of McKay and Wolf (2023), where a naive application of identification-robust inference would not.",
+   "url": "https://cepr.org/publications/dp22284",
+   "published": "2026-12-14",
+   "id": "4a620a914cf7",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-14"
+  },
+  "3d477c0c6b2c": {
+   "doi": "",
+   "title": "DP22282 History-Dependent Discrimination: When Statistical Discrimination Outlives Its Statistical Basis",
+   "authors": [
+    "Sebastian Goerg",
+    "Abu Siddique",
+    "Michael Vlassopoulos",
+    "Yves Zenou"
+   ],
+   "abstract": "What happens to discrimination when the statistical differences that once gave rise to it disappear? We design an experiment to study this transition directly. Participants make repeated purchasing decisions from two sellers after observing a signal of product quality. In the history-formation phase, seller identity is objectively informative for one group of participants: conditional on the product rating, one seller is more likely to deliver good quality than the other. In the second phase, we make the two sellers objectively identical for everyone. The treatment gap generated in the first phase does not disappear after equalization: participants continue to favor the historically better seller, even after accounting for elicited beliefs about seller quality, which adjust substantially. Our results suggest that the decision maker's own choice history can be a source of persistent differential treatment even after the statistical basis that generated it has disappeared.",
+   "url": "https://cepr.org/publications/dp22282",
+   "published": "2026-12-14",
+   "id": "3d477c0c6b2c",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-14"
+  },
+  "b4486c817598": {
+   "doi": "",
+   "title": "DP22283 Rising Gaps, Falling Inequality: Wealth in Sweden, 1999–2020",
+   "authors": [
+    "Olle Hammar",
+    "Paula Roth",
+    "Felicia Stokke",
+    "Daniel Waldenström"
+   ],
+   "abstract": "We study the wealth distribution in Sweden between 1999 and 2020, using new population-wide administrative data linked to national accounts. Wealth rose sharply across most of the distribution. While absolute gaps between the top and middle widened, overall wealth inequality declined: the Gini coefficient fell from 0.87 to 0.77 and the top decile wealth share from 67 to 57 percent. Funded pension wealth contributed to lower inequality, whereas business wealth increased concentration at the top. Top-share growth mainly reflected turnover in top wealth ranks, liquid wealth became more concentrated, asset poverty declined, and younger cohorts became wealthier than earlier ones.",
+   "url": "https://cepr.org/publications/dp22283",
+   "published": "2026-12-14",
+   "id": "b4486c817598",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-14"
+  },
+  "77b861de8e0a": {
+   "doi": "",
+   "title": "DP22280 Double Duty: A Subsidy Design for Quality Promotion and Price Discipline",
+   "authors": [
+    "Colleen Carey",
+    "Ying Fan",
+    "Yiyi Zhou"
+   ],
+   "abstract": "This paper studies how the design of quality-linked subsidies shapes firm incentives in both quality choices and pricing decisions. We examine a major reform in Medicare Advantage that links subsidies to quality through two distinct policy parameters. We develop and estimate a structural model of demand and supply to evaluate the reform, decompose its effects, and compare alternative quality-linked subsidy designs. More generally, we show that a subsidy design that links product quality to both the subsidy level and the consumer sensitivity to firm prices can simultaneously raise quality and discipline prices.",
+   "url": "https://cepr.org/publications/dp22280",
+   "published": "2026-12-14",
+   "id": "77b861de8e0a",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-14"
+  },
+  "ba16b11103b1": {
+   "doi": "10.1038/s41586-026-11527-y",
+   "title": "Author Correction: Mitochondrial origins of the pressure to sleep",
+   "authors": [
+    "Raffaele Sarnataro",
+    "Cecilia D. Velasco",
+    "Nicholas Monaco",
+    "Anissa Kempf",
+    "Gero Miesenböck"
+   ],
+   "abstract": "Nature, Published online: 14 December 2026; doi:10.1038/s41586-026-11527-y Author Correction: Mitochondrial origins of the pressure to sleep",
+   "url": "https://www.nature.com/articles/s41586-026-11527-y",
+   "published": "2026-12-14",
+   "id": "ba16b11103b1",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "80b2f55a0ee1": {
+   "doi": "10.1073/pnas.2528039123",
+   "title": "Confinement-induced transition of cellular aggregates into living capillary bridges",
+   "authors": [
+    "Tytti Kärki",
+    "Senna Luntama",
+    "Yasamin Modabber",
+    "Saila Pönkä",
+    "Gonca Erdemci-Tandogan",
+    "Mikko Karttunen",
+    "Grégory Beaune",
+    "Jaakko V. I. Timonen"
+   ],
+   "abstract": "Biological tissues exhibit complex behaviors, some of which are analogous to those of inert soft matter, including liquids, polymers, granular materials, and liquid crystals. These analogies enable physics-based approaches for investigating emergent phenomena in biological processes. One well-studied case is the spreading of cellular aggregates on solid surfaces, displaying dynamics similar to viscous droplet spreading. In vivo, however, cells and tissues need to adapt to significantly more complex environments of varying geometries and mechanical properties. In this work, we confined cellular aggregates between two rigid, flat, fibronectin-coated surfaces and studied their dynamics using direct optical microscopy and computer simulations. The confined aggregates transitioned from an initial convex form to a concave one, driven by cell migration on the confining surfaces. We further observed that the bridges kept thinning over time, often up to the point of complete breaking of the bridge. This behavior is in agreement with a minimal mathematical model combining cell growth and cell migration on the confining surfaces. Simulations with the CELLSIM3D mechanobiological model, incorporating cell migration and growth dynamics, reproduced bridge formation and stability regimes, yielding predictions for the distribution of forces acting on the cells. The simulations suggest how mechanical principles govern the bridge behavior, including jamming and stiffening analogously to granular matter. We propose that the observed combination of liquid-like adaptation to confinement and bridge rupture, emerging from the competition between cell proliferation and active spreading, can be relevant to understanding morphogenesis and tumor invasion, and a general feature of living capillary bridges.",
+   "url": "https://doi.org/10.1073/pnas.2528039123",
+   "published": "2026-12-14",
+   "id": "80b2f55a0ee1",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "75f8aec4148c": {
+   "doi": "10.1073/pnas.2607212123",
+   "title": "Pareto fronts reveal constraints on the evolution of ecological niches",
+   "authors": [
+    "Jason R. Laurich",
+    "Anita Narwani",
+    "Joey R. Bernhardt"
+   ],
+   "abstract": "Trade-offs are central to biodiversity because they prevent the emergence of dominant phenotypes by limiting the simultaneous optimization of multiple fitness components. Yet trade-offs are often difficult to detect empirically when variation in overall performance produces positive correlations that mask underlying constraints. Here we use Pareto fronts—boundaries that capture optimal trade-off solutions—to test for evolutionary constraints on niche-determining traits in phytoplankton, including low-resource tolerance, thermal breadth, salt tolerance, and population growth rates. Using experimentally evolved Chlamydomonas reinhardtii populations subjected to resource limitation and salt stress, we detected widespread Pareto fronts limiting the joint optimization of growth rate and niche-determining traits, thereby restricting the emergence of multivariate stress tolerance. Importantly, Pareto fronts revealed trade-offs even when underlying trait correlations were positive. We found that the structure of trait covariation behind Pareto fronts strongly predicted evolutionary outcomes: populations moved toward Pareto-optimal phenotypes primarily when trait correlations were neutral or positive, whereas negative trait correlations were associated with limited evolutionary optimization. Extending this framework across phytoplankton diversity, we compiled niche-determining traits for 189 phytoplankton species. At a macroevolutionary scale, we detected significant Pareto fronts constraining the evolution of niche-determining traits in phytoplankton. These fronts, however, did not always recapitulate the structure of trade-offs evident among C. reinhardtii populations, suggesting that forces that dictate microevolutionary outcomes, such as genetic correlations, may be resolved across macroevolutionary time. Together, our results highlight that evolutionary trajectories may differ across scales, but that fundamental limits on multivariate trait optimization persist across phytoplankton.",
+   "url": "https://doi.org/10.1073/pnas.2607212123",
+   "published": "2026-12-14",
+   "id": "75f8aec4148c",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "78a620817361": {
+   "doi": "10.1073/pnas.2614965123",
+   "title": "New short-armed troodontid sheds light on the mosaic assembly of the diverse theropod body plan",
+   "authors": [
+    "Matteo Fabbri",
+    "Sergio M. Nebreda",
+    "James G. Napoli",
+    "William Foster",
+    "Nathanael Lee",
+    "Tsogtbaatar Chinzorig",
+    "Jasmina Wiemann",
+    "Alexander Ruebenstahl",
+    "Eduardo J. Cruz-Vega",
+    "Christian Cooper",
+    "Miranda Leibstein",
+    "Marco Auditore"
+   ],
+   "abstract": "The acquisition of a modular relationship between limb proportions and body mass has been previously identified as a fundamental evolutionary step in explaining the evolutionary diversification of theropod dinosaurs. However, relatively little is known about skeletal proportions and their relationship to allometry of large-sized representatives of clades closely related to birds such as troodontids, mostly due to the incompleteness of postcranial remains and uncertainties surrounding their taxonomy and systematic relationships. Here, we describe a new troodontid, Vividavenatrix pandonyx gen. et sp. nov., from the Late Cretaceous of Mongolia, consisting of a nearly complete postcranial skeleton that shows a mosaic of derived and plesiomorphic traits, including short forelimbs. The completeness of Vividavenatrix allows for quantification and characterization of the evolutionary relationship between limb proportions and allometry among troodontids, and its comparison with patterns observed in other theropod clades. Using phylogenetic comparative analyses on a dataset of 247 nonavian and avian dinosaurs, we find no general correlation between limb proportions and body mass among theropods. Troodontids are characterized by a negative allometric trend of forelimb reduction associated with increase in body mass, converging with tyrannosauroids, alvarezsaurids, and noncoelurosaur tetanurans through reduction of different limb elements. Our results reveal a mosaic assembly for the evolution of theropod skeletal proportions, consisting of nondirectional, independent evolutionary acquisition of clade-specific limb allometries. We hypothesize that limb modularity was not a novel feature exclusive to the origin of birds, but rather to the diversification of Theropoda, contributing to a greater evolutionary versatility of their body plan.",
+   "url": "https://doi.org/10.1073/pnas.2614965123",
+   "published": "2026-12-14",
+   "id": "78a620817361",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "4004943bc000": {
+   "doi": "10.1073/pnas.2616010123",
+   "title": "North American forest dieback simulated in response to mid-Holocene spring and summer drying",
+   "authors": [
+    "Alfred J. Wilson",
+    "Peter O. Hopcroft",
+    "Charles J. R. Williams",
+    "Paul A. Wilson"
+   ],
+   "abstract": "Vegetation regulates the global carbon, water and energy cycles but its distribution and productivity responses to climate change are uncertain. Paleoclimate reconstructions provide observations of past vegetation–climate interactions helpful for assessing future change. Palynological datasets suggest that the mid-Holocene (10,000 to 4,000 years ago) was characterized by warmer summers than preindustrial times, resulting in drying across the North American Great Plains, forest decline and a more open, grass-dominated landscape. However, mechanistic forcing of this vegetation change is poorly understood. We present a paleoclimate simulation of the mid-Holocene timeslice (6,000 years ago) using the U.K. Earth System Model v1.1, which reproduces the main features of mid-Holocene climate identified in proxy records. Widespread retreat of forests across the Great Plains are simulated in response to differences in subtropical atmospheric circulation between mid-Holocene and preindustrial conditions that reduce moisture delivery to the mid-continent and increase moisture stress. On top of well-established summer drying, we report a large springtime moisture deficit driven by remote forcing of the zonal circulation. Despite universal decreases in energy production across plant types, drying in the Great Plains favors grassland expansion because of the removal of competition from trees for access to light. Thus, grasslands paradoxically expand most where moisture stress is greatest and trees are pushed closest to their physiological limits. Our results demonstrate the sensitive, nonlinear responses of ecosystems to hydroclimate change, improving our understanding of the potential impact future climate change will have on North American vegetation in a keystone region for food production.",
+   "url": "https://doi.org/10.1073/pnas.2616010123",
+   "published": "2026-12-14",
+   "id": "4004943bc000",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "759d67b3b45d": {
+   "doi": "10.1073/pnas.2616111123",
+   "title": "Personalized advice from whole-farm optimization helps smallholders improve profitability and raise income",
+   "authors": [
+    "Junji Koide",
+    "Cassamo Sumila",
+    "Guenwoo Lee"
+   ],
+   "abstract": "Resource misallocation stalls agricultural development: Smallholders worldwide face complex trade-offs in allocating scarce resources across competing demands under heterogeneous constraints. However, agricultural policies and advisory services often remain one-size-fits-all or focus on a single lever (an input, a crop, or a practice), leaving misalignment and allocative trade-offs—and their consequences for household outcomes—largely unaddressed. We help close this gap by operationalizing whole-farm optimization—long confined to model-based simulation—as a personalized extension tool and demonstrating its practical value through a randomized field experiment with smallholders in Mozambique. Treated households received farm-wide allocation plans generated entirely from their own data and designed to maximize total net crop income subject to resource, subsistence, and livelihood constraints. The intervention increased net crop income as well as crop profit after valuing family labor. Behavioral evidence indicates reallocation toward model-recommended crops. We found no evidence of deterioration in nutrition, livestock assets, or nonfarm earnings; the crop income gains translated into higher total household income. These findings highlight the promise of turning whole-farm planning into empirically grounded decision support to improve profitability and raise income among smallholders.",
+   "url": "https://doi.org/10.1073/pnas.2616111123",
+   "published": "2026-12-14",
+   "id": "759d67b3b45d",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "58ee10814574": {
+   "doi": "10.1073/pnas.2617141123",
+   "title": "Intraannual dietary variability in early hominins",
+   "authors": [
+    "Scott A. Blumenthal",
+    "Kendra L. Chritz",
+    "Fredrick K. Manthi",
+    "Peter W. Ditchfield",
+    "Laurence Dumouchel",
+    "Emma Betz",
+    "Shirley C. Strum",
+    "Faith Wambua",
+    "Thure E. Cerling",
+    "Julia A. Lee-Thorp"
+   ],
+   "abstract": "The consumption of C 4 resources by early hominins is a major ecological divergence from other African apes. How the diets of hominin individuals vary within and between years is essential to understanding their ecology and how diet relates to morphological and environmental change. Here, we use new carbon isotope data from laser ablation stable isotope analysis and mathematical inversion modeling to investigate how diets vary within the lives of early Pliocene to early Pleistocene hominins from the Turkana Basin, northern Kenya, including Australopithecus anamensis , mid-Pliocene hominins from Lothagam and Lomekwi, Paranthropus aethiopicus , Paranthropus boisei, and Homo , and compare their diets to P. robustus and A. africanus hominin individuals from South Africa. Repeated and substantial intra- and interannual shifts in the proportions of C 4 -based foods are a common feature of early hominin diets as early as ca. 4.1 Ma. Such dietary variability coincides with the appearance of morphological features for heavier chewing and habitual bipedalism at the origin of Australopithecus , and with the evolution of increasingly robust masticatory features in other australopiths, including early Paranthropus . In contrast, P. boisei individuals consume a highly consistent, C 4 -dominated diet over seasons and years, indicating a key aspect of its ecological specialization, unlike the flexible foraging strategy of early Homo , which may have played a role in its extinction. Individual and seasonal dietary flexibility likely played a key role in the ecological strategies of early hominins evolving in seasonal ecosystems, and in the partitioning C 4 resources among diverse communities of hominins and other mammals.",
+   "url": "https://doi.org/10.1073/pnas.2617141123",
+   "published": "2026-12-14",
+   "id": "58ee10814574",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "2c896b217364": {
+   "doi": "10.1073/pnas.2618403123",
+   "title": "Torque generation mechanism of the proton-motive flagellar motor emerging from molecular dynamics simulation",
+   "authors": [
+    "Yukinari Kamiyama",
+    "Takumi Matsumoto",
+    "Mitsunori Takano"
+   ],
+   "abstract": "Bacterial flagellar motor (BFM) generates the torque from the electrochemical potential difference of protons or sodium ions across the membrane. The torque-generating unit of proton-motive BFM is composed of MotA and MotB subunits. Recent cryo-EM structural analyses revealed that a wheel-like MotA pentamer surrounds an axle-like MotB dimer, suggesting that the MotA pentamer rotates around the MotB dimer, which has been supported by a recent in vivo experiment. However, the proton-conducting and torque-generating mechanisms remained unclear. Here we show by all-atom molecular dynamics simulation that water half-channels for proton conduction are spontaneously formed and collapsed in the MotA-MotB complex, depending on the protonation state of the universally conserved aspartic acids in MotB ( b Asp). We then show that the MotA pentamer rotates around the MotB dimer with a net directionality, which is caused by a ratchet-like mechanism including the asymmetric hydration of b Asp. We further examine the effect of mutation of the conserved amino acid residues in MotA, which leads us to the molecular mechanism for proton-motive torque generation.",
+   "url": "https://doi.org/10.1073/pnas.2618403123",
+   "published": "2026-12-14",
+   "id": "2c896b217364",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "67cdaa298862": {
+   "doi": "10.1073/pnas.2622012123",
+   "title": "Coupled atmospheric and abyssal ocean oxygenation during the Phanerozoic",
+   "authors": [
+    "Yiran Wang",
+    "He Liu",
+    "Kurt O. Konhauser",
+    "Benjamin J. W. Mills",
+    "Wei-dong Sun"
+   ],
+   "abstract": "The redox state of the deep abyssal ocean exerts a fundamental control on Earth’s biogeochemical cycles, yet its long-term evolution remains uncertain. Sediment-based reconstructions have commonly inferred persistently anoxic deep oceans followed by a stepwise oxygenation during the early Phanerozoic, implying a decoupling from atmospheric oxygen contents since the Great Oxidation Event at the beginning of the Proterozoic. Here we present a geochemical index—∆U/Th values in ophiolitic basalts—that directly tracks abyssal oxygenation over the past 2 billion years via in situ oxidative alteration of oceanic crusts. Our data reveal a transient pulse of abyssal oxygenation in the Paleoproterozoic, followed by widespread anoxia throughout the Mesoproterozoic and earlier Neoproterozoic, and a gradual rise in dissolved oxygen concentrations ([O 2 ]) beginning around 600 to 550 Ma, culminating in near-modern abyssal [O 2 ] only after ~400 Ma. This record reconciles atmospheric and abyssal-ocean oxygenation, demonstrating a close coupling between the two systems. Abyssal [O 2 ] increased through the Paleozoic, peaked in the Permian, and then declined thereafter, broadly mirroring atmospheric O 2 trends. These findings establish a direct link between atmospheric oxygenation through time, deep-ocean redox conditions, and long-term mantle evolution.",
+   "url": "https://doi.org/10.1073/pnas.2622012123",
+   "published": "2026-12-14",
+   "id": "67cdaa298862",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "de0053887d3d": {
+   "doi": "10.1073/pnas.2622878123",
+   "title": "Task goals configure the neural encoding of action selection in the caudal prefrontal cortex",
+   "authors": [
+    "Matthew C. Rosen",
+    "Samuel I. Rantaniemi-David",
+    "David J. Freedman"
+   ],
+   "abstract": "The prefrontal cortex (PFC), massively expanded in humans through evolution, is critical for the executive control of behavior. It is thought to play this role by representing a subject’s behavioral goals or objectives and computing how to achieve them. Here we show that goal representations flexibly configure the dynamics of action selection in the caudal PFC (cPFC), in and around the frontal eye fields. We conducted neural population recordings from the cPFC in macaque monkeys performing a saccadic task nested inside a visual categorization task. Nesting these demands required subjects to achieve an “inner” objective through one set of eye movements before they could achieve an “outer” objective specified by the categorization task. We found that the cPFC harbored an activity subspace, orthogonal to that explored during saccades to fulfill the inner objective, which consistently represented the categorical outer objective. This enabled activity to experience different dynamics in response to the same array of visual targets, and thus to select different spatial locations, contingent on the goal—a potentially general mechanism through which the prefrontal cortex may translate abstract internal variables into concrete actions.",
+   "url": "https://doi.org/10.1073/pnas.2622878123",
+   "published": "2026-12-14",
+   "id": "de0053887d3d",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "293259ed4dda": {
+   "doi": "10.1073/pnas.2624244123",
+   "title": "Field-induced first-order transitions and phase coexistence in the Kitaev quantum spin liquid candidate BaCo 2 (AsO 4 ) 2",
+   "authors": [
+    "Tanner J. Legvold",
+    "Bin Gao",
+    "Rong-Zhu Lin",
+    "Violet Williams",
+    "Tong Chen",
+    "Dehong Yu",
+    "Chien-Lung Huang",
+    "Gage Eichman",
+    "Renjie Luo",
+    "Benedetta Flebus",
+    "Pengcheng Dai",
+    "Douglas Natelson"
+   ],
+   "abstract": "BaCo 2 (AsO 4 ) 2 (BCAO) is an insulating Kitaev quantum spin liquid candidate with a rich low-temperature phase diagram. Below 5 K, it exhibits double-zigzag magnetic order. Upon application of an in-plane magnetic field, the magnetic structure first transforms into an up-up-down (UUD) state near 0.15 T and then enters a fully spin-polarized ferromagnetic (FM) state near 0.5 T. In the narrow field regime close to the polarized phase, a finite residual thermal conductivity has been reported, suggesting a possible field-induced quantum spin liquid phase. Using neutron scattering, we show that the field-induced double-zigzag-to-UUD transition near 0.15 T is accompanied by the emergence of a cluster of localized UUD spin excitations that coexist with conventional spin waves. Upon further increasing field, BCAO undergoes a first-order UUD-to-FM transition with coexistence of UUD and FM phases, accompanied by a sharp response in the spin Seebeck coefficient. These results do not support a quantum spin liquid scenario near the UUD-to-FM critical field. Instead, modeling indicates that the broad excitations arise from bound spin-flip pairs, while a low-lying dispersive branch near the FM phase boundary carries the same sign of magnetization as the FM order. These excitations naturally account for the observed sign of the spin Seebeck response and are likely relevant to the thermal conductivity near the critical field.",
+   "url": "https://doi.org/10.1073/pnas.2624244123",
+   "published": "2026-12-14",
+   "id": "293259ed4dda",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "7fcb4fc8baf7": {
+   "doi": "10.1073/pnas.2624314123",
+   "title": "Seasonal patterns in Synechococcus pigment diversity at two temperate sites with contrasting oceanic regimes",
+   "authors": [
+    "Louison Dufour",
+    "Emile Faure",
+    "Frédéric Partensky",
+    "Francesco Mattei",
+    "Julia Uitz",
+    "Flavien Petit",
+    "Vincenzo Vellucci",
+    "Melek Golbol",
+    "Morgane Ratin",
+    "Bastian Gouriou",
+    "Martin Gachenot",
+    "Julia Clairet"
+   ],
+   "abstract": "Competition for light has driven extensive pigment diversification among phytoplankton species, yet how this diversity shapes their spatiotemporal distribution in the field has been rarely investigated so far. The cyanobacterium Synechococcus is an ideal model for addressing this issue, since this group has colonized most spectral niches in marine environments. Here, we used a metagenomic approach based on marker read recruitment to analyze the seasonal succession of Synechococcus pigment types (PTs) at two time-series stations off French coasts exhibiting contrasting oceanic regimes. Marked seasonality was observed at both sites. The shallow, permanently mixed English Channel site SOMLIT-Astan was characterized by an alternation between green-light specialists (PT 3a) peaking in spring, and chromatic acclimaters type A (PT 3dA) accounting for most of the Synechococcus community during winter. In contrast, the pigment diversity was much higher at the deep Mediterranean station BOUSSOLE. In the upper layer, the two main PTs were the blue light specialists (PT 3c), which dominated the community in summer and fall, and PT 3dA cells, which were more abundant in spring. The third most abundant PT was chromatic acclimaters type B (PT 3dB), which accounted for up to 15% of the surface community in late fall. Strikingly, PT 3dA was dominant at depth during most of the year. Multivariate analyses between PT abundances, clade abundances, and environmental factors, notably water color indexes, suggested unusual associations between PTs, specific clades, and ecological niches. This study will help refine distribution models of Synechococcus PTs, and phytoplankton groups in general.",
+   "url": "https://doi.org/10.1073/pnas.2624314123",
+   "published": "2026-12-14",
+   "id": "7fcb4fc8baf7",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "cfdece6d24d1": {
+   "doi": "10.1073/pnas.2625530123",
+   "title": "A conserved helical filament architecture of DMC1 underlies meiotic recombination",
+   "authors": [
+    "Xiulian Liu",
+    "Wanyue Xu",
+    "Danni Hong",
+    "Zhenyu Liu",
+    "Haoyang Qin",
+    "Xinru Deng",
+    "Zhiyong Li",
+    "Yingxiang Wang",
+    "Qian Jia"
+   ],
+   "abstract": "Meiotic recombination reshuffles genetic information between homologous chromosomes, contributing to genetic diversity and evolution, and is mediated by the meiosis-specific RecA-family recombinase DMC1, which forms adenosine triphosphate (ATP)-dependent nucleoprotein filaments to facilitate single end invasion. However, previous apo-state DMC1 structures predominantly adopted compact octameric ring conformations, and the molecular basis underlying this resting-state architecture remained unclear. In particular, the contribution of the N-terminal domain (NTD) could not be fully assessed because this region was either unresolved or absent in previous structures. Here, we report the 2.69 Å apo-state crystal structure of Arabidopsis thaliana DMC1 lacking the NTD-N1 region while retaining the remaining AtDMC1 sequence, including the structured NTD-N2 region, revealing a right-handed helical filament architecture. Human DMC1 lacking the corresponding NTD-N1 region adopts a similar apo-state helical organization, suggesting that this filament architecture is conserved across species. The retained NTD-N2 region contributes to interprotomer interactions that stabilize filament assembly, whereas NTD deletion and targeted mutations impair filament organization, DNA binding, and strand exchange activity; NTD deletion further compromises meiotic recombination in Arabidopsis . Together, these findings support a model in which the NTD likely acts as a DNA-independent structural adaptor that promotes and stabilizes a conserved helical DMC1 filament before DNA engagement, providing insights into the structural regulation of meiotic recombination.",
+   "url": "https://doi.org/10.1073/pnas.2625530123",
+   "published": "2026-12-14",
+   "id": "cfdece6d24d1",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "63514d938fe4": {
+   "doi": "10.1073/pnas.2626003123",
+   "title": "Cobamide synthesis in archaea and the timing of its evolutionary origin",
+   "authors": [
+    "Luca D. Modjewski",
+    "Val Karavaeva",
+    "Natalia Mrnjavac",
+    "William F. Martin",
+    "Filipa L. Sousa"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2626003123",
+   "published": "2026-12-14",
+   "id": "63514d938fe4",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "2d107dda2490": {
+   "doi": "10.1073/pnas.2629360123",
+   "title": "The March 2026 North American heat wave was magnified by an unusual early-season atmospheric resonance event",
+   "authors": [
+    "Xueke Li",
+    "Michael E. Mann"
+   ],
+   "abstract": "The heat wave that swept across the southwestern United States in March 2026 constituted an exceptionally rare extreme heat event, with temperatures exceeding 100 °F (37.8 °C) in many regions—values more typical of midsummer than mid-March. The greater than 10-d period of sustained extreme heat, which affected roughly the western two-thirds of the United States, would have been virtually impossible in the absence of human-caused climate change. Preliminary attribution studies taking into account historical warming suggest even today it was a highly unexpected (~500 y) event. We show, however, that the exceptionally strong and persistent blocking high underlying this event was favored by an unusual early-season confluence of two simultaneous planetary wave resonances, a phenomenon also made more likely by human-caused warming.",
+   "url": "https://doi.org/10.1073/pnas.2629360123",
+   "published": "2026-12-14",
+   "id": "2d107dda2490",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "897b5bf1a231": {
+   "doi": "10.1073/pnas.2633662123",
+   "title": "Private and public food assistance use dynamics in upstate New York",
+   "authors": [
+    "Christopher B. Barrett",
+    "John Hoddinott",
+    "Zixia Huang",
+    "Kelsey Schreiber",
+    "Yuhe Zhang",
+    "Jason Jianqiang Zhao"
+   ],
+   "abstract": "The United States’ food assistance system relies heavily on private charitable food assistance from food banks and pantries to supplement public food assistance provided by governments. Do food assistance recipients use both private and public food assistance or do they rely mainly on just one source? Is dual use simultaneous or sequenced, for example, with pantries providing temporary relief only until a recipient enrolls in the Supplemental Nutrition Assistance Program (SNAP), the main public food assistance program? Existing research sheds relatively little light on such fundamental questions about the use of food assistance safety nets in the United States. We use high-frequency, matched administrative data covering all SNAP participants and most private food assistance recipients in a six-county region of upstate New York, 2018–21, to unpack such patterns. In this region, private and public food assistance operate largely as parallel systems. Less than 12% of food assistance recipient households ever used both private and public sources. SNAP serves 2.4 times as many households ands the private food assistance network and is nearly eight times more likely to be a gateway to food pantry use than food pantry use is to precede SNAP use, although that pattern shifted during and immediately following COVID lockdowns. These patterns suggest that at any moment in time, most food assistance recipients have chronic needs, best served through SNAP’s integration into the commercial food retail network, while private food assistance’s flexibility and accessibility make it especially helpful to the subpopulation that need temporary food assistance.",
+   "url": "https://doi.org/10.1073/pnas.2633662123",
+   "published": "2026-12-14",
+   "id": "897b5bf1a231",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "2809b33d6318": {
+   "doi": "10.1073/pnas.2634305123",
+   "title": "Reply to Modjewski et al.: About a molecular timescale for evolution of cobamide biosynthesis",
+   "authors": [
+    "Jichen Wang",
+    "Chao Ai",
+    "James M. Tiedje"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2634305123",
+   "published": "2026-12-14",
+   "id": "2809b33d6318",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "ba985fdcac89": {
+   "doi": "10.1073/pnas.2635232123",
+   "title": "Evolutionary emergence and turnover of the sex-determining locus",
+   "authors": [
+    "Takahiro Sakamoto",
+    "Hideki Innan"
+   ],
+   "abstract": "Reproduction in most multicellular organisms involves two sexes, yet how two discrete sexes arise and remain stably maintained in genomes with many recombining autosomal loci remains unresolved. Previous theories have identified selective forces that can generate divergence in a sex-related trait, but their single-locus assumptions conflict with empirical evidence that sexual differentiation typically involves numerous autosomal genes whose linkage is continuously broken by recombination. Here, we develop an evolutionary model of gene regulatory networks (GRNs) and show that disruptive selection favoring complementary mating phenotypes can drive the evolution of a bistable developmental architecture producing two stable sexual phenotypes, together with a master sex-determining locus that biases development toward one or the other. Once such a bistable GRN evolves, the identity of the master regulator becomes flexible, enabling turnover of sex-determining loci without disrupting sexual differentiation. Our results provide a general mechanism for the origin, robustness, and evolutionary lability of sex-determination systems, linking classical theories of divergence in individual sex-related traits to the emergence of developmental bistability across multiple traits through the evolution of gene regulatory networks.",
+   "url": "https://doi.org/10.1073/pnas.2635232123",
+   "published": "2026-12-14",
+   "id": "ba985fdcac89",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "0fd52aba04b8": {
+   "doi": "10.1073/pnas.2635782123",
+   "title": "Conditional deletion of all neurexins defines diversity of essential synaptic organizer functions for neurexins",
+   "authors": [
+    "Man Jiang",
+    "Yang Li",
+    "Margarita Artyukhova",
+    "Li Zhang",
+    "Shu Luo",
+    "Weiran Zhan",
+    "Bo Zhang",
+    "Ozgun Gokce",
+    "Thomas C. Südhof"
+   ],
+   "abstract": "Presynaptic neurexins are key regulators of synapse properties that arguably represent the best-studied synaptic adhesion molecules. Despite thousands of papers, however, no direct comparison of overall neurexin functions in different types of synapses is available. A decade ago, we provided such an analysis but we recently retracted this paper because four images contained microduplications that, although without discernible impact on the paper’s conclusions, could not be corrected. As a result, the scientific community lost access to primary data that established the fundamental principle that neurexins perform profoundly different functions in different types of synapses. In the present study, we have therefore reanalyzed the original raw data and expanded their conclusions with new experiments to document, in a single study, the basic contributions of neurexins to different synapses. We used triple conditional knockout mice targeting all neurexins except for Neurexin-1γ and applied neuron-specific manipulations combined with slice electrophysiology, two-photon Ca 2+ -imaging, and immunohistochemistry. With this approach, we focused on excitatory climbing-fiber synapses in the cerebellum and on inhibitory synapses formed by parvalbumin- or somatostatin-positive neurons in the cerebellum, hippocampus, and medial prefrontal cortex. All data are publicly deposited. Our results show that pan-neurexin deletions produce dramatically different synaptic phenotypes, ranging from modest to massive impairments in synapse assembly (climbing-fiber and parvalbumin-positive synapses) to severe but selective decreases in action potential-induced presynaptic Ca 2+ -transients (somatostatin-positive synapses). Thus, neurexins perform powerful but distinct context-dependent roles in different synapses that shape the brain’s circuits.",
+   "url": "https://doi.org/10.1073/pnas.2635782123",
+   "published": "2026-12-14",
+   "id": "0fd52aba04b8",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "4ed8061cbad0": {
+   "doi": "10.1073/pnas.2638267123",
+   "title": "If modeled fear is not felt, why is modeled attention conscious?",
+   "authors": [
+    "Garriy Shteynberg",
+    "Jon Garthoff",
+    "Jacob B. Hirsh"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2638267123",
+   "published": "2026-12-14",
+   "id": "4ed8061cbad0",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "3ffb77e2f976": {
+   "doi": "10.1073/pnas.2639309123",
+   "title": "Inhibition of myeloperoxidase dampens neuroinflammation in a mouse model of Alzheimer’s disease",
+   "authors": [
+    "Jürgen Arnhold"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2639309123",
+   "published": "2026-12-14",
+   "id": "3ffb77e2f976",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "c242635fc2af": {
+   "doi": "10.1073/pnas.2532582123",
+   "title": "Observed shifts in precipitation from gains to losses as Amazon deforestation scales up",
+   "authors": [
+    "Shuai Ma",
+    "Sha Zhou",
+    "Arie Staal",
+    "David Ellison",
+    "Callum Smith",
+    "Taylor Smith",
+    "Gregory Duveiller",
+    "Adriaan J. Teuling",
+    "Yao Zhang"
+   ],
+   "abstract": "Amazon deforestation disrupts moisture recycling and alters atmospheric circulation, influencing local and regional precipitation with cascading effects on drought, biodiversity, and ecosystem resilience. However, how precipitation responds to Amazon deforestation across varying spatial scales and deforestation magnitudes has not been systematically assessed at the biome level. Here, using high-resolution forest cover data and seven satellite precipitation datasets, we quantify forest-loss-induced precipitation changes from 2001 to 2023 across six spatial scales (0.05° to 2.0°, ~5 to 200 km). We show that intermediate-scale forest loss (0.1° to 0.5°) enhances local precipitation by 0.9 to 9.3 mm/y, whereas large-scale forest loss (≥1°) reduces precipitation by 6.4 to 32.0 mm/y from 2001 to 2023. These contrasting responses likely arise from shifts in dominant mechanisms from thermally and dynamically induced circulation to diminished moisture recycling as forest loss scales up. Crucially, we identify scale-dependent transition thresholds of forest loss (34 to 49% at 0.1° to 0.5°) beyond which local precipitation gains shift to losses, threatening regional freshwater availability as forest loss expands. Current climate models fail to capture these large-scale observational patterns, with most overestimating precipitation reductions and others simulating unrealistically widespread increases. Our findings reconcile opposing forest-precipitation feedbacks and offer a scale-dependent framework for predicting hydrological impacts and guiding forest conservation and restoration strategies.",
+   "url": "https://doi.org/10.1073/pnas.2532582123",
+   "published": "2026-12-14",
+   "id": "c242635fc2af",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "fb2ee9b39c36": {
+   "doi": "10.1073/pnas.2615759123",
+   "title": "Food additives in the US food supply: Regulatory divergence, market concentration, and exposure patterns",
+   "authors": [
+    "Sevval Buse Sariman",
+    "Jeta Rudi-Polloshka",
+    "David R. Just",
+    "Vincenzina Caputo"
+   ],
+   "abstract": "Food additives are widely used in modern food systems, but their distribution, prevalence in purchases, and regulation remain incompletely understood. We provide a disaggregated analysis of certain food additives in the United States by integrating regulatory classification, product-level ingredient data, and household purchase behavior. We identify 34 additives frequently referenced in policy and media discussions and classify them according to regulatory status across the United States, the European Union, and California. Using the USDA Global Branded Food Products Database, we document additive prevalence across more than 430,000 products and show that additive presence is concentrated in packaged food categories such as snacks, beverages, and bakery products. Linking these data to NielsenIQ consumer panel food purchase records allows us to estimate purchase-weighted additive prevalence and examine its economic and demographic correlates. The results indicate that a small number of additives account for a disproportionate share of products and purchases containing the studied additives. Products containing these additives are priced below comparable alternatives, and purchases of these products are inversely related to income and education, with lower-income and less-educated households spending more on products containing targeted additives across most food categories. These findings provide evidence on how additive use translates into real-world purchasing patterns. By highlighting the role of prices and regulatory structure in shaping these patterns, our findings inform current policy debates and regulatory actions in the United States.",
+   "url": "https://doi.org/10.1073/pnas.2615759123",
+   "published": "2026-12-14",
+   "id": "fb2ee9b39c36",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "b3e07a2c14d4": {
+   "doi": "10.1038/s41467-026-80606-5",
+   "title": "Author Correction: Nitrate reduction to ammonia catalyzed by GaN/Si photoelectrodes with metal clusters",
+   "authors": [
+    "Wan Jae Dong",
+    "Jan Paul Menzel",
+    "Kejian Li",
+    "Zhengwei Ye",
+    "Zhuoran Long",
+    "Ishtiaque Ahmed Navid",
+    "Ke R. Yang",
+    "Yixin Xiao",
+    "Victor S. Batista",
+    "Zetian Mi"
+   ],
+   "abstract": "Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-80606-5 Author Correction: Nitrate reduction to ammonia catalyzed by GaN/Si photoelectrodes with metal clusters",
+   "url": "https://www.nature.com/articles/s41467-026-80606-5",
+   "published": "2026-12-14",
+   "id": "b3e07a2c14d4",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "d7e2f6953da0": {
+   "doi": "10.1038/s41467-026-79967-8",
+   "title": "Emergent directedness in social contagion",
+   "authors": [
+    "Fabian Tschofenig",
+    "Douglas Guilbeault"
+   ],
+   "abstract": "Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-79967-8 How ideas and behaviors spread through social networks is difficult to predict. Here, the authors develop a causal modeling framework for predicting the spread of social contagions, and reveal that many contagions spread in an asymmetric manner along paths that only work in one direction.",
+   "url": "https://www.nature.com/articles/s41467-026-79967-8",
+   "published": "2026-12-14",
+   "id": "d7e2f6953da0",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "363ea12b4160": {
+   "doi": "10.1038/s41467-026-81058-7",
+   "title": "Author Correction: A second yearly booster dose of the VLA15 Lyme borreliosis vaccine candidate in healthy individuals",
+   "authors": [
+    "Laura Wagner",
+    "Vera Kadlecek",
+    "Jana Skaroupkova",
+    "Nicole Scharnagl",
+    "Romana Hochreiter",
+    "Marc Messier",
+    "Juan Carlos Jaramillo",
+    "Julian Larcher-Steiner",
+    "Lisa Hegele",
+    "Erik Lamberth",
+    "Timothy Murphy",
+    "Jason D. Maguire"
+   ],
+   "abstract": "Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-81058-7 Author Correction: A second yearly booster dose of the VLA15 Lyme borreliosis vaccine candidate in healthy individuals",
+   "url": "https://www.nature.com/articles/s41467-026-81058-7",
+   "published": "2026-12-14",
+   "id": "363ea12b4160",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "469437f033c3": {
+   "doi": "10.1038/s41467-026-81059-6",
+   "title": "Author Correction: Confined-hydrogel fluidic memristor crossbar array for neuromorphic computing",
+   "authors": [
+    "Guangguo Guo",
+    "Tianyi Xiong",
+    "Boyang Xie",
+    "Jianping Zhang",
+    "Jin Zhang",
+    "Yinghai Lu",
+    "Yueru Zhao",
+    "Wenjie Ma",
+    "Cong Pan",
+    "Yanan Jiang",
+    "Lanqun Mao",
+    "Jianhua Wang"
+   ],
+   "abstract": "Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-81059-6 Author Correction: Confined-hydrogel fluidic memristor crossbar array for neuromorphic computing",
+   "url": "https://www.nature.com/articles/s41467-026-81059-6",
+   "published": "2026-12-14",
+   "id": "469437f033c3",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "468b493aaa33": {
+   "doi": "10.1038/s41467-026-80057-y",
+   "title": "A multifunctional integrated conical nanomotor platform based on metal-phenolic networks for plant disease management",
+   "authors": [
+    "Qingqing Song",
+    "Liwei Liu",
+    "Lin Chen",
+    "Xinxin Tuo",
+    "Mingyan Wang",
+    "Gaoming Hu",
+    "Mao Fu",
+    "W. M. Wishwajith W. Kandegama",
+    "Zhibing Wu",
+    "Xiang Zhou",
+    "Song Yang"
+   ],
+   "abstract": "Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-80057-y Nanomotors have been explored for anti-infective and anticancer applications, yet their use in plant protection remains largely unexplored. Here, the authors develop a metal-phenolic network-based conical nanomotor, ZnO@Ta-Cu(F), that enables self-propelled pesticide delivery.",
+   "url": "https://www.nature.com/articles/s41467-026-80057-y",
+   "published": "2026-12-14",
+   "id": "468b493aaa33",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "151a73f67aad": {
+   "doi": "10.1038/s41467-026-80036-3",
+   "title": "Integrative multi-omics identifies gut microbiome and branched-chain amino acid associations with menstrual irregularity in Asian women",
+   "authors": [
+    "Min Gong",
+    "Jia Xu",
+    "Li Chen",
+    "Qian Yang",
+    "Eunice Sim",
+    "Karen Mei Ling Tan",
+    "Stacy Xu",
+    "Mya Thway Tint",
+    "Suresh Anand Sadananthan",
+    "Navin Michael",
+    "Sartaj Ahmad Mir",
+    "Weiping Han"
+   ],
+   "abstract": "Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-80036-3 A multi-omics study of 757 Asian women identified metabolic and gut microbial signatures linked to irregular menstrual cycles. Branched-chain amino acids may partly mediate the association between lower Turicibacter bilis abundance and irregular menstrual cycles.",
+   "url": "https://www.nature.com/articles/s41467-026-80036-3",
+   "published": "2026-12-14",
+   "id": "151a73f67aad",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "e1d219eea39b": {
+   "doi": "10.1038/s41467-026-79875-x",
+   "title": "Adaptive and regenerative myelination engage distinct clonal oligodendrocyte generation routes in the developing zebrafish central nervous system",
+   "authors": [
+    "Laura J. Hoodless",
+    "Patricia Bispo",
+    "Elena MD Collins",
+    "Karl Baldacchino",
+    "Franziska Auer",
+    "Tim Czopka"
+   ],
+   "abstract": "Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-79875-x Whether remyelination recapitulates developmental myelination remains unclear. Here, the authors show that regenerative myelination engages an additional, proliferation-independent route of OPC recruitment that is absent under healthy conditions.",
+   "url": "https://www.nature.com/articles/s41467-026-79875-x",
+   "published": "2026-12-14",
+   "id": "e1d219eea39b",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "5de942de6ed9": {
+   "doi": "10.1038/s41467-026-80712-4",
+   "title": "Protonic thermoelectric effect of superionic H 2 O and magnetic field generation in Uranus and Neptune",
+   "authors": [
+    "Daohong Liu",
+    "Wei Zhang",
+    "Yu He",
+    "Xinzhuan Guo",
+    "Chuanyu Zhang",
+    "Yang Sun"
+   ],
+   "abstract": "Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-80712-4 Liu et al. find that temperature differences can drive electric currents in superionic water ice, where protons move through a solid oxygen lattice, offering a perspective on magnetic field generation in Uranus and Neptune.",
+   "url": "https://www.nature.com/articles/s41467-026-80712-4",
+   "published": "2026-12-14",
+   "id": "5de942de6ed9",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-14"
+  },
+  "982b20386d9d": {
+   "doi": "10.1287/opre.2025.1758",
+   "title": "The Sooner, the Better? Optimal Vaccination Policy with Limited Vaccine Supply",
+   "authors": [
+    "Miao Bai",
+    "Qi (George) Chen",
+    "Cuihong Li"
+   ],
+   "abstract": "Rethinking the Timing of Vaccination Should a vaccination campaign ever wait? In “The Sooner, the Better? Optimal Vaccination Policy with Limited Vaccine Supply,” the authors show that delaying vaccination can reduce total infections when vaccines provide partial and “leaky” protection and the vaccine supply is scarce. The key insight is that the vaccine protection to an uninfected susceptible individual depends on their remaining exposure to infection at the time of vaccination. If exposure is very high (i.e., early in the outbreak), even vaccinated individuals are likely to get infected eventually anyway, so a dose may have greater impact on someone who remains susceptible later. Lower efficacy, tighter supply, and greater infectiousness favor delay. Using an epidemic clock transformation, the authors simplify the nonlinear optimal control problem and show that the optimal policy is to vaccinate at full capacity after a possible initial delay. The findings challenge the assumption that vaccination should always begin as early as possible.",
+   "url": "https://doi.org/10.1287/opre.2025.1758",
+   "published": "2026-12-14",
+   "id": "982b20386d9d",
+   "source": "opre",
+   "group": "math",
+   "first_seen": "2026-12-14"
+  },
+  "f71ddd4ccb79": {
+   "doi": "10.1287/mnsc.2024.05539",
+   "title": "Agent Selection and Belief Polarization in Distributive Bargaining",
+   "authors": [
+    "David Hagmann",
+    "Daniel C. Feiler"
+   ],
+   "abstract": "Many negotiations—from legal disputes to labor contracts—are conducted through agents rather than directly by principals. Although significant attention has been given to the misalignment of interests between principals and agents, little is known about how the process of selecting an agent affects bargaining outcomes. Across four preregistered experiments (n = 4,385), we show that principals systematically choose agents who go on to make overly aggressive offers. Principals on each side preferentially select agents whose beliefs about fair and achievable outcomes are especially favorable to their respective side. Thus, they send pairs of agents to the bargaining table whose expectations are strongly opposed and who are, therefore, more likely to reach impasse. Agent selection leads to worse outcomes than if principals chose randomly or negotiated on their own behalf, and outcomes could be improved by unilaterally selecting less aggressive agents. We document these patterns across distinct bargaining environments: an ultimatum-style settlement task and a real-time, open-ended negotiation. This paper was accepted by Dorothea Kübler, behavioral economics and decision analysis. Funding: This research was supported by internal funding from Dartmouth College. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05539 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.05539",
+   "published": "2026-12-14",
+   "id": "f71ddd4ccb79",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-14"
+  },
+  "c094ecc6ead4": {
+   "doi": "10.1287/mnsc.2023.03103",
+   "title": "Nonprofit Organization Boards as Platforms for Political Connections: Evidence from a Quasi-Natural Experiment",
+   "authors": [
+    "Wei Shi",
+    "Jiangyan Li",
+    "Pengdong Zhang",
+    "Yue Pan"
+   ],
+   "abstract": "We reveal a novel avenue of corporate political strategy by exploring whether firm executives leverage directorships at nonprofit organizations (NPOs) to cultivate political connections. When regulatory constraints limit firms from building overt political connections, they might turn to more opaque channels to re-establish them. Using China’s “Rule 18” anticorruption initiative as our research context, we find that executives from firms that lose political directors on corporate boards are more likely to hold directorships on NPO boards with government officials. These postshock appointments are more likely to occur in NPOs that offer greater opportunities for interaction or have lower public visibility. This effect is weaker among firms whose executives already hold political appointments, stronger among firms with greater prior donations, and weaker where competition for NPO board seats is more intense. We also find that treated firms with executive NPO directorships experience weaker postshock declines in government subsidies. We find no evidence that the increase is concentrated among NPOs that depend more heavily on donations or that had room to add directors. Our study offers new insights into the role of NPOs in corporate political strategy and highlights how NPO boards can serve as institutionally permissible, yet relatively less visible, platforms for rebuilding relational political connections. This paper was accepted by Alfonso Gambardella, business strategy. Funding: This work was supported by the National Natural Science Foundation of China [Grants 72572182, 72372014, and 72102242], GuangDong Basic and Applied Basic Research Foundation [Grant 2024A1515012276], the Major Project of the National Social Science Fund of China [Grant 24ZDA012], and the Fundamental Research Funds for the Central Universities [Grant 2025CDJSKPT04]. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2023.03103 .",
+   "url": "https://doi.org/10.1287/mnsc.2023.03103",
+   "published": "2026-12-14",
+   "id": "c094ecc6ead4",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-14"
+  },
+  "b9dd8e985d60": {
+   "doi": "10.1287/mnsc.2024.05263",
+   "title": "Can Banning AI-Generated Content Save User-Generated Q&A Platforms?",
+   "authors": [
+    "Xiaoxiao Wang",
+    "Jinyang Zheng"
+   ],
+   "abstract": "The rapid diffusion of generative artificial intelligence (GenAI), exemplified by ChatGPT, has prompted many online content platforms, especially question-and-answer (Q&A) communities, to restrict AI-generated content (AIGC). Yet the ecosystem-level consequences of such interventions remain poorly understood, in part because GenAI reshapes platform activity through multiple channels. We develop a conceptual framework that distinguishes between an internal channel, through which GenAI augments and democratizes within-platform content production, and an external channel, through which users substitute toward off-platform AI services. Whereas GenAI’s introduction activates both channels, an AIGC ban selectively reverses the internal channel while leaving external substitution intact. We exploit the staggered adoption of AIGC bans across the Stack Exchange network and employ generalized synthetic control methods to show that banning AIGC leads to significant declines in the quantity and quality of answers, followed by contractions in question quantity and quality and reduced problem-solving effectiveness. These effects are not driven solely by the mechanical removal of AI-generated content, but arise from incomplete human replacement of lower average quality—the reversal of AI-enabled content democratization—and from negative cross-side spillovers from diminished answer supply, particularly for high-quality inquiries. Consistently, these effects are stronger in science, technology, engineering, and mathematics (STEM)-related forums, where GenAI is more capable, and among low-status users, who are more sensitive to answer availability and quality. A complementary design disentangles the positive effects of the internal channel from the negative impact of external substitution. Our findings contribute to research on generative AI and user-generated content and provide guidance for AI governance and content moderation. This paper was accepted by D. J. Wu, information systems. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05263 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.05263",
+   "published": "2026-12-14",
+   "id": "b9dd8e985d60",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-14"
+  },
+  "3513a50108bc": {
+   "doi": "10.1287/mnsc.2024.04803",
+   "title": "Consumers’ Reactions to Corporate ESG Performance: Evidence from Store Visits",
+   "authors": [
+    "Tinghua Duan",
+    "Frank Weikai Li",
+    "Roni Michaely"
+   ],
+   "abstract": "We investigate end consumers’ attitudes toward firms’ ESG behavior, and the ability of consumers to affect firms’ ESG policies, using microlevel data. We find that consumers care about firms’ approach toward ESG, and consumers’ behavior can impact firms’ attitudes. Further, the reduction in store visits after ESG incidents is more evident for ESG-conscious consumers, such as those living in democratic counties, counties with a higher fraction of educated and younger residents, and counties where the majority of residents express concern about climate change. Online shopping interest data yields similar results. Using abnormally hot temperature as a shock to residents’ awareness of sustainability issues, we show that the effect is plausibly causal. This paper was accepted by Bo Becker, finance. Funding: T. Duan acknowledges the financial support from Lille Economics Management [UMR 9221]. F. W. Li acknowledges the financial support from Singapore Green Finance Centre at Singapore Management University. R. Michaely acknowledges financial support from the HKU Jockey Club Enterprise Sustainability Global Research Institute. Supplemental Material: The internet appendix and data files are available at https://doi.org/10.1287/mnsc.2024.04803 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.04803",
+   "published": "2026-12-14",
+   "id": "3513a50108bc",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-14"
+  },
+  "082281057274": {
+   "doi": "10.1287/mnsc.2022.03711",
+   "title": "Promoting Generics: Effects on Pharmaceutical Quality",
+   "authors": [
+    "Hessam Bavafa",
+    "Christian C. Blanco",
+    "In Joon Noh"
+   ],
+   "abstract": "Generic drugs are a cornerstone of affordable healthcare. To facilitate competition and drive down drug prices, Congress enacted the Generic Drug User Fee Amendments (GDUFA) in 2012, a landmark legislation that armed the U.S. Food and Drug Administration (FDA) with resources to improve the timeliness of generic drug application reviews. Although GDUFA succeeded in shortening the total application review time, the possibility that this policy may have inadvertently weakened scrutiny of applicant manufacturing and quality-control capabilities has not received empirical examination. This study finds evidence that generic drugs approved after GDUFA experience 23.6%–37.6% higher recall rates compared with those approved before GDUFA, depending on the estimation model. One explanation for this finding is the decrease in preapproval inspections of applicant manufacturing facilities after the policy’s implementation; these inspections, we demonstrate, help reduce recalls in the subsequent manufacturing stage. Consistent with this mechanism, we further show that the adverse drug quality impact of the policy is less pronounced for generic drugs produced by the original brand-name manufacturer or its affiliate making the original drug with the same active pharmaceutical ingredient, but more pronounced for drugs in therapeutic areas that involve higher manufacturing risk due to greater complexity and/or tighter regulatory requirements. Our welfare analysis indicates that, once recall costs are taken into account, positive net welfare is achieved at higher levels of generic entry than anticipated in prior work, highlighting the importance of integrating quality oversight into efforts to accelerate generic entry. We provide recommendations for policymakers to enhance the policy. This paper was accepted by Carri Chan, healthcare management. Funding: This study is (partially) supported by a Korea University Business School Research Grant. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2022.03711 .",
+   "url": "https://doi.org/10.1287/mnsc.2022.03711",
+   "published": "2026-12-14",
+   "id": "082281057274",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-14"
+  },
+  "4401ba6a4560": {
+   "doi": "10.1287/mnsc.2025.03652",
+   "title": "Strategic Implications of Firm Corporate Social Responsibility Preferences",
+   "authors": [
+    "Lukas Großmann",
+    "Roman Inderst",
+    "Eftichios S. Sartzetakis"
+   ],
+   "abstract": "Growing evidence suggests that markets are increasingly shaped by consumer and corporate preferences for more sustainable outcomes. We develop a model in which firms can reduce emissions by choosing a cleaner production technology and examine how different types of firms’ corporate social responsibility (CSR) preferences affect pricing and abatement decisions. When CSR concerns are narrowly tied to a firm’s own emission reductions, this softens price competition and steers demand to the potentially more polluting rival. Such leakage can more than offset the firm’s own abatement. Broader CSR preferences tied to industry-wide emissions can lead to more aggressive pricing, inducing even purely profit-oriented rivals to increase their abatement activities. This prediction is consistent with recent empirical evidence documenting complementarities in firms’ CSR strategies. We derive implications for corporate strategy and the design of policy in markets characterized by socially responsible firms and consumers. This paper was accepted by Caroline Flammer, sustainability.",
+   "url": "https://doi.org/10.1287/mnsc.2025.03652",
+   "published": "2026-12-14",
+   "id": "4401ba6a4560",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-14"
+  },
+  "b471200f58a8": {
+   "doi": "",
+   "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+   "authors": [
+    "Claire L. Evans"
+   ],
+   "abstract": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world. The post A Protein-Folding Expert Would Like a Word With Mathematicians first appeared on Quanta Magazine",
+   "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+   "published": "2026-12-14",
+   "id": "b471200f58a8",
+   "source": "quanta",
+   "group": "comm",
+   "first_seen": "2026-12-14"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-14T03:53:07+00:00",
+   "checked": "2026-12-14T21:14:18+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-14T03:53:17+00:00",
+   "checked": "2026-12-14T21:14:22+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-14T03:53:32+00:00",
+   "checked": "2026-12-14T21:14:25+00:00",
    "new": 0,
    "seen": 1
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-14T03:53:45+00:00",
+   "checked": "2026-12-14T21:14:29+00:00",
    "new": 0,
    "seen": 2
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-14T03:53:59+00:00",
-   "new": 0,
-   "seen": 3
+   "checked": "2026-12-14T21:14:32+00:00",
+   "new": 1,
+   "seen": 1
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-14T03:54:15+00:00",
+   "checked": "2026-12-14T21:14:37+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-14T03:54:30+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-14T21:14:40+00:00",
+   "new": 2,
+   "seen": 2
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-14T03:55:00+00:00",
+   "checked": "2026-12-14T21:14:44+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-14T03:55:19+00:00",
+   "checked": "2026-12-14T21:14:48+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-14T03:55:46+00:00",
+   "checked": "2026-12-14T21:14:52+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-14T03:56:21+00:00",
+   "checked": "2026-12-14T21:14:56+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-14T03:56:39+00:00",
+   "checked": "2026-12-14T21:15:00+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-14T03:56:54+00:00",
+   "checked": "2026-12-14T21:15:05+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-14T03:57:24+00:00",
+   "checked": "2026-12-14T21:15:09+00:00",
    "new": 0,
    "seen": 24
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-14T03:57:49+00:00",
-   "new": 1,
-   "seen": 85
+   "checked": "2026-12-14T21:15:12+00:00",
+   "new": 0,
+   "seen": 84
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-14T03:58:00+00:00",
+   "checked": "2026-12-14T21:15:16+00:00",
    "new": 0,
-   "seen": 1
+   "seen": 0
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-14T03:58:14+00:00",
+   "checked": "2026-12-14T21:15:20+00:00",
    "new": 0,
-   "seen": 1
+   "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-14T03:58:39+00:00",
+   "checked": "2026-12-14T21:15:24+00:00",
    "new": 0,
    "seen": 3
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-14T03:58:56+00:00",
+   "checked": "2026-12-14T21:15:27+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": false,
-   "checked": "2026-12-14T04:02:09+00:00",
+   "checked": "2026-12-14T21:18:39+00:00",
    "error": "<urlopen error timed out>"
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-14T04:02:09+00:00",
-   "new": 1,
+   "checked": "2026-12-14T21:18:40+00:00",
+   "new": 5,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-14T04:02:26+00:00",
+   "checked": "2026-12-14T21:18:43+00:00",
    "new": 0,
    "seen": 5
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-14T04:02:28+00:00",
+   "checked": "2026-12-14T21:18:44+00:00",
    "new": 0,
-   "seen": 4
+   "seen": 3
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-14T04:02:28+00:00",
-   "new": 2,
+   "checked": "2026-12-14T21:18:45+00:00",
+   "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-14T04:02:29+00:00",
+   "checked": "2026-12-14T21:18:46+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-14T04:02:29+00:00",
-   "new": 0,
-   "seen": 33
+   "checked": "2026-12-14T21:18:46+00:00",
+   "new": 1,
+   "seen": 30
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-14T04:02:30+00:00",
+   "checked": "2026-12-14T21:18:47+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-14T04:02:51+00:00",
-   "new": 0,
-   "seen": 39
+   "checked": "2026-12-14T21:18:50+00:00",
+   "new": 22,
+   "seen": 43
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-14T04:02:52+00:00",
+   "checked": "2026-12-14T21:18:51+00:00",
    "new": 8,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-14T04:03:17+00:00",
+   "checked": "2026-12-14T21:18:54+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-14T04:03:39+00:00",
+   "checked": "2026-12-14T21:18:58+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-14T04:03:57+00:00",
-   "new": 0,
+   "checked": "2026-12-14T21:19:02+00:00",
+   "new": 1,
    "seen": 7
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-14T04:04:20+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-14T21:19:06+00:00",
+   "new": 6,
+   "seen": 6
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-14T04:04:33+00:00",
+   "checked": "2026-12-14T21:19:09+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-14T04:04:35+00:00",
-   "new": 0,
+   "checked": "2026-12-14T21:19:11+00:00",
+   "new": 1,
    "seen": 5
   }
  },
- "updated": "2026-12-14T04:04:35+00:00"
+ "updated": "2026-12-14T21:19:11+00:00"
 }
