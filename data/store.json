@@ -26774,218 +26774,471 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-13"
+  },
+  "14340949f75f": {
+   "doi": "10.1016/j.jdeveco.2026.103982",
+   "title": "Climate change and heterogeneous impacts on sectoral labor allocation in Africa",
+   "authors": [
+    "Antoine Castet",
+    "Martin Paul Jr. Tabe-Ojong",
+    "Kibrom A. Abay"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.103982",
+   "published": "2026-12-01",
+   "id": "14340949f75f",
+   "source": "jde",
+   "group": "econ",
+   "first_seen": "2026-12-13"
+  },
+  "4991602d675d": {
+   "doi": "",
+   "title": "DP22279 Dominant Firms and Systemic Cyber Risk: An Empirical Study",
+   "authors": [
+    "Teyyub Mutallimov",
+    "Tyler Moore",
+    "Neil Gandal"
+   ],
+   "abstract": "Do large firms have better cybersecurity posture than smaller firms? We link revenue, installed \"information technology\" products, and associated vulnerabilities for U.S. firms in 2018 and 2022 from the Spiceworks Ziff Davis Company Intelligence Database (CIDB). We then measure security breadth as the number of the five National Institute of Standards and Technology (NIST) Cybersecurity Framework functions (Identify, Protect, Detect, Respond, Recover) covered by a firm's installed security products. Using the four-digit North American Industry Classification System (NAICS), if we do not control for the number of installed software products, a 30-percentage-point larger market share is associated with 1.68 more NIST functions. Larger firms also run a smaller share of vulnerable software. But, because they run far more software, they carry three to four times as many vulnerable products as other firms, and each industry's top revenue decile has installed software that contains nearly a third of the total number of exploited vulnerabilities. We call this firm-level systemic cyber risk: in concentrated industries, the main risk lies not in neglected defenses but in the scale of exposure that dominant firms have through the vulnerabilities in their installed software.",
+   "url": "https://cepr.org/publications/dp22279",
+   "published": "2026-12-13",
+   "id": "4991602d675d",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-13"
+  },
+  "0e3aa9b3953a": {
+   "doi": "",
+   "title": "Europe’s other dependence: The technology behind its imports",
+   "authors": [
+    "Peter Egger",
+    "Gianluca Santoni",
+    "Farid Toubal"
+   ],
+   "abstract": "Europe’s economic security debate has focused on where goods come from. This column looks at a second dependence that trade data do not reveal: who controls the know-how needed to make the goods. In the products where Europe is most exposed, China supplies 30% of imports but accounts for 3% of the control of the underlying technologies, against 46% for the US. Most of these products would not appear on a dependency list built from trade data. The rise of Japan in the 1970s and 1980s shows that losing control of technology raises imports for decades.",
+   "url": "https://cepr.org/voxeu/columns/europes-other-dependence-technology-behind-its-imports",
+   "published": "2026-12-14",
+   "id": "0e3aa9b3953a",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-13"
+  },
+  "6948501a1242": {
+   "doi": "",
+   "title": "The cost of security: The trade effects of dual-use export controls",
+   "authors": [
+    "Lilia Patrignani",
+    "Michele Savini Zangrandi"
+   ],
+   "abstract": "Growing geopolitical tensions have put export controls at the centre of economic and security policy. This column analyses how EU export controls affect Italian exporters. Imposing controls on a product leads to a temporary 10-20% decline in its exports, before firms reorient to other, politically aligned markets. As export control lists are likely to expand further, firms’ compliance capacity and the efficiency of the licensing process will be important for mitigating additional trade costs.",
+   "url": "https://cepr.org/voxeu/columns/cost-security-trade-effects-dual-use-export-controls",
+   "published": "2026-12-14",
+   "id": "6948501a1242",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-13"
+  },
+  "2c0c545a0dcf": {
+   "doi": "10.1038/s41467-026-80665-8",
+   "title": "Interface-directed charge regulation enables efficient quantum dots/organic hybrid tandem LEDs",
+   "authors": [
+    "Ye Wang",
+    "Dong-Ying Zhou",
+    "Aziz Khan",
+    "Sheng-Fu Wang",
+    "Wei-Zhi Liu",
+    "Wan-Shan Shen",
+    "Zuo-Quan Jiang",
+    "Yun Chi",
+    "Pi-Tai Chou",
+    "Ya-Kun Wang",
+    "Liang-Sheng Liao"
+   ],
+   "abstract": "Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-80665-8 Near-infrared emitters are promising for imaging and communications, but hybrid tandem devices suffer from mismatched charge transport. Wang et al. engineered carrier transport and the charge-generation interface, achieving 35% peak external quantum efficiency.",
+   "url": "https://www.nature.com/articles/s41467-026-80665-8",
+   "published": "2026-12-14",
+   "id": "2c0c545a0dcf",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-13"
+  },
+  "2dbb4554aab1": {
+   "doi": "10.1038/s41467-026-80842-9",
+   "title": "Wafer-scale complementary integrated LiNbO 3 /Bi 2 Se 3 heterostructures for intelligent optoelectronics",
+   "authors": [
+    "Tiefeng Yang",
+    "Manyan Xie",
+    "Heyuan Guan",
+    "Ziliang Fang",
+    "Fang Zhong",
+    "Hanrong Xie",
+    "Rui Rong",
+    "Ziyi Huang",
+    "Haoran Guo",
+    "Chui Pian",
+    "Zhenyang Luo",
+    "Tiange Zhao"
+   ],
+   "abstract": "Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-80842-9 Heterogeneous integration of 2D materials with LiNbO3 could promote the development of high-performance optoelectronics, but the scalability of these structures is normally limited. Here the authors report the fabrication of wafer-scale broadband photodetector arrays based on LiNbO3/Bi2Se3 heterostructures, showing in sensor logic operations and imaging applications.",
+   "url": "https://www.nature.com/articles/s41467-026-80842-9",
+   "published": "2026-12-14",
+   "id": "2dbb4554aab1",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-13"
+  },
+  "5a2690746c51": {
+   "doi": "10.1038/s41467-026-80282-5",
+   "title": "Laterally differentiated polymorphs: a route to multifunctional nanostructures",
+   "authors": [
+    "Pete E. Lauer",
+    "Kensuke Hayashi",
+    "Yuichiro Kunai",
+    "Ondřej Wojewoda",
+    "Jan Klíma",
+    "Ekaterina Pribytova",
+    "Michal Urbánek",
+    "Aubrey N. Penn",
+    "Takayuki Kikuchi",
+    "Renzhi Ma",
+    "Takayoshi Sasaki",
+    "Takaaki Taniguchi"
+   ],
+   "abstract": "Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-80282-5 Magnetoelectric composites combine the non-volatility of magnetic ordering with electrical control, but incorporation of garnets has been challenging. Here the authors demonstrate a new nanostructure fabrication method capable of integrating magnetic garnets and ferroelectric perovskites into a magnetoelectric system.",
+   "url": "https://www.nature.com/articles/s41467-026-80282-5",
+   "published": "2026-12-14",
+   "id": "5a2690746c51",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-13"
+  },
+  "62aaaf06ca35": {
+   "doi": "10.1038/s41467-026-80139-x",
+   "title": "SMAD7 contributes to T cell resistance to TGF-β and development of type 1 diabetes",
+   "authors": [
+    "Mahmoud Tarayrah",
+    "Grégoire Stym-Popper",
+    "Javier Perez-Hernandez",
+    "Mai Fujiwara",
+    "Lucas Ferrer-Ferrer",
+    "Abdoulaye Soumare",
+    "Aliocha Lo Giudice",
+    "Michaël Dussiot",
+    "Cassandra Lavaud",
+    "Tin-Hinan Lassouani",
+    "Lucien Garo",
+    "Bruno Lucas"
+   ],
+   "abstract": "Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-80139-x In type-1 diabetes, autoreactive T cells have been reported to show reduced sensitivity to regulatory T cell (Treg)- mediated suppression. In the present study, the authors demonstrate that this resistance implicates reduced responsiveness to TGF-β and overexpression of the negative regulator of TGF-β signaling, Smad7.",
+   "url": "https://www.nature.com/articles/s41467-026-80139-x",
+   "published": "2026-12-14",
+   "id": "62aaaf06ca35",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-13"
+  },
+  "970917db117d": {
+   "doi": "10.1038/s41467-026-80297-y",
+   "title": "Single-platform nanopore sequencing enables diploid telomere-to-telomere genome assembly and haplotype-resolved 3D chromatin maps",
+   "authors": [
+    "Caspar Gross",
+    "Ramya Potabattula",
+    "Fubo Cheng",
+    "Sarah Leuchtenberg",
+    "Hanna Sophie Hartung",
+    "Beate Kristmann",
+    "Elena Buena-Atienza",
+    "Nicolas Casadei",
+    "Stephan Ossowski",
+    "Olaf Riess"
+   ],
+   "abstract": "Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-80297-y Telomere-to-telomere genome assemblies provide a comprehensive view of human genetic variation, but current approaches often require multiple sequencing technologies. Here, the authors develop a Nanopore-only workflow that generates near-complete diploid genome assemblies, phased methylomes and three-dimensional genome maps at population scale.",
+   "url": "https://www.nature.com/articles/s41467-026-80297-y",
+   "published": "2026-12-14",
+   "id": "970917db117d",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-13"
+  },
+  "82a6d12e2e08": {
+   "doi": "10.1038/s41467-026-81129-9",
+   "title": "The 3D nuclear position and compartmentalization of genes prime their response to mechano-confinement",
+   "authors": [
+    "Saleh Oshaghi",
+    "Oda Hovet",
+    "Andrea Halaburkova",
+    "Evdokiia Potolitsyna",
+    "Jonathan Marcus Townson",
+    "Fabiana Patalano",
+    "Cinzia Progida",
+    "Jonas Paulsen"
+   ],
+   "abstract": "Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-81129-9 When cells are compressed, their genome reorganizes inside the nucleus. The authors show that the prior nuclear position of genes predicts their response to compression, and link one group of responding genes to inflammatory signaling.",
+   "url": "https://www.nature.com/articles/s41467-026-81129-9",
+   "published": "2026-12-14",
+   "id": "82a6d12e2e08",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-13"
+  },
+  "11997c740587": {
+   "doi": "10.1038/s41467-026-79931-6",
+   "title": "Scalable quantum sensing with robust multiparticle plasmonic systems",
+   "authors": [
+    "Jannatul Ferdous",
+    "Riley B. Dawkins",
+    "Cameron Bachar",
+    "Mingyuan Hong",
+    "Yang Mu",
+    "Khadijatu N. Alhassan",
+    "Chenglong You",
+    "Kevin M. McPeak",
+    "Omar S. Magaña-Loaiza"
+   ],
+   "abstract": "Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-79931-6 The authors show that quantum signals in plasmonic surface waves reveal hydrogen undetectable by classical sensing, enabling detection over 100 times faster despite noise and loss, establishing a scalable platform for multiparticle plasmonic sensing.",
+   "url": "https://www.nature.com/articles/s41467-026-79931-6",
+   "published": "2026-12-13",
+   "id": "11997c740587",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-13"
+  },
+  "896828dd00ed": {
+   "doi": "10.1038/s41467-026-80236-x",
+   "title": "Diversified cropping systems substantially increase staple crop yields with context-dependent benefits: a global meta-analysis",
+   "authors": [
+    "Pan Jiang",
+    "Yi Cheng",
+    "Jinmeng Hu",
+    "Yao Liu",
+    "Yizhe Wang",
+    "Junru Li",
+    "Mukedaisi Mahemuti",
+    "Yuping Zhang",
+    "Junjie Guo",
+    "Nyumah Fallah",
+    "Yuhan Luo",
+    "Changjian Li"
+   ],
+   "abstract": "Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80236-x Diversified cropping systems can boost yields, but their global benefits remain unclear. A meta-analysis of 5,822 comparisons suggests that locally tailored intercropping and crop rotation increase yields by 18–38% across more than 96% of global cropland.",
+   "url": "https://www.nature.com/articles/s41467-026-80236-x",
+   "published": "2026-12-13",
+   "id": "896828dd00ed",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-13"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-13T08:45:32+00:00",
+   "checked": "2026-12-14T03:53:07+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-13T08:45:39+00:00",
+   "checked": "2026-12-14T03:53:17+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-13T08:45:46+00:00",
+   "checked": "2026-12-14T03:53:32+00:00",
    "new": 0,
    "seen": 1
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-13T08:45:52+00:00",
-   "new": 1,
+   "checked": "2026-12-14T03:53:45+00:00",
+   "new": 0,
    "seen": 2
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-13T08:45:58+00:00",
+   "checked": "2026-12-14T03:53:59+00:00",
    "new": 0,
    "seen": 3
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-13T08:46:05+00:00",
+   "checked": "2026-12-14T03:54:15+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-13T08:46:12+00:00",
+   "checked": "2026-12-14T03:54:30+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-13T08:46:18+00:00",
+   "checked": "2026-12-14T03:55:00+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-13T08:46:24+00:00",
+   "checked": "2026-12-14T03:55:19+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-13T08:46:32+00:00",
+   "checked": "2026-12-14T03:55:46+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-13T08:46:41+00:00",
+   "checked": "2026-12-14T03:56:21+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-13T08:46:48+00:00",
+   "checked": "2026-12-14T03:56:39+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-13T08:46:53+00:00",
+   "checked": "2026-12-14T03:56:54+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-13T08:47:00+00:00",
+   "checked": "2026-12-14T03:57:24+00:00",
    "new": 0,
-   "seen": 23
+   "seen": 24
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-13T08:47:07+00:00",
-   "new": 0,
-   "seen": 84
+   "checked": "2026-12-14T03:57:49+00:00",
+   "new": 1,
+   "seen": 85
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-13T08:47:15+00:00",
+   "checked": "2026-12-14T03:58:00+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-13T08:47:22+00:00",
+   "checked": "2026-12-14T03:58:14+00:00",
    "new": 0,
    "seen": 1
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-13T08:47:28+00:00",
+   "checked": "2026-12-14T03:58:39+00:00",
    "new": 0,
    "seen": 3
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-13T08:47:34+00:00",
+   "checked": "2026-12-14T03:58:56+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": false,
-   "checked": "2026-12-13T08:50:46+00:00",
+   "checked": "2026-12-14T04:02:09+00:00",
    "error": "<urlopen error timed out>"
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-13T08:50:47+00:00",
-   "new": 0,
+   "checked": "2026-12-14T04:02:09+00:00",
+   "new": 1,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-13T08:50:53+00:00",
+   "checked": "2026-12-14T04:02:26+00:00",
    "new": 0,
    "seen": 5
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-13T08:50:56+00:00",
+   "checked": "2026-12-14T04:02:28+00:00",
    "new": 0,
    "seen": 4
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-13T08:50:56+00:00",
-   "new": 1,
+   "checked": "2026-12-14T04:02:28+00:00",
+   "new": 2,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-13T08:50:56+00:00",
+   "checked": "2026-12-14T04:02:29+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-13T08:50:57+00:00",
+   "checked": "2026-12-14T04:02:29+00:00",
    "new": 0,
    "seen": 33
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-13T08:50:57+00:00",
+   "checked": "2026-12-14T04:02:30+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-13T08:51:06+00:00",
+   "checked": "2026-12-14T04:02:51+00:00",
    "new": 0,
    "seen": 39
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-13T08:51:08+00:00",
+   "checked": "2026-12-14T04:02:52+00:00",
    "new": 8,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-13T08:51:14+00:00",
+   "checked": "2026-12-14T04:03:17+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-13T08:51:20+00:00",
+   "checked": "2026-12-14T04:03:39+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-13T08:51:27+00:00",
+   "checked": "2026-12-14T04:03:57+00:00",
    "new": 0,
    "seen": 7
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-13T08:51:32+00:00",
+   "checked": "2026-12-14T04:04:20+00:00",
    "new": 0,
    "seen": 0
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-13T08:51:38+00:00",
+   "checked": "2026-12-14T04:04:33+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-13T08:51:40+00:00",
+   "checked": "2026-12-14T04:04:35+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-13T08:51:40+00:00"
+ "updated": "2026-12-14T04:04:35+00:00"
 }
