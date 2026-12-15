@@ -27885,218 +27885,1077 @@
    "source": "quanta",
    "group": "comm",
    "first_seen": "2026-12-14"
+  },
+  "74c2d2334d77": {
+   "doi": "10.1016/j.jmoneco.2026.104038",
+   "title": "Macroeconomic Consequences of Micro-Development Policies: An introduction to the special issue",
+   "authors": [
+    "Joseph P. Kaboski",
+    "Michael E. Waugh"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jmoneco.2026.104038",
+   "published": "2026-12-01",
+   "id": "74c2d2334d77",
+   "source": "jme",
+   "group": "econ",
+   "first_seen": "2026-12-15"
+  },
+  "54b860350f1b": {
+   "doi": "10.1016/j.jdeveco.2026.103987",
+   "title": "Falling domes",
+   "authors": [
+    "Ge Zhu"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.103987",
+   "published": "2026-12-01",
+   "id": "54b860350f1b",
+   "source": "jde",
+   "group": "econ",
+   "first_seen": "2026-12-15"
+  },
+  "04bf40c89a7f": {
+   "doi": "10.1093/wber/lhag044",
+   "title": "Closing the Gaps: The Role of Screening Questions and Self-Reporting in Measuring Women’s and Youths’ Employment and Work",
+   "authors": [
+    "Ivette Contreras",
+    "Lelys Dinarte-Diaz",
+    "Amparo Palacios-Lopez",
+    "Valentina Costa",
+    "Steffanny Romero"
+   ],
+   "abstract": "How survey instruments are designed and who responds to them can substantially affect measured labor outcomes for women and youth. A randomized survey experiment in El Salvador tests two variations to the standard labor module, each targeting a distinct source of measurement error: a List of Activities (LOA) module that changes how survey questions cue work, and an Enforced Self-Reporting (ESR) protocol that requires individuals to report for themselves rather than through proxies. The LOA module increases reported work among women, narrowing the measured gender gap in reported work by 8.2 percentage points. ESR has no average effect, but this conceals offsetting shifts: older men report less employment than proxies report on their behalf, while younger men report more, narrowing the measured employment and work gaps between young and older men by 13.9 and 12.3 percentage points, respectively. These findings underscore that measured labor gaps are sensitive to survey design.",
+   "url": "https://doi.org/10.1093/wber/lhag044",
+   "published": "2026-12-15",
+   "id": "04bf40c89a7f",
+   "source": "wber",
+   "group": "econ",
+   "first_seen": "2026-12-15"
+  },
+  "da3770319e58": {
+   "doi": "",
+   "title": "DP22286 Dissecting Treasury Market Resilience",
+   "authors": [
+    "Kristy Jansen",
+    "Wenhao Li",
+    "Lukas Schmid"
+   ],
+   "abstract": "How resilient is the U.S. Treasury market to foreign selling, inflation, and quantitative tightening? We answer this question by embedding an empirically estimated sector-level Treasury demand system in a forward-looking equilibrium model with risk-averse arbitrageurs who price expected future demand. Equal-sized foreign dollar retrenchments from different countries generate heterogeneous yield responses because countries differ in their maturity composition, yield elasticities, and macroeconomic sensitivity. Inflation affects long-term yields through opposing portfolio reallocations: falling foreign official demand amplifies the response, while the Fed’s demand response offsets it. Retrenchment by foreign official holders therefore reduces Treasury yields’ sensitivity to subsequent inflation shocks. For the same reduction in Fed holdings, long-term yields rise more under weaker Fed insurance than under passive runoff. Treasury-market resilience therefore depends on who absorbs a change in demand or macroeconomic conditions, how long it persists, and how policy responds, not on its size alone.",
+   "url": "https://cepr.org/publications/dp22286",
+   "published": "2026-12-15",
+   "id": "da3770319e58",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-15"
+  },
+  "5a8850823a45": {
+   "doi": "",
+   "title": "DP22291 The Vote is Cast: The Effect of Corporate Governance on Shareholder Value",
+   "authors": [
+    "Vicente Cuñat",
+    "Mireia Giné",
+    "Maria Guadalupe"
+   ],
+   "abstract": "This paper investigates whether improvements in the firm's internal corporate governance create value for shareholders. We analyze the market reaction to governance proposals that pass or fail by a small margin of votes in annual meetings. This provides a clean causal estimate that deals with the endogeneity of internal governance rules. We find that passing a proposal leads to significant positive abnormal returns. Adopting one governance proposal increases shareholder value by 2.8%. The market reaction is larger in firms with more antitakeover provisions, higher institutional ownership, stronger investor activism, and for proposals sponsored by institutions. In addition, we find that acquisitions and capital expenditures decline and long-term performance improves.",
+   "url": "https://cepr.org/publications/dp22291",
+   "published": "2026-12-15",
+   "id": "5a8850823a45",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-15"
+  },
+  "9b15bd6e5551": {
+   "doi": "",
+   "title": "DP22293 Why the current global wine industry crisis?",
+   "authors": [
+    "Kym Anderson"
+   ],
+   "abstract": "Occasional boom-bust cycles have long characterized national wine industries, but without them coinciding with the cycles of other countries. Today’s wine crisis is different in that prices for all but high-quality wines are depressed in all major wine-producing countries, and the world is awash with a large surplus of (especially red) non-premium wine. This article first outlines the nature and extent of the crisis. It explores its various causes, arguing that they are structural rather than just cyclical. It then suggests what is required for profits to return to normal. To simplify the analysis, use is made throughout of a two-part industry framework that involves non-premium and fine wine producers. Both parts are struggling, but the pressures for structural adjustment are far more severe for non-premium vignerons. The study concludes that the longer it takes for the surplus to be disposed of and for a non-trivial share of the world’s least-profitable vines to be removed, the longer will prices be depressed not only for non-premium wine but also for some higher-quality wines.",
+   "url": "https://cepr.org/publications/dp22293",
+   "published": "2026-12-15",
+   "id": "9b15bd6e5551",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-15"
+  },
+  "08f5b754b130": {
+   "doi": "",
+   "title": "DP22288 Vertical Integration in Platforms: Two-sided Monetization and Commitments",
+   "authors": [
+    "Radostina Shopova"
+   ],
+   "abstract": "Digital platforms have gained substantial market power through network effects and seek to expand further, sometimes by vertically integrating with producers to gain control over their products. The EU's Digital Markets Act closely monitors such mergers to prevent market exclusion and reduced innovation. This paper models vertical integration in digital platforms, incorporating two key aspects: 1) platforms’ two-sided monetization, collecting commissions from sellers and charging access fees to consumers, and 2) the repeated nature of interactions between parties. Post-merger, to build a larger consumer base, the platform may commit to marginal cost pricing or price the integrated product below cost if demand diversion strengthens with higher prices. This creates a stronger price pressure for outside sellers, even though the platform reduces commissions. Still, if sellers offer highly differentiated products, they may gain from the larger consumer base. However, the likelihood of third-party sellers profiting decreases in markets with many participants and weak outside options for consumers.",
+   "url": "https://cepr.org/publications/dp22288",
+   "published": "2026-12-15",
+   "id": "08f5b754b130",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-15"
+  },
+  "530519b16669": {
+   "doi": "",
+   "title": "DP22287 The Wage Effects of Generative AI",
+   "authors": [
+    "José Azar",
+    "Mireia Giné",
+    "Javier Sanz Espín"
+   ],
+   "abstract": "The release of ChatGPT in November 2022 changed the labor market for exposed occupations before most firms had adopted the technology. Using employer-employee data and job postings, we find that moving from the 10th to the 90th percentile of GenAI exposure lowered relative starting wages of new positions by about 6% after the release and by about 9% by early 2026. Posted salaries and occupation-level OEWS data show similar declines. The decline starts in January 2023, before measures of adoption rise, and it is present at firms that show no sign of adopting GenAI. Exposed workers also became less likely to change jobs, with no increase in moves to non-employment. Firms that later adopt GenAI cut hiring and lower relative wages further. We interpret these patterns with a search model in which firms reduce hiring in exposed occupations when they expect the technology to replace their tasks, which worsens workers’ outside options at all firms. As the model predicts, separations became less responsive to wages after ChatGPT, especially in more exposed occupations.",
+   "url": "https://cepr.org/publications/dp22287",
+   "published": "2026-12-15",
+   "id": "530519b16669",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-15"
+  },
+  "f68f2e128797": {
+   "doi": "",
+   "title": "DP22285 Why Do Firms Prefer the US over the EU?",
+   "authors": [
+    "Hugo Reichardt",
+    "Ricardo Reis"
+   ],
+   "abstract": "When a European firm moves its headquarters to the United States, when a US firm expands by hiring across many states, or when a Japanese firm raises funding from US investors, these choices reveal what makes the United States attractive to firms. This paper builds a model in which firms choose locations across multiple activities--where to hire production workers, where to expand their sales staff, where to raise funding, where to headquarter--and these choices reveal the sources of a region's attractiveness. It constructs a new global database that tracks where firms locate these activities, and it develops an econometric strategy to estimate the contribution of each source. Applying this framework, it finds that firms prefer the US over the EU primarily because of higher costs of operating across the EU's fragmented internal market, while large firms also face a scale-dependent penalty in the EU.",
+   "url": "https://cepr.org/publications/dp22285",
+   "published": "2026-12-15",
+   "id": "f68f2e128797",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-15"
+  },
+  "1310d792eca1": {
+   "doi": "",
+   "title": "DP22292 The Cost of Losing China: Import Exposure in the Age of Geoeconomics",
+   "authors": [
+    "Céline Azémar",
+    "Rodolphe Desbordes",
+    "Markus Eberhardt"
+   ],
+   "abstract": "International trade allows countries access to foreign suppliers, but in a multi-polar world of shifting geopolitical alliances, trade wars, and proxy conflicts, it also exposes them to potentially losing a major supplier. What would it cost an economy to lose global export champions like China, the United States, or Germany as a supplier? We answer this question for 137 countries with a product-level price index that expresses the loss of a supplier as a share of real income. Losing China would cost the median country 3 percent of real income in 2021--23, about ten times as much as in 1995--97, and 3.9 percent in the median poorer country. The cost of losing the United States, Germany, Japan or France, in contrast, has fallen by one half to two thirds, to a fraction of a percentage point. Our estimated cost of losing China is almost twice what its share of imports implies, because the cost of losing a supplier rises faster than the market share. Existing measures of exposure used to inform policy are highly misleading: sector-level shares miss most of this 'dominance cost', and counts of dependent products misrank countries. We can further pinpoint where targeting particular sectors or products reduces exposure most, namely where China dominates the market.",
+   "url": "https://cepr.org/publications/dp22292",
+   "published": "2026-12-15",
+   "id": "1310d792eca1",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-15"
+  },
+  "45a5ff24e812": {
+   "doi": "",
+   "title": "DP22289 AI Adoption and the Demand for Managerial Expertise",
+   "authors": [
+    "Liudmila Alekseeva",
+    "José Azar",
+    "Mireia Giné",
+    "Sampsa Samila"
+   ],
+   "abstract": "This paper investigates how AI adoption influences the demand for managers and their required skills. Using a skills-based measure of AI adoption derived from Lightcast job postings data, we show that when firms intensify their AI adoption they experience a significant increase in the number and share of managerial vacancies, indicating that AI implementation drives a greater demand for managerial roles. Furthermore, AI adoption shifts the skill requirements for managers, increasing the demand for cognitive and interpersonal skills such as collaboration, creativity, stakeholder management, and data analysis, while reducing the need for routine administrative skills like scheduling and budgeting. These findings suggest that AI reshapes organizations by increasing the importance of managerial expertise and by changing managerial roles and responsibilities within firms.",
+   "url": "https://cepr.org/publications/dp22289",
+   "published": "2026-12-15",
+   "id": "45a5ff24e812",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-15"
+  },
+  "4792a742c261": {
+   "doi": "",
+   "title": "DP22290 Beyond the Target: M&A Decisions and Rival Ownership",
+   "authors": [
+    "Miguel Antón",
+    "José Azar",
+    "Mireia Giné",
+    "Luca X. Lin"
+   ],
+   "abstract": "Diversified acquirer shareholders can profit from value-destroying acquisitions not only through their target stakes, but also through stakes in non-merging rival firms. Announcement losses are largely mitigated for the average acquirer shareholder when accounting for wealth effects on their rival stakes. Ownership by acquirer shareholders in non-merging rivals is negatively associated with deal quality and positively associated with deal completion. Funds with more rival ownership are more likely to vote in favor of the acquisition. Overall, these results show that many so-called “bad deals” are often in the interest of acquirer-firm shareholders.",
+   "url": "https://cepr.org/publications/dp22290",
+   "published": "2026-12-15",
+   "id": "4792a742c261",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-15"
+  },
+  "a4420037dc4c": {
+   "doi": "",
+   "title": "Poland in the Age of Artificial Intelligence : Is the Workforce Ready?",
+   "authors": [],
+   "abstract": "This paper documents the incidence and characteristics of workers’ exposure to artificial intelligence in Poland compared to other countries and examines the potential barriers that could limit workers’ realized productivity gains. First, Polish workers are less exposed to artificial intelligence compared to US and European workers, and the exposure gap is primarily driven by workers’ lower use of computers at work. Second, the results show that Polish workers have lower numeracy and problem-solving skills (assumed to be complementary to artificial intelligence) than comparable workers in European countries and fewer opportunities to participate in upskilling and reskilling. Poland’s skill gap is significantly higher among workers exposed to artificial intelligence, those more likely to use artificial intelligence at work, and does not vary systematically across age groups. Consistently, younger and more educated workers are more likely to report their skills gaps and need for digital skills training than comparable workers in EU countries, while older workers are less likely. Third, social skills may protect some highly exposed workers in Poland but are unlikely to provide broad insulation from artificial intelligence–related change. Fourth, the analysis does not find any systematic relationship between occupational exposure to artificial intelligence and existing labor shortages in Poland. However, artificial intelligence could mitigate existing labor shortages for legal, social, and cultural professionals. Finally, the paper provides a framework to guide social protection, skills, and employment policies to address artificial intelligence–driven job displacement and equip workers with skills that are complementary to artificial intelligence.",
+   "url": "http://documents.worldbank.org/curated/en/099228012142620793",
+   "published": "2026-12-14",
+   "id": "a4420037dc4c",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-15"
+  },
+  "8aa9152c8ca6": {
+   "doi": "",
+   "title": "Leveraging the Agrifood System for Jobs in a Conflict-Affected Economy : A Nutrition- and Employment-Augmented Social Accounting Matrix Analysis for the Republic of Yemen",
+   "authors": [],
+   "abstract": "More and better job creation tops the policy agenda in low- and lower-middle-income countries, and the agrifood system lies at the heart of this agenda. This paper examines how agrifood investment can expand productive employment, jointly with economic recovery and nutritional security, in the Republic of Yemen, a conflict-affected low-income economy in which gross domestic product per capita has fallen by more than half since 2015. The analysis constructs a purpose-built 86-account Nutrition-Employment Augmented Social Accounting Matrix and applies Pyatt–Round multiplier decomposition, structural path analysis, and five policy scenario simulations. Livestock activities are the most employment-intensive in the economy, generating up to 1,250 jobs per billion Yemeni rials of demand, while food processing offers the highest female employment shares among productive sectors. The income–consumption–production circuit accounts for 48–61 percent of all multiplier effects, and trade and transport margins carry 30–40 percent, identifying market infrastructure as a binding constraint on agrifood job creation. No single intervention dominates, as agricultural rehabilitation ranks first overall, but a sequenced portfolio combining production support, value chain development, localized humanitarian procurement, and demand-side behavior change generates the largest combined gains, with an estimated three-to-four-fold cumulative gross domestic product return. The findings inform the design and bundling of agrifood jobs interventions in fragile and conflict-affected settings.",
+   "url": "http://documents.worldbank.org/curated/en/099200112142625294",
+   "published": "2026-12-14",
+   "id": "8aa9152c8ca6",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-15"
+  },
+  "844c5b02d85a": {
+   "doi": "",
+   "title": "Unpacking the stock–bond covariance puzzle",
+   "authors": [
+    "Tobias Adrian",
+    "Andres Schneider"
+   ],
+   "abstract": "From the early 2000s until the COVID-19 pandemic, US government bonds provided a reliable hedge against stock market losses. Since the pandemic, stocks and bonds have moved increasingly in the same direction. This column finds that the reversal reflects a change in how stocks respond to bond shocks, primarily shocks to the real rate, as well as changes in the relative volatility of bond and stock shocks. Leading theories do not fully account for these facts.",
+   "url": "https://cepr.org/voxeu/columns/unpacking-stock-bond-covariance-puzzle",
+   "published": "2026-12-15",
+   "id": "844c5b02d85a",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-15"
+  },
+  "52cf1eb2e80d": {
+   "doi": "",
+   "title": "Beyond cheap talk: Evidence on corporate climate pledges",
+   "authors": [
+    "Michael Bauer",
+    "Eric Offner",
+    "Ole Wilms"
+   ],
+   "abstract": "Concerns about greenwashing and cheap talk cast doubt on the effectiveness of climate commitments and disclosure in the private sector. This column tracks US companies’ decarbonisation pledges and investor reactions. The firms in the US making green pledges are, on average, larger and browner than other firms, and they subsequently reduce emissions and emissions intensity, especially in the highest-emitting sectors. Stock prices rise following green pledges, indicating that investors reward credible, ambitious commitments. Standardised disclosures and clear milestones to report progress would help investors separate serious commitments from greenwashing.",
+   "url": "https://cepr.org/voxeu/columns/beyond-cheap-talk-evidence-corporate-climate-pledges",
+   "published": "2026-12-15",
+   "id": "52cf1eb2e80d",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-15"
+  },
+  "88c5cdc71375": {
+   "doi": "10.1038/s41586-026-11514-3",
+   "title": "Author Correction: Structures of Ostα/β reveal a unique fold and bile acid transport mechanism",
+   "authors": [
+    "Xuemei Yang",
+    "Nana Cui",
+    "Tianyu Li",
+    "Xinheng He",
+    "Heng Zhang",
+    "Canrong Wu",
+    "Yang Li",
+    "Xiong Ma",
+    "H. Eric Xu"
+   ],
+   "abstract": "Nature, Published online: 15 December 2026; doi:10.1038/s41586-026-11514-3 Author Correction: Structures of Ostα/β reveal a unique fold and bile acid transport mechanism",
+   "url": "https://www.nature.com/articles/s41586-026-11514-3",
+   "published": "2026-12-15",
+   "id": "88c5cdc71375",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "5417920944d4": {
+   "doi": "10.1073/pnas.2535644123",
+   "title": "Device-measured sleep duration, regularity, and efficiency and cardiometabolic health: Findings from the ProPASS consortium",
+   "authors": [
+    "Annemarie Koster",
+    "Raaj Kishore Biswas",
+    "Matthew N. Ahmadi",
+    "Joanna M. Blodgett",
+    "Nicholas A. Koemel",
+    "Wenxin Bian",
+    "Andrew J. Atkin",
+    "Richard M. Pulsford",
+    "Borja del Pozo Cruz",
+    "Carlos Celis-Morales",
+    "John Mitchell",
+    "Pasan Hettiarachchi"
+   ],
+   "abstract": "Sleep is critical for health, yet evidence on the independent and combined associations of device-measured sleep parameters with cardiometabolic health remains limited. Cross-sectional data were from six cohorts (n = 14,085 participants across five countries) from the Prospective Physical Activity, Sitting and Sleep (ProPASS) consortium. Sleep duration (short: <7 h/d, adequate: 7 to 8 h/d, long: >8 h/d), sleep regularity index, and sleep efficiency were derived from thigh-worn accelerometer data. Cardiometabolic health markers included body mass index, waist circumference, HDL and LDL cholesterol, glycated hemoglobin, systolic and diastolic blood pressure, and a composite cardiometabolic risk z-score was computed.Generalized linear regression was used to examine individual and joint associations of sleep characteristics with a composite cardiometabolic risk z-score. Short sleep duration (β = 0.05, 95% CI 0.03 to 0.07), an irregular sleep pattern (β = 0.14, 95% CI 0.11 to 0.18), and low sleep efficiency (β = 0.10, 95% CI 0.07 to 0.13) were each independently associated with higher cardiometabolic risk. The joint analysis of all three sleep characteristics showed that individuals with irregular sleep and low sleep efficiency had worse cardiometabolic health across all sleep duration categories (long: β = 0.21, 95% CI 0.15 to 0.28, adequate: β = 0.23, 95% CI 0.16 to 0.30, short: β = 0.28, 95% CI 0.22 to 0.35) compared with individuals with adequate, regular, and highly efficient sleep. Our study suggests that sleep regularity and efficiency are important for cardiometabolic health beyond sleep duration.",
+   "url": "https://doi.org/10.1073/pnas.2535644123",
+   "published": "2026-12-15",
+   "id": "5417920944d4",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "82f51840ec08": {
+   "doi": "10.1073/pnas.2602635123",
+   "title": "Enhancing stability of double emulsion–templated lipid vesicles by selective extraction of good solvent-rich residues",
+   "authors": [
+    "Junil Ryu",
+    "Anqi Chen",
+    "Inkyu Park",
+    "David A. Weitz",
+    "Hyoungsoo Kim"
+   ],
+   "abstract": "Lipid vesicles, enclosed by lipid bilayer membranes, are widely used as cell models and drug delivery carriers due to their biocompatibility. Microfluidic production of lipid vesicles via water-in-oil-in-water (W/O/W) double emulsion droplets offers precise control and high throughput, but remains limited by the fragility of lipid membranes and the difficulty of rapidly removing organic solvents. Incomplete solvent extraction leads to droplet rupture and low vesicle yield, undermining the advantages of microfluidics. Here, we investigate the mechanism underlying premature rupture of double emulsion droplets during solvent removal. Fluorescence imaging with dyes that preferentially partition into different solvent phases reveals that residual oil pockets persist after macroscopic dewetting and remain enriched in a lipid-dissolving (good) solvent. The retained good solvent is extracted only at a late stage, weakening lipid layer adhesion and causing premature rupture before complete bilayer formation. Increasing the aqueous solubility of the good solvent promotes its preferential extraction from the residual oil pockets, thereby accelerating solvent removal and improving vesicle stability. These findings identify selective solvent retention as a key source of instability and provide a practical route toward rapid, robust, and scalable microfluidic vesicle production.",
+   "url": "https://doi.org/10.1073/pnas.2602635123",
+   "published": "2026-12-15",
+   "id": "82f51840ec08",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "a0ef67f72dae": {
+   "doi": "10.1073/pnas.2606531123",
+   "title": "Tunable controls on near-critical triggering in nanoporous clastic materials",
+   "authors": [
+    "Qiangqiang Gao",
+    "Robert Shcherbakov",
+    "Liqiang Ma",
+    "Wei Liu",
+    "Arnold Yuxuan Xie",
+    "Bing Q. Li"
+   ],
+   "abstract": "Laboratory rock-fracture experiments provide a controlled and repeatable environment to study the nucleation, growth, and cascading of microcracks that underlie macroscopic failure. By analyzing the statistical and scaling aspects of these microcracks and corresponding microseisms, these measurements help understand the physics of earthquake processes and constrain seismic hazard models. Here, we investigate the near-critical dynamics of failure in porous rocks from a statistical physics perspective using microseismic monitoring, focusing on self-exciting models to explore the statistics and scaling of sequential interevent times and magnitudes. We find that the system maintains a robust state of marginal stability, described by a self-exciting Hawkes process with a branching ratio approaching unity. Despite this robustness, the temporal scaling is tunable: q denoting decay exponent of interevent times shifts from q ≈ 3.1 under monotonic loading to q ≈ 1.9 under cyclic driving. Furthermore, we reveal that pore fluid acts as a decoherence agent, suppressing short-range magnitude correlations. These findings, which focus on interevent interactions rather than aggregate statistics, demonstrate that failure statistics are not intrinsic invariants but are dynamically tuned by the driving protocol and environmental conditions.",
+   "url": "https://doi.org/10.1073/pnas.2606531123",
+   "published": "2026-12-15",
+   "id": "a0ef67f72dae",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "689ad04609c7": {
+   "doi": "10.1073/pnas.2608579123",
+   "title": "The enhancer–mediator–promoter axis dosage fine-tunes the stem-like potential and anti-tumor immunity of TCR-T and CAR-T cells",
+   "authors": [
+    "Anjun Jiao",
+    "Zhao Feng",
+    "Renyi Ding",
+    "Qianhao Wang",
+    "Yifei Huang",
+    "Shuo Liu",
+    "Boxiao He",
+    "Yuanjin Yang",
+    "Linbo Lan",
+    "Cangang Zhang",
+    "Ning Yuan",
+    "Tianzhe Zhang"
+   ],
+   "abstract": "The optimal status of CD8 + T cells is crucial for their anti-tumor immunity. It is still largely unknown how to endow short-lived effectors with persistence potential without perturbing their functionality. Mediator complex coordinates enhancers and promoters to precisely regulate gene transcription. Here, we found that deletion of Med1 , a key component of Mediator complex, led to the expansion and survival of CD8 + effectors and memory precursors, and anti-tumor immunity. Mechanistically, Mediator controls the expression threshold of ZEB2 and protein tyrosine phosphatase receptor type V (PTPRV) through orchestrating the transcriptional machinery of the CHD7-enhancer and ZFP740-promoter. Modulating this cis-regulatory loop, and effector molecules ZEB2 and PTPRV, markedly strengthened anti-tumor immunity. Further, targeting Med1 could improve the anti-tumor effect of mouse and human chimeric antigen receptor-T immunotherapy. Therefore, we uncovered an essential role of the CHD7-Mediator-ZFP740 machinery in regulating the status and potency of CD8 + T cells, as well as its application in anti-tumor immunotherapy.",
+   "url": "https://doi.org/10.1073/pnas.2608579123",
+   "published": "2026-12-15",
+   "id": "689ad04609c7",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "1f7af68e372e": {
+   "doi": "10.1073/pnas.2611242123",
+   "title": "Chemical control of fatty acylation unsaturation to modulate membrane association dynamics and permeabilization",
+   "authors": [
+    "Zhijian Yan",
+    "Wenyuan Xu",
+    "Chao Liu",
+    "Lingxi Xiao",
+    "Shixian Lin",
+    "Wenlong Ding"
+   ],
+   "abstract": "The inherent chemical heterogeneity (chain length and unsaturation) of protein fatty acylation presents a major barrier to precise functional dissection. Here, we design and genetically encode a panel of lipid mimics with independently tunable unsaturation and chain length, enabling a rigorous, quantitative investigation of protein function. We reveal that increasing unsaturation reduces protein–membrane association and mobility, highlighting the unexpected physicochemical dominance of a single double bond over a one-carbon chain shortening. Applying these chemically programmed probes to Gasdermin D (GSDMD), we show that C191 lipidation induces membrane permeabilization in an unsaturation-dependent manner. Furthermore, a synthetic dual-lipidation strategy on full-length GSDMD achieves proteolytic cleavage-independent activation of the protein, establishing that lipidation-controlled membrane association is a critical determinant of GSDMD-mediated membrane permeabilization.",
+   "url": "https://doi.org/10.1073/pnas.2611242123",
+   "published": "2026-12-15",
+   "id": "1f7af68e372e",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "21b91e081d01": {
+   "doi": "10.1073/pnas.2612362123",
+   "title": "Recurrent conversion of H3K27me3-marked super-silencers into super-enhancers rewires transcriptional programs in metastatic cancer",
+   "authors": [
+    "Di Huang",
+    "Ivan Ovcharenko"
+   ],
+   "abstract": "Cancer metastasis involves extensive transcriptional reprogramming, but the role of repressive chromatin remains poorly understood. Super-silencers—genomic regions with strong repressive chromatin signatures—remain poorly characterized. We systematically profiled H3K27me3-marked super-silencers across eight normal tissues and matched cancers. In normal tissues, they show strong evolutionary and population constraint and suppress developmental programs by silencing lineage-specific transcription factors, thereby helping maintain mature cell identity. In cancer, many normal-cell super-silencers are converted into super-enhancers, often reactivating developmental regulatory activity. These elements are strongly linked to metastasis, exhibiting a 16.9-fold enrichment for metastasis-associated genome-wide association study (GWAS) variants and substantial overrepresentation in the loci of The Cancer Genome Atlas project-metastasis-upregulated genes (10.3-fold). Mechanistically, they activate transcription factors that bind cancer super-enhancers, forming self-reinforcing oncogenic gene-regulation feedback loops, including FOXA1 in breast cancer, HOXB8 in pancreatic cancer, and PAX9 in lung cancer. Overall, super-silencers help maintain normal identity but can be rewired into cancer super-enhancers that are associated with metastatic progression.",
+   "url": "https://doi.org/10.1073/pnas.2612362123",
+   "published": "2026-12-15",
+   "id": "21b91e081d01",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "82bd3831e834": {
+   "doi": "10.1073/pnas.2617364123",
+   "title": "Mitotic nuclear remodeling enables ENDOG-dependent degradation of hepatitis B virus minichromosome",
+   "authors": [
+    "Gaihong Zhao",
+    "Kaitao Zhao",
+    "Zaichao Xu",
+    "Jingjing Wang",
+    "Lu Zhang",
+    "Mengfei Wang",
+    "Xiaoming Cheng",
+    "Yuchen Xia"
+   ],
+   "abstract": "Chronic hepatitis B virus (HBV) infection persists because of the stability of covalently closed circular DNA (cccDNA), a nuclear viral minichromosome that is not eliminated by current antiviral therapies. Although hepatocyte proliferation has long been associated with cccDNA decline, the underlying mechanism remains unclear. Here, we identify a mitosis-dependent pathway that mediates active cccDNA degradation. Using HBV infection systems and cccDNA mimics, we show that cell division promotes progressive cccDNA loss through exposure of cccDNA to cytoplasmic nuclease activity during mitotic nuclear envelope breakdown. We identify endonuclease G (ENDOG), a cytoplasmic and mitochondrial Mg 2+ -dependent nuclease, as the principal mediator of this process. Genetic depletion of ENDOG abolishes cytoplasmic cccDNA degradation and prevents mitosis-associated cccDNA loss, whereas purified ENDOG directly cleaves cccDNA in a sequence-independent manner. Mechanistically, cccDNA accessibility critically determines susceptibility to degradation. During mitosis, cccDNA exhibits reduced histone occupancy and increased chromatin accessibility, rendering it more vulnerable to ENDOG-mediated cleavage. Consistently, nucleosome-poor cccDNA templates are preferentially degraded, whereas tethering cccDNA to the nuclear scaffold protects it from mitotic clearance. Furthermore, enforced nuclear localization of ENDOG promotes cccDNA degradation and suppresses HBV antigen production in vitro and in vivo. Together, these findings uncover a previously unrecognized mechanism linking mitotic nuclear remodeling to viral episome clearance and provide a conceptual framework for therapeutically targeting persistent HBV reservoirs.",
+   "url": "https://doi.org/10.1073/pnas.2617364123",
+   "published": "2026-12-15",
+   "id": "82bd3831e834",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "7e3cb549916b": {
+   "doi": "10.1073/pnas.2619152123",
+   "title": "A fungal pathogen effector that shapes host plant microbiota kills bacteria through lipoteichoic acid binding and membrane disruption",
+   "authors": [
+    "Gabriella C. Petti",
+    "Nick C. Snelders",
+    "Saifei Liu",
+    "Ashok K. Rout",
+    "Biwen Wang",
+    "Kathrin König",
+    "Tjalling Siersma",
+    "Jacob Biboy",
+    "Waldemar Vollmer",
+    "Leendert Hamoen",
+    "Jeroen R. Mesters",
+    "Daniel Friedrich"
+   ],
+   "abstract": "Antimicrobial proteins (AMPs) are ancient and widespread molecules that contribute to survival across all domains of life. We previously showed that fungal plant pathogens secrete AMPs to suppress antagonistic members of the host microbiota and thereby promote host colonization. The soil-borne plant pathogen Verticillium dahliae employs the bactericidal protein VdAve1 for this purpose. Here, we elucidate the mode of action of VdAve1 and define its mechanism as a distinct type of antimicrobial activity. NMR analysis revealed that VdAve1 adopts a jelly-roll barrel-like fold. Functionally, VdAve1 disrupts bacterial plasma membranes, and synthetic peptides derived from its positively charged regions retain antimicrobial activity, indicating that these regions contribute to its function. We further show that the bacterial model system Bacillus subtilis responds to VdAve1 by modifying teichoic acids and that loss of these modifications increases bacterial sensitivity. Consistent with this, VdAve1 binds lipoteichoic acid (LTA), a major component of the Gram-positive cell wall. Together, our findings support a model in which VdAve1 binds LTA to localize at the bacterial surface, where it perturbs the plasma membrane, leading to membrane collapse and cell death.",
+   "url": "https://doi.org/10.1073/pnas.2619152123",
+   "published": "2026-12-15",
+   "id": "7e3cb549916b",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "467c9faeb6bc": {
+   "doi": "10.1073/pnas.2622280123",
+   "title": "Vagal regulation of adrenergic tone impacts effective antiviral immunity in the central nervous system",
+   "authors": [
+    "Kaitlin Murray",
+    "Pouya Khosravi",
+    "Alexander Murray",
+    "Lucas Le",
+    "Miguel Santos",
+    "Rijul Malik",
+    "Brianna Min",
+    "Kellie Fernandez",
+    "Jessica Breslin",
+    "Thomas E. Lane"
+   ],
+   "abstract": "The autonomic nervous system actively regulates peripheral inflammation, but whether it shapes antiviral immunity within the central nervous system (CNS) remains poorly defined. To address this, mice underwent a left cervical vagotomy (VGX) prior to intracranial infection with the neurotropic JHM strain of mouse hepatitis virus (JHMV). VGX resulted in increased viral burden despite reduced expression of inflammatory mediators, including Ifng , Cxcl9 , and Cxcl10 . This was accompanied by diminished accumulation and effector function of virus-specific CD8 + T cells within the brain. Spatial transcriptomic analysis revealed that VGX suppresses microglial antigen presentation and inflammatory programs, including reduced expression of MHC class II and chemokines critical for T cell recruitment. Circulating catecholamines were elevated in JHMV-infected VGX mice, and pharmacologic antagonism of the β2-adrenergic receptor restored microglial activation, T cell responses, and viral control. These findings identify a neuroimmune axis through which vagal signaling constrains β2-adrenergic–mediated immunosuppression to promote effective antiviral immunity in the CNS.",
+   "url": "https://doi.org/10.1073/pnas.2622280123",
+   "published": "2026-12-15",
+   "id": "467c9faeb6bc",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "4a641e1d223c": {
+   "doi": "10.1073/pnas.2623699123",
+   "title": "Perturbing blood flow in a small fraction of capillaries is sufficient to disrupt cortical neuronal activity",
+   "authors": [
+    "Davor Curic",
+    "Donovan M. Ashby",
+    "Jörn Davidsen",
+    "Kamal Narayana",
+    "Craig E. Brown",
+    "Alexander McGirr"
+   ],
+   "abstract": "The disruption of blood flow in the brain’s capillary bed is thought to be a major driver of neural dysfunction associated with disease. However, disease models typically affect both large and small vessels as well as neurons and glia, making direct links between perturbed capillary flow and neural function, problematic. Here, we transiently obstructed a small portion of capillaries in healthy mice by injecting microspheres, thereby sparing large vessels to avoid ischemic damage. Using widefield cortical neuronal calcium imaging, we found that conventional analyses of functional connectivity were not sensitive in detecting an effect of microspheres. However, using an analytical approach where we focus on metabolically demanding events involving the initiation of cortical calcium waves, we identify a transient disruption after microsphere injection. This disruption was evident for up to 180 min after injection when approximately 2 to 3% of cortical capillary segments were plugged. Network dynamics returned to preinjection levels by 24 h when the majority of microspheres had been cleared. Our data demonstrate that interruptions to a small proportion of the cerebral capillary network are sufficient to disrupt normal patterns of brain activity, thus further strengthening the connection between capillary stalling and neurological dysfunction in disease states.",
+   "url": "https://doi.org/10.1073/pnas.2623699123",
+   "published": "2026-12-15",
+   "id": "4a641e1d223c",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "6c920e11326c": {
+   "doi": "10.1073/pnas.2624447123",
+   "title": "Origin of velocity-dependent friction in confined granular flows: Microscale evidence and possible role of collision-generated acoustic waves",
+   "authors": [
+    "Wei Hu",
+    "Yan Li",
+    "Xiaoping Jia",
+    "Yi Ge",
+    "Eric C. P. Breard"
+   ],
+   "abstract": "Velocity-dependent friction within shear zones governs dense granular flows and numerous geological processes, from fault slip to earth-surface mass movements. Yet the underlying mechanisms, particularly those responsible for high-velocity dynamic weakening, remain mysterious. Here we present rotary shear experiments spanning low to high slip velocities (10 −4 to 3.5 m/s) on confined granular gouge composed of polydisperse glass beads. Microscale observations reveal four frictional regimes with increasing velocity: I) velocity-weakening granular friction; II) inertial collision-dominated friction; III) high-velocity weakening, possibly involving collision-induced acoustic lubrication mediated by wear-generated powder; and IV) viscous dissipation associated with melted nanoparticles. Our central result is the pronounced dynamic weakening in regime (III), which may arise from a feedback between acoustic-wave-induced wear and granular flow dynamics. Specifically, high-velocity grain collisions generate acoustic emissions, which may drive fretting wear and produce nanoparticles. These nanoparticles accumulate at grain contacts to form a lubricating powder, which may facilitate rolling and contribute to friction reduction. Analyses of grain surfaces show that collision-induced microcraters evolve systematically from fresh to severely abraded morphologies, providing microscale evidence suggestive of high-frequency fretting at contacts. We further develop a physically motivated, semiempirical model that can reproduce the observed velocity dependence of friction across all four regimes by incorporating interparticle friction, inertial granular collisions, and acoustic-wave-mediated powder lubrication, with potential implications for earthquake rupture, landslide dynamics, and confined dense granular flows.",
+   "url": "https://doi.org/10.1073/pnas.2624447123",
+   "published": "2026-12-15",
+   "id": "6c920e11326c",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "707500ab0c48": {
+   "doi": "10.1073/pnas.2625506123",
+   "title": "Extreme event precursor detection in dynamical systems using a recurrence-based deep learning framework",
+   "authors": [
+    "Rahul Agarwal",
+    "Mustafa A. Mohamad"
+   ],
+   "abstract": "We present a framework for detecting precursors to abrupt, large-amplitude excursions from a persistent background regime, using only scalar time-series observations and without knowledge of the governing equations. The framework combines phase-space reconstruction, recurrence matrix analysis, and a convolutional neural network trained on surrogate-generated data to identify precursor signatures that can be applied to target systems with distinct underlying physics without retraining. Evaluation across three observational datasets, two experimental datasets, and one numerical benchmark demonstrates consistent precursor detection, with mean warning times of 2.84 ka for paleoclimate sapropel events, 3.52 min for industrial bearing failures, 9.31 s for thermoacoustic instabilities, 0.38 min for rogue waves, 7.2 min for tsunami arrivals, and 1.83 s for the coupled-oscillator benchmark. Across all cases, the framework achieves precision equal to or higher than that of the critical slowing down baseline while maintaining comparable or higher recall, with particularly strong gains in systems where extreme events are not associated with a slowly approached classical bifurcation. The results show that recurrence-matrix signatures encode transferable precursor information across systems with different physics, temporal scales, and observables, supporting early warning from scalar observations when governing equations are unavailable.",
+   "url": "https://doi.org/10.1073/pnas.2625506123",
+   "published": "2026-12-15",
+   "id": "707500ab0c48",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "b3a5a0055907": {
+   "doi": "10.1073/pnas.2626109123",
+   "title": "Exceptionally low mutation rate of a giant virus",
+   "authors": [
+    "Abdeali M. Jivaji",
+    "Victória F. Queiroz",
+    "Talita B. Machado",
+    "Junior Enow",
+    "Kirsten G. Perrin",
+    "Lilia A. Saad",
+    "Yifan Zhu",
+    "Carolina A. Martinez-Gutierrez",
+    "Jônatas S. Abrahão",
+    "Michael Lynch",
+    "Frank O. Aylward"
+   ],
+   "abstract": "The point mutation rate of viruses varies markedly across lineages, and the lower limits of this rate remain poorly understood. In this study, we used a mutation accumulation experiment to determine the mutation rate of mimivirus, a giant virus of amoeba that harbors a 1.1 million base-pair genome. We estimate that mimivirus has an exceptionally low mutation rate of 2.1 × 10 −9 substitutions per nucleotide per cell infection, substantially lower than any reported viral mutation rate to date. Mimivirus encodes a range of complex DNA-repair pathways that are likely responsible for maintaining this low rate. The low mutation rate of mimivirus contrasts starkly with the high genomic variation seen in giant viruses in the Nucleocytoviricota , suggesting that large effective population sizes enable the potential for rapid evolutionary shifts in response to selection despite high levels of underlying genomic stability.",
+   "url": "https://doi.org/10.1073/pnas.2626109123",
+   "published": "2026-12-15",
+   "id": "b3a5a0055907",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "995e4292eeb3": {
+   "doi": "10.1073/pnas.2627093123",
+   "title": "Structural basis of BRD4 association with P-TEFb",
+   "authors": [
+    "Abdallah A. Mohamed",
+    "Seychelle M. Vos"
+   ],
+   "abstract": "Cyclin-dependent kinases (CDKs) dynamically regulate RNA Polymerase (Pol) II during each stage of transcription. Phosphorylation of RNA Pol II and associated transcription factors by CDKs enables stage-specific exchange of factors. CDK9 and a cyclin partner (CYCT1, T2, or K) comprise the Positive Transcription Elongation Factor-b (P-TEFb) complex, which is responsible for releasing RNA Pol II from promoter proximal pausing into processive elongation. P-TEFb activity is stimulated by bromodomain-containing Protein 4 (BRD4); however, the structural basis for BRD4 association with P-TEFb has remained unclear. Using cryogenic-electron microscopy, AlphaFold modeling, and biochemical probing, we show that the P-TEFb interacting domain of BRD4 (BRD4-PID) interacts with P-TEFb via the C-lobe of CDK9 and the second cyclin box of CYCT1. The BRD4 binding surface on CDK9 is also used by super elongation complex component AFF4. Our analysis indicates that BRD4 may stimulate P-TEFb activity by remodeling the kinase αC helix relative to previous structures. Finally, P-TEFb activity is restricted when bound to the 7SK RNP complex. We show that in addition to BRD4-PID, the AFF4 N terminus can release P-TEFb from the 7SK RNP complex. Together, these findings define how P-TEFb activity is regulated by its incorporation into distinct complexes.",
+   "url": "https://doi.org/10.1073/pnas.2627093123",
+   "published": "2026-12-15",
+   "id": "995e4292eeb3",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "2690465db0ea": {
+   "doi": "10.1073/pnas.2627183123",
+   "title": "Group-based reputation dynamics generate tipping points and hysteresis in multiplayer indirect reciprocity",
+   "authors": [
+    "Ming Wei",
+    "Xin Wang",
+    "Junyu Lu",
+    "Longzhao Liu",
+    "Yishen Jiang",
+    "Hongwei Zheng",
+    "Shaoting Tang",
+    "Feng Fu"
+   ],
+   "abstract": "Cooperation in groups underpins collective responses to challenges from climate governance to public goods provision, yet how group-based reputation evaluation supports cooperation remains poorly understood. Multiplayer indirect reciprocity requires individuals to condition their behavior on the reputational profile of an entire group. Here we study linear public goods games with public, binary reputations. We identify a simple principle, “all good, help; lone bad, halt,” that supports evolutionarily stable cooperation at sufficiently small error rates for any fixed group size. This principle captures common features of the classical leading eight. Group interactions fundamentally change reputation dynamics. While the corresponding pairwise models are monostable, multiplayer systems exhibit bistability and hysteresis, with critical tipping points separating cooperative and defective regimes. Asymmetric assignment errors can hinder recovery, and larger groups narrow the basin of attraction of high reputation. Our results emphasize the importance of moving beyond pairwise interactions to understand the evolutionary stability of group cooperation and the barriers to its recovery.",
+   "url": "https://doi.org/10.1073/pnas.2627183123",
+   "published": "2026-12-15",
+   "id": "2690465db0ea",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "1047a6e98e23": {
+   "doi": "10.1073/pnas.2628636123",
+   "title": "Earliest evidence for large-scale centralized storage during state formation in China (4000–3800 BP)",
+   "authors": [
+    "Lina Li",
+    "Chunyang Liu",
+    "Li Liu",
+    "Yanpeng Cao",
+    "Shuzheng Zhu",
+    "Chunguang Gu",
+    "Jiajing Wang"
+   ],
+   "abstract": "Centralized storage is considered a key component of early state formation because it enabled the control and redistribution of staple resources. Yet direct evidence for centralized storage remains rare because stored foods are seldom preserved and storage facilities are often difficult to identify. Here, we investigate plant storage and processing at the Late Longshan site of Shizhuang (4000–3800 BP) in the Central Plains of China, immediately preceding the emergence of the earliest regional state, using residue analyses of starch granules, phytoliths, and fungal remains recovered from architectural floors and ceramic vessels. The results reveal abundant cereal husk phytoliths and starch residues within specialized storage buildings, providing the earliest archaeological evidence for a centralized storage complex in China. Stored resources included millet, rice, Job’s tears, Triticeae, and diverse underground storage organs, including lily bulbs, lotus roots, and snake gourd roots, indicating that centralized storage extended beyond cereal grains. Fermentation-related starch damage, yeasts, and molds recovered from ceramic vessels further indicate on-site production of fermented beverages. The association of brewing with large-scale storage raises the possibility that some accumulated agricultural resources were processed into alcoholic beverages for consumption beyond the site. Together with regional settlement patterns, the architectural and microbotanical evidence identifies Shizhuang as a specialized storage complex potentially supporting regional provisioning under emerging political authorities. These findings suggest that the material and organizational foundations of institutionalized staple finance began to develop before the emergence of China’s earliest states.",
+   "url": "https://doi.org/10.1073/pnas.2628636123",
+   "published": "2026-12-15",
+   "id": "1047a6e98e23",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "67ad95f28653": {
+   "doi": "10.1073/pnas.2629485123",
+   "title": "Targeting Pdia4 reveals a therapeutic axis for alleviating nerve injury–induced neuropathic pain behaviors",
+   "authors": [
+    "Xiu-Ying He",
+    "David H. Mauki",
+    "Hui-Si Yang",
+    "Yue-Xiang Zheng",
+    "Yang Xu",
+    "Qi-Qin Dan",
+    "Song-Yu Dai",
+    "Qing-Jie Xia",
+    "Xiao-Ming Zhao",
+    "Qun Li",
+    "Ting-Hua Wang"
+   ],
+   "abstract": "Neuropathic pain (NPP) is a debilitating chronic disorder characterized by maladaptive central sensitization within nociceptive circuits, yet its molecular mechanisms remain incompletely understood. Here, we identify protein disulfide isomerase A4 (Pdia4) as a critical mediator linking endoplasmic reticulum (ER) stress to spinal cord neuronal hyperexcitability and pain hypersensitivity. Using a spared nerve injury (SNI) model, we observe a robust, injury-induced upregulation of Pdia4 expression in spinal dorsal horn neurons, driven by increased histone H3 lysine 27 acetylation at its promoter. Functional studies demonstrated that neuronal Pdia4 overexpression potentiated NPP by enhancing intrinsic excitability and synaptic transmission in spinal neurons, while its genetic knockdown or conditional deletion attenuated both spinal neuronal hyperexcitability and pain behaviors. Mechanistically, Pdia4 amplifies ER stress signaling to sustain neuronal hyperexcitability in neuropathic states. Through molecular docking and biochemical analyses, we identify a class of diterpenoid compounds that selectively bind to and inhibit Pdia4 enzymatic activity. Pharmacological blockade of Pdia4 with these compounds significantly alleviated SNI-induced mechanical and thermal hypersensitivity in rats without observable toxicity. Our multidisciplinary approach combining epigenetic profiling, viral gene modulation, electrophysiology, and pharmacology demonstrates Pdia4 as a pivotal regulator of ER stress-mediated central sensitization and a promising therapeutic target for alleviating NPP. The identified diterpenoid inhibitors represent viable candidates for pain management.",
+   "url": "https://doi.org/10.1073/pnas.2629485123",
+   "published": "2026-12-15",
+   "id": "67ad95f28653",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "e05b9465f97d": {
+   "doi": "10.1073/pnas.2629743123",
+   "title": "Electrochemistry in air enabled by electric-field spillover at three-phase interfaces",
+   "authors": [
+    "Kenta Kawashima",
+    "Mark C. Cisewski",
+    "Parinaz Nasehi",
+    "Jong Ho Choi",
+    "Joshua Bilsky",
+    "Andrew D. Pendergast",
+    "Vee C. Sutton",
+    "Salvador Gutierrez-Portocarrero",
+    "Gregory A. Voth",
+    "Aurora E. Clark",
+    "Rodrigo Noriega",
+    "Henry S. White"
+   ],
+   "abstract": "Electric-field spillover at dielectric/electrolyte/electrode interfaces drives electrochemical reactions in traditionally forbidden environments, including insulating liquids and gases. Here, we show that ferrocene present in either air or toluene undergoes concerted electron- and phase-transfer at the molecularly thin three-phase boundary, resulting in its oxidation and the transfer of the reaction product, ferrocenium, into the aqueous phase. A detailed investigation of the thermodynamic and kinetic properties of these reactions reveals that concerted electron- and phase-transfer in air proceeds substantially faster than in the liquid dielectric, toluene. These remarkable differences are the result of smaller solvation constraints, shorter electron-tunneling distance, stronger electronic coupling, and faster diffusion of reactants. Our findings establish electrochemistry in air as a platform for rapid interfacial reactions.",
+   "url": "https://doi.org/10.1073/pnas.2629743123",
+   "published": "2026-12-15",
+   "id": "e05b9465f97d",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "16a7f549459f": {
+   "doi": "10.1073/pnas.2634537123",
+   "title": "The dilated cardiomyopathy E525K mutation stabilizes the cardiac myosin interacting-heads motif while activating the isolated motor domain",
+   "authors": [
+    "Ruchi Gautam",
+    "Arun Kumar Somavarapu",
+    "Kalen Z. Robeson",
+    "Matthew C. Childers",
+    "Michael Regnier",
+    "Jinghua Ge",
+    "Christopher M. Yengo",
+    "Roger Craig",
+    "Raúl Padrón"
+   ],
+   "abstract": "Mutations in β-cardiac myosin are a common cause of inherited cardiomyopathies. The dilated cardiomyopathy (DCM) E525K mutation alters both thick filament regulation and motor activity, yet the structural basis for these effects has remained unclear. Here, we combined cryoelectron microscopy (cryo-EM) and molecular dynamics (MD) simulations to determine how E525K affects the conformational landscape of cardiac myosin in both its autoinhibited interacting-heads motif (IHM) and isolated myosin head states. E525K-mutated myosin exclusively adopted a single S2 conformation in IHM, in contrast to the conformational heterogeneity observed in wild-type myosin. Structural and electrostatic analyses revealed that the mutation increased positive charge density at the blocked-head (BH)–S2 (subfragment-2) interface, strengthening interactions with negatively charged residues within S2. Three-dimensional (3D) variability analysis and MD simulations of the E525K IHM demonstrated reduced S2 mobility, consistent with strengthened BH–S2 interactions, and decreased conformational flexibility, providing a structural mechanism for stabilization of the IHM state. To investigate the isolated myosin head, we determined cryo-EM structures of wild-type and E525K subfragment-1 (S1). The mutation induced local conformational rearrangements in the helix–loop–helix motif and Loop 3 region, the SH3-like domain, and the essential light chain of S1, revealing structural changes that support the enhanced motor activity previously reported for isolated E525K myosin motors. These findings show that E525K stabilizes the autoinhibited IHM through electrostatic stabilization of the BH–S2 interface while inducing structural changes consistent with activation of the isolated motor domain, providing structural insights into how a single DCM mutation differentially regulates cardiac myosin S1 and IHM structure and function.",
+   "url": "https://doi.org/10.1073/pnas.2634537123",
+   "published": "2026-12-15",
+   "id": "16a7f549459f",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "c84f322a6306": {
+   "doi": "10.1038/s41467-026-78970-3",
+   "title": "Author Correction: Atomistic mechanisms of viscosity in 2D liquid-like fluids",
+   "authors": [
+    "Dong Huang",
+    "Shaoyu Lu",
+    "Chen Liang",
+    "Matteo Baggioli",
+    "Yan Feng"
+   ],
+   "abstract": "Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-78970-3 Author Correction: Atomistic mechanisms of viscosity in 2D liquid-like fluids",
+   "url": "https://www.nature.com/articles/s41467-026-78970-3",
+   "published": "2026-12-15",
+   "id": "c84f322a6306",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "c91478155a45": {
+   "doi": "10.1038/s41467-026-80725-z",
+   "title": "Author Correction: Activation mechanism of human soluble guanylate cyclase by stimulators and activators",
+   "authors": [
+    "Rui Liu",
+    "Yunlu Kang",
+    "Lei Chen"
+   ],
+   "abstract": "Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-80725-z Author Correction: Activation mechanism of human soluble guanylate cyclase by stimulators and activators",
+   "url": "https://www.nature.com/articles/s41467-026-80725-z",
+   "published": "2026-12-15",
+   "id": "c91478155a45",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "13b702e303d9": {
+   "doi": "10.1038/s41467-026-80109-3",
+   "title": "Ultrafast spin coherence reveals ion-pairing–mediated molecular dynamics in solution",
+   "authors": [
+    "Jacob O. Rothbaum",
+    "Juliette C. Whiteside",
+    "Erica Sutcliffe",
+    "Jonathan P. Aalto",
+    "Nathanael P. Kazmierczak",
+    "Ryan G. Hadt"
+   ],
+   "abstract": "Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-80109-3 By combining all-optical spin coherence measurements with NMR, the authors reveal how molecular motion influences electron spin decoherence in solution, laying the groundwork for room-temperature quantum sensing of biologically relevant ions.",
+   "url": "https://www.nature.com/articles/s41467-026-80109-3",
+   "published": "2026-12-15",
+   "id": "13b702e303d9",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "7ae786235000": {
+   "doi": "10.1038/s41467-026-80120-8",
+   "title": "Task-evoked multimodal wearable sensing for community-based cognitive impairment assessment",
+   "authors": [
+    "Minghui Zhao",
+    "Lulu Zhao",
+    "Haiyan Yin",
+    "Yulei Song",
+    "Xinru Qi",
+    "Wentao Xiang",
+    "Chenxi Yang",
+    "Yi Zhu",
+    "Yu Liu",
+    "Hongxiang Gao",
+    "Jianpeng Gu",
+    "Yifan Fei"
+   ],
+   "abstract": "Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-80120-8 Multimodal wearable sensing reveals task-evoked physiological and behavioral patterns linked to core cognitive functions, offering an objective and interpretable complement to conventional cognitive assessment in community settings.",
+   "url": "https://www.nature.com/articles/s41467-026-80120-8",
+   "published": "2026-12-15",
+   "id": "7ae786235000",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "e487284104bb": {
+   "doi": "10.1038/s41467-026-80017-6",
+   "title": "Fermi gas of polar molecules in the Pauli-blocked regime",
+   "authors": [
+    "Junyu Lin",
+    "Annette N. Carroll",
+    "Phillip Martin",
+    "Calder Miller",
+    "Reuben R. W. Wang",
+    "Kevin B. Xu",
+    "John L. Bohn",
+    "Tim de Jongh",
+    "Jun Ye"
+   ],
+   "abstract": "Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-80017-6 The authors demonstrate evaporation techniques for ultracold polar molecules in both three-dimensional and mono/bi-layer two-dimensional configuration geometries reaching the Pauli-blocked regime and temperatures down to 25% of the Fermi temperature.",
+   "url": "https://www.nature.com/articles/s41467-026-80017-6",
+   "published": "2026-12-15",
+   "id": "e487284104bb",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "7b289214b5aa": {
+   "doi": "10.1038/s41467-026-80514-8",
+   "title": "Iodine enables nitrogen insertion into vinylcyclopropanes involving configurationally labile allylic/homoallylic 1,5-diiodides",
+   "authors": [
+    "Shuo Tang",
+    "Min Zhang",
+    "Jiayin Li",
+    "Mengting Cao",
+    "Jingjing Zhao",
+    "Hegui Gong",
+    "Martin Oestreich",
+    "Pan Li"
+   ],
+   "abstract": "Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-80514-8 Partially saturated nitrogen heterocycles are central to medicinal chemistry, but direct methods that transform simple carbocycles into unsaturated piperidine-like rameworks remain limited. Here the authors show insertion of a nitrogen atom into a vinylcyclopropane framework via an allylic/homoallylic 1,5-diiodide intermediate.",
+   "url": "https://www.nature.com/articles/s41467-026-80514-8",
+   "published": "2026-12-15",
+   "id": "7b289214b5aa",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "8c21e991b37d": {
+   "doi": "10.1038/s41467-026-80392-0",
+   "title": "Revisiting the evolution of utility-scale photovoltaic plants in China based on panel-level mapping",
+   "authors": [
+    "Xinyi Tang",
+    "Qingrui Wang",
+    "Huabo Duan",
+    "Yinhe Liu",
+    "Shuchang Tang",
+    "Qing Yang",
+    "Christopher Budiwardhana",
+    "Yanfei Zhong",
+    "Jiakuan Yang",
+    "Min Chen"
+   ],
+   "abstract": "Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-80392-0 Panel-level mapping of China’s utility-scale solar farms reveals a 29.9% rise in land use efficiency from 2001 to 2021. Yet newer farms in several regions occupy sites with lower solar potential, partly offsetting gains from better panels.",
+   "url": "https://www.nature.com/articles/s41467-026-80392-0",
+   "published": "2026-12-15",
+   "id": "8c21e991b37d",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "08c333d9e514": {
+   "doi": "10.1038/s41467-026-80521-9",
+   "title": "First detected incursions of avian influenza H5N1 clade 2.3.4.4b into mainland Australia from the Southern Ocean",
+   "authors": [
+    "Matthew J. Neave",
+    "Sam Hair",
+    "Patrick Mileto",
+    "Jackie E. Mahar",
+    "Vittoria Stevens",
+    "Kelly Davies",
+    "Mark O’Dea",
+    "Sadia Iqbal",
+    "Jamie W. L. Ong",
+    "Andrew Hughes",
+    "Jianning Wang",
+    "Nathan Fox"
+   ],
+   "abstract": "Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-80521-9 In this study, the authors report the genomic analysis of mainland Australia’s first avian influenza H5N1 clade 2.3.4.4b detections in seabirds revealing independent incursions from the Southern Ocean.",
+   "url": "https://www.nature.com/articles/s41467-026-80521-9",
+   "published": "2026-12-15",
+   "id": "08c333d9e514",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-15"
+  },
+  "1cf3750d2f7f": {
+   "doi": "10.1287/mnsc.2024.05067",
+   "title": "Supporting Seniors: How Low-Income Elderly Individuals Respond to a Retirement Support Program",
+   "authors": [
+    "Sumit Agarwal",
+    "Wenlan Qian",
+    "Tianyue Ruan",
+    "Bernard Yeung"
+   ],
+   "abstract": "Longer life expectancy and insufficient savings expose individuals to financial vulnerability in older ages and prompt government support measures. We study the consumption, income, and housing responses to a government subsidy program for the low-income elderly population in Singapore. Using comprehensive, high-frequency transaction data, we estimate a marginal propensity to consume (MPC) out of the permanent income increases of 0.7 driven by precautionary savings and bequest motives. More liquidity-constrained recipients exhibit an MPC of one. We find no evidence of income substitution or other strategic behaviors. We discuss implications for program eligibility, payment frequency, and distribution form in policy design. This paper was accepted by Will Cong, finance. Funding: This research was supported by the Singapore Ministry of Education [Grant MOE2019-SSRTG-024]. S. Agarwal acknowledges financial support from the National Natural Science Foundation of China [Grant 72495154]. T. Ruan acknowledges support from the Singapore Ministry of Education AcRF Tier 1 Research Grant [Grant A-8002713-00-00] and the University of Hong Kong [Faculty of Business and Economics Start-up Grant]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05067 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.05067",
+   "published": "2026-12-15",
+   "id": "1cf3750d2f7f",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-15"
+  },
+  "df06bdcce43f": {
+   "doi": "10.1287/mnsc.2024.08410",
+   "title": "Fractional Ownership and Copyright Licensing: Evidence from the Music Industry",
+   "authors": [
+    "El Hadi Caoui",
+    "Alberto Galasso"
+   ],
+   "abstract": "Creative content is often the product of collaboration, which may lead to fractional ownership of intellectual property. We study the effect of fractional ownership on the licensing of copyrighted material and its reuse. To do so, we compile new data on the copyright ownership structure of songs and their licensing for use in movies. We document that fractional song ownership has increased substantially: the mean number of songwriters and publishers per song has tripled between 1958 and 2021. We show that, conditional on a rich set of controls, greater fractionalization is associated with lower likelihood of licensing. We leverage Sony’s acquisition of EMI Music Publishing in 2012 to obtain within-song variation in ownership and find that consolidating ownership rights increases licensing, with the largest effects for songs experiencing the greatest reduction in ownership fractionalization. This paper was accepted by Jurgen Mihm, entrepreneurship and innovation. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.08410 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.08410",
+   "published": "2026-12-15",
+   "id": "df06bdcce43f",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-15"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-14T21:14:18+00:00",
+   "checked": "2026-12-15T19:40:50+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-14T21:14:22+00:00",
+   "checked": "2026-12-15T19:40:54+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-14T21:14:25+00:00",
+   "checked": "2026-12-15T19:40:59+00:00",
    "new": 0,
    "seen": 1
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-14T21:14:29+00:00",
+   "checked": "2026-12-15T19:41:04+00:00",
    "new": 0,
    "seen": 2
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-14T21:14:32+00:00",
-   "new": 1,
+   "checked": "2026-12-15T19:41:09+00:00",
+   "new": 0,
    "seen": 1
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-14T21:14:37+00:00",
+   "checked": "2026-12-15T19:41:13+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-14T21:14:40+00:00",
-   "new": 2,
+   "checked": "2026-12-15T19:41:18+00:00",
+   "new": 0,
    "seen": 2
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-14T21:14:44+00:00",
+   "checked": "2026-12-15T19:41:24+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-14T21:14:48+00:00",
+   "checked": "2026-12-15T19:41:29+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-14T21:14:52+00:00",
+   "checked": "2026-12-15T19:41:33+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-14T21:14:56+00:00",
+   "checked": "2026-12-15T19:41:38+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-14T21:15:00+00:00",
+   "checked": "2026-12-15T19:41:42+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-14T21:15:05+00:00",
+   "checked": "2026-12-15T19:41:48+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-14T21:15:09+00:00",
-   "new": 0,
-   "seen": 24
+   "checked": "2026-12-15T19:41:53+00:00",
+   "new": 1,
+   "seen": 25
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-14T21:15:12+00:00",
-   "new": 0,
-   "seen": 84
+   "checked": "2026-12-15T19:41:58+00:00",
+   "new": 1,
+   "seen": 85
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-14T21:15:16+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-15T19:42:03+00:00",
+   "new": 1,
+   "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-14T21:15:20+00:00",
+   "checked": "2026-12-15T19:42:09+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-14T21:15:24+00:00",
+   "checked": "2026-12-15T19:42:14+00:00",
    "new": 0,
    "seen": 3
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-14T21:15:27+00:00",
+   "checked": "2026-12-15T19:42:18+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": false,
-   "checked": "2026-12-14T21:18:39+00:00",
+   "checked": "2026-12-15T19:45:30+00:00",
    "error": "<urlopen error timed out>"
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-14T21:18:40+00:00",
-   "new": 5,
+   "checked": "2026-12-15T19:45:31+00:00",
+   "new": 9,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-14T21:18:43+00:00",
+   "checked": "2026-12-15T19:45:34+00:00",
    "new": 0,
    "seen": 5
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-14T21:18:44+00:00",
-   "new": 0,
-   "seen": 3
+   "checked": "2026-12-15T19:45:35+00:00",
+   "new": 2,
+   "seen": 4
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-14T21:18:45+00:00",
-   "new": 0,
+   "checked": "2026-12-15T19:45:36+00:00",
+   "new": 2,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-14T21:18:46+00:00",
+   "checked": "2026-12-15T19:45:36+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-14T21:18:46+00:00",
+   "checked": "2026-12-15T19:45:36+00:00",
    "new": 1,
-   "seen": 30
+   "seen": 17
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-14T21:18:47+00:00",
+   "checked": "2026-12-15T19:45:37+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-14T21:18:50+00:00",
-   "new": 22,
-   "seen": 43
+   "checked": "2026-12-15T19:45:41+00:00",
+   "new": 19,
+   "seen": 50
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-14T21:18:51+00:00",
+   "checked": "2026-12-15T19:45:42+00:00",
    "new": 8,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-14T21:18:54+00:00",
+   "checked": "2026-12-15T19:45:45+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-14T21:18:58+00:00",
+   "checked": "2026-12-15T19:45:49+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-14T21:19:02+00:00",
-   "new": 1,
-   "seen": 7
+   "checked": "2026-12-15T19:45:53+00:00",
+   "new": 0,
+   "seen": 3
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-14T21:19:06+00:00",
-   "new": 6,
-   "seen": 6
+   "checked": "2026-12-15T19:45:57+00:00",
+   "new": 2,
+   "seen": 8
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-14T21:19:09+00:00",
+   "checked": "2026-12-15T19:46:01+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-14T21:19:11+00:00",
-   "new": 1,
+   "checked": "2026-12-15T19:46:02+00:00",
+   "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-14T21:19:11+00:00"
+ "updated": "2026-12-15T19:46:02+00:00"
 }

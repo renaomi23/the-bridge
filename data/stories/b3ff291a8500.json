@@ -1,0 +1,25 @@
+{
+ "id": "b3ff291a8500",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1038/s41467-026-80267-4",
+  "title": "A spatially organized dual-metal catalyst enables efficient and long-lived H 2 -driven enzymatic hydrogenation",
+  "authors": [
+   "Chaosheng Peng",
+   "Heyi Fan",
+   "Yifei Zhang"
+  ],
+  "abstract": "Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-80267-4 Efficient NAD(P)H recycling is essential for diverse enzymatic reductive transformations, but conventional approaches often rely on costly sacrificial substrates, generate undesired byproducts, or are difficult to scale-up. Here, the authors report a rationally designed covalent organic framework catalyst spatially incorporating platinum nanoparticles and a rhodium complex that efficiently regenerate NAD(P)H under mild conditions using H2",
+  "url": "https://www.nature.com/articles/s41467-026-80267-4",
+  "published": "2026-12-12",
+  "id": "b3ff291a8500",
+  "source": "ncomms",
+  "group": "sci",
+  "first_seen": "2026-12-12"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-15",
+ "written_at": "2026-12-15T19:46:03+00:00"
+}
