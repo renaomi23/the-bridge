@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-16",
+ "created": "2026-12-16T09:25:16+00:00",
+ "picks": [
+  {
+   "id": "946de5eb5161",
+   "role": "flagship",
+   "why": "Top match for your interests"
+  },
+  {
+   "id": "afd2b49b36ee",
+   "role": "featured",
+   "why": "Top match for your interests"
+  },
+  {
+   "id": "61ec49ddc766",
+   "role": "featured",
+   "why": "Top match for your interests"
+  },
+  {
+   "id": "62aaaf06ca35",
+   "role": "featured",
+   "why": "Top match for your interests"
+  },
+  {
+   "id": "04bf40c89a7f",
+   "role": "featured",
+   "why": "Top match for your interests"
+  },
+  {
+   "id": "cb166876af44",
+   "role": "featured",
+   "why": "Top match for your interests"
+  }
+ ],
+ "ai": false
+}

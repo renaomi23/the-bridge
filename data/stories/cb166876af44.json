@@ -1,0 +1,24 @@
+{
+ "id": "cb166876af44",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "",
+  "title": "AI and climate change: Opportunities and challenges",
+  "authors": [
+   "Leonardo Gambacorta",
+   "Salvatore Polizzi"
+  ],
+  "abstract": "Can artificial intelligence accelerate the climate transition? Will its climate benefits outweigh its environmental costs? This column argues that AI’s overall climate impact remains uncertain and depends on how the technology is developed, used and powered. Drawing on recent research, it examines AI’s potential to improve energy efficiency, strengthen adaptation and accelerate clean innovation, alongside its environmental footprint and the rebound effects that can arise when efficiency gains lower costs and encourage greater use. Exploring scenarios ranging from AI copilots to artificial general intelligence, it highlights how transparent reporting, cleaner electricity and appropriate incentives can help steer innovation towards sustainability.",
+  "url": "https://cepr.org/voxeu/columns/ai-and-climate-change-opportunities-and-challenges",
+  "published": "2026-12-16",
+  "id": "cb166876af44",
+  "source": "voxeu",
+  "group": "comm",
+  "first_seen": "2026-12-16"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-16",
+ "written_at": "2026-12-16T09:25:16+00:00"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "61ec49ddc766",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1038/s41467-026-80397-9",
+  "title": "Rational architecture of multilayer phage immunity in Escherichia coli for broad-spectrum phage resistance in production chassis",
+  "authors": [
+   "Shuangshuang Wang",
+   "Haiguang Song",
+   "Erchao Sun",
+   "Xueqi Zhang",
+   "Mengling Li",
+   "Saqib Ali",
+   "Sirong Kuang",
+   "Jiumin Han",
+   "Ziwei Xia",
+   "Guoqi Li",
+   "Xiangdan Ding",
+   "Xialin Wang"
+  ],
+  "abstract": "Nature Communications, Published online: 16 December 2026; doi:10.1038/s41467-026-80397-9 Phage contamination causes batch failures in industrial fermentation. Here, the authors perform comparative functional mapping of bacterial defense systems in E. coli to rationally assemble a multilayered antiphage defense system in a production strain.",
+  "url": "https://www.nature.com/articles/s41467-026-80397-9",
+  "published": "2026-12-16",
+  "id": "61ec49ddc766",
+  "source": "ncomms",
+  "group": "sci",
+  "first_seen": "2026-12-16"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-16",
+ "written_at": "2026-12-16T09:25:16+00:00"
+}

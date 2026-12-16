@@ -1,0 +1,27 @@
+{
+ "id": "04bf40c89a7f",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1093/wber/lhag044",
+  "title": "Closing the Gaps: The Role of Screening Questions and Self-Reporting in Measuring Women’s and Youths’ Employment and Work",
+  "authors": [
+   "Ivette Contreras",
+   "Lelys Dinarte-Diaz",
+   "Amparo Palacios-Lopez",
+   "Valentina Costa",
+   "Steffanny Romero"
+  ],
+  "abstract": "How survey instruments are designed and who responds to them can substantially affect measured labor outcomes for women and youth. A randomized survey experiment in El Salvador tests two variations to the standard labor module, each targeting a distinct source of measurement error: a List of Activities (LOA) module that changes how survey questions cue work, and an Enforced Self-Reporting (ESR) protocol that requires individuals to report for themselves rather than through proxies. The LOA module increases reported work among women, narrowing the measured gender gap in reported work by 8.2 percentage points. ESR has no average effect, but this conceals offsetting shifts: older men report less employment than proxies report on their behalf, while younger men report more, narrowing the measured employment and work gaps between young and older men by 13.9 and 12.3 percentage points, respectively. These findings underscore that measured labor gaps are sensitive to survey design.",
+  "url": "https://doi.org/10.1093/wber/lhag044",
+  "published": "2026-12-15",
+  "id": "04bf40c89a7f",
+  "source": "wber",
+  "group": "econ",
+  "first_seen": "2026-12-15"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-16",
+ "written_at": "2026-12-16T09:25:16+00:00"
+}

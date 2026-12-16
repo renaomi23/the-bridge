@@ -28744,218 +28744,599 @@
    "source": "mnsc",
    "group": "math",
    "first_seen": "2026-12-15"
+  },
+  "c56483e592e1": {
+   "doi": "10.1086/745051",
+   "title": "JPE Turnaround Times",
+   "authors": [],
+   "abstract": "",
+   "url": "https://doi.org/10.1086/745051",
+   "published": "2026-11-01",
+   "id": "c56483e592e1",
+   "source": "jpe",
+   "group": "econ",
+   "first_seen": "2026-12-16"
+  },
+  "2d36ce5108cf": {
+   "doi": "10.1086/745351",
+   "title": "Recent Referees",
+   "authors": [],
+   "abstract": "",
+   "url": "https://doi.org/10.1086/745351",
+   "published": "2026-11-01",
+   "id": "2d36ce5108cf",
+   "source": "jpe",
+   "group": "econ",
+   "first_seen": "2026-12-16"
+  },
+  "273bab8f74c9": {
+   "doi": "10.1086/743901",
+   "title": "Using Consumption Data to Derive Optimal Top Income and Capital Tax Rates",
+   "authors": [
+    "Christian Hellwig",
+    "Nicolas Werquin"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1086/743901",
+   "published": "2026-12-15",
+   "id": "273bab8f74c9",
+   "source": "jpe",
+   "group": "econ",
+   "first_seen": "2026-12-16"
+  },
+  "946de5eb5161": {
+   "doi": "10.1093/restud/rdag138",
+   "title": "High-Skill Immigration, Offshore R&D, and Firm Dynamics",
+   "authors": [
+    "Jingting Fan",
+    "Eunhee Lee",
+    "Valerie Smeets"
+   ],
+   "abstract": "We study firms’ decision to use foreign R&D inputs—immigrant researchers and imported R&D services—and their impact on firm performance and aggregate productivity. Using Danish administrative data, we document that firms employing immigrant researchers are substantially more likely to source R&D services from abroad, and that both foreign inputs enhance R&D efficiency and firm performance. We develop and estimate a model of firm dynamics that rationalizes these patterns and highlights two complementarities. First, immigrant researchers lower the cost of sourcing R&D services from abroad, making the two foreign inputs complementary. Second, because foreign inputs raise the return to R&D, access to them increases firms’ incentives to engage in R&D, generating complementarity with domestic research at the extensive margin. Counterfactual experiments show that restricting access to foreign R&D inputs substantially reduces R&D participation, lowers aggregate productivity, and weakens the productivity effects of R&D subsidies.",
+   "url": "https://doi.org/10.1093/restud/rdag138",
+   "published": "2026-12-15",
+   "id": "946de5eb5161",
+   "source": "restud",
+   "group": "econ",
+   "first_seen": "2026-12-16"
+  },
+  "72d265dc6aab": {
+   "doi": "10.1016/j.jmoneco.2026.104039",
+   "title": "Comment on “The Macroeconomic Effects of Lifting Barriers to Migration” by Travis Baseler and Stepan Gordeev",
+   "authors": [
+    "Melanie Morten"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jmoneco.2026.104039",
+   "published": "2026-12-01",
+   "id": "72d265dc6aab",
+   "source": "jme",
+   "group": "econ",
+   "first_seen": "2026-12-16"
+  },
+  "50e90ff9c0c9": {
+   "doi": "10.1016/j.jmoneco.2026.104040",
+   "title": "Comment on “Predicting the effects of a large-scale cash transfer: Financial frictions, occupational choice, and local labor markets”",
+   "authors": [
+    "Wyatt J. Brooks"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jmoneco.2026.104040",
+   "published": "2026-12-01",
+   "id": "50e90ff9c0c9",
+   "source": "jme",
+   "group": "econ",
+   "first_seen": "2026-12-16"
+  },
+  "576d5ac1a19a": {
+   "doi": "10.1016/j.jmoneco.2026.104037",
+   "title": "Trend inflation and the equilibrium real rate",
+   "authors": [
+    "Christopher D. Cotton"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jmoneco.2026.104037",
+   "published": "2026-12-01",
+   "id": "576d5ac1a19a",
+   "source": "jme",
+   "group": "econ",
+   "first_seen": "2026-12-16"
+  },
+  "5e8167beeedf": {
+   "doi": "10.1016/j.jdeveco.2026.103990",
+   "title": "Finance, technology and labor markets: institutions, structural change and economic development",
+   "authors": [
+    "Shrabani Saha",
+    "Kaushik Basu",
+    "Kunal Sen",
+    "Sushanta Mallick",
+    "Siddhartha Bandyopadhyay"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.103990",
+   "published": "2026-12-01",
+   "id": "5e8167beeedf",
+   "source": "jde",
+   "group": "econ",
+   "first_seen": "2026-12-16"
+  },
+  "ee1022fa2d4b": {
+   "doi": "",
+   "title": "DP22295 Immigrant care workers and women's response to an increase in retirement age",
+   "authors": [
+    "Bianca Balsimelli Ghelli",
+    "Giovanni Peri",
+    "Michele Raitano"
+   ],
+   "abstract": "We study whether the local supply of immigrant care workers shapes how pension reforms affect women’s labor supply near retirement age. Italy’s 2011 Monti-Fornero reform unexpectedly raised the retirement age for cohorts close to eligibility, suddenly pushing them to extend their working lives. Using linked survey-administrative labor market histories for 2008–2015, we exploit this shock together with pre-reform provincial variation in the presence of immigrants specialized in domestic and care services in a heterogeneous difference-in-differences design. As expected, the reform sharply reduced retirement among affected women, but its employment effects depended on the local supply of immigrant care workers. In low-supply provinces, the decline in retirement was offset in equal parts by higher inactivity and higher employment; in high-supply provinces, it was offset almost entirely by higher employment and more weeks worked. Men were unaffected, and effects were larger for lower-income women. Immigrant-provided care emerges as a key factor in extending women’s working lives when retirement age is increased.",
+   "url": "https://cepr.org/publications/dp22295",
+   "published": "2026-12-16",
+   "id": "ee1022fa2d4b",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "4636d9098a5f": {
+   "doi": "",
+   "title": "DP22294 Child Equity Funds: A Path to Higher Stock Market Participation?",
+   "authors": [
+    "Luigi Guiso",
+    "Tullio Jappelli",
+    "Claudio Michelacci"
+   ],
+   "abstract": "In a randomized survey experiment, we offer a representative sample of Italian households a tax-exempt, diversified European equity fund opened in a child’s name, with contributions invested until retirement. Demand is strong even among those who do not participate in the stock market: more than a quarter of non-stockholders would open the fund for their children or grandchildren. Take-up rises most when respondents learn how much the fund would be worth today had it been opened at their birth. Government guarantees and public co-contributions also raise take-up, with larger effects among non-stockholders and low-wealth respondents. The investment horizon matters: among non-stockholders, willingness to invest in stocks rises from 14% to 25% when returns are presented over a thirty-year rather than a one-year horizon. If stated demand for the fund translated into enrollment, Italian stock-market participation would more than double in the long run, approaching US levels.",
+   "url": "https://cepr.org/publications/dp22294",
+   "published": "2026-12-15",
+   "id": "4636d9098a5f",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "afd2b49b36ee": {
+   "doi": "",
+   "title": "Priced at the Border : Quantifying EU CBAM Exposure, Costs, and Opportunities",
+   "authors": [],
+   "abstract": "The European Union's (EU) Carbon Border Adjustment Mechanism (CBAM) represents a landmark shift in climate policy for industrial emissions. It creates new financial obligations and strategic imperatives for countries that export emissions-intensive goods to the EU as it phases out free allowances for regulated producers under its Emissions Trading System. This paper refines and extends the World Bank's CBAM Exposure Index framework to estimate exposure, costs, and policy options for 176 countries and territories across four main covered sectors: cement, steel, aluminum, and fertilizers. It introduces a suite of indicators—including total certificate costs, trade-intensity metrics, and competitiveness measures—and systematically compares results from two data approaches. The approaches contrast value-based emissions intensities derived from input-output data with mass-based default values from the European Commission, using trade values and volumes from different sources. The choice of methodology can substantially alter—and in some cases reverse—country-level findings, with important implications for how policy makers assess the competitiveness of their sectors. The paper discusses practical opportunities for governments to help reduce their exporters' CBAM burden. By implementing qualifying carbon-pricing mechanisms, exporting countries can retain revenues domestically that would otherwise be transferred to the EU while building the clean competitiveness needed to thrive in a decarbonizing global economy. Monitoring, reporting, verification, and accreditation systems will play a critical role. They can allow exporters to demonstrate actual emissions intensities below EU default values, thereby reducing their CBAM obligations, and support the design and enforcement of domestic climate policies. Climate finance and technical assistance for developing countries can support these policy responses, ensuring that CBAM, although a source of near-term disruption, can serve as a catalyst for accelerating industrial decarbonization and strengthening long-term competitiveness.",
+   "url": "http://documents.worldbank.org/curated/en/099248312152628268",
+   "published": "2026-12-15",
+   "id": "afd2b49b36ee",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "cb166876af44": {
+   "doi": "",
+   "title": "AI and climate change: Opportunities and challenges",
+   "authors": [
+    "Leonardo Gambacorta",
+    "Salvatore Polizzi"
+   ],
+   "abstract": "Can artificial intelligence accelerate the climate transition? Will its climate benefits outweigh its environmental costs? This column argues that AI’s overall climate impact remains uncertain and depends on how the technology is developed, used and powered. Drawing on recent research, it examines AI’s potential to improve energy efficiency, strengthen adaptation and accelerate clean innovation, alongside its environmental footprint and the rebound effects that can arise when efficiency gains lower costs and encourage greater use. Exploring scenarios ranging from AI copilots to artificial general intelligence, it highlights how transparent reporting, cleaner electricity and appropriate incentives can help steer innovation towards sustainability.",
+   "url": "https://cepr.org/voxeu/columns/ai-and-climate-change-opportunities-and-challenges",
+   "published": "2026-12-16",
+   "id": "cb166876af44",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-16"
+  },
+  "1389afe53f3a": {
+   "doi": "",
+   "title": "On course, off target: Updated experience with the reformed EU fiscal framework",
+   "authors": [
+    "Martin Larch"
+   ],
+   "abstract": "Like a pilot that tracks fuel burn rather than the destination, the reformed EU fiscal framework monitors net expenditure while government debt may still go off course. Comparing national plans with outcomes for 2024-2027, this column highlights issues that were meant to be addressed with an enhanced design yet may persist if implementation is not strengthened.",
+   "url": "https://cepr.org/voxeu/columns/course-target-updated-experience-reformed-eu-fiscal-framework",
+   "published": "2026-12-16",
+   "id": "1389afe53f3a",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-16"
+  },
+  "00215b5fdeef": {
+   "doi": "10.1038/s41467-026-80625-2",
+   "title": "Synthesis of molecular 3-ravel and Solomon cage",
+   "authors": [
+    "Yin-Hang Chai",
+    "Jian-Xin Yang",
+    "Meng-Yao Lu",
+    "Li-Long Dang",
+    "Ying Zhao",
+    "Guo-Ping Yang",
+    "Lu-Fang Ma",
+    "Yao-Yu Wang"
+   ],
+   "abstract": "Nature Communications, Published online: 16 December 2026; doi:10.1038/s41467-026-80625-2 The Solomon link and molecular ravel remain highly relevant in supramolecular chemistry but most Solomon links are composed of two identical macrocycles, with none example reported that are constructed from dimeric cages. Here, the authors design specific ligand and building blocks and demonstrate the construction of a 3-ravel, triply-interlocked cages, a Solomon cage, and an organometallic cage.",
+   "url": "https://www.nature.com/articles/s41467-026-80625-2",
+   "published": "2026-12-16",
+   "id": "00215b5fdeef",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "3f8a1bba5df7": {
+   "doi": "10.1038/s41467-026-81071-w",
+   "title": "Microbial iron metabolism couples abiotic oxidation to plastic biodegradation",
+   "authors": [
+    "Wei Huang",
+    "Xiaoxu Sun",
+    "Tianle Kong",
+    "Duanyi Huang",
+    "Yubo Cao",
+    "Yize Wang",
+    "Ying Huang",
+    "Baoqin Li",
+    "Andreas Kappler",
+    "Max M. Häggblom",
+    "Fangbai Li",
+    "Xin Zhang"
+   ],
+   "abstract": "Nature Communications, Published online: 16 December 2026; doi:10.1038/s41467-026-81071-w Huang et al. show how microbial iron metabolism links chemical oxidation with polyethylene biodegradation. Iron amendments promote plastic breakdown in soil incubations and its conversion to carbon dioxide in bacterial cultures.",
+   "url": "https://www.nature.com/articles/s41467-026-81071-w",
+   "published": "2026-12-16",
+   "id": "3f8a1bba5df7",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "4c7da03b16b3": {
+   "doi": "10.1038/s41467-026-80489-6",
+   "title": "PRX65-dependent ROS homeostasis promotes VGD1 secretion to maintain pollen tube integrity and heat resilience in Arabidopsis",
+   "authors": [
+    "Rui Song",
+    "Shu Chang",
+    "Meng-Xing Cao",
+    "Man-Man Cheng",
+    "Xia-He Huang",
+    "Ying-Chun Wang",
+    "Peng-Fei Jia",
+    "Wei-Cai Yang",
+    "Hong-Ju Li"
+   ],
+   "abstract": "Nature Communications, Published online: 16 December 2026; doi:10.1038/s41467-026-80489-6 How pollen tubes maintain cell wall integrity during growth and heat stress remains unclear. Here, the authors show that PRX65-regulated ROS promote VGD1 secretion and pectin remodeling, supporting pollen tube integrity and heat resilience.",
+   "url": "https://www.nature.com/articles/s41467-026-80489-6",
+   "published": "2026-12-16",
+   "id": "4c7da03b16b3",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "1530d4960d1b": {
+   "doi": "10.1038/s41467-026-80755-7",
+   "title": "Improved UsnRNP assembly compensates for Spinal Muscular Atrophy-causing SMN E134K loss-of-function",
+   "authors": [
+    "Anton J. Blatnik III",
+    "Archana B. Prusty",
+    "Corey Ruhno",
+    "Vicki L. McGovern",
+    "Clemens Grimm",
+    "Veronica Pessino",
+    "Shawn P. Driscoll",
+    "Chitra Iyer",
+    "Shibi Likhite",
+    "Jürgen Ohmer",
+    "Daniel Ugo-Omenukwa",
+    "Kathrin C. Meyer"
+   ],
+   "abstract": "Nature Communications, Published online: 16 December 2026; doi:10.1038/s41467-026-80755-7 Spinal muscular atrophy is caused by deficiency of the SMN protein, but the critical cellular function underlying disease remains uncertain. Here, the authors identify a suppressor mutation that restores UsnRNP assembly in cells expressing a disease-associated SMN variant, implicating impaired snRNP biogenesis as a key contributor to SMN loss-of-function.",
+   "url": "https://www.nature.com/articles/s41467-026-80755-7",
+   "published": "2026-12-16",
+   "id": "1530d4960d1b",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "61ec49ddc766": {
+   "doi": "10.1038/s41467-026-80397-9",
+   "title": "Rational architecture of multilayer phage immunity in Escherichia coli for broad-spectrum phage resistance in production chassis",
+   "authors": [
+    "Shuangshuang Wang",
+    "Haiguang Song",
+    "Erchao Sun",
+    "Xueqi Zhang",
+    "Mengling Li",
+    "Saqib Ali",
+    "Sirong Kuang",
+    "Jiumin Han",
+    "Ziwei Xia",
+    "Guoqi Li",
+    "Xiangdan Ding",
+    "Xialin Wang"
+   ],
+   "abstract": "Nature Communications, Published online: 16 December 2026; doi:10.1038/s41467-026-80397-9 Phage contamination causes batch failures in industrial fermentation. Here, the authors perform comparative functional mapping of bacterial defense systems in E. coli to rationally assemble a multilayered antiphage defense system in a production strain.",
+   "url": "https://www.nature.com/articles/s41467-026-80397-9",
+   "published": "2026-12-16",
+   "id": "61ec49ddc766",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "d70a6e5b7f53": {
+   "doi": "10.1038/s41467-026-80237-w",
+   "title": "Mitochondrial DNA transfer as a driver of tumor plasticity and heterogeneity",
+   "authors": [
+    "Berney Peng",
+    "Vahan Martirosian",
+    "Eaint Honey Aung Win-Evirgen",
+    "Christy Lee",
+    "Thang L. Nguyen",
+    "Amy K. Yu",
+    "Kristin J. Pischel",
+    "Natalia Garcia Dutton",
+    "Weihong Yan",
+    "Paul T. Spellman",
+    "Caleb A. Lareau",
+    "Jingyi Jessica Li"
+   ],
+   "abstract": "Nature Communications, Published online: 16 December 2026; doi:10.1038/s41467-026-80237-w Tumor heterogeneity limits treatment efficacy and drives therapy resistance. Here this group reports that cell extrinsic mtDNA transfer can be a potential mechanism contributing to epigenetic and transcriptional changes based on their findings on both melanoma and breast cancer mouse models.",
+   "url": "https://www.nature.com/articles/s41467-026-80237-w",
+   "published": "2026-12-16",
+   "id": "d70a6e5b7f53",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "f19f05037a24": {
+   "doi": "10.1038/s41467-026-80432-9",
+   "title": "Long-term expandable fish adipocytic cell line enables production of cultivated fat with customizable omega-3 lipids",
+   "authors": [
+    "Lamony Jian Ming Chew",
+    "Yee Kiat Soh",
+    "Cheryl Yeh Qi Wong",
+    "Marilyn Hui Shan Choong",
+    "Emily Ee Ling Tan",
+    "Nur Eka Fitriani",
+    "Mario Wibowo",
+    "Aaron Thong",
+    "Nazreen V. M. Abdul Muthaliff",
+    "Sharon Crasta",
+    "Alison P. Lee",
+    "Hau Wan Leung"
+   ],
+   "abstract": "Nature Communications, Published online: 16 December 2026; doi:10.1038/s41467-026-80432-9 Here authors establish a long-term expandable fish adipocytic cell line that undergoes rapid differentiation and enables media-directed customization of cultivated fat with enhanced omega-3 lipid content.",
+   "url": "https://www.nature.com/articles/s41467-026-80432-9",
+   "published": "2026-12-16",
+   "id": "f19f05037a24",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "1f7244526c52": {
+   "doi": "10.1038/s41467-026-80470-3",
+   "title": "Geometry-entropy-interaction coupling enables halide homogenization of bromide-rich wide-bandgap perovskites for high-performance tandem solar cells",
+   "authors": [
+    "You Chen",
+    "Zhaojin Wang",
+    "Xiao-Xin Yang",
+    "Xueying Yang",
+    "Zhenzhen Zhang",
+    "Pok Fung Chan",
+    "Zhongliang Yan",
+    "Wei-Ru Wu",
+    "Wangxian Chen",
+    "Wenbin Yuan",
+    "Kang Wei",
+    "Gu Li"
+   ],
+   "abstract": "Nature Communications, Published online: 16 December 2026; doi:10.1038/s41467-026-80470-3 Halide segregation challenges bromide-rich perovskites. Chen et al. show that geometry-entropy-interaction coupling via rubidium/dimethylammonium co-incorporation tunes lattice properties and homogenizes halides from nucleation, yielding a 1.88 eV perovskite photovoltaic with a 1.42 V open-circuit voltage.",
+   "url": "https://www.nature.com/articles/s41467-026-80470-3",
+   "published": "2026-12-16",
+   "id": "1f7244526c52",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-16"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-15T19:40:50+00:00",
+   "checked": "2026-12-16T09:14:56+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-15T19:40:54+00:00",
+   "checked": "2026-12-16T09:15:04+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-15T19:40:59+00:00",
-   "new": 0,
-   "seen": 1
+   "checked": "2026-12-16T09:15:16+00:00",
+   "new": 3,
+   "seen": 3
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-15T19:41:04+00:00",
-   "new": 0,
-   "seen": 2
-  },
-  "restud": {
-   "ok": true,
-   "checked": "2026-12-15T19:41:09+00:00",
+   "checked": "2026-12-16T09:15:27+00:00",
    "new": 0,
    "seen": 1
   },
+  "restud": {
+   "ok": true,
+   "checked": "2026-12-16T09:15:35+00:00",
+   "new": 1,
+   "seen": 2
+  },
   "restat": {
    "ok": true,
-   "checked": "2026-12-15T19:41:13+00:00",
+   "checked": "2026-12-16T09:15:46+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-15T19:41:18+00:00",
+   "checked": "2026-12-16T09:16:07+00:00",
    "new": 0,
    "seen": 2
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-15T19:41:24+00:00",
+   "checked": "2026-12-16T09:16:18+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-15T19:41:29+00:00",
+   "checked": "2026-12-16T09:16:28+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-15T19:41:33+00:00",
+   "checked": "2026-12-16T09:16:36+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-15T19:41:38+00:00",
+   "checked": "2026-12-16T09:16:45+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-15T19:41:42+00:00",
+   "checked": "2026-12-16T09:16:52+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-15T19:41:48+00:00",
+   "checked": "2026-12-16T09:17:00+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-15T19:41:53+00:00",
-   "new": 1,
-   "seen": 25
+   "checked": "2026-12-16T09:17:13+00:00",
+   "new": 3,
+   "seen": 28
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-15T19:41:58+00:00",
+   "checked": "2026-12-16T09:17:25+00:00",
    "new": 1,
-   "seen": 85
+   "seen": 86
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-15T19:42:03+00:00",
-   "new": 1,
+   "checked": "2026-12-16T09:17:37+00:00",
+   "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-15T19:42:09+00:00",
+   "checked": "2026-12-16T09:17:45+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-15T19:42:14+00:00",
+   "checked": "2026-12-16T09:17:54+00:00",
    "new": 0,
    "seen": 3
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-15T19:42:18+00:00",
+   "checked": "2026-12-16T09:18:05+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": false,
-   "checked": "2026-12-15T19:45:30+00:00",
+   "checked": "2026-12-16T09:23:57+00:00",
    "error": "<urlopen error timed out>"
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-15T19:45:31+00:00",
-   "new": 9,
+   "checked": "2026-12-16T09:23:58+00:00",
+   "new": 2,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-15T19:45:34+00:00",
+   "checked": "2026-12-16T09:24:05+00:00",
    "new": 0,
-   "seen": 5
+   "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-15T19:45:35+00:00",
-   "new": 2,
-   "seen": 4
+   "checked": "2026-12-16T09:24:06+00:00",
+   "new": 1,
+   "seen": 3
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-15T19:45:36+00:00",
+   "checked": "2026-12-16T09:24:07+00:00",
    "new": 2,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-15T19:45:36+00:00",
+   "checked": "2026-12-16T09:24:08+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-15T19:45:36+00:00",
-   "new": 1,
+   "checked": "2026-12-16T09:24:09+00:00",
+   "new": 0,
    "seen": 17
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-15T19:45:37+00:00",
+   "checked": "2026-12-16T09:24:10+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-15T19:45:41+00:00",
-   "new": 19,
-   "seen": 50
+   "checked": "2026-12-16T09:24:24+00:00",
+   "new": 0,
+   "seen": 41
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-15T19:45:42+00:00",
+   "checked": "2026-12-16T09:24:25+00:00",
    "new": 8,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-15T19:45:45+00:00",
+   "checked": "2026-12-16T09:24:31+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-15T19:45:49+00:00",
+   "checked": "2026-12-16T09:24:41+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-15T19:45:53+00:00",
+   "checked": "2026-12-16T09:24:50+00:00",
    "new": 0,
-   "seen": 3
+   "seen": 1
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-15T19:45:57+00:00",
-   "new": 2,
+   "checked": "2026-12-16T09:25:00+00:00",
+   "new": 0,
    "seen": 8
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-15T19:46:01+00:00",
+   "checked": "2026-12-16T09:25:13+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-15T19:46:02+00:00",
+   "checked": "2026-12-16T09:25:15+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-15T19:46:02+00:00"
+ "updated": "2026-12-16T09:25:15+00:00"
 }
