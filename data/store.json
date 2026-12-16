@@ -29125,218 +29125,2164 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-16"
+  },
+  "e05c959ddd21": {
+   "doi": "10.1086/745386",
+   "title": "Pocketbook Politics: The Impact of Wealth on Political Preferences and Participation",
+   "authors": [
+    "Anton Brännlund",
+    "David Cesarini",
+    "Karl-Oskar Lindgren",
+    "Erik Lindqvist",
+    "Sven Oskarsson",
+    "Robert Östling"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1086/745386",
+   "published": "2026-12-16",
+   "id": "e05c959ddd21",
+   "source": "jpe",
+   "group": "econ",
+   "first_seen": "2026-12-16"
+  },
+  "174af970a0ac": {
+   "doi": "10.1086/745387",
+   "title": "College Application Mistakes and the Design of Information Policies at Scale",
+   "authors": [
+    "Tomas Larroucau",
+    "Ignacio Rios",
+    "Anaïs Fabre",
+    "Christopher Neilson"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1086/745387",
+   "published": "2026-12-16",
+   "id": "174af970a0ac",
+   "source": "jpe",
+   "group": "econ",
+   "first_seen": "2026-12-16"
+  },
+  "98d6f462866d": {
+   "doi": "10.1086/745388",
+   "title": "Breaking the Spiral of Silence",
+   "authors": [
+    "Yuen Ho",
+    "Yihong Huang"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1086/745388",
+   "published": "2026-12-16",
+   "id": "98d6f462866d",
+   "source": "jpe",
+   "group": "econ",
+   "first_seen": "2026-12-16"
+  },
+  "11cc6e9a115b": {
+   "doi": "10.1093/restud/rdag141",
+   "title": "Learning from Viral Information",
+   "authors": [
+    "Krishna Dasaratha",
+    "Kevin He"
+   ],
+   "abstract": "Motivated by social media, we study an equilibrium model of agents interacting with and learning from each other’s signals. Rational agents arrive sequentially, observe a signal (corresponding to a news story) and a sample of predecessors’ signals (corresponding to a news feed), and decide which of these signals to endorse. The observed sample is jointly determined by predecessors’ endorsement behavior and a sampling rule (capturing a platform algorithm). We focus on how often the sampling rule selects more viral (i.e., widely endorsed) signals. Showing agents viral signals can increase information aggregation, but it can also generate steady states where most endorsed signals are wrong. These misleading steady states self-perpetuate, as agents who observe wrong signals develop wrong beliefs, and thus rationally continue to endorse them. We highlight several consequences of our results for social-media platforms.",
+   "url": "https://doi.org/10.1093/restud/rdag141",
+   "published": "2026-12-16",
+   "id": "11cc6e9a115b",
+   "source": "restud",
+   "group": "econ",
+   "first_seen": "2026-12-16"
+  },
+  "7e9fa2461a25": {
+   "doi": "10.1093/ej/ueag155",
+   "title": "Unmasking the Privacy Paradox: A Field Experiment on Disclosing Facial Photos and Travel History",
+   "authors": [
+    "Yu Gao",
+    "Juanjuan Meng",
+    "Yu Wang"
+   ],
+   "abstract": "The privacy paradox raises doubts about whether privacy policies should prioritise stated or revealed preferences. Using an online experiment in China, we elicit real and hypothetical valuations of sensitive personal data under contextually comparable conditions. The privacy paradox persists: participants value travel history and facial photos at $2 and $4 in real choices, compared with $13 and $16 in hypothetical choices. Participants are insensitive to data misuse costs in real choices but highly responsive in hypothetical choices. These findings suggest a behavioural inconsistency beyond methodological artefact and highlight the limitations of relying solely on revealed preferences to guide privacy policy.",
+   "url": "https://doi.org/10.1093/ej/ueag155",
+   "published": "2026-12-16",
+   "id": "7e9fa2461a25",
+   "source": "ej",
+   "group": "econ",
+   "first_seen": "2026-12-16"
+  },
+  "e08deed0d41f": {
+   "doi": "10.1016/j.jmoneco.2026.104036",
+   "title": "Comment on “The mystery of land rights: Explorations on informal institutions in Ghana” by Georgios Manalis and Karol Mazur",
+   "authors": [
+    "Kristina Manysheva"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jmoneco.2026.104036",
+   "published": "2026-12-01",
+   "id": "e08deed0d41f",
+   "source": "jme",
+   "group": "econ",
+   "first_seen": "2026-12-16"
+  },
+  "a5e71e9c03a7": {
+   "doi": "10.1016/j.jinteco.2026.104363",
+   "title": "Currency risk under capital controls",
+   "authors": [
+    "Xiang Fang",
+    "Sining Liu",
+    "Yang Liu"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jinteco.2026.104363",
+   "published": "2026-12-01",
+   "id": "a5e71e9c03a7",
+   "source": "jie",
+   "group": "econ",
+   "first_seen": "2026-12-16"
+  },
+  "3531eada5ceb": {
+   "doi": "",
+   "title": "The Center of the World Economy: Past, Present, and Future -- by Jeffrey D. Sachs",
+   "authors": [],
+   "abstract": "Where is the center of the world economy, and how has it moved? This paper computes the geographic centers of world output, population and land on the sphere, distinguishing the center of mass, the Fréchet mean and the geodesic median, and adds a transport-cost center, the Weber point on a land–sea network with ports, chokepoints and Arctic ice. In 2026, on gridded purchasing-power-parity output, the geodesic median lies on the Russia–Kazakhstan border between Troitsk and Kostanay (about 54°N, 63°E). It is a broad plateau rather than a point, and the Fréchet mean departs from it only as an artifact of squared distance on a sphere. When overland carriage costs more than about 1.4 times sea carriage, the transport optimum leaves the continental interior for the Suez crossroads, recasting Mackinder's Heartland against Mahan's sea power as the value of a single parameter; pricing the value of time places today's ratio near that threshold. Historically, the center lay in or near India until about 1750, reached the Tarim Basin around 1820, was pulled west to the North Sea by 1950, has returned east to the Urals, and under convergence moves toward the Persian Gulf by 2100.",
+   "url": "https://www.nber.org/papers/w36105#fromrss",
+   "published": null,
+   "id": "3531eada5ceb",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "cf20554c38d7": {
+   "doi": "",
+   "title": "Optimal Dose Stretching Under Vaccine Supply Constraints -- by Michael Kremer, Christopher M. Snyder, Witold Więcek",
+   "authors": [],
+   "abstract": "The urgency to quell an epidemic by vaccinating a large population as quickly as possible can lead to shortages, which can be alleviated with fractional doses. Using a tractable model capturing the essence of more complex epidemiological studies, we show how the optimal dose varies with the scarcity of supplies, shape of the dose-response function, and extent of side effects and other vaccination costs. Quantitative results from a dynamic epidemiological model, allowing mortality and disease transmission to vary by age, calibrated to Covid-19 parameters, suggests fractional dosing can reduce mortality under full doses by as much as 28%.",
+   "url": "https://www.nber.org/papers/w36111#fromrss",
+   "published": null,
+   "id": "cf20554c38d7",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "3677583bd7eb": {
+   "doi": "",
+   "title": "The [Christmas]times They Are A-Changin’ -- by Michał Myck, Daniel S. Hamermesh",
+   "authors": [],
+   "abstract": "We examine time use around Christmas using data from Poland (2003, 2023) and the U.S. (2003-07, 2021-25), the only countries whose data make this research possible. In both professedly religious countries little time was spent recently in religious activities during Christmas Week, 16 minutes/day in Poland, 8 in the U.S. This has not changed relative to a comparison week in the U.S., and it is low even on Christmas Day. Poland shows a sharp drop in religious activities, including at Christmastime. The biggest change in both countries is in TV-watching, which decreased in Poland, increased in the U.S. at Christmas. Americans now spend more time during Christmas Week with non-resident family members; the social nature of Christmas in Poland changed little relative to a comparison week. Christmas in the U.S. has essentially become a secular public holiday, a focal point for spending time with friends and family. Time use over Christmas in Poland has moved in the same direction.",
+   "url": "https://www.nber.org/papers/w36112#fromrss",
+   "published": null,
+   "id": "3677583bd7eb",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "80f79474e473": {
+   "doi": "",
+   "title": "Early Childhood Programs Change Test Scores but Do They Change Brain Activity? -- by Karen J. Ye, Anya Samek, Keith Yoder, Jean Decety, Ali Hortaçsu, John A. List",
+   "authors": [],
+   "abstract": "Early childhood programs impact test scores, but do they also affect brain activity, and how do these neural changes impact future skills? To study these questions, we use a field experiment that randomized children to preschool or to a control group for one year. Following the intervention, we simultaneously collected data on children’s neural activity during academic and executive functioning tasks using electroencephalography (EEG). Compared to children in the control group, children assigned to preschool had greater brain activity related to executive functioning. Further, this activity was predictive of academic skills, particularly in math, up to four years after the intervention.",
+   "url": "https://www.nber.org/papers/w36113#fromrss",
+   "published": null,
+   "id": "80f79474e473",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "701bb97d60e3": {
+   "doi": "",
+   "title": "How Do Venture Capitalists Make Decisions? Ten Years Later -- by Paul Gompers, Will Gornall, Steven N. Kaplan, Ilya A. Strebulaev",
+   "authors": [],
+   "abstract": "We survey 1,234 institutional venture capitalists (VCs) at 1,076 firms in 2026 and compare their answers to those of the 885 institutional VCs at 681 firms we surveyed in 2016. Using the framework in Kaplan and Strömberg (2001), we examine how VCs’ practices in pre-investment screening, structuring investments, and post-investment monitoring and advising have changed. Of the 61 comparable outcomes examined across the two surveys, 30 changed significantly, with some VC practices changing substantially since 2016. VCs close deals faster, perform less due diligence, target smaller ownership stakes, are more founder-friendly on control rights but less flexible on redemption rights, and engage less in post-investment value-add. Most of these changes also occur within the firms that answered both surveys. At the same time, core findings from 2016 remain unchanged: VCs see the management team as more important than business-related characteristics, rate deal selection as the most important source of value, and rarely use discounted cash flow techniques. We also document VCs’ use of artificial intelligence, their views on AI startup valuations, and the importance of secondary exits.",
+   "url": "https://www.nber.org/papers/w36114#fromrss",
+   "published": null,
+   "id": "701bb97d60e3",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "e155c61db053": {
+   "doi": "",
+   "title": "Public Paid Leave and Private Benefits: Evidence on Crowd-Out and Welfare -- by Johanna Catherine Maclean, Stefan Pichler, Nicolas R. Ziebarth",
+   "authors": [],
+   "abstract": "The United States is one of the few high-income countries without a national paid leave program. Since 2017, ten U.S. states and the District of Columbia have enacted paid family and medical leave (PFML) programs, financed through payroll taxes. Do firms adjust their fringe benefits when such social insurance is introduced? We use restricted-use, representative firm-job-level data from the National Compensation Survey for 2009-2023 and estimate staggered difference-in-differences models that exploit the start of PFML benefits in D.C., Washington, Massachusetts, and Connecticut between 2020 and 2022. We find substantial crowd-out. The share of jobs with employer-provided paid family leave falls by 4.7 percentage points, or 30% of its pre-reform level of 15.6%. Paid personal leave and paid vacation decline by 7.3 and 4.0 percentage points, respectively. Medium-sized firms drive these effects. In contrast, we find little evidence that employers cut short- or long-term disability insurance, and no significant effects on wages, hours worked, or hours of paid leave. In a sufficient-statistics framework, we calibrate the risks of becoming a parent and of a severe health shock, as well as leave durations, with 2024 Current Population Survey and state administrative data. Public PFML provides expected benefits of $354 per worker-year, while crowd-out of private paid time off costs $154. PFML increases welfare as long as employees value a dollar of public benefits by at least $1.14. Without crowd-out, this threshold would be $0.70.",
+   "url": "https://www.nber.org/papers/w36115#fromrss",
+   "published": null,
+   "id": "e155c61db053",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "29fa7a71e226": {
+   "doi": "",
+   "title": "Human Capital Circulation among Israelis: Evidence from LinkedIn -- by Itai Ater, Paul Gompers, Zak Hirsch, Jonah Weiniger",
+   "authors": [],
+   "abstract": "As skilled emigration from Israel rises, we examine how Israelis’ attachments to Israel changed from 2015 to 2024. Using LinkedIn employment and education histories for about 1.16 million Israeli-classified profiles, we track new work and study starts in Israel and abroad. Among Israelis active abroad, the annual share beginning new work or study in Israel fell from 5.2% in 2022 to 2.5% in 2024, even as this population grew. The same decline is also evident among high-tech workers, STEM graduates, and IDF Unit 8200 alumni. New starts abroad fell less sharply, increasing the net outflow of activity starts. These patterns indicate a rebalancing of Israelis’ ties away from Israel, weakening the route through which experience gained abroad can benefit the country.",
+   "url": "https://www.nber.org/papers/w36116#fromrss",
+   "published": null,
+   "id": "29fa7a71e226",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "4fc26973232b": {
+   "doi": "",
+   "title": "Rare Earth Supply Chains: Predatory Pricing for Strategic Dominance -- by Jaedo Choi, Nitya Pandalai-Nayar, Hiroshi Toma",
+   "authors": [],
+   "abstract": "Rare earth elements are critical inputs for high-technology industries, yet their global supply chain, particularly in the refining stage, is dominated by China. We develop a quantitative multi-country general equilibrium model with three vertically linked sectors (mining, refining, and advanced manufacturing). In this model, an incumbent refining firm deters entry through strategic overproduction, which endogenously determines the market structure of the refining sector. Using confidential US microdata and an instrument based on China's 2011 export restriction, we estimate the demand elasticity of rare earths. Calibrating the model to match key moments in global rare earth trade and the estimated elasticity, we show that low input substitutability gives China strategic power. We use the model to evaluate the 2011 restriction, US subsidies, US supply chain diversification strategies, and China's export taxes. The US gains most when its subsidy is set just below the entry threshold, where the Chinese incumbent limit-prices most aggressively to deter entry. Refining diversification builds more resilience than mining diversification.",
+   "url": "https://www.nber.org/papers/w36117#fromrss",
+   "published": null,
+   "id": "4fc26973232b",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "f7bf51d4ba9f": {
+   "doi": "",
+   "title": "Coworkers and Careers: Workplace Skill Composition and the Upward Mobility of Non-College Workers -- by Francis M. Dillon, Edward L. Glaeser, William R. Kerr",
+   "authors": [],
+   "abstract": "Does workplace skill composition shape the careers of non-college workers? Using LEHD data, we show that greater exposure to college-educated coworkers predicts substantially higher long-run earnings, even within firms. Event studies around large worker movements show that earnings differences emerge gradually following changes in coworker composition. These gains also appear to persist when workers subsequently change employers. Linking workers to occupations observed in the Census and ACS, we further find that workplace task exposure predicts the task content of later occupations. Together, the evidence is consistent with workplace learning shaping portable human capital and the long-run careers of non-college workers.",
+   "url": "https://www.nber.org/papers/w36118#fromrss",
+   "published": null,
+   "id": "f7bf51d4ba9f",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "898f0ff5fd5b": {
+   "doi": "",
+   "title": "Structural Transformation of Land and the Carbon Balance -- by Nicolas Coeurdacier, Cécile Gaubert, Emeric Henry",
+   "authors": [],
+   "abstract": "Structural transformation reallocates not only labor but also land, across agriculture, cities, and forests. This reshapes the carbon balance of the economy. We develop a quantitative spatial model in which agriculture, cities, and forestry compete for land, and calibrate it to newly assembled data for France covering 1950–2020 and approximately 1,500 regions. In the model, higher agricultural productivity raises a location's farmland in the cross-section, but lowers it economy-wide once prices adjust. As agricultural productivity increases in the aggregate, land leaves farming, forests expand in rural areas, and cities sprawl. The quantification reveals that on its own, this structural change would have reallocated even more land out of agriculture, but agricultural subsidies, tilted toward less productive regions, hold some of it back. The carbon implications are ambiguous as reforestation stores carbon while sprawling cities emit more. In our empirical setting the latter dominates, making the reallocation of land that followed structural change a net source of emissions.",
+   "url": "https://www.nber.org/papers/w36119#fromrss",
+   "published": null,
+   "id": "898f0ff5fd5b",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "712211de820f": {
+   "doi": "",
+   "title": "The What and How of Measuring Digital Platform Work -- by Anne Polivka",
+   "authors": [],
+   "abstract": "The rapid expansion of digital technologies and online platforms has transformed labor markets, creating new forms of digitally mediated work commonly described as digital platform employment (DPE). Despite growing scholarly, policy, and public interest in platform work, there remains no widely accepted definition of what constitutes a digital platform worker. As a result, estimates of the size and characteristics of the platform workforce vary substantially across studies, institutions, and countries, limiting comparability and complicating efforts to assess its economic significance and inform policy. This paper develops a conceptual framework for defining and measuring digital platform employment based on seven guiding questions concerning the type and location of work, the role of labor services, customer relationships, the degree of platform control, and the amount of platform work required for an individual to be classified as a platform worker. The framework provides a structured basis for developing consistent and comparable measures of DPE. The paper demonstrates how alternative answers to these questions yield measures that capture different segments of the platform economy and are therefore suited to different analytical and policy objectives. Applying the framework to recent household surveys conducted by national statistical offices, the paper shows that existing measures reflect diverse conceptual choices. Greater transparency regarding these choices would improve the interpretation, comparability, and policy relevance of estimates of digital platform employment.",
+   "url": "https://www.nber.org/papers/w36120#fromrss",
+   "published": null,
+   "id": "712211de820f",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "9b7714184208": {
+   "doi": "",
+   "title": "Beyond Beliefs: Experimental Evidence on Follow-Through Frictions at School Transitions -- by Carla Coccia, Eric V. Edmonds, Martina Jakob, Mauricio Romero",
+   "authors": [],
+   "abstract": "Why do households underinvest in education despite high returns? We study barriers to acting on schooling plans in a randomized trial across 231 schools in rural Guatemala. We contrast an information-only intervention with a mentoring intervention that combines the same information with individualized counseling and socioemotional training. In the control group, 65 percent of students planned to enter lower secondary school, and 34 percent of planners did not enroll. Information had no detectable effect. Mentoring increased enrollment by 7.6 percentage points relative to information. The estimated gain was larger among students who planned to enroll, though the difference was imprecisely estimated.",
+   "url": "https://www.nber.org/papers/w36121#fromrss",
+   "published": null,
+   "id": "9b7714184208",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "670ce18e4efd": {
+   "doi": "",
+   "title": "Aggregating the Effect of Bank Credit Supply Shocks on Firms -- by Juan Herreño",
+   "authors": [],
+   "abstract": "A body of compelling evidence shows that reductions in bank credit supply to corporate customers lead to declines in employment and credit at affected firms. I characterize the aggregate implications of these cross-sectional effects. I aggregate these effects using a model that connects firm-level, regional, and aggregate responses. The model explicitly incorporates the key general equilibrium effects that cross-sectional regressions difference out. Cross-sectional employment and credit elasticities are informative but insufficient to identify aggregate effects of credit supply shocks. Regional and spillover estimates discipline the strength of general equilibrium effects. These pieces of evidence put together imply that the macroeconomic elasticity of output to bank lending supply is large.",
+   "url": "https://www.nber.org/papers/w36122#fromrss",
+   "published": null,
+   "id": "670ce18e4efd",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "d4d3c8cabf41": {
+   "doi": "",
+   "title": "In Heels and Backwards: The Economic Cost of Women Doing More for Less -- by David Autor, Simen Markussen, Martin Nybom, Pascual Restrepo, Knut Røed, Anna M. Salomons",
+   "authors": [],
+   "abstract": "Canonical models of gender misallocation predict women will be positively selected in occupations where barriers are high but negatively selected where barriers are low. Instead, Norwegian and Swedish data on cognitive ability, measured from male relatives' military conscription tests, show that women in 1970 were cognitively overqualified across most jobs, exceeding men in the same occupations by $0.21σ in Norway and $0.18σ in Sweden, a gap that had vanished by 2020. We argue this overqualification reflects gender barriers that were highest in the most cognitively demanding occupations, creating a downward ability cascade: women deterred from top occupations were displaced into lower-ranked ones. Consistent with this, we estimate that pay and non-pay barriers were larger at the top and declined markedly by 2020, with non-pay barriers at least as large as pay barriers. Falling barriers redistributed earnings sharply: high-ability women gained substantially; high-ability men faced intensified competition; and low-ability men benefited from diminished competition with misallocated women. Aggregate output gains were modest because the cascade was local: as barriers fell, women moved a few rungs up the occupational ladder rather than across distant occupations. Barriers were thus far costlier to the women who faced them than to the economy as a whole.",
+   "url": "https://www.nber.org/papers/w36123#fromrss",
+   "published": null,
+   "id": "d4d3c8cabf41",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "925209996488": {
+   "doi": "",
+   "title": "Gender Views: A Mission Impossible for Women and a Restricted Path for Men -- by Joshua T. Dean, Christine L. Exley, David Klinowski, Muriel Niederle, Heather Sarsons",
+   "authors": [],
+   "abstract": "We introduce a framework for measuring beliefs about how society views women and men who engage in several career-advancing behaviors, such as being confident, competitive, or a leader, negotiating, and self-promoting. For each behavior, we elicit whether people expect a woman and a man to be praised and to be criticized. Women face two mission impossible results: compared with men, fewer people expect them to be praised (66 versus 91 percent) and more expect them to be criticized (61 versus 21 percent). To measure societal incentives, we also elicit beliefs about the counterfactual: women and men who do not engage in these behaviors. Men face a restricted path: deviating from career-advancing behavior costs them more, in both lost praise and added criticism.",
+   "url": "https://www.nber.org/papers/w36124#fromrss",
+   "published": null,
+   "id": "925209996488",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "c3e9e95f6a80": {
+   "doi": "",
+   "title": "Cross-asset Risk Allocation of Dealer Banks -- by Falk Bräuning, Wenxin Du, Hillary Stein",
+   "authors": [],
+   "abstract": "We study the interrelation between trading desk risk limits and asset market dynam- ics across multiple asset classes. We first show that desk limits respond endogenously to risk-adjusted intermediation income. We then document significant spillovers between the limits of different asset classes, using a causal identification scheme that hinges on exogenous desk closures and associated loss in intermediation capacity. In response to idiosyncratic desk closures, remaining desks in a given asset market experience higher trading margins, and banks increase trading limits in these assets, but the increase comes at the expense of a limit reduction in other asset classes. Overall, the results highlight a novel channel linking asset markets through the internal capital allocation of dealer banks.",
+   "url": "https://www.nber.org/papers/w36125#fromrss",
+   "published": null,
+   "id": "c3e9e95f6a80",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "672ac1fa418b": {
+   "doi": "",
+   "title": "Geographic Funding Risk and Market Power in Deposit Markets -- by Juan Martin Morelli, Matias Moretti, Venky Venkateswaran",
+   "authors": [],
+   "abstract": "We develop a spatial model to study how banks’ geographic footprints shape deposit pricing. In the model, deposit spreads reflect both markups and risk premia from undiversified geographic funding risk. We discipline the model with rich micro data and find sizable risk premia, especially in small counties, where banks are less diversified. Evidence from past mergers shows that the estimated responses of spreads to risk premia and markups line up well with the model’s predictions. Changes in banks’ geographic footprints since the 1990s have reduced risk premia, mostly in small counties, while markups have changed only modestly. The potential for further diversification gains remains large: acquisitions of local banks by large regional ones would lower risk premia by about half in the median county. Such acquisitions, however, would reduce lending in the targets’ counties, as acquirers reallocate part of the targets’ lending to their other markets.",
+   "url": "https://www.nber.org/papers/w36126#fromrss",
+   "published": null,
+   "id": "672ac1fa418b",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "7b6e03823ca4": {
+   "doi": "",
+   "title": "The Shape of Beliefs: Forecast Skewness and Treasury Bonds -- by Adem Atmaz, Michael D. Bauer, Andrea M. Buffa, Mikhail Chernov",
+   "authors": [],
+   "abstract": "We study how asymmetry in the cross-section of investor beliefs affects Treasury prices and risk premia. Survey forecasts reveal substantial variation in skewness, largely independent of consensus and disagreement. We develop a dynamic equilibrium model in which the mean, variance, and skewness of expected consumption growth are distinct state variables. In equilibrium, belief skewness translates into skewness of interest-rate forecasts and captures information distinct from the time-series skewness of interest rates. The model predicts that higher cross-sectional skewness lowers short rates and bond risk premia. New evidence based on a survey of professional forecasters supports these predictions.",
+   "url": "https://www.nber.org/papers/w36127#fromrss",
+   "published": null,
+   "id": "7b6e03823ca4",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "4f841320c07d": {
+   "doi": "",
+   "title": "The Effects of Exposure to Waterborne Lead on AFQT Scores -- by Joseph P. Ferrie, Bhashkar Mazumder, Karl Schulze",
+   "authors": [],
+   "abstract": "Lead pipes are much more likely to contaminate drinking water at both very high (low acidity) and very low (high acidity) levels of pH. We exploit differences in water chemistry across cities with historical lead piping to identify the causal effects of waterborne lead exposure on cognitive ability. Combining historical piping and pH measurement data with the AFQT scores of the universe of applicants to the US military from 1976 to 1991, we find that childhood exposure to lead pipes in cities with extreme pH levels lowers AFQT scores by at least 1.3 percentiles. By contrast, differences in water’s pH levels have no effect where pipes are not made of lead. Lead exposure corresponds to reductions in the present value of lifetime earnings of about $14,000. Under conservative assumptions, a policy that removes lead service lines in cities with extreme pH would be highly cost effective, with a marginal value of public funds (MVPF) of 3.0.",
+   "url": "https://www.nber.org/papers/w36128#fromrss",
+   "published": null,
+   "id": "4f841320c07d",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "ae750514ff66": {
+   "doi": "",
+   "title": "Forecast Information: A Practitioner’s Guide to Incorporating AI Predictions Into Empirical Measurement -- by Ryan E. Kessler, Dmitry Taubinsky",
+   "authors": [],
+   "abstract": "Evaluating product changes using A/B tests, conjoint analyses, and quasi-experiments is time consuming, expensive, and often still leaves a meaningful margin for error. We develop a statistical framework for using auxiliary forecasts, such as those produced by agentic AI, to augment these empirical analyses. We characterize the optimal use of the forecasts, both in isolation and in combination with empirical estimates. To compare the value of different forecasting methodologies, we introduce forecast information as the fraction of the variation in the forecasts attributable to the underlying true values of the product changes, and provide a method for estimating it from a small set of population moments. We show that forecast information is a sufficient statistic for the value of the auxiliary forecasts in prediction and — under joint normality of true values and forecasts — in decision making, with higher forecast information implying greater value. We apply our framework to agentic AI forecasts of the impacts of over 1,500 product changes evaluated via A/B tests at Amazon. Forecast information increases with model capability and with access to in-context examples from other A/B tests. Augmenting A/B test estimates with forecasts from a higher-capability model given such examples improves prediction accuracy and decision making as much as increasing each A/B test’s sample size by 38 percent and 37 percent, respectively.",
+   "url": "https://www.nber.org/papers/w36129#fromrss",
+   "published": null,
+   "id": "ae750514ff66",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "e9a7f4bf0ffb": {
+   "doi": "",
+   "title": "Majority Voting with Multidimensional Single-Crossing Preferences -- by Joshua S. Gans",
+   "authors": [],
+   "abstract": "With one characteristic, single-crossing preferences make the median voter decisive. With several, majorities can cycle even with single-crossing in each. A supermajority protects a type’s ideal policy exactly when the voters weakly below that type in every characteristic, and those weakly above, can each block a challenge. In two dimensions, a supermajority guarantees a stable policy exactly when it protects some type, not necessarily the median. Under independence, the supermajority that guarantees stability on every finite menu also guarantees a stable policy that rises with the electorate. Below it, an arbitrarily small upward shift in one characteristic can lower the only stable policy. This supermajority is three-quarters with two characteristics and approaches unanimity exponentially fast with more. Under positive association, two-step amendments restore three-quarters in any dimension. For each step limit and menu two, we find two clear quotas that differ only if the extreme policies can challenge each other.",
+   "url": "https://www.nber.org/papers/w36130#fromrss",
+   "published": null,
+   "id": "e9a7f4bf0ffb",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "39fdec657c8b": {
+   "doi": "",
+   "title": "Mixed-Frequency Considerations for Functional VARs -- by Stephanie Ettmeier, Chi Hyun Kim, Frank Schorfheide",
+   "authors": [],
+   "abstract": "We extend the functional vector autoregression (fVAR), which models cross-sectional densities jointly with macroeconomic aggregates, to a mixed-frequency setting via state-space methods and distinguish two sources of information loss: low-frequency sampling of the cross-section, and observation of yearly averages in place of period-level outcomes. Using an analytical decomposition, simulation experiments, and German administrative earnings data (SIAB), we show that low-frequency sampling introduces only minor distortions under sufficient shrinkage, whereas temporal aggregation can distort estimated distributions and impulse responses when idiosyncratic volatility is high relative to the heterogeneity of unit-specific means. Under weak shrinkage, low-frequency sampling can induce aliasing: spurious cycles at the sampling frequency. We show how to detect and damp such cycles, document that numerical marginal data density approximations become unreliable under weak shrinkage, and propose two ex-ante diagnostics for temporal aggregation.",
+   "url": "https://www.nber.org/papers/w36131#fromrss",
+   "published": null,
+   "id": "39fdec657c8b",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "b22d5c7eefc3": {
+   "doi": "",
+   "title": "Working from Home: Heterogeneous Gains and the Role of Managers -- by Alessandra Fenizia, Tom Kirchmaier",
+   "authors": [],
+   "abstract": "Evidence on how working from home (WFH) affects productivity is strikingly mixed. Using administrative data from a setting where workers rotate exogenously between home and office and an algorithm assigns tasks, we estimate the average and distributional effects of WFH. WFH reduces absenteeism and, conditional on working, raises productivity by 8%, primarily through reduced distractions. The average masks substantial heterogeneity: 29% of workers are less productive when assigned to WFH. When supervisors match tasks to work locations, productivity gains increase from 8% to 18%. Who works from home and how remote work is managed critically shape its effects.",
+   "url": "https://www.nber.org/papers/w36132#fromrss",
+   "published": null,
+   "id": "b22d5c7eefc3",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "0388c870fe87": {
+   "doi": "",
+   "title": "How the Great Recession Shaped U.S. Fertility Rates -- by Geer Ang, Martha Bailey, Lisa Dettling",
+   "authors": [],
+   "abstract": "This paper investigates how the Great Recession contributed to the decline in U.S. birth rates after 2007. Leveraging variation in the recession’s severity across commuting zones, we find that a deeper recession explains around one-quarter of the decline in U.S. birth rates between 2007 and 2019, almost exclusively through its effects on the fertility rates of Hispanic/Latina women. A mediation analysis suggests the collapse in construction employment as a key mechanism.",
+   "url": "https://www.nber.org/papers/w36133#fromrss",
+   "published": null,
+   "id": "0388c870fe87",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "0cb006a9ad8c": {
+   "doi": "",
+   "title": "Do Recreational Marijuana Laws Ignite Youth Vaping? -- by Joaquin Arellanes, Anthony Chuo, Dhaval M. Dave, Joseph J. Sabia",
+   "authors": [],
+   "abstract": "Recreational marijuana laws (RMLs) legalize marijuana access for adults while adolescents remain prohibited from purchasing the product, raising an important question about how adult-use legalization affects underage consumers and related substance markets. Using 2015–2023 State Youth Risk Behavior Surveillance System data and a generalized difference-in-differences framework, we find no evidence that RMLs increase youth use of electronic nicotine delivery systems (ENDS). Instead, RML adoption is followed by lagged reductions in male nicotine vaping, concentrated in states and periods permitting retail marijuana sales. RMLs also reduce youth marijuana use and male dual marijuana-ENDS use. These findings fit prior evidence that marijuana and ENDS are economic complements: adult-use legalization reduces rather than increases marijuana consumption among youths. The pattern is also consistent with regulated adult markets reducing adolescents' effective marijuana access through changes in illicit supply and enforcement of minimum purchasing ages. More broadly, the findings demonstrate that legalization can generate cross-market effects among consumers excluded from the newly legal market.",
+   "url": "https://www.nber.org/papers/w36134#fromrss",
+   "published": null,
+   "id": "0cb006a9ad8c",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "f9870980a02c": {
+   "doi": "",
+   "title": "Him Too? Analyzing the Effects of Epstein Connections -- by Marina Gertsberg, Michaela Pagel, Ekaterina Volkova",
+   "authors": [],
+   "abstract": "Who benefits from elite connections? We use the Epstein Files to reconstruct contacts between Jeffrey Epstein and directors of U.S. public companies. Firms with connected directors experience more misconduct incidents. Misconduct rises after a director's first contact, within firms and within directors, especially when emails indicate closer ties. When the connections became public in January 2026, investors penalized firms covered in the news. We find no benefits to firms or professional gains for directors. Instead, directors obtained non-pecuniary benefits such as hospitality, status, and prestigious non-profit positions. Elite connections thus appear to serve directors' private interests at their firms' expense.",
+   "url": "https://www.nber.org/papers/w36135#fromrss",
+   "published": null,
+   "id": "f9870980a02c",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "d7e8749e10e5": {
+   "doi": "",
+   "title": "A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All? -- by Tianyu Fan, Pascual Restrepo",
+   "authors": [],
+   "abstract": "AI can automate some components of a job but not all, leaving workers to decide what to delegate. We develop a theory of partial automation. Who wins depends not on how much of a job is automated but on which components are. Automating core components, where the return to job-specific skill is steepest, brings commoditization, as wages compress and top incumbents lose. Automating peripheral components brings winner-takes-all, as wages disperse and top incumbents gain. Using large language models to measure the coreness and automation exposure of O*NET tasks, we find support for the theory in 1980--2020 and forecast AI's effects.",
+   "url": "https://www.nber.org/papers/w36136#fromrss",
+   "published": null,
+   "id": "d7e8749e10e5",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "8ec2b6f77b7f": {
+   "doi": "",
+   "title": "The Labor Market Costs of Mental Health: Evidence from Depression, Anxiety, and Self-harm -- by Emily Cuddy, Ronja Helénsdotter, Elisa Jácome, Asenat Mantovani",
+   "authors": [],
+   "abstract": "Depression and anxiety are among the leading causes of disability worldwide, yet causal evidence on their labor market consequences is scarce. Using Swedish administrative data linking health, social insurance, and employment records, we estimate the labor market costs of severe depression, anxiety, and self-harm. Leveraging the unpredictability in the timing of acute deterioration, we compare individuals hospitalized for these conditions to individuals hospitalized for the same conditions several years later. Mental health crises reduce employment by 13 percent and earnings by 22 percent over the following four years, with little recovery thereafter. Sweden's safety net replaces two-thirds of lost earnings in the first year, but this support fades over time, leaving total income persistently lower. We document that these losses take two forms. Most workers keep their jobs but earn less even after their observed health recovers, consistent with the shock leaving a labor market scar. Workers who lose their jobs, disproportionately those with more severe crises and weaker job protections, remain in treatment and are certified as unable to work. Three quasi-experiments in the sickness insurance system find little role for benefit disincentives, suggesting that continued illness drives the persistent non-employment.",
+   "url": "https://www.nber.org/papers/w36137#fromrss",
+   "published": null,
+   "id": "8ec2b6f77b7f",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "700d1df0db26": {
+   "doi": "",
+   "title": "Unconditional Transfers, Food Security, and Newborn Health -- by Pablo Blanchard, Noemí Katzkowicz, Victor Lavy",
+   "authors": [],
+   "abstract": "This paper assesses the impact of an unconditional, restricted-use transfer program implemented in Uruguay on newborn health outcomes. We estimate the effect on birth weight and the incidence of low birth weight among women whose household was enrolled in the program at conception or at birth. For identification, we exploit program assignment based on a discontinuous function of a poverty score. We find that the program increased birth weight by approximately 110 grams and reduced the incidence of low birth weight by around 5 percentage points. We also examine potential mechanisms behind these effects and find that they are accompanied by a large, persistent reduction in household food insecurity, consistent with a nutrition channel; evidence of increased prenatal care is weaker, and we find no detectable effect on fertility.",
+   "url": "https://www.nber.org/papers/w36138#fromrss",
+   "published": null,
+   "id": "700d1df0db26",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "eb3a9a027f80": {
+   "doi": "",
+   "title": "Non-Parametric Identification of Demand Using Variation in Product Availability -- by Adam Dearing",
+   "authors": [],
+   "abstract": "Without micro data, non-parametric identification of multi-product demand typically relies on instruments for all prices and quantities. Micro data can eliminate the need for quantity instruments, but existing results require rich variation driven by at least as many observed consumer attributes as products. We show that variation in products' availability to consumers within markets alleviates much of the burden on consumer attributes. Such variation identifies marginal diversion ratios arising from quality changes, enabling far less rich consumer-attribute-driven variation to obviate quantity instruments. We consider availability variation from three sources: second-choice data, experiments, and conjoint studies. Identification with second-choice data requires discrete choice and truthful reporting of second choices. Experimental variation accommodates general demand, including continuous choice and behavior other than utility maximization, but faces feasibility constraints. Conjoints combine generality with broader feasibility and can facilitate identification even when responses exhibit stated preference bias.",
+   "url": "https://www.nber.org/papers/w36139#fromrss",
+   "published": null,
+   "id": "eb3a9a027f80",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "f85157a6ea5e": {
+   "doi": "",
+   "title": "The Labor Market Returns to College Grades -- by Kennedy Johnston, Jonathan Meer",
+   "authors": [],
+   "abstract": "How strong is the association between college grades and early-career labor market outcomes? We link course-level grades for graduates of Texas public universities to earnings data and estimate a set of descriptive relationships. Higher GPAs are strongly associated with higher first-year earnings, with a rich set of observable characteristics attenuating the earnings shortfall at low GPA levels, but explaining little of the premium at high levels. The gaps are largest for men and engineering graduates.",
+   "url": "https://www.nber.org/papers/w36140#fromrss",
+   "published": null,
+   "id": "f85157a6ea5e",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "ee8df544056a": {
+   "doi": "",
+   "title": "The H-1B Wage Gap and the Bonus Bias -- by George J. Borjas",
+   "authors": [],
+   "abstract": "The salaries of newly hired H-1B workers are about 17 percent lower than the earnings of comparable natives. The estimate compares administrative data on base pay of H-1B workers with survey data on native earnings that typically include bonuses. It has been argued that much of the wage gap may reflect this difference in earnings concepts. This paper quantifies the bonus bias. I estimate the H-1B wage gap using the American Community Survey, the March CPS (ASEC), and the CPS Outgoing Rotation Groups (ORG), where the earnings measure does not explicitly include bonuses. Once well-known problems with the ORG earnings data are addressed (imputation, topcoding, and part-year work), the bonus bias is only about 3 percentage points, the same figure implied by comparing the ASEC and ORG earnings reported by the same native worker and by the bonus payments reported in the Survey of Income and Program Participation.",
+   "url": "https://www.nber.org/papers/w36141#fromrss",
+   "published": null,
+   "id": "ee8df544056a",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "12ff2d8a2105": {
+   "doi": "",
+   "title": "Finance and the Politics of Corporate Externalities -- by Nadya Malenko",
+   "authors": [],
+   "abstract": "Can financial markets help address corporate externalities when the rules under which firms operate are themselves shaped by politics? Much of the finance literature studies how investors influence corporate externalities through capital allocation and corporate governance, taking these rules as given. However, regulation itself can respond to investors’ actions and citizens’ financial holdings. Differences in whose preferences are represented in corporate and political decision-making can provoke political opposition to investor action, while the global reach of finance can create tensions with local political interests. This paper discusses several directions for future research arising from these interactions between finance and politics, with applications to climate change, artificial intelligence, financial stability, and other corporate externalities.",
+   "url": "https://www.nber.org/papers/w36143#fromrss",
+   "published": null,
+   "id": "12ff2d8a2105",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "5fb5a7bb9c62": {
+   "doi": "",
+   "title": "Occupational Income Scores for the U.S. Full-Count Censuses, 1850-1950: Construction and Validation -- by Joseph P. Ferrie",
+   "authors": [],
+   "abstract": "We build occupational income scores that vary by year and state, and for farmers by county as well, 1850-1950, to be used in conjunction with the IPUMS 100% files from these censuses. The scores cover every individual with an occupation in the U.S. full-count censuses. The paper also repairs gaps in the occupation coding and provides women with their own scores, built on women’s earnings benchmarks rather than a combined figure that mixes in men’s pay. In generating the scores, occupations that had previously been either untranscribed or uncoded were added for nearly 10 million individuals.",
+   "url": "https://www.nber.org/papers/w36144#fromrss",
+   "published": null,
+   "id": "5fb5a7bb9c62",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "979e45a85e1f": {
+   "doi": "",
+   "title": "Homeownership and the Cost of Living -- by Gabriel Chodorow-Reich, Edward L. Glaeser, Xavier Jaravel, Avi Lipton",
+   "authors": [],
+   "abstract": "How should price indices treat durable goods like housing, which are debt-financed, held for years, and resold? The U.S. Consumer Price Index equates owner costs with rental costs, which is correct if households are always indifferent between owning and renting. The substantial divergence of rents and one-period user cost of owner-occupied housing challenges that assumption. In this paper, we derive price indexes for shelter allowing for heterogeneous preferences and transaction costs, which can rationalize that divergence. Our preferred index first calculates the shift in the value function associated with changing housing market conditions, and then allocates that shift over time based on the time path of changes in non-durable consumption. We provide a tractable first-order approximation using a dynamic version of Shephard’s Lemma. To implement our approach, we calibrate a dynamic model of tenure choice using results from a custom survey and other empirical moments. Our shelter index rises nearly eight percentage points more than the official measure over the 2020-2025 period.",
+   "url": "https://www.nber.org/papers/w36145#fromrss",
+   "published": null,
+   "id": "979e45a85e1f",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "bfc297dc4c2f": {
+   "doi": "",
+   "title": "The Effects of Teacher-Facing Generative AI: National K-12 Evidence -- by Christopher Campos, Eric Chyn, Ryan Lee, John Singleton",
+   "authors": [],
+   "abstract": "Generative artificial intelligence (AI) is rapidly reshaping schools and education markets, but its effects on student learning remain uncertain. We provide the first nationwide evidence on the effects of school district adoption of teacher-facing AI platforms on student achievement. Using newly collected procurement records linked to school-level achievement, we estimate impacts relying on variation in adoption timing in a staggered difference-indifferences framework. We find that district adoption increases achievement in both mathematics and English language arts, with gains reaching 0.066 standard deviations two years after adoption. The gains are largest in middle schools, where the estimated effect is 0.136 standard deviations after two years. An original survey of principals reveals greater teacher AI use in adopting districts, and administrative data from a leading teacher-facing platform show sharp increases in teacher activity following adoption. To explore mechanisms driving achievement gains, our analysis of the survey and platform records reveals two main findings. First, principals in adopting districts report more differentiated or small-group instruction, while the platform records show that teachers frequently use AI to tailor instructional materials to particular student needs. Second, adopting districts also report greater availability of AI-related training and professional development. In line with this finding, schools reporting more differentiation and stronger professional development tend to have larger achievement gains. Importantly, the achievement impacts we document are large relative to annual platform license costs, which are typically only a few dollars per student. More broadly, our findings demonstrate that generative AI can improve student learning by supporting teachers, even as concerns about the consequences of student-facing AI have prompted growing restrictions on its use in schools.",
+   "url": "https://www.nber.org/papers/w36146#fromrss",
+   "published": null,
+   "id": "bfc297dc4c2f",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "a6250e02e843": {
+   "doi": "",
+   "title": "DP22296 Scholars and the Machine - On Automation and Academic Performance",
+   "authors": [
+    "Alessio Garau",
+    "Alessio Moro",
+    "Marco Nieddu"
+   ],
+   "abstract": "We study how automation affects productivity and rewards within a single high-skilled occupation: research economists. We use the arrival of DYNARE, a software package that automated the numerical solution of DSGE models, as a shock to research production. A heterogeneous-agent model predicts that automating a technical task induces entry and congestion, hurting non-adopting incumbents. Exploiting differential exposure across fields, we find that DYNARE raised output by 34%, almost entirely outside top-25 journals and without improving impact, with an inflow of new authors. The most exposed incumbents lost citation impact relative to less exposed peers, possibly reflecting their limited topic switching.",
+   "url": "https://cepr.org/publications/dp22296",
+   "published": "2026-12-16",
+   "id": "a6250e02e843",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-16"
+  },
+  "63f3d55f4dfe": {
+   "doi": "",
+   "title": "A European Crisis Management System",
+   "authors": [],
+   "abstract": "Democracy is slow by design. Then a crisis arrives that cannot wait, and somebody has to act fast. The European Union has never decided who that person would be. Gérard Roland (UC Berkeley, CEPR) thinks it should decide now, while there is still time. He tells Tim Phillips that if we improvise emergency powers in the middle of a war, a pandemic or a climate disaster, whoever receives them may not give them back. So who would he trust with the job, and who holds that person to account? The second of five VoxTalks Economics episodes on Europe 2050, recorded at the CEPR Annual Symposium in Paris.",
+   "url": "https://cepr.org/multimedia/european-crisis-management-system",
+   "published": "2026-12-16",
+   "id": "63f3d55f4dfe",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-16"
+  },
+  "9403376b3c49": {
+   "doi": "10.1038/s41586-026-11526-z",
+   "title": "Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl 3",
+   "authors": [
+    "Avi Shragai",
+    "Ezekiel Horsley",
+    "Subin Kim",
+    "Young-June Kim",
+    "B. J. Ramshaw"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11526-z Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl 3",
+   "url": "https://www.nature.com/articles/s41586-026-11526-z",
+   "published": "2026-12-16",
+   "id": "9403376b3c49",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "9c44585b86dd": {
+   "doi": "10.1038/s41586-026-11416-4",
+   "title": "Mechanism of WAPL-driven cohesin release and regulation by cellular ligands",
+   "authors": [
+    "Joshua J. Graham",
+    "Roel Oldenkamp",
+    "Xander Deen",
+    "Kelsey D. Hipwell",
+    "Wessel S. Rodenburg",
+    "Shelagh Boyle",
+    "Wendy A. Bickmore",
+    "Judith H. I. Haarhuis",
+    "Kim A. Nasmyth",
+    "Benjamin D. Rowland",
+    "Daniel Panne"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11416-4 The WAPL-induced release from DNA of the chromosome-organizing complex, cohesin, is antagonized by highly conserved chromosomal factors, providing a mechanism for the control of chromosome folding in different chromosomal processes.",
+   "url": "https://www.nature.com/articles/s41586-026-11416-4",
+   "published": "2026-12-16",
+   "id": "9c44585b86dd",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "2bee93b7b361": {
+   "doi": "10.1038/s41586-026-11390-x",
+   "title": "A paired superficial adenohypophysis is ancestral for jawed vertebrates",
+   "authors": [
+    "Valéria Vaškaninová",
+    "Alan Pradel",
+    "Jake Leyhr",
+    "John G. Maisey",
+    "Albert F. Damaška",
+    "Grace I. Ridder",
+    "You-an Zhu",
+    "Jing Lu",
+    "Gavin C. Young",
+    "Min Zhu",
+    "Per E. Ahlberg"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11390-x Paired, externally positioned glands represent the ancestral condition in jawed vertebrates and evolved independently into fused internal structures several times, challenging conventional views of pituitary evolution.",
+   "url": "https://www.nature.com/articles/s41586-026-11390-x",
+   "published": "2026-12-16",
+   "id": "2bee93b7b361",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "310f99d6665d": {
+   "doi": "10.1038/s41586-026-11395-6",
+   "title": "Spectral observations of Earth as a habitable exoplanet analogue",
+   "authors": [
+    "A. A. Simon",
+    "T. D. Robinson",
+    "L. C. Mayorga",
+    "R. Garcia",
+    "D. N. DellaGiustina",
+    "D. R. Golish",
+    "S. D. Guzewich",
+    "H. H. Kaplan",
+    "M. C. Nolan",
+    "A. T. Polit",
+    "M. M. Westermann"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11395-6 Earth observations by NASA’s APEX spacecraft establish an analogue for interpreting disk-integrated spectra of exoplanets, with ocean glint serving as a detectable indicator of surface liquids and thus a potentially habitable planet.",
+   "url": "https://www.nature.com/articles/s41586-026-11395-6",
+   "published": "2026-12-16",
+   "id": "310f99d6665d",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "e5ba8c3fb723": {
+   "doi": "10.1038/s41586-026-11430-6",
+   "title": "Ecological determinants of disease and immunity in myelodysplastic syndromes",
+   "authors": [
+    "Robert F. Stanley",
+    "Beatrice D. Zhang",
+    "Kimon V. Argyropoulos",
+    "Pu Zhang",
+    "Maxim I. Maron",
+    "Brianna Gipson",
+    "Chloe Park",
+    "Kenyon Weis",
+    "Alexander M. Lewis",
+    "Zoe Katsamakis",
+    "Charlotte Wishnack",
+    "M. Adriana Cuibus"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11430-6 Newly developed computational methods enable high-resolution spatial and single-cell molecular analyses of the bone marrow microenvironment and adaptive immune landscape in human myelodysplastic syndromes.",
+   "url": "https://www.nature.com/articles/s41586-026-11430-6",
+   "published": "2026-12-16",
+   "id": "e5ba8c3fb723",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "1742efd33d64": {
+   "doi": "10.1038/s41586-026-11367-w",
+   "title": "Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H",
+   "authors": [
+    "Feng Du",
+    "Chunyu Mark Guo",
+    "Vasily S. Minkov",
+    "Panpan Kong",
+    "Mohamed Mezouar",
+    "Björn Wehinger",
+    "Konstantin V. Glazyrin",
+    "Alexander P. Drozdov",
+    "Philip J. W. Moll"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11367-w An in situ fabrication and transfer process based on focused-ion-beam techniques is used to synthesize lanthanum–scandium hydrides at pressures of 240–260 GPa, and their near-room-temperature superconductivity is observed.",
+   "url": "https://www.nature.com/articles/s41586-026-11367-w",
+   "published": "2026-12-16",
+   "id": "1742efd33d64",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "44705ddc7d8b": {
+   "doi": "10.1038/s41586-026-11426-2",
+   "title": "A shortcut in Atlantic overturning",
+   "authors": [
+    "Marie-José Messias",
+    "Herlé Mercier"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11426-2 Long-term tracer observations from the Brazil Basin Tracer Release Experiment show deep Antarctic waters rising more than 2,000 m through a mid-Atlantic fracture zone, revealing a shortcut in the Atlantic overturning circulation.",
+   "url": "https://www.nature.com/articles/s41586-026-11426-2",
+   "published": "2026-12-16",
+   "id": "44705ddc7d8b",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "df9929e37721": {
+   "doi": "10.1038/s41586-026-11398-3",
+   "title": "Computational design of a zero-radius proximity labelling enzyme",
+   "authors": [
+    "Shizhong A. Dai",
+    "Peter E. Cavanagh",
+    "Albert Qiang",
+    "Qixiang Geng",
+    "Zijuan Zhang",
+    "Brendan G. Dwyer",
+    "Maribel Anguiano",
+    "Chang Lin",
+    "Andrew G. Xue",
+    "Zhaoyang Li",
+    "Tsutomu Matsui",
+    "Khanh Nguyen"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11398-3 FlexID, a computationally engineered promiscuous ligase, enables zero-radius proximity labelling of endogenous proteins in living cells with diverse probes, providing high-resolution interactome and organelle proteome mapping, target identification and interaction screening.",
+   "url": "https://www.nature.com/articles/s41586-026-11398-3",
+   "published": "2026-12-16",
+   "id": "df9929e37721",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "474496b4c4d1": {
+   "doi": "10.1038/s41586-026-11381-y",
+   "title": "The neuronal circuit architecture of mouse brains",
+   "authors": [
+    "Partha P. Mitra",
+    "Carolina Tecuatl",
+    "Linus Manubens-Gil",
+    "Chris Mezias",
+    "Houri Hintiryan",
+    "Masood A. Akram",
+    "Ken Arima",
+    "Thomas L. Athey",
+    "Somesh Balani",
+    "Samik Banerjee",
+    "Xiaoyin Chen",
+    "Xin Chen"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11381-y The Brain Initiative Cell Census Network maps the entire mouse brain, including projection mapping, reconstructions of single axons and dendrites, and distributions of somata, all with cell type specificity.",
+   "url": "https://www.nature.com/articles/s41586-026-11381-y",
+   "published": "2026-12-16",
+   "id": "474496b4c4d1",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "bf8e9d6ad088": {
+   "doi": "10.1038/s41586-026-11438-y",
+   "title": "Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H",
+   "authors": [
+    "Yinggang Song",
+    "Chuanheng Ma",
+    "Hongbo Wang",
+    "Mi Zhou",
+    "Yongshuang Yang",
+    "Yanpeng Qi",
+    "Weizheng Cao",
+    "Shourui Li",
+    "Hanyu Liu",
+    "Guangtao Liu",
+    "Yanming Ma"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11438-y Hexagonal LaSc2H24 exhibits superconductivity above 270 K at pressures of 195–268 GPa, with reproducible measurements demonstrating record-high critical temperatures in a hydrogen-rich compound.",
+   "url": "https://www.nature.com/articles/s41586-026-11438-y",
+   "published": "2026-12-16",
+   "id": "bf8e9d6ad088",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "013eb9e510e9": {
+   "doi": "10.1038/s41586-026-11440-4",
+   "title": "Conformational ensemble prediction for multidomain proteins and complexes",
+   "authors": [
+    "Junjie Zhu",
+    "Sören von Bülow",
+    "Hongyi Liu",
+    "Kresten Lindorff-Larsen",
+    "Hai-Feng Chen"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11440-4 IDPFold2 accurately predicts conformational ensembles for folded domains, intrinsically disordered regions and multidomain proteins.",
+   "url": "https://www.nature.com/articles/s41586-026-11440-4",
+   "published": "2026-12-16",
+   "id": "013eb9e510e9",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "9280f1580114": {
+   "doi": "10.1038/s41586-026-11405-7",
+   "title": "Autoantibody-bound extracellular MDA5 filaments on LINE RNA drive autoimmunity",
+   "authors": [
+    "Tiffany Y.-T. Hsu",
+    "Xi Wang",
+    "Jiayan Zhang",
+    "Yukari Isayama",
+    "Viktoria E. M. Schindler",
+    "Eveline Van Gompel",
+    "Hadil Maadadi",
+    "Celia Torres-Arancivia",
+    "Akiko Shimazaki-Takahashi",
+    "Nina Kurihara",
+    "Mariko Kondo",
+    "Marina Galesic"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11405-7 Antibody binding modes and higher-order organization of autoantibody–antigen complexes govern innate immune activation.",
+   "url": "https://www.nature.com/articles/s41586-026-11405-7",
+   "published": "2026-12-16",
+   "id": "9280f1580114",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "77f564fd0951": {
+   "doi": "10.1038/s41586-026-11424-4",
+   "title": "Architecture and assembly mechanisms of PSI–PSII megacomplexes",
+   "authors": [
+    "Liangliang Shen",
+    "Yuanzhu Gao",
+    "Xiaojun Chen",
+    "Wenjing Zhao",
+    "Shuman Xu",
+    "Zhenhua Li",
+    "Jinji Zhang",
+    "Xu Wang",
+    "Song Zhang",
+    "Dapeng Sun",
+    "Zhiyuan Mao",
+    "Wenda Wang"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11424-4 Cryogenic-electron microscopic structures of PSI–PSII megacomplexes from evolutionarily different photosynthetic organisms are resolved to show their diverse supramolecular organizations, helping to advance our understanding of photosynthetic acclimation to different light environments.",
+   "url": "https://www.nature.com/articles/s41586-026-11424-4",
+   "published": "2026-12-16",
+   "id": "77f564fd0951",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "19518cb66b0f": {
+   "doi": "10.1038/s41586-026-11443-1",
+   "title": "O -Acetyl-ADP-ribose suppresses fatty acid oxidation via ACADM inhibition",
+   "authors": [
+    "Song-Hua Hu",
+    "Yutong Dai",
+    "Brandon M. Gassaway",
+    "Ji Seul Han",
+    "Hao Li",
+    "Rongya Tao",
+    "Cong-Hui Yao",
+    "Leonardo Scoccia",
+    "Eriene-Heidi Sidhom",
+    "Shelly Kalaora",
+    "Joseph P. Crowley",
+    "Shakchhi Joshi"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11443-1 The by-product of sirtuin-mediated deacetylation 2/3′-O-acetyl-ADP-ribose is identified as a direct signalling metabolite that modulates fatty acid β-oxidation.",
+   "url": "https://www.nature.com/articles/s41586-026-11443-1",
+   "published": "2026-12-16",
+   "id": "19518cb66b0f",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "d878fd9cbb24": {
+   "doi": "10.1038/s41586-026-11372-z",
+   "title": "Reversible lignin stabilization during aqueous alkaline pulping",
+   "authors": [
+    "Zezhong John Li",
+    "Ran Bi",
+    "Manon Rolland",
+    "Nakul A. Bapat",
+    "Songlan Sun",
+    "Claire L. Bourmaud",
+    "Shasha Zheng",
+    "Matteo Darra",
+    "Jie Wu",
+    "Carolina Carvajal",
+    "Gijs van Erven",
+    "Luana Amoroso"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11372-z Boric-acid-mediated lignin stabilization during biomass processing enables the production of valuable chemicals and high-performance adhesives from lignin extracted under industrially relevant pulping conditions.",
+   "url": "https://www.nature.com/articles/s41586-026-11372-z",
+   "published": "2026-12-16",
+   "id": "d878fd9cbb24",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "2f6d49942db3": {
+   "doi": "10.1038/s41586-026-11349-y",
+   "title": "Nearly pristine gas in a galaxy one billion years after the Big Bang",
+   "authors": [
+    "Sarah E. I. Bosman",
+    "Frederick B. Davies",
+    "Louise Welsh",
+    "Emanuele P. Farina",
+    "Prakash Gaikwad",
+    "Benedetta Spina",
+    "Barun Maity",
+    "Ryan Cooke",
+    "Klaudia Protušová",
+    "Valentina D’Odorico",
+    "Eduardo Bañados",
+    "James S. Bolton"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11349-y Observations from the new GHOST instrument indicate the discovery of a galaxy containing the most chemically pristine gas ever found, suggesting a top-heavy initial mass function compared with that observed in the present day.",
+   "url": "https://www.nature.com/articles/s41586-026-11349-y",
+   "published": "2026-12-16",
+   "id": "2f6d49942db3",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "82c04cdae3af": {
+   "doi": "10.1038/s41586-026-11450-2",
+   "title": "Genome-wide association study of child health and development in Japan",
+   "authors": [
+    "Natsuhiko Kumasaka",
+    "Tatsuhiko Naito",
+    "Hidetoshi Mezawa",
+    "Kei Sakamoto",
+    "Kenji Matsumoto",
+    "Kazuhiko Nakabayashi",
+    "Masayo Kagami",
+    "Emiko Noguchi",
+    "Akira Hata",
+    "Kenichiro Hata",
+    "Yukinori Okada",
+    "Atsushi Tajima"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11450-2 A nationwide prospective birth cohort of more than 80,000 children is used to conduct a large-scale population-based genetic study of 1,255 traits using biannual questionnaire surveys and biological and physical measurements collected from both parents and their children.",
+   "url": "https://www.nature.com/articles/s41586-026-11450-2",
+   "published": "2026-12-16",
+   "id": "82c04cdae3af",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "38b5233c9d91": {
+   "doi": "10.1038/s41586-026-11434-2",
+   "title": "Spatial single-cell transcriptome–translatome co-profiling in the ageing brain",
+   "authors": [
+    "Jiakun Tian",
+    "Jianting Guo",
+    "Anish R. Roy",
+    "Mengyao Li",
+    "Qiyang Zhou",
+    "Jingyi Ren",
+    "Yiming Zhou",
+    "Christian D. Castro Andrade",
+    "Qianhe Zhang",
+    "Wendy Xueyi Wang",
+    "Zefang Tang",
+    "Seth Furniss"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11434-2 A spatial multi-omic approach, qRIBOmap—enabling detection of translating mRNAs and direct quantification of translation efficiency in situ—identifies widespread transcription–translation shifts during ageing.",
+   "url": "https://www.nature.com/articles/s41586-026-11434-2",
+   "published": "2026-12-16",
+   "id": "38b5233c9d91",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "ea368a5dc8bc": {
+   "doi": "10.1038/s41586-026-11382-x",
+   "title": "Evidence for quadruple spin-texture locking in a 2D d -wave altermagnet",
+   "authors": [
+    "Dan Mu",
+    "Bei Jiang",
+    "Qingchen Duan",
+    "Xingkai Cheng",
+    "Zulin Xu",
+    "Yusen Xiao",
+    "Xinru Han",
+    "Xinyu Liang",
+    "Zhaokun Luo",
+    "Ryan L. Kong",
+    "Qiheng Wang",
+    "Yudong Hu"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11382-x Spin-resolved microscopy demonstrates four interconnected forms of spin-texture locking in the d-wave altermagnet RbV2Se2O, showing new interactions between magnetic order and electronic structure.",
+   "url": "https://www.nature.com/articles/s41586-026-11382-x",
+   "published": "2026-12-16",
+   "id": "ea368a5dc8bc",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "b22ca557abe9": {
+   "doi": "10.1038/s41586-026-11422-6",
+   "title": "A selective antimycobacterial agent targeting a unique site on the ribosome",
+   "authors": [
+    "Michael A. Cook",
+    "Min Xu",
+    "Martino Morici",
+    "Dmitrii Y. Travin",
+    "Wenliang Wang",
+    "Dorota Klepacki",
+    "Nandini Chhabra",
+    "Vishwas N. Rao",
+    "Lijun Wang",
+    "Evan M. F. Shepherdson",
+    "Henok Sahile",
+    "Dirk Hackenberger"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11422-6 Saskemycin is a mycobacteria-selective natural antibiotic that targets a previously unexploited ribosomal site, disrupts translation, exploits the absence of specific ribosomal RNA methyltransferases, and provides an adaptable scaffold for antibiotic development.",
+   "url": "https://www.nature.com/articles/s41586-026-11422-6",
+   "published": "2026-12-16",
+   "id": "b22ca557abe9",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "0d46685ec82c": {
+   "doi": "10.1038/s41586-026-11394-7",
+   "title": "TDP-43 toxic gain of function links ALS, FTD and Alzheimer’s disease via mis-splicing",
+   "authors": [
+    "Welmoed van Zuiden",
+    "Thea Meimoun",
+    "Chen Bar",
+    "Aviad Siany",
+    "Bar Abarbanel",
+    "Lihi Moshe",
+    "Nancy S. Yacovzada",
+    "Emmanuel Amzallag",
+    "Aleksandar Rajkovic",
+    "Liat Alyagor",
+    "Eviatar Weizman",
+    "Manuela Neumann"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11394-7 TDP-43 pathology promotes widespread splicing defects in AD through cytoplasmic sequestration of splicing regulators, driving APP isoform dysregulation and linking Alzheimer’s disease, amyotrophic lateral sclerosis and frontotemporal dementia with TDP-43 proteinopathy through a shared pathogenic mechanism.",
+   "url": "https://www.nature.com/articles/s41586-026-11394-7",
+   "published": "2026-12-16",
+   "id": "0d46685ec82c",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "8e7b84aac85d": {
+   "doi": "10.1038/s41586-026-11418-2",
+   "title": "Cohesion establishment by CTCF and MCM3",
+   "authors": [
+    "Roel Oldenkamp",
+    "Amrita Patel",
+    "Xander Deen",
+    "James W. D. King",
+    "Rebecca J. Harris",
+    "Roy Straver",
+    "Isobel G. Johns",
+    "Shelagh Boyle",
+    "Klaudia Majszczyk",
+    "Marjon S. van Ruiten",
+    "Gajanan Patil",
+    "Anoek Friskes"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11418-2 CTCF and MCM3 promote sister chromatid cohesion by binding cohesin and preventing WAPL-mediated release through a shared YxF motif, thereby enabling sister chromatid alignment and replication stress responses, with implications for high-fidelity DNA repair.",
+   "url": "https://www.nature.com/articles/s41586-026-11418-2",
+   "published": "2026-12-16",
+   "id": "8e7b84aac85d",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "5c9b61ced959": {
+   "doi": "10.1038/s41586-026-11446-y",
+   "title": "Projected AMOC weakening linked to numerical rather than physical mixing",
+   "authors": [
+    "Dmitry Sidorenko",
+    "Sebastian Beyer",
+    "Suvarchal K. Cheedela",
+    "Jiao Chen",
+    "Rohit Ghosh",
+    "Helge F. Goessling",
+    "Thomas Jung",
+    "Aleksei Koldunov",
+    "Nikolay Koldunov",
+    "Xinyue Li",
+    "Martin Losch",
+    "Svetlana N. Loza"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11446-y Simulations show that most of the projected weakening of the Atlantic Meridional Overturning Circulation is associated with numerical mixing rather than physical mixing, suggesting that numerical mixing is a critical source of uncertainty.",
+   "url": "https://www.nature.com/articles/s41586-026-11446-y",
+   "published": "2026-12-16",
+   "id": "5c9b61ced959",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "a83308aeac45": {
+   "doi": "10.1038/s41586-026-11366-x",
+   "title": "From neuron morphology and projection maps to whole-brain circuit neuroscience",
+   "authors": [
+    "Partha P. Mitra",
+    "Hong-Wei Dong",
+    "Hanchuan Peng",
+    "Giorgio A. Ascoli"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11366-x Integration of large-scale connectivity, transcriptomic and single-neuron reconstruction datasets have revealed cellular foundations of mouse brain circuitry and refined maps of circuit organization, and establish a framework for future whole-brain mapping.",
+   "url": "https://www.nature.com/articles/s41586-026-11366-x",
+   "published": "2026-12-16",
+   "id": "a83308aeac45",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "6c3dc189dcf0": {
+   "doi": "10.1038/s41586-026-11425-3",
+   "title": "Priapulids polarize the recurring genomic evolution of Ecdysozoa",
+   "authors": [
+    "Ferdinand Marlétaz",
+    "Bruno C. Vellutini",
+    "Carmen Andrikou",
+    "Naveen Wijesena",
+    "Madeleine E. Aase-Remedios",
+    "Luke A. Sarre",
+    "Shumpei Yamakawa",
+    "Elise Parey",
+    "Laura Piovani",
+    "Daria Gavriouchkina",
+    "Omar Matar",
+    "Philipp H. Schiffer"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11425-3 Chromosome-scale genomes for two priapulids are reported and it is shown that they did not experience the accelerated genomic evolution prevalent in other ecdysozoans, suggesting this process occurred repeatedly across many branches rather than once.",
+   "url": "https://www.nature.com/articles/s41586-026-11425-3",
+   "published": "2026-12-16",
+   "id": "6c3dc189dcf0",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "f5858889e9f7": {
+   "doi": "10.1038/s41586-026-11373-y",
+   "title": "TREX1 mislocalization enables PROTAC therapy for a genetic disease",
+   "authors": [
+    "Samuel D. Chauvin",
+    "Essam Eldin A. Osman",
+    "Joyeeta Roy",
+    "Canyu Liu",
+    "Hanli Guo",
+    "Jiayuan Fu",
+    "Subhajit Poddar",
+    "Kathleen Candor",
+    "Debby J. Park",
+    "Neha Mani",
+    "Trini A. Ochoa",
+    "Joe A. Holley"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11373-y A single proteolysis-targeting chimera eliminates all common TREX1 variants causing retinal vasculopathy with cerebral leukoencephalopathy while sparing membrane-anchored wild-type TREX1.",
+   "url": "https://www.nature.com/articles/s41586-026-11373-y",
+   "published": "2026-12-16",
+   "id": "f5858889e9f7",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "9cd87e22c754": {
+   "doi": "10.1038/s41586-026-11378-7",
+   "title": "Site-specific micro- and mesostructure control in metal 3D printing",
+   "authors": [
+    "Matteo Seita",
+    "Christopher Hutchinson"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11378-7 This Perspective summarizes recent advances in site-specific micro- and mesostructure control of metals produced by 3D printing and considers how to define the ideal architectures to access new and interesting combinations of properties.",
+   "url": "https://www.nature.com/articles/s41586-026-11378-7",
+   "published": "2026-12-16",
+   "id": "9cd87e22c754",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "b1860b19dd1e": {
+   "doi": "10.1038/s41586-026-11413-7",
+   "title": "CAR-DC1s drive polyclonal neoantigen-specific immunity",
+   "authors": [
+    "Shelby Namen",
+    "Gaurav Pandey",
+    "Usman Y. Panni",
+    "Colin J. Willoughby",
+    "Rafael Cancado de Faria",
+    "Eric Kwon",
+    "Teri Naismith",
+    "Elizabeth R. Longtine",
+    "Yihua Lu",
+    "Sonali Sharma",
+    "Asmithaa Vinukonda",
+    "Paige Bognar"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11413-7 Nanobody-based chimeric antigen receptors overcome DC1-specific expression constraints, enabling tumour-triggered Toll-like receptor signalling that enhances cross-presentation, induces durable tumour rejection, and expands stem-like, polyclonal neoantigen-specific T cell immunity and memory.",
+   "url": "https://www.nature.com/articles/s41586-026-11413-7",
+   "published": "2026-12-16",
+   "id": "b1860b19dd1e",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "b9dc3898d1fb": {
+   "doi": "10.1038/s41586-026-11314-9",
+   "title": "Mass-manufacturable 448-Gbps-class monolithic germanium photodetectors",
+   "authors": [
+    "Yusheng Bian",
+    "Sujith Chandran",
+    "Qidi Liu",
+    "Abdelsalam Aboketaf",
+    "Won Suk Lee",
+    "Teodor Stanev",
+    "Hanyi Ding",
+    "James Garofolo",
+    "Michelle Zhang",
+    "Brian Popielarski",
+    "Madhuchhanda Brahma",
+    "Shaun Benjamin"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11314-9 A foundry-compatible germanium-on-silicon photodetector achieves data rates up to 520 Gbps, combining exceptional bandwidth, quantum efficiency and optical-power tolerance for next-generation high-speed optical communications.",
+   "url": "https://www.nature.com/articles/s41586-026-11314-9",
+   "published": "2026-12-16",
+   "id": "b9dc3898d1fb",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "24a16b0a01e8": {
+   "doi": "10.1038/s41586-026-11432-4",
+   "title": "FOS binding sites shape evolution of human activity-dependent gene programs",
+   "authors": [
+    "Ava C. Carter",
+    "Gabriel T. Koreman",
+    "Jillian E. Petrocelli",
+    "Josephine E. Robb",
+    "Evan M. Bushinsky",
+    "Sara K. Trowbridge",
+    "Qin He",
+    "Anne Bruun Rovsing",
+    "Abraham J. Waldman",
+    "Jennifer E. Phillips-Cremins",
+    "Neville E. Sanjana",
+    "Siwei Chen"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11432-4 Species differences in activity-dependent gene expression are frequently driven by human-specific variants in FOS binding sites, leading to changes in neuronal firing and potentially contributing to distinctive human brain development and plasticity.",
+   "url": "https://www.nature.com/articles/s41586-026-11432-4",
+   "published": "2026-12-16",
+   "id": "24a16b0a01e8",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "edbd603cb2ad": {
+   "doi": "10.1038/s41586-026-11371-0",
+   "title": "Neglected carbon leakage across global metal recycling supply chains",
+   "authors": [
+    "Quanzhi Xia",
+    "Maksym Chepeliev",
+    "Xin Sun",
+    "Peng Wang",
+    "Shijun Ma",
+    "Heran Zheng",
+    "Dabo Guan",
+    "Jing Meng"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11371-0 Coordinated stakeholder-specific interventions are needed to reduce recycling-related carbon leakage across metals.",
+   "url": "https://www.nature.com/articles/s41586-026-11371-0",
+   "published": "2026-12-16",
+   "id": "edbd603cb2ad",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "0e9fd25fabc6": {
+   "doi": "10.1038/s41586-026-11437-z",
+   "title": "Evidence for superconductivity onset at about 270 K in pressurized ternary La–Sc–H",
+   "authors": [
+    "Xinyue Wu",
+    "Su Chen",
+    "Jianning Guo",
+    "Yulong Wang",
+    "Yuzhi Chen",
+    "Mingyu Zhang",
+    "Xiaoli Huang",
+    "Tian Cui"
+   ],
+   "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11437-z The La–Sc–H system exhibits near-room-temperature superconductivity, with an onset temperature above 270 K and zero resistance near 236 K at pressures of 187–276 GPa.",
+   "url": "https://www.nature.com/articles/s41586-026-11437-z",
+   "published": "2026-12-16",
+   "id": "0e9fd25fabc6",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "d0bd1b1d171d": {
+   "doi": "10.1073/pnas.2526305123",
+   "title": "Social wound-care dynamics in an army ant society",
+   "authors": [
+    "Juan J. Lagos-Oviedo",
+    "Dharanish Rajendra",
+    "Thomas Schmitt",
+    "Chaitanya S. Gokhale",
+    "Erik T. Frank"
+   ],
+   "abstract": "Injuries and infections pose a significant threat to fitness. Social animals cope with this problem by self-medicating or receiving social care from group members. While the benefits of wound care in increasing survival are clear, the forces driving the evolution of these behaviors, like group size or injury rates, are not fully understood. Using an explicit theoretical model, we show that the fitness benefits of social wound care are independent of group size, and instead increase with injury rate, lethality, and the speed of care. Consistent with this, we document social wound care in the army ant Eciton burchellii , which hunts pugnacious prey in colonies of more than 1 million workers, making it one of the largest ant societies. Here, wound care significantly increased survival in ants with infected wounds, occurring in two phases: direct care at the raiding site, and treatment with antimicrobial secretions in the bivouac. This species is the first shown to provide on-site care, thereby minimizing the latency to receive care and thus potentially the likelihood of lethal wound infections. Given the ubiquity of injuries in nature, our results suggest that injury-driven care can be a widespread and adaptive feature of even the largest insect societies.",
+   "url": "https://doi.org/10.1073/pnas.2526305123",
+   "published": "2026-12-16",
+   "id": "d0bd1b1d171d",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "f8ccc7dec8c8": {
+   "doi": "10.1073/pnas.2603409123",
+   "title": "Anaplastic lymphoma kinase harnesses the SLC4A7 bicarbonate transporter and de novo nucleotide synthesis in neuroblastoma",
+   "authors": [
+    "Wei-Yun Lai",
+    "Tzu-Po Chuang",
+    "Jikui Guan",
+    "Joel Johansson",
+    "Emre Can Tuysuz",
+    "Dan E. Lind",
+    "Arne Claeys",
+    "Susanne Fransson",
+    "Alexander Schmidt",
+    "Michael N. Hall",
+    "Bengt Hallberg",
+    "Ruth H. Palmer"
+   ],
+   "abstract": "There is growing recognition of how metabolic dependencies influence sensitivity or resistance to neuroblastoma therapies. The role of Anaplastic Lymphoma Kinase (ALK), a clinical target in neuroblastoma, in regulating cellular metabolism is unclear. Using phosphoproteomics and BioID proximity labeling, we identified the sodium bicarbonate transporter solute carrier (SLC) SLC4A7 and CAD (Carbamoyl Phosphate Synthetase 2–Aspartate Transcarbamylase–Dihydroorotase), pyrimidine nucleotide metabolism components, as downstream ALK effectors. ALK activation led to phosphorylation of both SLC4A7 and CAD, resulting in increased sodium bicarbonate transport and pyrimidine biosynthesis that was blocked by addition of ALK tyrosine kinase inhibitors (TKIs). Combined targeting of ALK and nucleotide synthesis led to an effective inhibition of neuroblastoma tumor growth in both cell and genetically modified mouse models. ALK-dependent phosphorylation of SLC4A7 and CAD was also detected in EML4-ALK-positive NSCLC cells, suggesting that this metabolic dependency may extend to other ALK-driven malignancies.",
+   "url": "https://doi.org/10.1073/pnas.2603409123",
+   "published": "2026-12-16",
+   "id": "f8ccc7dec8c8",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "aa7e372baab0": {
+   "doi": "10.1073/pnas.2605211123",
+   "title": "Synergistic deployment of rooftop and facade photovoltaics advances cost-effective building decarbonization in China’s large cities",
+   "authors": [
+    "Xueyuan Cui",
+    "Hao Li",
+    "Zeyang Long",
+    "Xiaohua Liu",
+    "Chris P. Nielsen",
+    "Michael B. McElroy",
+    "Dabo Guan",
+    "Jinyue Yan",
+    "Chongqing Kang",
+    "Xiaochen Liu",
+    "Yi Wang"
+   ],
+   "abstract": "Rooftop photovoltaic (RPV) facilitates the transition from fossil-fuel dependence to clean energy, which is crucial for reducing electricity-related emissions from building energy consumption. With the ongoing RPV deployment, its efficacy for mitigating building-sector electricity emissions in high-density large cities faces a dual bottleneck: severe spatial scarcity and prohibitive marginal abatement costs, leaving a considerable emissions-reduction gap. Vertical building facades, with extensive untapped potential, offer a promising opportunity to overcome these constraints. This study quantifies the city-scale potential for mitigating building electricity emissions and, more importantly, explores cost-optimal synergistic deployment for Facade PV (FPV) and RPV during 2030–2050. The results covering 102 large cities in China reveal the potential to mitigate 0.86 billion tons of electricity-related emissions by FPV annually, with 13% concentrated in seven megacities. Strategically deploying FPV with RPV and storage could mitigate an additional 1.15 billion tons of cumulative carbon emissions from buildings by 2050 at lower economic costs than conventional RPV plus storage. Further spatiotemporal analysis identifies that the optimal FPV deployment is concentrated in high-rise and dense urban areas, which is associated with the combined effects of facade availability, rooftop constraints, and load demands.",
+   "url": "https://doi.org/10.1073/pnas.2605211123",
+   "published": "2026-12-16",
+   "id": "aa7e372baab0",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "78abb8e1a9ff": {
+   "doi": "10.1073/pnas.2611519123",
+   "title": "The AP-1 transcription factor complex is a signaling-responsive regulator of the neural crest epigenome",
+   "authors": [
+    "Jacqueline Copeland",
+    "Ana Paula Azambuja",
+    "Shirley Ee Shan Liau",
+    "Helena Beatriz da Conceição",
+    "Hugo A. Urrutia",
+    "Marcos Simoes-Costa"
+   ],
+   "abstract": "Cell fate specification requires extracellular signals to be translated into lineage-specific transcriptional programs. The factors that perform this function during human neural crest formation remain largely unknown. Here, we combine a transcription factor-focused CRISPR screen with epigenomic profiling during human neural crest induction to systematically identify regulators of lineage specification. This approach identified the activator protein 1 (AP-1) transcription factor complex as a central regulator of human neural crest formation. We demonstrate that AP-1 is dynamically activated during induction, directly engages cis-regulatory elements, and is required for the establishment of the neural crest transcriptional program in vitro and in vivo. Functional and epistatic analyses reveal that AP-1 operates downstream of fibroblast growth factor (FGF)/mitogen-activated protein kinase (MAPK) signaling to mediate signal-dependent chromatin engagement and gene activation. Although broadly expressed, AP-1 achieves lineage-restricted regulatory specificity through cooperative interactions with the neural crest pioneer factor TFAP2A. Coordinated expression of AP-1 and TFAP2A is sufficient to reconfigure chromatin accessibility and induce neural crest gene expression in human embryonic stem cells. Together, these findings define AP-1 as a signaling-responsive regulator of enhancer accessibility and establish a combinatorial mechanism by which developmental signaling pathways are translated into lineage-specific transcriptional programs.",
+   "url": "https://doi.org/10.1073/pnas.2611519123",
+   "published": "2026-12-16",
+   "id": "78abb8e1a9ff",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "c150e349541f": {
+   "doi": "10.1073/pnas.2615761123",
+   "title": "Lipid peroxidation mediates functional β-cell mass decline under metabolic stress",
+   "authors": [
+    "Yue Zhang",
+    "Yuting Tan",
+    "Fubiao Shi",
+    "Brittney A. Covington",
+    "Chunhua Dai",
+    "Benson Yang",
+    "Zihan Tang",
+    "Sander Haigh",
+    "Bingqin Ma",
+    "Bingyuan Yang",
+    "Liu Yang",
+    "Xin Tong"
+   ],
+   "abstract": "Loss of functional β-cell mass underlies type 2 diabetes (T2D). Metabolic stress caused by insulin resistance and overnutrition drives this decline. Here, we investigate how neutrophils cause β-cell loss and whether the underlying mechanism is conserved across species. We found that in a zebrafish muscle insulin resistance (zMIR) model, overnutrition-induced β-cell loss is spatially and temporally linked to neutrophil infiltration. Here, we investigate the mechanisms underlying neutrophil-induced β-cell loss and assess their evolutionary conservation. Using live imaging, we show that overnutrition increases reactive oxygen species (ROS) in zMIR β cells, and the neutrophil respiratory burst further exacerbates ROS levels, leading to β-cell loss. Inhibiting Nrf2, the master regulator of the antioxidant response, in β cells leads to overnutrition-induced cell loss even in non-zMIR, while increasing β-cell antioxidant capacity by overexpressing catalase prevents cell loss in zMIR. Similarly, β-cell loss is prevented by disrupting neutrophil chemotaxis or the ROS-producing nicotinamide adenine dinucleotide phosphate (NADPH) oxidase 2 complex. Mechanistically, overnutrition induces a pro-lipid peroxidation state in β cells. Inhibition of lipid peroxidation alleviates β-cell loss. Conversely, enhancing lipid peroxidation leads to neutrophil-independent β-cell loss even in non-zMIR. Importantly, β cells from human T2D patients and db/db mice also exhibit a pro-lipid peroxidation gene expression pattern. Suppressing lipid peroxidation preserves β-cell function and mass in db/db mice. Thus, lipid peroxidation may play a key role in overnutrition-induced loss of functional β-cell mass from fish to humans.",
+   "url": "https://doi.org/10.1073/pnas.2615761123",
+   "published": "2026-12-16",
+   "id": "c150e349541f",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "ec2e40f3ce70": {
+   "doi": "10.1073/pnas.2615807123",
+   "title": "RNA-binding protein HNRNPK-K60la enhances uptake of cysteine in TME via DNA-binding capacity to promote HCC immune escape",
+   "authors": [
+    "Hexu Han",
+    "Qingtao Ni",
+    "Ao Sun",
+    "Lingjian Li",
+    "Baoyang Luo",
+    "Donglin Sun",
+    "Gaohua Han",
+    "Cuixia Liu",
+    "Xing Che",
+    "He Zhu",
+    "Qi Zhang",
+    "Yin Yuan"
+   ],
+   "abstract": "RNA-binding proteins and protein lactoylation have both been implicated in modulating tumor immunity in hepatocellular carcinoma (HCC). The functional role of lactylation on RNA-binding proteins in HCC remains incompletely understood. Here, we identify lysine 60 lactylation of the RNA-binding protein HNRNPK (HNRNPK-K60la) as a previously uncharacterized posttranslational modification in HCC. Mechanistically, HNRNPK-K60la does not rely on canonical RNA-binding activity to exert its oncogenic function. Rather, lactylation at K60 enhances HNRNPK’s affinity for DNA, promoting its recruitment to the SLC7A11 promoter. At this locus, HNRNPK-K60la recruits the histone methyltransferase complex subunit RBBP5, leading to increased H3K4me3 deposition and transcriptional upregulation of SLC7A11. Elevated SLC7A11 expression augments cysteine uptake by HCC cells, depleting extracellular cysteine in the tumor microenvironment and thereby impairing CD8+ T cell function and promoting immune evasion. Collectively, our findings establish RNA-binding protein lactylation as a regulatory mechanism in HCC immunity, uncover a chromatin-mediated axis linking metabolic modification to immune suppression, and highlight HNRNPK-K60la as a potential mechanistic biomarker and therapeutic target for immune-modulatory interventions in HCC.",
+   "url": "https://doi.org/10.1073/pnas.2615807123",
+   "published": "2026-12-16",
+   "id": "ec2e40f3ce70",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "c872f3150e9b": {
+   "doi": "10.1073/pnas.2617054123",
+   "title": "The role of ribosome hibernation factors on physiology and bioproduction: Beyond ribosomal dormancy",
+   "authors": [
+    "Jair Díaz-Ramírez",
+    "Aaron Miranda-Neri",
+    "Rafael Díaz-Méndez",
+    "Paul Rosas-Santiago",
+    "Jose Utrilla"
+   ],
+   "abstract": "Ribosome hibernation factors (RHF) reversibly inactivate ribosomes under stress to promote survival, but their regulation and physiological role during active growth remain poorly understood. We found that RHF are expressed during growth, not just at stationary phase, with expression levels dependent on growth rate and nutrient quality. RHF promoter activity was transient in rich media but sustained in poor carbon sources, linking hibernation to nutrient limitation. Growth profiling in many carbon sources showed that Δ rmf strain exhibited fitness benefits, whereas Δ raiA mutants displayed condition-dependent effects, indicating distinct regulatory roles. We also analyzed data from bioproduction showing that RHF expression is affected by protein identity, displaying an increased expression in hard to express proteins. Furthermore, RHF expression is elevated during industrially relevant fed batch cultivation and during nutrient starvation in scale-down experiments. Motivated by the apparent constraint in bioproduction from RHF expression, we showed that the deletion of raiA or rmf in Escherichia coli increased translational capacity, improving heterologous protein yields up to twofold and metabolite production up to 62%. Transcriptomic analysis of Δ raiA revealed a metabolic shift from stress-responsive to growth-promoting programs, with RpoS downregulation and CRP-cAMP activation that redirect resources from stress responses to translation. Extending this approach, RHF inactivation enhanced protein production in Pseudomonas putida and Saccharomyces cerevisiae , demonstrating conservation of this constraint across domains. These findings identify ribosome hibernation as a constraint on the proteome budget available for heterologous expression and establish RHF deletion as a strategy to enhance microbial biosynthesis.",
+   "url": "https://doi.org/10.1073/pnas.2617054123",
+   "published": "2026-12-16",
+   "id": "c872f3150e9b",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "bec9c1b68a6e": {
+   "doi": "10.1073/pnas.2620570123",
+   "title": "Detecting and quantifying rare sex in natural populations",
+   "authors": [
+    "Tymoteusz Pieszko",
+    "Jerome Kelleher",
+    "Reuben W. Nowell",
+    "Christopher G. Wilson",
+    "Timothy G. Barraclough"
+   ],
+   "abstract": "The distinction between sexual and asexual reproduction is fundamental to eukaryotic evolution. Testing theories about the evolution of reproductive modes first requires knowing whether sex is present or absent in a population. While this seems straightforward, the literature on asexuality reflects a history of shifting claims and uncertainty regarding reproductive mode, especially where sex is potentially rare or cryptic. Here, we develop a framework to address the challenges in detecting and quantifying sexual reproduction from population genomic data. We first show that commonly calculated population genetic statistics such as the inbreeding coefficient and linkage disequilibrium decay do not reliably distinguish sexual and obligate asexual scenarios if asexuality is accompanied by sex-independent homologous recombination, as emerging evidence indicates is often the case. We then present a method to quantify the relationship between evolutionary trees and mode of reproduction by classifying local trees for pairs of diploid individuals using ancestral recombination graphs. This approach accurately discriminates signatures of genetic exchange and homologous recombination, but remains affected by common reconstruction biases, which we address by introducing new statistics and simulation models. We validate our framework through a proof-of-principle analysis of a budding yeast dataset, followed by an application to two populations of bdelloid rotifers, a group whose “ancient asexual” status has been the subject of controversy. Taken together, our approach offers the potential for improved quantitative inference of reproductive modes in a broad range of eukaryotes.",
+   "url": "https://doi.org/10.1073/pnas.2620570123",
+   "published": "2026-12-16",
+   "id": "bec9c1b68a6e",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "ce584633131d": {
+   "doi": "10.1073/pnas.2621068123",
+   "title": "Adenosine A1 receptor signaling in iBAT-innervating TH-positive nerves restrains brown adipose thermogenesis",
+   "authors": [
+    "Qi Zheng",
+    "Yunlei Yang"
+   ],
+   "abstract": "Brown adipose tissue thermogenesis is driven largely by sympathetic norepinephrine release, but the local mechanisms that regulate neuro-adipose signaling remain poorly understood. Here, we identify adenosine A1 receptor (A1R) signaling in tyrosine hydroxylase (TH)-positive peripheral nerves innervating interscapular brown adipose tissue (iBAT) as a caffeine-sensitive inhibitory regulator of thermogenesis. Combining real-time optical monitoring with local pharmacology, surgical denervation, and projection-targeted genetic manipulation, we found that local caffeine administration rapidly increased extracellular norepinephrine signals and iBAT temperature and enhanced thermogenic markers. Caffeine also increased mitochondrial oxidant-associated signals and lipid peroxidation in iBAT. These neurochemical, thermal, and oxidative responses were markedly attenuated by iBAT denervation. Local A1R blockade reproduced key effects of caffeine on norepinephrine signaling, iBAT warming, and oxidative responses. Targeted Adora1 ablation in iBAT-projecting TH-positive nerves blunted norepinephrine and thermogenic responses to caffeine and the A1R antagonist 8-cyclopentyltheophylline while preserving responsiveness to direct β3-adrenergic stimulation. This ablation also attenuated systemic caffeine-induced increases in iBAT thermogenic activity and Ucp1 expression. Together, these findings identify A1R signaling in TH-positive iBAT-projecting neurons as a local brake on norepinephrine-dependent thermogenic activation and demonstrate its contribution to the thermogenic response to systemic caffeine administration.",
+   "url": "https://doi.org/10.1073/pnas.2621068123",
+   "published": "2026-12-16",
+   "id": "ce584633131d",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "c69eaa04306b": {
+   "doi": "10.1073/pnas.2621837123",
+   "title": "Cooperate-stay, defect-tolerate: Evolutionary robustness in repeated games on networks",
+   "authors": [
+    "Xiaochen Wang",
+    "Alex McAvoy",
+    "Joshua B. Plotkin"
+   ],
+   "abstract": "When engaged in repeated interactions, individuals can use past experience to inform future behaviors. By conditioning on history, actors can both reward and punish interaction partners for past actions, which allows for the evolution of cooperation via a mechanism known as direct reciprocity. However, some of the most successful and well-known conditional reciprocators are still susceptible to invasion by exploitable strategies, often leading to poor collective outcomes. This issue becomes only more complicated when the population has nontrivial spatial structure. Here, we introduce a class of strategies that we call “cooperate-stay, defect-tolerate” (CSDT). These strategies lie in the cooperative “selection core” of repeated games in populations, meaning they cooperate and that no other memory-one strategy is favored by selection to replace them. CSDT strategies maintain their current action as long as the opponent cooperates, and they tolerate defection to a degree that is attuned to the population structure. We characterize the tolerance of CSDT strategies based on the population structure, the payoffs of the game, and the evolutionary dynamics. We find that the size of the feasible region varies across networks in the opposite direction to the conventional effect of network reciprocity on cooperation, yet remains nonempty on every network. Furthermore, we find that the presence of unconditional defectors can promote the evolution of CSDT strategies, by eliminating competing cooperative strategies that are vulnerable to defection.",
+   "url": "https://doi.org/10.1073/pnas.2621837123",
+   "published": "2026-12-16",
+   "id": "c69eaa04306b",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "cf906c27e90a": {
+   "doi": "10.1073/pnas.2622173123",
+   "title": "When chirality collides: From pathway complexity to emergent supramolecular asymmetry in peptide assemblies",
+   "authors": [
+    "Huachuan Du",
+    "Daniele Del Giudice",
+    "Yu Zhao",
+    "Giulia Lavarda",
+    "Madina Almukambetova",
+    "Jiangtao Zhou",
+    "Jianhong Wang",
+    "Xianwen Lou",
+    "Amena Khatun",
+    "Hiroaki Sai",
+    "Raffaele Mezzenga",
+    "Chuanliang Feng"
+   ],
+   "abstract": "Controlling supramolecular chirality during the noncovalent synthesis of peptide assemblies is critical for designing biomaterials with programmable mechanical and bioactive properties. However, most helical peptide assemblies formed via supramolecular polymerization rely solely on amino acid point chirality, precluding emergent phenomena such as the majority-rules effect, where modest enantiomeric excess (ee) drives nonlinear asymmetric amplification. While this effect is well established in nonpeptidic systems, it remains largely absent in peptides. Here, we introduce a noncovalent synthesis strategy in which peptide point chirality interacts with the dynamic helical chirality of tetraphenylethylene (TPE) during supramolecular polymerization in water. Combined spectroscopic, scattering, microscopy, and computational analyses reveal two distinct regimes. In pH-induced homopolymerization, geometric incompatibility between chiral TPE propeller stacking and the twisted β-sheet hydrogen-bonding network produces a frustrated energy landscape with two polymorphs: kinetically trapped helical nanofibers and thermodynamically favored helical nano-springs, each with distinct helicity. Interestingly, replacing protons with sodium or calcium ions modulates electrostatic interactions, steering polymorph selection toward nanofibers. In copolymerization with different ratios of enantiomers, the same chirality interplay perturbs β-sheet organization of l / d peptides and reduces the mismatch penalty of opposite enantiomers to ~1 to 2 kJ mol –1 . This enables heterochiral copolymerization and generates a pronounced majority-rules effect, where ~50% ee dictates global helicity, a phenomenon previously absent in peptide systems.",
+   "url": "https://doi.org/10.1073/pnas.2622173123",
+   "published": "2026-12-16",
+   "id": "cf906c27e90a",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "71ac78ad81cb": {
+   "doi": "10.1073/pnas.2622971123",
+   "title": "Single-cell genomics and fluorescence microscopy suggest a permanent plastid in a marine centrohelid",
+   "authors": [
+    "Anne Walraven",
+    "Vasily Zlatogursky",
+    "Patrick J. Keeling",
+    "Rachel A. Foster",
+    "Fabien Burki"
+   ],
+   "abstract": "Photosynthetic organelles (plastids), which originated via primary endosymbiosis between an Archaeplastida ancestor and cyanobacteria, have shaped the Earth’s oxygen-rich atmosphere and spread across the eukaryotic tree of life through multiple secondary and higher order endosymbioses. Yet, the mechanisms driving the transition from endosymbiont to organelle remain poorly understood, highlighting the need for novel systems to elucidate the stages of endosymbiont integration and test the generality of plastid evolution models. Here, we employ single-cell genomics and catalyzed reporter deposition fluorescence in situ hybridization (CARD-FISH) to investigate the dictyochophyte plastids of the poorly known marine centrohelid Meringosphaera across diverse geographic locations. Our analyses detected microdiversity of cells both containing and lacking plastids. Using phylogenomics we show that host and plastid data are perfectly congruent across a large plastid-containing clade (named MER-2), strongly indicating coevolution. Extensive environmental screening using double CARD-FISH simultaneously targeting host and plastid further confirms that MER-2 cells almost always harbor plastids, supporting the hypothesis of permanent plastid integration and vertical transmission. Additionally, we find that both MER-2 hosts and other Meringosphaera lineages encode multiple plastid-associated genes from diverse phylogenetic origins, with many of their products predicted to be plastid-targeted. Collectively, our findings represent a report of an algal lineage in centrohelids, a large eukaryotic group of otherwise heterotrophic predators. The discovery of plastid-containing groups is rare and underscores the importance of exploring uncultured algae to provide new insights into plastid origin and evolution.",
+   "url": "https://doi.org/10.1073/pnas.2622971123",
+   "published": "2026-12-16",
+   "id": "71ac78ad81cb",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "128ebc1fa731": {
+   "doi": "10.1073/pnas.2627120123",
+   "title": "Deep-tissue mechanosensation emerges from the interaction of external force and internal tissue state",
+   "authors": [
+    "Maximilian Nagel",
+    "Jonathan T. Seaman",
+    "Lars J. von Buchholtz",
+    "Nathan Ashby",
+    "Sienna K. Perry",
+    "Caroline Pierotti",
+    "Elizabeth A. Ronan",
+    "Joshua J. Emrick",
+    "Alexander T. Chesler"
+   ],
+   "abstract": "Muscle sensation is often considered in terms of proprioception, but muscle pain illustrates that other types of sensory neurons are also involved. Here, we show that trigeminal neurons innervating the masseter muscle fall into three classes: Aβ low-threshold mechanoreceptors, Aδ high-threshold mechanoreceptors (Aδ-HTMRs), and peptidergic neurons (PEP). All three types are recruited by mechanical stimulation, with massage being a particularly effective stimulus. Chemogenetic activation of masseter Aδ-HTMRs and PEP neurons results in pain-like symptoms. Moreover, acute and chronic inflammation sensitize nociceptors, altering behavioral tolerance in an animal model of massage. Taken together, our results provide a framework for understanding muscle somatosensation and how massage of sore muscles may be painful yet beneficial.",
+   "url": "https://doi.org/10.1073/pnas.2627120123",
+   "published": "2026-12-16",
+   "id": "128ebc1fa731",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "9a43d6723388": {
+   "doi": "10.1073/pnas.2632821123",
+   "title": "Massive programmed DNA elimination during embryogenesis in the trioecious nematode Auanema rhodense",
+   "authors": [
+    "Pablo Gonzalez de la Rosa",
+    "Liesl G. Strand",
+    "Lewis Stevens",
+    "Manuela Kieninger",
+    "Joanna Collins",
+    "Margarethe Johansen",
+    "Tsz Wai (Bernice) Chan",
+    "Sally Adams",
+    "Andre Pires-daSilva",
+    "Anne M. Villeneuve",
+    "Mark Blaxter"
+   ],
+   "abstract": "In animals, the germ line is usually set aside early in development and its genome is protected to ensure faithful transmission of genetic information to future generations. Genetic alterations in somatic cells are not inherited by progeny, and the somatic genome does not have to be protected from change in the same way. In some species, programmed DNA elimination (PDE) results in the directed loss of genetic material from somatic cells. Here, we report extreme PDE in Auanema rhodense , a free-living nematode with a remarkable, trioecious life history and unusual patterns of sex chromosome inheritance. We find that nearly two thirds of the A. rhodense germline genome is eliminated from somatic cells, with DNA lost from chromosome ends as well as within chromosomes, resulting in fragmentation of the seven germline chromosomes into 14 somatic chromosomes. Most eliminated DNA comprises multimegabase tandem repeat blocks. Eliminated DNA on the X chromosome harbors germline-restricted repeats that are distinct from those on the autosomes. The eliminated DNA includes many highly repeated noncoding RNA loci but few protein-coding genes. Elimination sites are strongly associated with a palindromic sequence motif that likely directs DNA breakage and new telomere repeat array addition. Cytologically, PDE begins at the 12-cell stage of embryogenesis, is synchronous across all chromosomes, and is characterized by the formation of transient micronucleus-like bodies. Together, these findings reveal unusually extensive PDE in a free-living nematode and raise the possibility that germline-restricted repeat architecture may contribute to the atypical sex chromosome inheritance observed in Auanema .",
+   "url": "https://doi.org/10.1073/pnas.2632821123",
+   "published": "2026-12-16",
+   "id": "9a43d6723388",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "64c38de43824": {
+   "doi": "10.1073/pnas.2633062123",
+   "title": "AI makes persuasion easier. Researchers must acknowledge and confront the risks",
+   "authors": [
+    "Erik Hermann",
+    "Stefano Puntoni",
+    "Angela L. Duckworth",
+    "Robert Cialdini"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2633062123",
+   "published": "2026-12-16",
+   "id": "64c38de43824",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "8a61a415e5d1": {
+   "doi": "10.1073/pnas.2633880123",
+   "title": "A catalyst for 50 y of research on clathrin-coated vesicles",
+   "authors": [
+    "Frances M. Brodsky"
+   ],
+   "abstract": "The paper entitled “Clathrin: A unique protein associated with intracellular transfer of membrane by coated vesicles” by Barbara M. F. Pearse was published in The Proceedings of the National Academy of Sciences, USA (PNAS) in April 1976, 10 mo after publication of her partner paper “Coated vesicles from pig brain: purification and biochemical characterization” in the Journal of Molecular Biology . These two papers together represent the first purification and naming of the clathrin protein from porcine brain and the first demonstration that clathrin is the main component of coated vesicles isolated from multiple tissues with a similar appearance to those purified from brain. The 1976 PNAS paper is the first publication with “clathrin” in the title. Here, the contents and significance of Pearse’s 1976 PNAS paper are discussed.",
+   "url": "https://doi.org/10.1073/pnas.2633880123",
+   "published": "2026-12-16",
+   "id": "8a61a415e5d1",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "20eee4eb6955": {
+   "doi": "10.1073/pnas.2635681123",
+   "title": "PeroxiRUBY: A colorimetric reporter of peroxisomal protein import defects in Arabidopsis thaliana",
+   "authors": [
+    "Laura M. Cox",
+    "Isabella R. Kreko",
+    "Bonnie Bartel"
+   ],
+   "abstract": "The segregation of metabolism in eukaryotic cells requires the movement of proteins from their cytosolic site of synthesis into the lumen of organelles. Peroxisomes achieve this sorting using proteins known as peroxins. Characterizing import-defective mutants in Arabidopsis has broadened our understanding of peroxisome biology, but screens to identify such mutants often rely on nonspecific measures, such as seedling growth. To facilitate the discovery of additional peroxisomal import mutants, we developed a reporter that drives red pigment accumulation when import is impeded. The system uses a synthetic transcription factor with appended peroxisomal targeting signals that is sequestered in peroxisomes when import is functional. Failure to import the transcription factor into peroxisomes results in its nuclear localization and production of enzymes that synthesize the red beet pigment betanin. We named this reporter “PeroxiRUBY” and used it to characterize existing peroxisomal import mutants and to isolate new mutants, including alleles defective in peroxins (PEX2 and PEX14) and peroxisomal proteases (DEG15 and LON2). Intriguingly, we recovered multiple deg15 alleles in this screen, implying that failure to remove N-terminal peroxisomal-targeting signals by the peroxisomal protease DEG15 impairs peroxisomal import. The PeroxiRUBY-based screen is a facile and effective method for detecting peroxisome import defects in Arabidopsis that could be adapted for other organelles and organisms.",
+   "url": "https://doi.org/10.1073/pnas.2635681123",
+   "published": "2026-12-16",
+   "id": "20eee4eb6955",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "5c1591c8c8b5": {
+   "doi": "10.1073/pnas.2637573123",
+   "title": "Innate immune components as key determinants of parasite resistance in honey bees ( Apis mellifera )",
+   "authors": [
+    "Jessica Webb",
+    "Jinhui Zhou",
+    "Genesis Chong-Echavez",
+    "Imelda Larreta",
+    "Henna Sircar",
+    "Yash Singh",
+    "Barbara Baer-Imhoof",
+    "Boris Baer"
+   ],
+   "abstract": "Honey bees host a diverse community of parasites that are drivers of recent population declines that threaten global pollination services. However, honey bees are not defenseless and maintain innate immune systems that produce antimicrobial molecules to combat infections. Some of these immune defenses are present in seminal fluid, where they protect queens against sexually transmitted pathogens such as Nosema . The identity and function of these immune molecules have remained largely unknown. Here, we conducted a metabolomic analysis of honeybee seminal fluid and identified three antimicrobial metabolites citric, oxalic, and benzoic acid. Supplementation experiments revealed that feeding these metabolites to infected workers, at concentrations naturally occurring in seminal fluid, eliminated Nosema infections in 80% of bees and reduced parasite intensities more than fourfold in the remaining individuals. Importantly, the feeding of these metabolites did not result in any measurable increases in host mortality, implying they do not incur any fitness costs. Metabolomic analyses confirmed higher abundances of the acids in midguts of infected workers compared to uninfected controls, providing additional evidence for their role as antimicrobial defenses. Together, our findings identify three novel metabolites as functional components of the honeybee innate immune system. Their natural occurrence and activity following oral administration demonstrate their remarkably potent activity against a globally widespread fungal parasite. Beyond advancing our understanding of insect immunity in honey bees, this work can also result in practical applications: because these metabolites are naturally present in bees, widely available, and hold promise as sustainable treatments to mitigate Nosema in managed honey bees.",
+   "url": "https://doi.org/10.1073/pnas.2637573123",
+   "published": "2026-12-16",
+   "id": "5c1591c8c8b5",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "79bab38a0830": {
+   "doi": "10.1073/pnas.2638871123",
+   "title": "Classic QnAs with Frances M. Brodsky",
+   "authors": [
+    "Matthew Hardcastle"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2638871123",
+   "published": "2026-12-16",
+   "id": "79bab38a0830",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "23da788ce286": {
+   "doi": "10.1038/s41467-026-79892-w",
+   "title": "Time-resolved spectroscopic observation of energy transfer from chlorophyll Soret to carotenoid S 2 state in photosystem-I",
+   "authors": [
+    "Ankit Raj",
+    "Koichi Iwata"
+   ],
+   "abstract": "Nature Communications, Published online: 16 December 2026; doi:10.1038/s41467-026-79892-w Carotenoids are an integral part of photosystems, assisting chlorophyll in light harvesting. This work shows an energy transfer route from chlorophyll to carotenoid for redirecting excess energy absorbed by chlorophyll under blue light excitation.",
+   "url": "https://www.nature.com/articles/s41467-026-79892-w",
+   "published": "2026-12-16",
+   "id": "23da788ce286",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "9ce89f37ad1c": {
+   "doi": "10.1038/s41467-026-80713-3",
+   "title": "Author Correction: Plant immunity suppression by an exo-β−1,3-glucanase and an elongation factor 1α of the rice blast fungus",
+   "authors": [
+    "Hang Liu",
+    "Xunli Lu",
+    "Mengfei Li",
+    "Zhiqin Lun",
+    "Xia Yan",
+    "Changfa Yin",
+    "Guixin Yuan",
+    "Xingbin Wang",
+    "Ning Liu",
+    "Di Liu",
+    "Mian Wu",
+    "Ziluolong Luo"
+   ],
+   "abstract": "Nature Communications, Published online: 16 December 2026; doi:10.1038/s41467-026-80713-3 Author Correction: Plant immunity suppression by an exo-β−1,3-glucanase and an elongation factor 1α of the rice blast fungus",
+   "url": "https://www.nature.com/articles/s41467-026-80713-3",
+   "published": "2026-12-16",
+   "id": "9ce89f37ad1c",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "24edef69600d": {
+   "doi": "10.1038/s41467-026-81063-w",
+   "title": "Author Correction: Flash annealing boosts piezoelectricity of PVDF-TrFE",
+   "authors": [
+    "Yi-Di Hu",
+    "Chun-Yan Tang",
+    "Shuang-Jun Li",
+    "Yu-Jie Wu",
+    "Kai Ke",
+    "Ran Chen",
+    "Chuanfu Luo",
+    "Quan-Xiao Dong",
+    "Hong-Xiang Li",
+    "Lu Bai",
+    "Kai Zhang",
+    "Yu Wang"
+   ],
+   "abstract": "Nature Communications, Published online: 16 December 2026; doi:10.1038/s41467-026-81063-w Author Correction: Flash annealing boosts piezoelectricity of PVDF-TrFE",
+   "url": "https://www.nature.com/articles/s41467-026-81063-w",
+   "published": "2026-12-16",
+   "id": "24edef69600d",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "b36f5016e30e": {
+   "doi": "10.1038/s41467-026-80387-x",
+   "title": "Stroma-targeted nanomedicine rewires cancer-associated fibroblasts subtypes through CHIP activation in pancreatic ductal adenocarcinoma",
+   "authors": [
+    "Ahmed G. Hemdan",
+    "Ahmed M. R. H. Mostafa",
+    "Praneeth R. Kuninty",
+    "Danyel N. H. Beelen",
+    "Tushar N. Satav",
+    "Maike Spijkerman",
+    "Ran Li",
+    "David Lagares",
+    "Franck Assayag",
+    "Miles Miller",
+    "Jai Prakash"
+   ],
+   "abstract": "Nature Communications, Published online: 16 December 2026; doi:10.1038/s41467-026-80387-x Heterogeneity of cancer-associated fibroblasts (CAFs) has emerged as a critical clinical challenge that undermines the efficacy of cancer therapy. Here this group develops a peptide-directed nanosystem targeting a mechanoresponsive integrin overexpressed in both myofibroblastic- and inflammatory-CAFs, thereby achieving CAFs reprogramming further synergizing with aPD-L1 for pancreatic ductal adenocarcinoma treatment.",
+   "url": "https://www.nature.com/articles/s41467-026-80387-x",
+   "published": "2026-12-16",
+   "id": "b36f5016e30e",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "e7e4e4de4b5c": {
+   "doi": "10.1038/s41467-026-80408-9",
+   "title": "The GTPase-activating protein Gyp6 binds Retromer and inactivates Rab7/Ypt7 to coordinate the formation of endosomal carriers",
+   "authors": [
+    "Ana Catarina Alves",
+    "Kai-En Chen",
+    "Lydie Michaillat Mayer",
+    "Qian Guo",
+    "Ella J. Stephens",
+    "Meihan Liu",
+    "Michael D. Healy",
+    "Brett M. Collins",
+    "Andreas Mayer"
+   ],
+   "abstract": "Nature Communications, Published online: 16 December 2026; doi:10.1038/s41467-026-80408-9 The Retromer coat sorts cargo at endosomes under control of the Rab GTPase Rab7/Ypt7. Here, the authors show that the yeast GAP Gyp6 binds Retromer via two sites and inactivates Ypt7 to promote departure of endosomal cargo carriers.",
+   "url": "https://www.nature.com/articles/s41467-026-80408-9",
+   "published": "2026-12-16",
+   "id": "e7e4e4de4b5c",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "cef360d0d3ac": {
+   "doi": "10.1038/s41467-026-81189-x",
+   "title": "I wonder: apical or basolateral? Differential pre-invasion tropism of generalist and human-adapted Salmonella serovars",
+   "authors": [
+    "Camila Valenzuela"
+   ],
+   "abstract": "Nature Communications, Published online: 16 December 2026; doi:10.1038/s41467-026-81189-x Here, Li et al. propose viewing hadal trenches as tectonic bioreactors, and ultimately as plate-boundary observatories where geological forcing, microbial responses and Earth-system material cycling can be studied together.",
+   "url": "https://www.nature.com/articles/s41467-026-81189-x",
+   "published": "2026-12-16",
+   "id": "cef360d0d3ac",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "3b597166e72b": {
+   "doi": "10.1038/s41467-026-80696-1",
+   "title": "Infrastructure reach and capacity pressure in sub-Saharan Africa’s future urban expansion",
+   "authors": [
+    "Yimin Chen",
+    "Ming Luo",
+    "Xiaoping Liu",
+    "Weilin Liao",
+    "Kwame Oppong Hackman",
+    "Mohau Mateyisi",
+    "Kangning Huang"
+   ],
+   "abstract": "Nature Communications, Published online: 16 December 2026; doi:10.1038/s41467-026-80696-1 Urban growth projections reveal two challenges for sub-Saharan Africa: new development beyond infrastructure’s reach and heavy demand on a small part of the existing infrastructure.",
+   "url": "https://www.nature.com/articles/s41467-026-80696-1",
+   "published": "2026-12-16",
+   "id": "3b597166e72b",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-16"
+  },
+  "2034f9cd3103": {
+   "doi": "10.1287/opre.2023.0341",
+   "title": "Optimal Control of Multiclass Fluid Queueing Networks: A Machine Learning Approach",
+   "authors": [
+    "Dimitris Bertsimas",
+    "Cheol Woo Kim"
+   ],
+   "abstract": "We propose a machine learning approach to the optimal control of multiclass fluid queueing networks (MFQNETs) that provides explicit and insightful control policies. We prove that a piecewise constant optimal policy exists for MFQNET control problems, with segments separated by hyperplanes passing through the origin. Motivated by this structure, we use Optimal Classification Trees with hyperplane splits (OCT-H) to learn explicit control policies from numerical solutions of MFQNET control problems. Furthermore, we show that both the theoretical results and the proposed algorithm extend to robust MFQNETs with uncertain service and arrival rates. We report experimental results with up to 33 servers and 99 classes that demonstrate that the learned policies achieve 100\\% classification accuracy on the test set. While the offline training of OCT-H can take days in large networks, the online application takes milliseconds.",
+   "url": "https://doi.org/10.1287/opre.2023.0341",
+   "published": "2026-12-16",
+   "id": "2034f9cd3103",
+   "source": "opre",
+   "group": "math",
+   "first_seen": "2026-12-16"
+  },
+  "6f22ae17ba1d": {
+   "doi": "10.1287/opre.2024.1103",
+   "title": "Socially Responsible Pricing",
+   "authors": [
+    "Hongqiao Chen",
+    "Ming Hu",
+    "Jing Peng"
+   ],
+   "abstract": "When customers have heterogeneous private valuations, the price a firm charges divides the resulting social welfare between the firm’s profit and consumer surplus. We study a pricing scheme incorporating corporate social responsibility (CSR) that extends the \\(\\alpha\\)-fairness framework through two parameters: inequality aversion, \\(\\alpha\\), which captures how strongly the firm prefers an even split of social welfare between itself and consumers, and the weight on consumer surplus, \\(\\theta\\), which reflects how much profit it is willing to give up for consumers. We characterize optimal CSR pricing and show that, for a given \\(\\theta\\), a greater \\(\\alpha\\) moves the price to narrow the gap between profit and consumer surplus, weakly raising the price when \\(\\theta\\) is high enough that profit is below consumer surplus and weakly lowering it otherwise. Moreover, a little CSR goes a long way: each unit of profit the firm sacrifices generates at least one unit of additional consumer surplus. We derive tight distribution-free lower and upper bounds on profit, consumer-surplus, and social-welfare ratios over admissible valuation distributions with increasing failure rates, which let a firm assess a CSR scheme’s profit loss and welfare gains when the distribution is unknown. Although the performance ratios vary monotonically with inequality aversion for a given valuation distribution, their worst-case guarantees can peak at intermediate values, so moderate inequality aversion may be the most robust choice for some consumer-surplus weights and performance metrics. We extend the analysis to oligopoly pricing under multinomial logit and linear demand. Competition reinforces the consumer benefit of CSR: increasing one firm’s weight on consumer surplus weakly drives down all equilibrium prices, and whenever the marginal loss-for-surplus ratio is well defined, the resulting consumer-surplus gain strictly exceeds the adopting firm’s profit loss at the margin. Thus, a single firm can lower prices across the market without waiting for others to adopt CSR, gaining demand and reducing its rivals’ profits while benefiting their customers.",
+   "url": "https://doi.org/10.1287/opre.2024.1103",
+   "published": "2026-12-16",
+   "id": "6f22ae17ba1d",
+   "source": "opre",
+   "group": "math",
+   "first_seen": "2026-12-16"
+  },
+  "1736aece918f": {
+   "doi": "10.1287/opre.2024.1390",
+   "title": "Online Mechanism Design with Predictions: Maximizing Revenue from a Dynamic Set of Buyers",
+   "authors": [
+    "Eric Balkanski",
+    "Vasilis Gkatzelis",
+    "Xizhi Tan",
+    "Cherlin Zhu"
+   ],
+   "abstract": "In the framework of “algorithms with predictions”, algorithms are augmented with a machine-learned prediction and the goal is to obtain improved guarantees when the prediction is correct (consistency), while simultaneously guaranteeing some worst-case bounds when the prediction is arbitrarily wrong (robustness). The majority of the work on this framework has focused on online algorithms with predictions regarding the future input. A subsequent line of work has focused on mechanism design, where the prediction is regarding the private information of strategic agents. In this paper, we initiate the study of online mechanism design with predictions, which combines the challenges of online algorithms with predictions and mechanism design with predictions. We consider the well-studied problem of designing a revenue-maximizing auction to sell a single item to strategic bidders who arrive and depart over time. We study the learning-augmented version of this problem where the auction designer is given a prediction regarding the maximum value over all agents. Our main result is a strategyproof mechanism whose revenue guarantees are α-consistent with respect to the highest value and (1-α<sup>2</sup>)/4-robust with respect to the second-highest value, for α ∈ [0,1]. We show that this trade-off is optimal within a broad family of auctions.",
+   "url": "https://doi.org/10.1287/opre.2024.1390",
+   "published": "2026-12-16",
+   "id": "1736aece918f",
+   "source": "opre",
+   "group": "math",
+   "first_seen": "2026-12-16"
+  },
+  "20efb501827c": {
+   "doi": "10.1287/mnsc.2025.00523",
+   "title": "How Do Group Size and Group Relative Performance Information Affect Honesty in Managerial Reporting?",
+   "authors": [
+    "Lori Shefchik Bhaskar",
+    "Timothy R. Mallon",
+    "Geoffrey B. Sprinkle",
+    "Dan Way"
+   ],
+   "abstract": "The revelation of private information is an important agency friction in firms, and prior research finds that managers’ honesty is greater when they are grouped for reporting and profit-sharing purposes. Using a laboratory experiment, we examine how two important group-level control choices, group size and group relative performance information (RPI), influence managerial honesty. We find that honesty is significantly lower in larger groups than in smaller groups and that the effect of RPI on honesty depends on group size. Whereas RPI mitigates decreases in honesty over time in smaller groups, RPI exacerbates decreases in honesty over time in larger groups. Process-level analyses provide evidence consistent with our theory that social norms for honesty weaken and self-interested norms strengthen as group size increases and as RPI signals the relatively dishonest reporting of others. Our study contributes to the managerial accounting literature by highlighting the joint effects on honesty of group size and group RPI, demonstrating how the relative costs and benefits of forming smaller or larger groups for reporting purposes are influenced in important ways by the presence of group RPI. This paper was accepted by Ranjani Krishnan, accounting. Funding: G. Sprinkle and L. Shefchik Bhaskar appreciate the generous financial support of the Indiana University Kelley School of Business Stan Pressler Faculty Fellowship and Weimer Faculty Fellowship. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00523 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.00523",
+   "published": "2026-12-16",
+   "id": "20efb501827c",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-16"
+  },
+  "c17bb9f3b390": {
+   "doi": "10.1287/mnsc.2025.00285",
+   "title": "FX Hedging, Currency Choice, and Dollar Dominance",
+   "authors": [
+    "Martina Fraschini",
+    "Thibaut Piquard",
+    "Tammaro Terracciano"
+   ],
+   "abstract": "Exporters pricing their goods in a foreign currency are exposed to foreign exchange (FX) risk, but they can hedge it by underwriting FX derivative contracts. This paper provides firm-level evidence on how the cost of FX hedging affects exporters’ currency choice. We formalize this channel in a model in which a firm jointly chooses its invoicing currency and its optimal hedging ratio, predicting that cheaper hedging makes foreign currency pricing more attractive. Consistent with our model, we empirically find that hedging firms price their exports more in foreign currency (especially in U.S. dollars) when hedging costs are lower. We exploit an unexpected increase in the cost of hedging and find that it leads hedging firms to reduce both dollar and foreign local currency pricing with larger effects for smaller firms. Finally, we show that hedging is associated with stickier export prices. Our findings indicate that cheaper FX derivatives markets nurture dollar dominance and weaken the link between prices and exchange rate movements. This paper was accepted by Lukas Schmid, finance. Funding: This work was supported by the Swiss National Science Foundation [Grant 197775]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00285 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.00285",
+   "published": "2026-12-16",
+   "id": "c17bb9f3b390",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-16"
+  },
+  "eb615e80f1db": {
+   "doi": "10.1287/mnsc.2024.07861",
+   "title": "Managerial Blame and Defensive Adherence: How Organizations Create Artificial Intelligence Overreliance",
+   "authors": [
+    "Hossein Nikpayam",
+    "Mirko Kremer",
+    "Francis de Véricourt"
+   ],
+   "abstract": "We empirically test a theory of artificial intelligence (AI) overreliance/underreliance in a delegated and AI-assisted decision-making environment that endogenizes institutional incentives for decision makers (DMs) to rely on algorithmic recommendations; because algorithms produce case-specific and auditable reference points for managerial judgments of decisions and outcomes, they provide the conditions for managers to blame DMs for algorithm overrides and DMs to exercise their discretion (to override algorithms) defensively. We develop a model that captures these dynamics and provide empirical support for its key behavioral mechanisms and predictions. We find that DMs are able to reap (some) benefits from their private knowledge in the absence of organizational context, but when decisions are judged by a manager, they often fail to override an algorithm when they have more precise evidence to the contrary (i.e., they lower performance in the very informational state that in many settings, provides the most compelling reason for keeping the human in the loop in the first place). This paper was accepted by Elena Katok, operations management. Funding: This work was supported by the Deutsche Forschungsgemeinschaft [Grant 494799258]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07861 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.07861",
+   "published": "2026-12-16",
+   "id": "eb615e80f1db",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-16"
+  },
+  "3b15f84b6694": {
+   "doi": "",
+   "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+   "authors": [
+    "Robin George Andrews"
+   ],
+   "abstract": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? first appeared on Quanta Magazine",
+   "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+   "published": "2026-12-16",
+   "id": "3b15f84b6694",
+   "source": "quanta",
+   "group": "comm",
+   "first_seen": "2026-12-16"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-16T09:14:56+00:00",
+   "checked": "2026-12-16T21:15:18+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-16T09:15:04+00:00",
+   "checked": "2026-12-16T21:15:23+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-16T09:15:16+00:00",
+   "checked": "2026-12-16T21:15:27+00:00",
    "new": 3,
-   "seen": 3
+   "seen": 6
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-16T09:15:27+00:00",
+   "checked": "2026-12-16T21:15:33+00:00",
    "new": 0,
    "seen": 1
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-16T09:15:35+00:00",
+   "checked": "2026-12-16T21:15:38+00:00",
    "new": 1,
-   "seen": 2
+   "seen": 3
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-16T09:15:46+00:00",
+   "checked": "2026-12-16T21:15:43+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-16T09:16:07+00:00",
+   "checked": "2026-12-16T21:15:47+00:00",
    "new": 0,
    "seen": 2
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-16T09:16:18+00:00",
-   "new": 0,
-   "seen": 1
+   "checked": "2026-12-16T21:15:52+00:00",
+   "new": 1,
+   "seen": 2
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-16T09:16:28+00:00",
+   "checked": "2026-12-16T21:15:57+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-16T09:16:36+00:00",
+   "checked": "2026-12-16T21:16:03+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-16T09:16:45+00:00",
+   "checked": "2026-12-16T21:16:10+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-16T09:16:52+00:00",
+   "checked": "2026-12-16T21:16:17+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-16T09:17:00+00:00",
+   "checked": "2026-12-16T21:16:23+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-16T09:17:13+00:00",
-   "new": 3,
-   "seen": 28
+   "checked": "2026-12-16T21:16:31+00:00",
+   "new": 1,
+   "seen": 29
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-16T09:17:25+00:00",
-   "new": 1,
+   "checked": "2026-12-16T21:16:38+00:00",
+   "new": 0,
    "seen": 86
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-16T09:17:37+00:00",
+   "checked": "2026-12-16T21:16:45+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-16T09:17:45+00:00",
+   "checked": "2026-12-16T21:16:50+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-16T09:17:54+00:00",
-   "new": 0,
-   "seen": 3
+   "checked": "2026-12-16T21:16:57+00:00",
+   "new": 1,
+   "seen": 4
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-16T09:18:05+00:00",
+   "checked": "2026-12-16T21:17:04+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
-   "ok": false,
-   "checked": "2026-12-16T09:23:57+00:00",
-   "error": "<urlopen error timed out>"
+   "ok": true,
+   "checked": "2026-12-16T21:17:05+00:00",
+   "new": 36,
+   "seen": 36
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-16T09:23:58+00:00",
-   "new": 2,
+   "checked": "2026-12-16T21:17:10+00:00",
+   "new": 1,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-16T09:24:05+00:00",
+   "checked": "2026-12-16T21:17:16+00:00",
    "new": 0,
    "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-16T09:24:06+00:00",
-   "new": 1,
+   "checked": "2026-12-16T21:17:17+00:00",
+   "new": 0,
    "seen": 3
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-16T09:24:07+00:00",
-   "new": 2,
+   "checked": "2026-12-16T21:17:28+00:00",
+   "new": 1,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-16T09:24:08+00:00",
+   "checked": "2026-12-16T21:17:29+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-16T09:24:09+00:00",
-   "new": 0,
-   "seen": 17
+   "checked": "2026-12-16T21:17:30+00:00",
+   "new": 32,
+   "seen": 34
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-16T09:24:10+00:00",
+   "checked": "2026-12-16T21:17:31+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-16T09:24:24+00:00",
-   "new": 0,
-   "seen": 41
+   "checked": "2026-12-16T21:17:38+00:00",
+   "new": 19,
+   "seen": 60
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-16T09:24:25+00:00",
-   "new": 8,
+   "checked": "2026-12-16T21:17:39+00:00",
+   "new": 7,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-16T09:24:31+00:00",
+   "checked": "2026-12-16T21:17:43+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-16T09:24:41+00:00",
+   "checked": "2026-12-16T21:17:48+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-16T09:24:50+00:00",
-   "new": 0,
-   "seen": 1
+   "checked": "2026-12-16T21:17:53+00:00",
+   "new": 3,
+   "seen": 4
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-16T09:25:00+00:00",
-   "new": 0,
-   "seen": 8
+   "checked": "2026-12-16T21:18:01+00:00",
+   "new": 3,
+   "seen": 11
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-16T09:25:13+00:00",
+   "checked": "2026-12-16T21:18:07+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-16T09:25:15+00:00",
-   "new": 0,
+   "checked": "2026-12-16T21:18:09+00:00",
+   "new": 1,
    "seen": 5
   }
  },
- "updated": "2026-12-16T09:25:15+00:00"
+ "updated": "2026-12-16T21:18:09+00:00"
 }
