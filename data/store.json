@@ -31216,219 +31216,456 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-17"
+  },
+  "cfcdbaac1060": {
+   "doi": "",
+   "title": "DP22298 Misaligned by Acquisition: Product-Domain Alignment and Employee Exit after Acquisitions",
+   "authors": [
+    "Johannes Loh",
+    "Pooyan Khashabi",
+    "Tobias Kretschmer"
+   ],
+   "abstract": "In knowledge-intensive industries, acquisition targets are often selected for their employees’ human capital and the expertise in specific product domains. Yet acquisitions can also trigger employee departure, reducing the very asset the acquirer sought to obtain. We argue that acquisitions may alter the product-domain environment in which target employees apply their expertise, in some cases weakening the alignment between target employees’ prior experience and their new employer’s product-domain portfolio. In these cases, the employer’s resources may become less useful for target employees, diminishing the value of the employment relationship and increasing the likelihood of post-acquisition exit. Further, we predict that this relationship is stronger for employees whose prior experience is concentrated in a narrow set of product domains, and weaker when alignment reduction is widespread across the target firm. Using data on 9,386 employees affected by 148 acquisitions in the U.S. video-game industry, we find evidence consistent with these predictions. The findings show how acquisitions can reconfigure employee–firm complementarity and eventually contribute to loss of human capital that firms paid for through acquisition.",
+   "url": "https://cepr.org/publications/dp22298",
+   "published": "2026-12-17",
+   "id": "cfcdbaac1060",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-17"
+  },
+  "daa3cf210c19": {
+   "doi": "",
+   "title": "DP22297 Hysterectomies and Labor Institutions in Rural India",
+   "authors": [
+    "Aditi Bhowmick",
+    "Lucia Corno",
+    "Alexia Delfino",
+    "Eliana La Ferrara"
+   ],
+   "abstract": "We study the reproductive health costs of coercive labor institutions in India’s sugarcane industry, where married couples are recruited jointly and tied to employers through debt. A one standard deviation increase in sugarcane cultivation increases women’s likelihood of hysterectomy by 26 percent. Instrumental variable estimates exploiting historical irrigation canals and agroecological suitability corroborate this finding. We document two mechanisms. First, couple-based recruitment incentivizes early marriage and childbearing, increasing gynecological morbidity, and pushes both spouses to remain continuously productive. Second, consistent with weak bargaining power and outside options, the effect is amplified by extractive institutions and attenuated by unions and public employment programs.",
+   "url": "https://cepr.org/publications/dp22297",
+   "published": "2026-12-17",
+   "id": "daa3cf210c19",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-17"
+  },
+  "e8dc68b17e0d": {
+   "doi": "",
+   "title": "The US, Europe, and China: Comparing geoeconomic size",
+   "authors": [
+    "Jeffrey Frankel",
+    "Sohaib Nasim"
+   ],
+   "abstract": "In a talk at an ECB conference in September 2026, Paul Krugman emphasised that country size matters for geoeconomics and, using purchasing power parity rates to compare GDPs, concluded that China is now the world’s largest economy. The authors of this column agree that size matters, but make the case for using the exchange rate conversion factor when comparing economic power across countries, which implies that the US economy is still considerably larger than China’s and US productivity growth is still ahead of Europe’s.",
+   "url": "https://cepr.org/voxeu/columns/us-europe-and-china-comparing-geoeconomic-size",
+   "published": "2026-12-17",
+   "id": "e8dc68b17e0d",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-17"
+  },
+  "35d0e75e8374": {
+   "doi": "",
+   "title": "Growing in China’s shadow",
+   "authors": [
+    "Daisuke Fukuzawa",
+    "Ergys Islamaj",
+    "Duong Trung Le",
+    "Aaditya Mattoo",
+    "Agustin Samano"
+   ],
+   "abstract": "China’s rise has influenced growth across the developing world. This column shows that China’s demand for commodities and intermediate goods pushed up their prices in global markets, while its exports of manufactures exerted downward pressure on global manufacturing prices. For most countries the positive impact of the import demand channel outweighed the negative impact of the export competition channel. But these net gains are diminishing as China slows and its trade surplus expands. Moreover, the patterns of specialisation induced by China’s rise may weigh on developing countries’ longer-term growth.",
+   "url": "https://cepr.org/voxeu/columns/growing-chinas-shadow",
+   "published": "2026-12-17",
+   "id": "35d0e75e8374",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-17"
+  },
+  "f49e26d074c7": {
+   "doi": "",
+   "title": "2026 at VoxDev",
+   "authors": [
+    "Oliver Hanney",
+    "Emaan Siddique"
+   ],
+   "abstract": "",
+   "url": "https://voxdev.org/topic/2026-voxdev",
+   "published": "2026-12-17",
+   "id": "f49e26d074c7",
+   "source": "voxdev",
+   "group": "comm",
+   "first_seen": "2026-12-17"
+  },
+  "bae296d8e094": {
+   "doi": "10.1038/s41467-026-80061-2",
+   "title": "High-performance wavelength division multiplexers enabled by co-optimized inverse design",
+   "authors": [
+    "Sydney Mason",
+    "Geun Ho Ahn",
+    "Jakob Grzesik",
+    "Sungjun Eun",
+    "Jelena Vučković"
+   ],
+   "abstract": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-80061-2 This work develops a design approach that co-optimizes inverse-designed multiplexers with additional photonic elements to demonstrate higher performance devices. The design process is translatable to different material processes and spectral windows.",
+   "url": "https://www.nature.com/articles/s41467-026-80061-2",
+   "published": "2026-12-17",
+   "id": "bae296d8e094",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "09ea3eb76e28": {
+   "doi": "10.1038/s41467-026-79955-y",
+   "title": "Polyols regulate colloidal electrolytes to enhance high temperature performance of aqueous zinc metal batteries",
+   "authors": [
+    "Nan Chen",
+    "Chengjie Li",
+    "Xiaohua Ma",
+    "Cheng Zheng",
+    "Qun Yu",
+    "Shaojie Zhang",
+    "Jian Yang"
+   ],
+   "abstract": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-79955-y Colloidal electrolytes are developed for aqueous zinc metal batteries but suffer from suspension instability and irreversible adsorption on electrodes. Here, the authors introduce polyols into colloidal electrolytes to address these issues, using sorbitol and fumed silica as a model system.",
+   "url": "https://www.nature.com/articles/s41467-026-79955-y",
+   "published": "2026-12-17",
+   "id": "09ea3eb76e28",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "ba6fd92c0297": {
+   "doi": "10.1038/s41467-026-80660-z",
+   "title": "All-in-one dual-band crosstalk-free thermal meta-emitter for infrared anticounterfeiting and security",
+   "authors": [
+    "Xuyang Zhang",
+    "Zhengji Wen",
+    "Xuan Zhang",
+    "Liang Pan",
+    "Wenzhuo Zhao",
+    "Yuqian He",
+    "Yan Zhang",
+    "Xiaohan Le",
+    "Xinru Li",
+    "Han Zhu",
+    "Xiaodong Cai",
+    "Long Zhang"
+   ],
+   "abstract": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-80660-z The study presents an ultrathin bismuth-based optical coating that independently controls visible color and infrared emission, enabling passive anticounterfeiting and security imaging.",
+   "url": "https://www.nature.com/articles/s41467-026-80660-z",
+   "published": "2026-12-17",
+   "id": "ba6fd92c0297",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "b95de1e13a32": {
+   "doi": "10.1038/s41467-026-80967-x",
+   "title": "Facet-associated bidirectional lattice-oxygen redox at Cu/CeO 2 interfaces",
+   "authors": [
+    "Xuze Guan",
+    "Yanqi Dai",
+    "Zhangyi Yao",
+    "Lu Chen",
+    "Matteo D’Andria",
+    "Daniel H.C. Wan",
+    "Qiming Wang",
+    "David G. Hopkinson",
+    "Christopher S. Allen",
+    "Matthijs A. van Spronsen",
+    "Burcu Karagoz",
+    "Nitya Ramanan"
+   ],
+   "abstract": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-80967-x Lattice-oxygen redox underpins many oxidation and reduction reactions, yet catalysts that readily release lattice oxygen often struggle to replenish it, and vice versa. Here, the authors employ atomically dispersed Cu on shape-controlled CeO₂ to quantify lattice-oxygen donation and uptake and elucidate interfacial redox responses across different crystal facets.",
+   "url": "https://www.nature.com/articles/s41467-026-80967-x",
+   "published": "2026-12-17",
+   "id": "b95de1e13a32",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "4e813d599d19": {
+   "doi": "10.1038/s41467-026-79814-w",
+   "title": "Author Correction: Ultrahigh-power-density flexible piezoelectric energy harvester based on freestanding ferroelectric oxide thin films",
+   "authors": [
+    "Zhongqi Ren",
+    "Shiqing Deng",
+    "Junda Shao",
+    "Yangyang Si",
+    "Chao Zhou",
+    "Jingjing Luo",
+    "Tao Wang",
+    "Jinyang Li",
+    "Jingxuan Li",
+    "Haipeng Liu",
+    "Xue Qi",
+    "Peike Wang"
+   ],
+   "abstract": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-79814-w Author Correction: Ultrahigh-power-density flexible piezoelectric energy harvester based on freestanding ferroelectric oxide thin films",
+   "url": "https://www.nature.com/articles/s41467-026-79814-w",
+   "published": "2026-12-17",
+   "id": "4e813d599d19",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "302d353bd12b": {
+   "doi": "10.1038/s41467-026-80367-1",
+   "title": "Site-specific DNA replication origins and their organization for accelerated cell cycles in Xenopus laevis",
+   "authors": [
+    "Romain Charton",
+    "Slavica Stanojcic",
+    "Paulina Prorok",
+    "Bastien Cazaux",
+    "Yvon Sterkers",
+    "Vincenzo Costanzo",
+    "Éric Rivals",
+    "Marcel Méchali"
+   ],
+   "abstract": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-80367-1 In metazoans, only few replication origins fire each cell cycle with regulated timing. Here the authors show that the near simultaneously usage of site-specific origins at high frequency explains the accelerated cell division rate in early X. laevis embryos. These origins are topologically organized in absence of transcription.",
+   "url": "https://www.nature.com/articles/s41467-026-80367-1",
+   "published": "2026-12-17",
+   "id": "302d353bd12b",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "287c81624e1a": {
+   "doi": "10.1038/s41467-026-80558-w",
+   "title": "Genetically encoded postsynaptic protein synthesis inhibitor demonstrates the essential role of local translation in synaptic plasticity and memory",
+   "authors": [
+    "Anna Gretzinger",
+    "Jeongyoon Choi",
+    "Coralie Berthoux",
+    "Zon Weng Lai",
+    "Bridget Bone",
+    "Aaron J. Baublis",
+    "Oluwademilade Nuga",
+    "Pablo E. Castillo",
+    "Joongkyu Park"
+   ],
+   "abstract": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-80558-w The functional role of local translation in memory and plasticity is not fully understood. The authors developed a genetically encoded tool that selectively blocks postsynaptic protein synthesis, showing that local protein production is essential for strengthening connections between neurons and for forming and maintaining memories.",
+   "url": "https://www.nature.com/articles/s41467-026-80558-w",
+   "published": "2026-12-17",
+   "id": "287c81624e1a",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-17"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-17T06:10:54+00:00",
+   "checked": "2026-12-17T15:13:48+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-17T06:11:00+00:00",
+   "checked": "2026-12-17T15:13:59+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-17T06:11:07+00:00",
+   "checked": "2026-12-17T15:14:11+00:00",
    "new": 0,
    "seen": 6
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-17T06:11:13+00:00",
+   "checked": "2026-12-17T15:14:22+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-17T06:11:21+00:00",
+   "checked": "2026-12-17T15:14:30+00:00",
    "new": 0,
    "seen": 3
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-17T06:11:28+00:00",
+   "checked": "2026-12-17T15:14:40+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-17T06:11:33+00:00",
-   "new": 1,
+   "checked": "2026-12-17T15:14:59+00:00",
+   "new": 0,
    "seen": 3
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-17T06:11:39+00:00",
+   "checked": "2026-12-17T15:15:10+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-17T06:11:46+00:00",
+   "checked": "2026-12-17T15:15:23+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-17T06:11:51+00:00",
+   "checked": "2026-12-17T15:15:37+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-17T06:11:56+00:00",
+   "checked": "2026-12-17T15:15:45+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-17T06:12:04+00:00",
+   "checked": "2026-12-17T15:15:56+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-17T06:12:10+00:00",
+   "checked": "2026-12-17T15:16:06+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-17T06:12:16+00:00",
+   "checked": "2026-12-17T15:16:18+00:00",
    "new": 0,
    "seen": 29
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-17T06:12:24+00:00",
+   "checked": "2026-12-17T15:16:30+00:00",
    "new": 0,
    "seen": 85
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-17T06:12:30+00:00",
+   "checked": "2026-12-17T15:16:41+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-17T06:12:37+00:00",
+   "checked": "2026-12-17T15:16:52+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-17T06:12:44+00:00",
+   "checked": "2026-12-17T15:17:02+00:00",
    "new": 0,
-   "seen": 3
+   "seen": 4
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-17T06:12:49+00:00",
+   "checked": "2026-12-17T15:17:15+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-17T06:12:51+00:00",
+   "checked": "2026-12-17T15:17:16+00:00",
    "new": 0,
    "seen": 36
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-17T06:12:54+00:00",
-   "new": 0,
+   "checked": "2026-12-17T15:17:17+00:00",
+   "new": 2,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-17T06:12:59+00:00",
+   "checked": "2026-12-17T15:17:30+00:00",
    "new": 0,
    "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-17T06:13:01+00:00",
-   "new": 3,
+   "checked": "2026-12-17T15:17:31+00:00",
+   "new": 0,
    "seen": 6
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-17T06:13:15+00:00",
-   "new": 0,
+   "checked": "2026-12-17T15:17:32+00:00",
+   "new": 2,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-17T06:13:16+00:00",
-   "new": 0,
+   "checked": "2026-12-17T15:17:34+00:00",
+   "new": 1,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-17T06:13:17+00:00",
+   "checked": "2026-12-17T15:17:35+00:00",
    "new": 0,
    "seen": 34
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-17T06:13:17+00:00",
+   "checked": "2026-12-17T15:17:35+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-17T06:13:26+00:00",
+   "checked": "2026-12-17T15:17:48+00:00",
    "new": 0,
    "seen": 60
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-17T06:13:27+00:00",
-   "new": 4,
+   "checked": "2026-12-17T15:17:49+00:00",
+   "new": 7,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-17T06:13:32+00:00",
+   "checked": "2026-12-17T15:17:58+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-17T06:13:39+00:00",
+   "checked": "2026-12-17T15:18:07+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-17T06:13:45+00:00",
+   "checked": "2026-12-17T15:18:24+00:00",
    "new": 0,
    "seen": 4
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-17T06:13:51+00:00",
+   "checked": "2026-12-17T15:18:36+00:00",
    "new": 0,
    "seen": 11
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-17T06:13:57+00:00",
+   "checked": "2026-12-17T15:18:45+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-17T06:13:59+00:00",
+   "checked": "2026-12-17T15:18:46+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-17T06:13:59+00:00"
+ "updated": "2026-12-17T15:18:47+00:00"
 }
