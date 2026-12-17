@@ -1,0 +1,33 @@
+{
+ "id": "aa7e372baab0",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1073/pnas.2605211123",
+  "title": "Synergistic deployment of rooftop and facade photovoltaics advances cost-effective building decarbonization in China’s large cities",
+  "authors": [
+   "Xueyuan Cui",
+   "Hao Li",
+   "Zeyang Long",
+   "Xiaohua Liu",
+   "Chris P. Nielsen",
+   "Michael B. McElroy",
+   "Dabo Guan",
+   "Jinyue Yan",
+   "Chongqing Kang",
+   "Xiaochen Liu",
+   "Yi Wang"
+  ],
+  "abstract": "Rooftop photovoltaic (RPV) facilitates the transition from fossil-fuel dependence to clean energy, which is crucial for reducing electricity-related emissions from building energy consumption. With the ongoing RPV deployment, its efficacy for mitigating building-sector electricity emissions in high-density large cities faces a dual bottleneck: severe spatial scarcity and prohibitive marginal abatement costs, leaving a considerable emissions-reduction gap. Vertical building facades, with extensive untapped potential, offer a promising opportunity to overcome these constraints. This study quantifies the city-scale potential for mitigating building electricity emissions and, more importantly, explores cost-optimal synergistic deployment for Facade PV (FPV) and RPV during 2030–2050. The results covering 102 large cities in China reveal the potential to mitigate 0.86 billion tons of electricity-related emissions by FPV annually, with 13% concentrated in seven megacities. Strategically deploying FPV with RPV and storage could mitigate an additional 1.15 billion tons of cumulative carbon emissions from buildings by 2050 at lower economic costs than conventional RPV plus storage. Further spatiotemporal analysis identifies that the optimal FPV deployment is concentrated in high-rise and dense urban areas, which is associated with the combined effects of facade availability, rooftop constraints, and load demands.",
+  "url": "https://doi.org/10.1073/pnas.2605211123",
+  "published": "2026-12-16",
+  "id": "aa7e372baab0",
+  "source": "pnas",
+  "group": "sci",
+  "first_seen": "2026-12-16"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-17",
+ "written_at": "2026-12-17T06:13:59+00:00"
+}

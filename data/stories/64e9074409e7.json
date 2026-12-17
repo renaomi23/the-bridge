@@ -1,0 +1,24 @@
+{
+ "id": "64e9074409e7",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1093/jeea/jvag082",
+  "title": "The Seeds of Ideology: Historical Immigration and Political Preferences in the United States,",
+  "authors": [
+   "Paola Giuliano",
+   "Marco Tabellini"
+  ],
+  "abstract": "We study the long run effects of immigration on American political ideology. Exploiting cross-county variation in the presence of European immigrants between 1900 and 1930, we establish a novel result: historical European immigration is associated with stronger preferences for redistribution and a more liberal ideology among Americans today. We show that this pattern is driven by immigrants coming from countries with stronger preferences for redistribution, measured by the timing of adoption of social-welfare reforms. Our evidence suggests that the vertical transmission of preferences within immigrant enclaves was complemented by horizontal socialization that promoted the spillover of ideology from immigrants to natives. This process was reinforced by immigrants’ political incorporation in the Democratic voting bloc and by the election of legislators who were more likely to support pro-redistribution bills.",
+  "url": "https://doi.org/10.1093/jeea/jvag082",
+  "published": "2026-12-16",
+  "id": "64e9074409e7",
+  "source": "jeea",
+  "group": "econ",
+  "first_seen": "2026-12-17"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-17",
+ "written_at": "2026-12-17T06:13:59+00:00"
+}

@@ -31070,219 +31070,365 @@
    "source": "quanta",
    "group": "comm",
    "first_seen": "2026-12-16"
+  },
+  "64e9074409e7": {
+   "doi": "10.1093/jeea/jvag082",
+   "title": "The Seeds of Ideology: Historical Immigration and Political Preferences in the United States,",
+   "authors": [
+    "Paola Giuliano",
+    "Marco Tabellini"
+   ],
+   "abstract": "We study the long run effects of immigration on American political ideology. Exploiting cross-county variation in the presence of European immigrants between 1900 and 1930, we establish a novel result: historical European immigration is associated with stronger preferences for redistribution and a more liberal ideology among Americans today. We show that this pattern is driven by immigrants coming from countries with stronger preferences for redistribution, measured by the timing of adoption of social-welfare reforms. Our evidence suggests that the vertical transmission of preferences within immigrant enclaves was complemented by horizontal socialization that promoted the spillover of ideology from immigrants to natives. This process was reinforced by immigrants’ political incorporation in the Democratic voting bloc and by the election of legislators who were more likely to support pro-redistribution bills.",
+   "url": "https://doi.org/10.1093/jeea/jvag082",
+   "published": "2026-12-16",
+   "id": "64e9074409e7",
+   "source": "jeea",
+   "group": "econ",
+   "first_seen": "2026-12-17"
+  },
+  "5b32b14fa579": {
+   "doi": "",
+   "title": "Business Age and Productivity Convergence among Informal Businesses : Evidence from Mozambique",
+   "authors": [],
+   "abstract": "This paper examines how business age is associated with productivity dispersion among informal enterprises in Mozambique, using data on 424 unregistered businesses surveyed by the World Bank in 2018. Theories of passive learning and market selection predict that productivity dispersion is lower among older businesses than among younger ones and that this difference should be stronger among businesses with characteristics that imply greater scope for these mechanisms. Using recentered influence function regressions, the analysis finds that productivity dispersion is significantly lower among older businesses. The negative relationship between business age and productivity dispersion remains significant when age effects are identified using variation in interview timing arising from survey logistics. Consistent with passive learning and market selection mechanisms, the relationship is substantially stronger among opportunity-driven entrepreneurs and among businesses that serve as a primary source of income for their owners rather than a secondary source. Age is also associated with a better alignment of resources with productivity, as evidenced by a weaker negative relationship between firm size and labor productivity among older businesses. Overall, the findings provide new evidence of a systematic relationship between business age and productivity dispersion in the informal sector, with implications for understanding how learning and selection shape the productivity landscape of informal economies in low-income countries.",
+   "url": "http://documents.worldbank.org/curated/en/099142012162621235",
+   "published": "2026-12-16",
+   "id": "5b32b14fa579",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-17"
+  },
+  "6757a61d0ed6": {
+   "doi": "",
+   "title": "AI Readiness, Adoption, and Productivity : Firm-Level Evidence from Low- and Middle-Income Countries",
+   "authors": [],
+   "abstract": "Can firms in developing economies translate readiness for artificial intelligence into higher productivity and greater artificial intelligence adoption? This paper develops the Firm-Level AI Enablement Index, a composite measure of power reliability, digital connectivity, human capital, and institutional environment. Using World Bank Enterprise Survey data for 44,251 firms across 76 low- and middle-income economies and a 2026 follow-up covering 3,579 firms in seven economies, the analysis examines the relationship between readiness, adoption, and productivity. The findings are as follows. First, the Firm-Level AI Enablement Index is strongly associated with labor productivity. A 0.1 increase in the index is associated with 11.5 percent higher sales per worker, conditional on country, sector, and survey-year fixed effects. Second, human capital shows the strongest positive association among the four pillars, followed by power reliability and digital connectivity. Third, the index is not consistently associated with adoption of artificial intelligence. However, firm-level digital practices, particularly website presence and electronic payments, are positively associated with adoption of artificial intelligence and several measures of engagement with artificial intelligence. Fourth, artificial intelligence adoption is not significantly associated with productivity in the 2026 follow-up, and readiness is not more strongly associated with productivity in industries with greater artificial intelligence exposure. These findings highlight the heterogeneity between the capabilities associated with firm productivity and practices associated with artificial intelligence adoption. For developing economies, strengthening human capital and foundational digital capabilities may be important priorities for improving firm performance and supporting artificial intelligence adoption.",
+   "url": "http://documents.worldbank.org/curated/en/099125112162612014",
+   "published": "2026-12-16",
+   "id": "6757a61d0ed6",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-17"
+  },
+  "37eb6df50710": {
+   "doi": "",
+   "title": "Trade and Capabilities : How Firms Learn, Upgrade, and Adapt in a Fragmented, AI-Driven Global Economy",
+   "authors": [],
+   "abstract": "This paper proposes a conceptual framework to rationalize existing firm-level evidence on how importing, exporting, and the governance of global value chains help firms in developing countries build productive capabilities. Three regularities stand out: higher-quality imported inputs raise product quality, variety, and productivity; exporting to demanding destinations strengthens skills, innovation, and organization; and the mode of global value chain governance—captive, relational, modular value chain, or modular platform—shapes the speed and direction of learning. The central message is that trade acts as a capability multiplier: the returns to exposure scale with the capabilities a firm has already built. The paper organizes the conceptual framework in a five-stage capability ladder and identifies the market and policy failures that can justify intervention along the ladder, from credit constraints and knowledge spillovers to information frictions, under-provided quality infrastructure, hold-up, and government-made distortions. In this framework, firms move through the same broad stages, but their paths depend on their internal capabilities and external environment. Because different market failures constrain firms at different stages, the order in which policies are introduced matters. Finally, the paper discusses how two forces are changing these dynamics: geoeconomic fragmentation, which makes frontier inputs harder to access and can turn reliance on a few suppliers into a vulnerability; and artificial intelligence, which reduces the costs of connecting and acquiring knowledge while increasing the value of data and managerial capabilities.",
+   "url": "http://documents.worldbank.org/curated/en/099213112162619223",
+   "published": "2026-12-16",
+   "id": "37eb6df50710",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-17"
+  },
+  "fe282bddd77c": {
+   "doi": "10.1038/s41467-026-80715-1",
+   "title": "A lysosome–NLRP3 axis restrains cGAS–STING signaling under chemotherapy",
+   "authors": [
+    "Kai Huang",
+    "Zhaohui Tang",
+    "Wen Liu",
+    "Tiancong Wu",
+    "Jinbo Hu",
+    "Jianhua Gao",
+    "Chenyang Jiao",
+    "Tingyu Wang",
+    "Siyu Mao",
+    "Xiaoming Kao",
+    "Xi Zhu",
+    "Jian Cui"
+   ],
+   "abstract": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-80715-1 Chemotherapy can promote antitumor immunity through cGAS–STING signaling, but tumor-intrinsic interferon responses are often constrained. This study identifies lysosome associated NLRP3 activity as a regulator of STING signaling and explores NLRP3 inhibition as a strategy to enhance chemotherapy responses.",
+   "url": "https://www.nature.com/articles/s41467-026-80715-1",
+   "published": "2026-12-17",
+   "id": "fe282bddd77c",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "8f0ed56514b2": {
+   "doi": "10.1038/s41467-026-80134-2",
+   "title": "Electric field control of anisotropic spin traffic between spin-filtering and magnon-scattering in a layered antiferromagnet",
+   "authors": [
+    "Mohamed Soliman",
+    "Jaime Garrido Aldea",
+    "Davy Borowski",
+    "Dorye L. Esteras",
+    "Neeraj. K. Rajak",
+    "Niels Chapuis",
+    "Abdelkarim Ouerghi",
+    "Arnaud Gloppe",
+    "Jérôme Robert",
+    "Bernard Doudin",
+    "Takashi Taniguchi",
+    "Kenji Watanabe"
+   ],
+   "abstract": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-80134-2 CrSBr, a van der Waals layered antiferromagnet, exhibits positive and negative magnetoresistance that can be modulated by electronic gating. Here, Soliman, Garrido-Aldea and coauthors determine how the combination of electron doping and displacement field determine the positive and negative magnetoresistance properties.",
+   "url": "https://www.nature.com/articles/s41467-026-80134-2",
+   "published": "2026-12-17",
+   "id": "8f0ed56514b2",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "f2b97c08e775": {
+   "doi": "10.1038/s41467-026-81119-x",
+   "title": "TRF2 mediates force-resistant bridging of distal telomeric DNA repeats",
+   "authors": [
+    "Matthew D. Newton",
+    "Thomas E. Catley",
+    "Sylvia Whittle",
+    "Lorenzo Galanti",
+    "Laura Wiggins",
+    "Elizabeth P. Holmes",
+    "Dima Daccache",
+    "Roopesh Anand",
+    "Ellen G. Allwood",
+    "Mark Greensill",
+    "Sandra Segura-Bayona",
+    "Ondrej Belan"
+   ],
+   "abstract": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-81119-x Chromosome ends are capped by telomeres, which the shelterin complex folds into a protective T-loop. Here, the authors show that TRF2 bridges distal telomeric DNA repeats, and that these bridges withstand tens of piconewtons of force, identifying a candidate first step in T-loop formation.",
+   "url": "https://www.nature.com/articles/s41467-026-81119-x",
+   "published": "2026-12-17",
+   "id": "f2b97c08e775",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "c5589715e263": {
+   "doi": "10.1038/s41467-026-81098-z",
+   "title": "Early-life losses under cleaner air scenarios: a multi-stage micro-simulation projection across 48 LMICs",
+   "authors": [
+    "Mingkun Tong",
+    "Xinguang Fan",
+    "Yongjun Zhang",
+    "Guillaume Marois",
+    "Josephine Borghi",
+    "Tao Xue",
+    "Tong Zhu"
+   ],
+   "abstract": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-81098-z A micro-simulation across 48 low- and middle-income countries projects that cutting PM2.5 to the WHO interim target of 10 μg/m3 would have yielded about 3 million more surviving infants in 2020, with the largest gains among the poorest households",
+   "url": "https://www.nature.com/articles/s41467-026-81098-z",
+   "published": "2026-12-17",
+   "id": "c5589715e263",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-17"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-16T21:15:18+00:00",
+   "checked": "2026-12-17T06:10:54+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-16T21:15:23+00:00",
+   "checked": "2026-12-17T06:11:00+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-16T21:15:27+00:00",
-   "new": 3,
+   "checked": "2026-12-17T06:11:07+00:00",
+   "new": 0,
    "seen": 6
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-16T21:15:33+00:00",
+   "checked": "2026-12-17T06:11:13+00:00",
    "new": 0,
-   "seen": 1
+   "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-16T21:15:38+00:00",
-   "new": 1,
+   "checked": "2026-12-17T06:11:21+00:00",
+   "new": 0,
    "seen": 3
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-16T21:15:43+00:00",
+   "checked": "2026-12-17T06:11:28+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-16T21:15:47+00:00",
-   "new": 0,
-   "seen": 2
+   "checked": "2026-12-17T06:11:33+00:00",
+   "new": 1,
+   "seen": 3
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-16T21:15:52+00:00",
-   "new": 1,
-   "seen": 2
+   "checked": "2026-12-17T06:11:39+00:00",
+   "new": 0,
+   "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-16T21:15:57+00:00",
+   "checked": "2026-12-17T06:11:46+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-16T21:16:03+00:00",
+   "checked": "2026-12-17T06:11:51+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-16T21:16:10+00:00",
+   "checked": "2026-12-17T06:11:56+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-16T21:16:17+00:00",
+   "checked": "2026-12-17T06:12:04+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-16T21:16:23+00:00",
+   "checked": "2026-12-17T06:12:10+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-16T21:16:31+00:00",
-   "new": 1,
+   "checked": "2026-12-17T06:12:16+00:00",
+   "new": 0,
    "seen": 29
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-16T21:16:38+00:00",
+   "checked": "2026-12-17T06:12:24+00:00",
    "new": 0,
-   "seen": 86
+   "seen": 85
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-16T21:16:45+00:00",
+   "checked": "2026-12-17T06:12:30+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-16T21:16:50+00:00",
+   "checked": "2026-12-17T06:12:37+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-16T21:16:57+00:00",
-   "new": 1,
-   "seen": 4
+   "checked": "2026-12-17T06:12:44+00:00",
+   "new": 0,
+   "seen": 3
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-16T21:17:04+00:00",
+   "checked": "2026-12-17T06:12:49+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-16T21:17:05+00:00",
-   "new": 36,
+   "checked": "2026-12-17T06:12:51+00:00",
+   "new": 0,
    "seen": 36
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-16T21:17:10+00:00",
-   "new": 1,
+   "checked": "2026-12-17T06:12:54+00:00",
+   "new": 0,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-16T21:17:16+00:00",
+   "checked": "2026-12-17T06:12:59+00:00",
    "new": 0,
    "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-16T21:17:17+00:00",
-   "new": 0,
-   "seen": 3
+   "checked": "2026-12-17T06:13:01+00:00",
+   "new": 3,
+   "seen": 6
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-16T21:17:28+00:00",
-   "new": 1,
+   "checked": "2026-12-17T06:13:15+00:00",
+   "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-16T21:17:29+00:00",
+   "checked": "2026-12-17T06:13:16+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-16T21:17:30+00:00",
-   "new": 32,
+   "checked": "2026-12-17T06:13:17+00:00",
+   "new": 0,
    "seen": 34
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-16T21:17:31+00:00",
+   "checked": "2026-12-17T06:13:17+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-16T21:17:38+00:00",
-   "new": 19,
+   "checked": "2026-12-17T06:13:26+00:00",
+   "new": 0,
    "seen": 60
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-16T21:17:39+00:00",
-   "new": 7,
+   "checked": "2026-12-17T06:13:27+00:00",
+   "new": 4,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-16T21:17:43+00:00",
+   "checked": "2026-12-17T06:13:32+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-16T21:17:48+00:00",
+   "checked": "2026-12-17T06:13:39+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-16T21:17:53+00:00",
-   "new": 3,
+   "checked": "2026-12-17T06:13:45+00:00",
+   "new": 0,
    "seen": 4
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-16T21:18:01+00:00",
-   "new": 3,
+   "checked": "2026-12-17T06:13:51+00:00",
+   "new": 0,
    "seen": 11
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-16T21:18:07+00:00",
+   "checked": "2026-12-17T06:13:57+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-16T21:18:09+00:00",
-   "new": 1,
+   "checked": "2026-12-17T06:13:59+00:00",
+   "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-16T21:18:09+00:00"
+ "updated": "2026-12-17T06:13:59+00:00"
 }
