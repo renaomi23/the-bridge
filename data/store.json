@@ -31453,219 +31453,1273 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-17"
+  },
+  "0d87a73ff090": {
+   "doi": "10.1016/j.jdeveco.2026.103981",
+   "title": "Contract labour and the pass-through of firm productivity shocks to wages: Evidence from India",
+   "authors": [
+    "Lalit Contractor"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.103981",
+   "published": "2026-12-01",
+   "id": "0d87a73ff090",
+   "source": "jde",
+   "group": "econ",
+   "first_seen": "2026-12-17"
+  },
+  "8599c435dd31": {
+   "doi": "10.5089/9798229059954.001",
+   "title": "A Critical Matter",
+   "authors": [
+    "Christopher Evans",
+    "Carlos Morales",
+    "Marika Santoro",
+    "Martin Stuermer"
+   ],
+   "abstract": "The energy transition implies a shift from fossil fuels to a more intense use of critical minerals. Does this make the global economy more or less vulnerable to geopolitical shocks? We introduce fossil fuels and critical minerals, namely cobalt, copper, lithium and nickel, into a non-linear, multi-country New-Keynesian dynamic general equilibrium model with a traditional and a renewable energy sector. We show that markets for critical minerals are more vulnerable to disruptions than those for fossil fuels because global production, consumption, and trade are geographically more concentrated. Global GDP losses are larger when mineral trade is fragmented compared to when we restrict fossil fuel trade in our hypothetical scenario. Relying heavily on the use of critical minerals, the energy transition could make the global economy more vulnerable to trade restrictions.",
+   "url": "https://doi.org/10.5089/9798229059954.001",
+   "published": "2026-12-01",
+   "id": "8599c435dd31",
+   "source": "imfwp",
+   "group": "wp",
+   "first_seen": "2026-12-17"
+  },
+  "4cc7593cfb1c": {
+   "doi": "10.1038/s41586-026-11536-x",
+   "title": "Descriptor-guided coordination engineering for perovskite–CIGS tandems",
+   "authors": [
+    "Zhongyang Zhang",
+    "Peng Sun",
+    "Jun Li",
+    "Hang Shang",
+    "Chongyan Lian",
+    "Tao Li",
+    "Zhenhuang Su",
+    "Fengtao Pei",
+    "Shiju Lin",
+    "Quanhong Han",
+    "Zhanshuo Wang",
+    "Kewei Su"
+   ],
+   "abstract": "Nature, Published online: 17 December 2026; doi:10.1038/s41586-026-11536-x Descriptor-guided coordination engineering for perovskite–CIGS tandems",
+   "url": "https://www.nature.com/articles/s41586-026-11536-x",
+   "published": "2026-12-17",
+   "id": "4cc7593cfb1c",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "bfde8635e6b2": {
+   "doi": "10.1126/science.aem6133",
+   "title": "Rise of the AI zombies",
+   "authors": [
+    "Ned Block"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aem6133?af=R",
+   "published": "2026-12-17",
+   "id": "bfde8635e6b2",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "5868d8e0a8d1": {
+   "doi": "10.1126/science.adx4103",
+   "title": "Non-Landau quasiparticles in strain-tuned Sr2RuO4",
+   "authors": [
+    "A. Hunter",
+    "C. Putzke",
+    "F. B. Kugler",
+    "S. Beck",
+    "E. Cappelli",
+    "F. Margot",
+    "M. Straub",
+    "Y. Alexanian",
+    "J. Teyssier",
+    "A. de la Torre",
+    "K. W. Plumb",
+    "M. D. Watson"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.adx4103?af=R",
+   "published": "2026-12-17",
+   "id": "5868d8e0a8d1",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "2ed62f37a027": {
+   "doi": "10.1126/science.aeb4028",
+   "title": "Repeated evolution of sociality is associated with reduced mutation rates in spiders",
+   "authors": [
+    "Jilong Ma",
+    "Anne Aagaard",
+    "Jesper Bechsgaard",
+    "Anja Ebert",
+    "Peter Sørud Porsborg",
+    "Iva Kovacic",
+    "Sarah Mak",
+    "Joseph Nesme",
+    "M. Thomas P. Gilbert",
+    "Peter Andersen",
+    "Palle Villesen",
+    "Trine Bilde"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeb4028?af=R",
+   "published": "2026-12-17",
+   "id": "2ed62f37a027",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "78132e458342": {
+   "doi": "10.1126/science.aec6639",
+   "title": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites",
+   "authors": [
+    "Yuanhao Li",
+    "Chenyang Nie",
+    "Da Zheng",
+    "Nana Yan",
+    "Xiaohe Wang",
+    "Chao Ma",
+    "Xiaona Liu",
+    "Linlin Hao",
+    "Peng Guo",
+    "Zhongmin Liu"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aec6639?af=R",
+   "published": "2026-12-17",
+   "id": "78132e458342",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "81fd37a0a444": {
+   "doi": "10.1126/science.aec8672",
+   "title": "Eating battery noodles for in-body power",
+   "authors": [
+    "Xinheng Yan",
+    "Peng Zhai",
+    "Sijia Yu",
+    "Chenglong Wang",
+    "Zhen Wang",
+    "Siyuan Wang",
+    "Shuxian Pang",
+    "Zhu He",
+    "Shuzhuang Wang",
+    "Sihui Yu",
+    "Yimeng Wang",
+    "Qin Tang"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aec8672?af=R",
+   "published": "2026-12-17",
+   "id": "81fd37a0a444",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "8c80193c2d35": {
+   "doi": "10.1126/science.aee0783",
+   "title": "Extracellular matrix regulates lineage plasticity in prostate cancer through YAP/TEAD",
+   "authors": [
+    "Teng Han",
+    "Zhen Sun",
+    "Matthew Lange",
+    "Y. Zoe Cho",
+    "Patrick Mcgillivray",
+    "Maren Büttner",
+    "Nathaniel R. Kastan",
+    "Subhiksha Nandakumar",
+    "Huiyong Zhao",
+    "Eralda Salataj",
+    "Sanyukta Oak",
+    "Linda Fong"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aee0783?af=R",
+   "published": "2026-12-17",
+   "id": "8c80193c2d35",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "b0bb22f3fa19": {
+   "doi": "10.1126/science.aee6948",
+   "title": "Tyrosine halogenation converts α-defensins into potent immunomodulators",
+   "authors": [
+    "Alessandro Foti",
+    "Robert Hurwitz",
+    "Kathrin Textoris-Taube",
+    "Miha Milek",
+    "Adam Pickrum",
+    "Ashley Castellaw",
+    "Hee Jin Kim",
+    "Ravishankar Chandrasekaran",
+    "Stefan Becker",
+    "Venus Singh Mithu",
+    "Renate Krueger",
+    "Horst von Bernuth"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aee6948?af=R",
+   "published": "2026-12-17",
+   "id": "b0bb22f3fa19",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "ce625aaedd9a": {
+   "doi": "10.1126/science.aef0738",
+   "title": "mRNAs undergo 5′ nucleotide additions in response to UTP fluctuations",
+   "authors": [
+    "Jianheng Fox Liu",
+    "Luke S. Nicholson",
+    "Xizi Chen",
+    "Huiyong Cheng",
+    "Elias Harold",
+    "Wanjun Li",
+    "Xinxin Wang",
+    "Shino Murakami",
+    "Qiuying Chen",
+    "Michael G. Kharas",
+    "Yanhui Xu",
+    "Samie R. Jaffrey"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aef0738?af=R",
+   "published": "2026-12-17",
+   "id": "ce625aaedd9a",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "38fc2d694acb": {
+   "doi": "10.1126/science.aef6278",
+   "title": "Polyamine dysregulation causes resistance to sodium channel–targeting antiseizure medications",
+   "authors": [
+    "Kunihiko Araki",
+    "Rouhollah Habibey",
+    "Alessia Piergentili",
+    "Simone Albani",
+    "Marion Schneider",
+    "Thoralf Opitz",
+    "Gabor Zsurka",
+    "Lea Adenauer",
+    "Bela Erlinghagen",
+    "Peter J. West",
+    "Daniel S. Galvis-Montes",
+    "Lukas Henning"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aef6278?af=R",
+   "published": "2026-12-17",
+   "id": "38fc2d694acb",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "c87f4d274053": {
+   "doi": "10.1126/science.aeg3072",
+   "title": "Supramolecular plastics from carbon dioxide",
+   "authors": [
+    "Yang Hong",
+    "Ying Feng",
+    "Zhenghong Chen",
+    "Kiyoshi Morishita",
+    "Yunlei Zhang",
+    "Motonobu Kuwayama",
+    "Takuzo Aida"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeg3072?af=R",
+   "published": "2026-12-17",
+   "id": "c87f4d274053",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "83570506fa7d": {
+   "doi": "10.1126/science.aej0732",
+   "title": "RNA-guided type III-E CRISPR-Cas protease activates a pore-forming antiphage defense",
+   "authors": [
+    "Jiancheng An",
+    "Jiayan Zhang",
+    "Kotaro Chihara",
+    "Yukari Isayama",
+    "Satoshi Hiraoka",
+    "Maki Sugaya",
+    "Tomomi Sumida",
+    "Kotaro Kiga",
+    "Kazuki Kato"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aej0732?af=R",
+   "published": "2026-12-17",
+   "id": "83570506fa7d",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "53a38d3d0fa2": {
+   "doi": "10.1126/science.aej8867",
+   "title": "Strongly coupled ultracompressed self-cavity plasmon polaritons at millikelvin temperatures",
+   "authors": [
+    "Luojia Zhang",
+    "Andrew T. Pierce",
+    "Xuepeng Wang",
+    "Simon Reinhardt",
+    "Kenji Watanabe",
+    "Takashi Taniguchi",
+    "Kin Fai Mak",
+    "Jie Shan",
+    "Debanjan Chowdhury",
+    "Valla Fatemi"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aej8867?af=R",
+   "published": "2026-12-17",
+   "id": "53a38d3d0fa2",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "177c1a32d20c": {
+   "doi": "10.1126/science.aek1747",
+   "title": "Phase locking nuclear spins in silicon with spin-orbit coupling",
+   "authors": [
+    "Habitamu Y. Walelign",
+    "Manas Ranjan Sahu",
+    "John M. Nichol"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aek1747?af=R",
+   "published": "2026-12-17",
+   "id": "177c1a32d20c",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "4a5c8b427cb0": {
+   "doi": "10.1126/science.aek3450",
+   "title": "High-specific-power lead-free nonlinear pyroelectric generator",
+   "authors": [
+    "Moiz Khalil",
+    "Gaspard Taxil",
+    "Mathieu Gerard",
+    "Noureddine Bousri",
+    "Fan Ni",
+    "Sakyo Hirose",
+    "Youri Nouchokgwe",
+    "Emmanuel Defay"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aek3450?af=R",
+   "published": "2026-12-17",
+   "id": "4a5c8b427cb0",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "3eec7d62e13f": {
+   "doi": "10.1126/science.adz3871",
+   "title": "Alkylotrophic methanogenesis imparts a heavy carbon isotope signature on subsurface methane",
+   "authors": [
+    "Gilles Colinet",
+    "Gunter Wegener"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.adz3871?af=R",
+   "published": "2026-12-17",
+   "id": "3eec7d62e13f",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "416dce517c3f": {
+   "doi": "10.1126/science.aeg9511",
+   "title": "A stalled 100,000-year-old human expansion wave out of Africa",
+   "authors": [
+    "Jeffrey I. Rose",
+    "Roman Garba",
+    "Lee J. Arnold",
+    "Vitaly I. Usyk",
+    "Dominik Chlachula",
+    "Katarína Adameková",
+    "Osama Samawi",
+    "Rudolf W. Dellmour",
+    "Ali Al Mahrooqi",
+    "Ali Al Mahri",
+    "Jan Kameník",
+    "Nuno Bicho"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeg9511?af=R",
+   "published": "2026-12-17",
+   "id": "416dce517c3f",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "37ee2313738e": {
+   "doi": "10.1126/science.aep0514",
+   "title": "AI’s slippery slope",
+   "authors": [
+    "Jordan Kennedy"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aep0514?af=R",
+   "published": "2026-12-17",
+   "id": "37ee2313738e",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "b8ab82c2f8e7": {
+   "doi": "10.1126/science.aej6174",
+   "title": "A division of labor in immune tolerance to food",
+   "authors": [
+    "Ranit Kedmi"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aej6174?af=R",
+   "published": "2026-12-17",
+   "id": "b8ab82c2f8e7",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "014bf39b799a": {
+   "doi": "10.1126/science.aen4267",
+   "title": "Edible batteries replenish an implant",
+   "authors": [
+    "Zhe Cheng",
+    "Bozhi Tian"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aen4267?af=R",
+   "published": "2026-12-17",
+   "id": "014bf39b799a",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "cfe648dd382b": {
+   "doi": "10.1126/science.aen8009",
+   "title": "Unlocking drug resistance in epilepsy",
+   "authors": [
+    "David C. Henshall"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aen8009?af=R",
+   "published": "2026-12-17",
+   "id": "cfe648dd382b",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "2592814cd01a": {
+   "doi": "10.1126/science.aen4659",
+   "title": "Holding the shape-shifter",
+   "authors": [
+    "Mark A. Rubin"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aen4659?af=R",
+   "published": "2026-12-17",
+   "id": "2592814cd01a",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "4306af93c5f9": {
+   "doi": "10.1126/science.aem9341",
+   "title": "Cutting curators undermines herbaria",
+   "authors": [
+    "Kathleen M. Pryer"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aem9341?af=R",
+   "published": "2026-12-17",
+   "id": "4306af93c5f9",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "9d76f4c427dc": {
+   "doi": "10.1126/science.aen1621",
+   "title": "Integrate water safety into fire response",
+   "authors": [
+    "Yujia Zhai",
+    "Xintu Wang",
+    "Xiaoming Li",
+    "Baoshan Cui",
+    "Joan B. Rose",
+    "Andrew J. Whelton",
+    "Gang Liu"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aen1621?af=R",
+   "published": "2026-12-17",
+   "id": "9d76f4c427dc",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "d982f0feeb29": {
+   "doi": "10.1126/science.aeo8920",
+   "title": "Editor’s Note for the Report “Human De-Etiolated-1 Regulates c-Jun by Assembling a CUL4A Ubiquitin Ligase”",
+   "authors": [
+    "H. Holden Thorp"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeo8920?af=R",
+   "published": "2026-12-17",
+   "id": "d982f0feeb29",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "b5d522ce5182": {
+   "doi": "10.1126/science.ael7441",
+   "title": "Include sleep in global change assessments",
+   "authors": [
+    "Nitya Prakash Mohanty"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.ael7441?af=R",
+   "published": "2026-12-17",
+   "id": "b5d522ce5182",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "a578f57808c2": {
+   "doi": "10.1126/science.aep0959",
+   "title": "Math’s metamorphosis",
+   "authors": [
+    "Tom Howarth"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aep0959?af=R",
+   "published": "2026-12-17",
+   "id": "a578f57808c2",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "9b7ce6353b10": {
+   "doi": "10.1126/science.aep0960",
+   "title": "2026 Runners-up",
+   "authors": [
+    "Jocelyn Kaiser",
+    "Jennie Erin Smith",
+    "Adrian Cho",
+    "Jon Cohen",
+    "Paul Voosen",
+    "Daniel Clery",
+    "Ann Gibbons"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aep0960?af=R",
+   "published": "2026-12-17",
+   "id": "9b7ce6353b10",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "ca58ffb98e27": {
+   "doi": "10.1126/science.aep1007",
+   "title": "Southern Ocean nears shell-dissolving threshold",
+   "authors": [
+    "Paul Voosen"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aep1007?af=R",
+   "published": "2026-12-17",
+   "id": "ca58ffb98e27",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "2f7e634d6a43": {
+   "doi": "10.1126/science.aep1008",
+   "title": "In China, a neuroscientist is on a quest to spot dyslexia early",
+   "authors": [
+    "Richard Stone"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aep1008?af=R",
+   "published": "2026-12-17",
+   "id": "2f7e634d6a43",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "6f9082f41904": {
+   "doi": "10.1126/science.aep1009",
+   "title": "Ancient Peruvians employed clever architecture to brace for El Niño—and capture the floodwaters",
+   "authors": [
+    "Lizzie Wade"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aep1009?af=R",
+   "published": "2026-12-17",
+   "id": "6f9082f41904",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "5d06d1869f68": {
+   "doi": "10.1126/science.aep1010",
+   "title": "Abrupt ‘spikes’ in human aging may be illusory",
+   "authors": [
+    "Sara Reardon"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aep1010?af=R",
+   "published": "2026-12-17",
+   "id": "5d06d1869f68",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "fe6bbba0ef90": {
+   "doi": "10.1126/science.aep1012",
+   "title": "OpenAI Foundation emerges as major biomedical funder",
+   "authors": [
+    "Kai Kupferschmidt"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aep1012?af=R",
+   "published": "2026-12-17",
+   "id": "fe6bbba0ef90",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "0f5727f4a118": {
+   "doi": "10.1126/science.aep1013",
+   "title": "Far-right win could shake up German research",
+   "authors": [
+    "Gretchen Vogel"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aep1013?af=R",
+   "published": "2026-12-17",
+   "id": "0f5727f4a118",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "660d9f4cb731": {
+   "doi": "10.1126/science.aep1011",
+   "title": "AI finds hundreds of papers with purported ‘data’ from random number generators",
+   "authors": [
+    "Adrian Cho"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aep1011?af=R",
+   "published": "2026-12-17",
+   "id": "660d9f4cb731",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "974ea9ef9ad0": {
+   "doi": "10.1126/science.aep0961",
+   "title": "2026 Breakdowns of the year",
+   "authors": [
+    "Kai Kupferschmidt",
+    "Jeffrey Mervis",
+    "Brendan Borrell"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aep0961?af=R",
+   "published": "2026-12-17",
+   "id": "974ea9ef9ad0",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "55451a3915f2": {
+   "doi": "10.1126/science.aen8496",
+   "title": "AI chatbots are surprisingly good at fighting misinformation. Will it last?",
+   "authors": [
+    "Matthew Hornsey"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aen8496?af=R",
+   "published": "2026-12-17",
+   "id": "55451a3915f2",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "f95c50ebfae0": {
+   "doi": "10.1126/science.aeo8932",
+   "title": "Science is more than the answer",
+   "authors": [
+    "H. Holden Thorp"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeo8932?af=R",
+   "published": "2026-12-17",
+   "id": "f95c50ebfae0",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "c6cacb7232d4": {
+   "doi": "10.1126/science.aeh8575",
+   "title": "Protecting patient privacy in clinical foundation models",
+   "authors": [
+    "Sana Tonekaboni",
+    "Lena Stempfle",
+    "Sasha Ronaghi",
+    "Corinna Coupette",
+    "I. Glenn Cohen",
+    "Emily Alsentzer",
+    "Marzyeh Ghassemi"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeh8575?af=R",
+   "published": "2026-12-17",
+   "id": "c6cacb7232d4",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "d7b1592967bb": {
+   "doi": "10.1126/science.aep0512",
+   "title": "In Science Journals",
+   "authors": [
+    "Michael Funk",
+    "Thorsten B. H. Reusch",
+    "Di Jiang",
+    "Jelena Stajic",
+    "Jack Huang",
+    "Sacha Vignieri",
+    "Christiana N. Fogg",
+    "Michael A. Funk",
+    "Mattia Maroso",
+    "Sarah H. Ross",
+    "Priscilla N. Kelly",
+    "Corinne Simonti"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aep0512?af=R",
+   "published": "2026-12-17",
+   "id": "d7b1592967bb",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "f951aa61e6c7": {
+   "doi": "10.1073/pnas.2601066123",
+   "title": "Transcranial ultrasound neuromodulation of a human white matter tract",
+   "authors": [
+    "Dylan Curtin",
+    "Juhi Walinjkar",
+    "Elsa F. Fouragnan",
+    "Joshua J. Hendrikse",
+    "James P. Coxon"
+   ],
+   "abstract": "Noninvasive methods to causally modulate human white matter tracts have proved elusive. In vitro and in vivo studies indicate that myelinated axons are sensitive to mechanical perturbations from ultrasound, providing a mechanistic rationale for targeting white matter tracts with ultrasound neuromodulation. Here, we demonstrate that transcranial ultrasound stimulation (TUS) targeted at the human corticospinal tract (CST) induces site-specific changes in motor neurophysiology. In a within-subject study, 15 healthy adults received 5 Hz repetitive TUS targeted at the left CST at the level of the superior internal capsule. The homologous tract in the opposite hemisphere and the ipsilateral motor cortex were targeted as comparison conditions to confirm site specificity. Left CST TUS increased corticomotor excitability and I-wave facilitation, whereas left motor cortex TUS reduced intracortical inhibition. Supporting analysis using diffusion tractography indicated that the magnitude of these changes depended jointly on ultrasound pressure and white matter microstructure (fractional anisotropy). These findings provide causal evidence that ultrasound can modulate white matter neurophysiology and establish TUS as a tool for noninvasive neuromodulation of white matter tracts in health and disorders of white matter.",
+   "url": "https://doi.org/10.1073/pnas.2601066123",
+   "published": "2026-12-17",
+   "id": "f951aa61e6c7",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "c45dfa88b492": {
+   "doi": "10.1073/pnas.2602683123",
+   "title": "From job postings to workforce information with open tools",
+   "authors": [
+    "Stephen Meisenbacher",
+    "Svetlozar Nestorov",
+    "Peter Norlander"
+   ],
+   "abstract": "To facilitate matches between workers and employers, public employment agencies collect and distribute job postings, and produce standard information about skills requirements in occupations. Public skills information struggles to keep pace with change; proprietary alternatives based on current postings are not easily accessed or evaluated. To enable the production of current, comparable, interpretable skills, and other data from the high-volume feed of job postings from labor exchanges, we build the Job Ad Analysis Toolkit, an open-source suite of efficient natural language processing tools that extract data from text according to standard taxonomies of work. We show that a task-based model of occupational relatedness using data extracted from job postings captures more observed occupational mobility than the established workforce information product. We propose that trustworthy, open tools capable of transforming text into differentiated yet standard workforce data provide essential infrastructure for researchers and institutions.",
+   "url": "https://doi.org/10.1073/pnas.2602683123",
+   "published": "2026-12-17",
+   "id": "c45dfa88b492",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "f8b5f1d52ba4": {
+   "doi": "10.1073/pnas.2612655123",
+   "title": "Proton-coupled electron transfer in the Escherichia coli iron–sulfur cluster regulator IscR",
+   "authors": [
+    "Jessica C. Soares",
+    "Lukas Knauer",
+    "Alberto Collauto",
+    "Maxie M. Roessler",
+    "Volker Schünemann",
+    "Antonio J. Pierik"
+   ],
+   "abstract": "The bacterial protein iron–sulfur cluster regulator (IscR) regulates cellular FeS cluster homeostasis through binding of a labile [2Fe-2S] cluster. This lability is thought to relate to its noncanonical cluster coordination by three cysteine and one histidine residues. Similar coordination has been observed in proteins exhibiting proton-coupled electron transfer (PCET), yet such process has not been considered for IscR and no cluster-containing structure is available. Here, we demonstrate by diethylpyrocarbonate modification and Hyperfine Sub-level Correlation spectroscopy that a histidine ligand coordinates the [2Fe-2S] cluster. A pK ox of 8.1, a pK red of 11.1, and the pH dependence of the redox potentials (E acid = −49 and E alkaline = −220 mV), determined by UV–Visible, circular dichroism, Mössbauer, and electron paramagnetic resonance spectroscopies, provide evidence for PCET in IscR. Our data define an equilibrium among distinct IscR populations (bis–holo, mono–holo, and apo species) that display pronounced differences in physicochemical properties. This species distribution refines the current model of IscR’s function and provides a mechanistic framework linking cluster redox chemistry, protonation state, and transcriptional regulation. Collectively, these results redefine IscR from a binary redox switch to a trifunctional sensor of cellular redox poise and FeS cluster homeostasis. Although the contribution of PCET to its regulatory function in vivo remains to be established, IscR emerges as a fourth [2Fe-2S] PCET system, highlighting the role of histidinyl coordination in metalloprotein function.",
+   "url": "https://doi.org/10.1073/pnas.2612655123",
+   "published": "2026-12-17",
+   "id": "f8b5f1d52ba4",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "59a28909f953": {
+   "doi": "10.1073/pnas.2616309123",
+   "title": "Pericentromeric karyotype remodeling reveals fitness trade-offs of chromosome architecture in fission yeast",
+   "authors": [
+    "Dekun Zhou",
+    "Yuxian Yang",
+    "Songqian Wang",
+    "Shiqi Lin",
+    "Xiaowen Shi",
+    "Yangyang Shao"
+   ],
+   "abstract": "Eukaryotic species often exhibit striking differences in chromosome number and organization, even when genome sizes remain similar. However, the direct contribution of chromosome architecture on cellular fitness remains poorly understood. Here, we generated a series of pericentromeric translocation strains in Schizosaccharomyces pombe using highly efficient Bxb 1-mediated chromosomal arm exchange. Placing exchange junctions within gene-poor pericentromeric regions minimized local transcriptional disruption, creating a controlled system for assessing the consequences of chromosome architecture. Despite extensive karyotype remodeling, these strains maintained near-wild-type vegetative growth, largely normal stress responses and stable genome and transcriptome profiles. Strikingly, all translocation strains consistently outcompeted the parental strain in both rich and minimal media, revealing a competitive advantage associated with altered chromosome architecture. This benefit was accompanied by a reproductive cost: meiosis remained largely intact in matched crosses, but crosses with the parental strain showed reduced fertility, with stronger defects in strains carrying more extensive arm exchanges. Together, our study provides a tractable framework for dissecting how chromosome architecture per se shapes cellular fitness and reproductive compatibility, and highlights chromosome architecture as a potential substrate for evolutionary selection.",
+   "url": "https://doi.org/10.1073/pnas.2616309123",
+   "published": "2026-12-17",
+   "id": "59a28909f953",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "0aa359e947f0": {
+   "doi": "10.1073/pnas.2619849123",
+   "title": "MYC N-terminal acidic clusters regulate selective interactions with chromatin-modifying complexes and are required for oncogenesis",
+   "authors": [
+    "Victor Llombart",
+    "David O’Connor",
+    "Jonas Demeulemeester",
+    "Amandeep Bhamra",
+    "Silvia Surinova",
+    "Adam Turna",
+    "Kent Fung",
+    "Lingyi Wang",
+    "Yang Li",
+    "Tanya Rapoz-D’Silva",
+    "Farah Ahmed",
+    "Henri Niskanen"
+   ],
+   "abstract": "MYC is among the most frequently dysregulated oncoproteins in human cancer, yet its intrinsically disordered transactivation domain has resisted direct therapeutic targeting. Through unbiased site-saturation mutagenesis at single-residue resolution across 7,140 variants, we identify six evolutionarily conserved acidic clusters within the MYC N-terminal intrinsically disordered region that are essential for oncogenic function across multiple cancer models in vitro and in a zebrafish T cell leukemia model in vivo. Simultaneous charge neutralization abolishes MYC-driven transcriptional activation and impairs leukemia initiation, without disrupting MAX binding, protein stability, subcellular localization, or intrinsic DNA recognition. Proximity-labeling proteomics reveals that the acidic cluster architecture is required for association with a subset of chromatin-modifying cofactors, including TRRAP, a shared scaffold of histone acetyltransferase complexes. Genome-wide CUT&Tag reveals substantially reduced chromatin occupancy upon charge neutralization, consistent with a model linking acidic-cluster-dependent cofactor engagement to MYC chromatin association. Pan-cancer codependency analysis across 712 cancer cell lines demonstrates that TRRAP ranks as a top codependent gene with MYC genome-wide, surpassing even the obligate partner MAX. Predictive structural modeling, experimentally validated by targeted mutagenesis, identifies acidic clusters 1 and 5 as the principal MYC–TRRAP interface. Importantly, this requirement persists in the presence of an intact MYC-Box-II (MBII) domain, indicating that the acidic clusters and MBII make distinct, nonredundant cooperative contributions to productive TRRAP engagement. These findings define a discrete interaction surface within a disordered oncoprotein and establish a cooperative mechanism for oncogenic cofactor recruitment with implications for therapeutic targeting.",
+   "url": "https://doi.org/10.1073/pnas.2619849123",
+   "published": "2026-12-17",
+   "id": "0aa359e947f0",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "329dd31044df": {
+   "doi": "10.1073/pnas.2620895123",
+   "title": "Brainstem adenosine increases during respiratory suppression in models of traumatic brain injury, seizures, and status epilepticus",
+   "authors": [
+    "Benton S. Purnell",
+    "Jayant Bhasin",
+    "Elise Schicker",
+    "Anna Schicker",
+    "Rogério Gerbatin",
+    "Mariana Alves",
+    "Koray Ercan",
+    "Fabio C. Tescarollo",
+    "Spencer C. Chen",
+    "Xiaofeng Zhou",
+    "Smita Thakker-Varia",
+    "Janet Alder"
+   ],
+   "abstract": "Breathing and brain function are reciprocally interdependent processes. Consequently, it is not surprising that failure of central respiratory control is a common and often fatal final pathway across otherwise distinct neurological conditions. Exemplifying this, life-threatening respiratory dysfunction is a common feature of traumatic brain injury, status epilepticus, and sudden unexpected death in epilepsy. Together these conditions cause more than a million deaths each year. A wide range of neuropathological states, including brain injury and seizures, affect adenosine signaling and excessive brainstem adenosine suppresses breathing. However, whether traumatic brain injury, status epilepticus, and acute seizures increase brainstem adenosine, and whether these increases coincide with respiratory arrest, is unknown. Here we use extracellular adenosine and intracellular calcium sensors in a dual-sensor fiber photometry approach to demonstrate that three etiologically distinct rodent models of life-threatening neurological dysfunction increase brainstem adenosine signaling during respiratory arrest. In traumatic brain injury, brainstem adenosine and calcium rapidly spiked and remained elevated. During nonfatal status epilepticus, increases in calcium and forebrain adenosine were observed without substantial concomitant increases in brainstem adenosine. This pattern was inverted in status epilepticus-induced mortality, which was preceded by minutes of ramping brainstem adenosine without concomitant increases in calcium or forebrain adenosine. Conversely, in acute seizures, increased brainstem adenosine was observed in both brain areas regardless of mortality outcome. Fatal seizures featured longer increases in brainstem adenosine compared to nonfatal seizures. Our results indicate that respiratory dysfunction coincides with increased brainstem adenosine in a variety of distinct neuropathophysiological states, a potential common mechanism.",
+   "url": "https://doi.org/10.1073/pnas.2620895123",
+   "published": "2026-12-17",
+   "id": "329dd31044df",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "fc818ce7da80": {
+   "doi": "10.1073/pnas.2624221123",
+   "title": "Multilayered control of chromosomal assembly of the meiotic DNA break machinery",
+   "authors": [
+    "Masaru Ito",
+    "Stephen Mwaniki",
+    "Akira Shinohara",
+    "Kunihiro Ohta"
+   ],
+   "abstract": "Meiotic DNA double-strand breaks (DSBs) form in chromatin loops that are thought to be tethered to chromosome axes. How proteins required for DSB formation in vivo (DSB proteins) assemble on meiotic chromosomes to control nonrandom DSB distribution remains unsolved. Here we comprehensively mapped the spatiotemporal distributions of all ten DSB proteins that form three complexes (Spo11-Ski8-Rec102-Rec104 [Spo11-core], Rec114-Mei4-Mer2 [RMM], and Mre11-Rad50-Xrs2 [MRX]) in budding yeast and elucidated their functional dependencies with axial proteins Red1 and Hop1. At local levels, our analysis suggests that their axis-associated assembly involves two distinct pathways, Red1-Hop1-RMM-MRX and Red1-Spo11 core, whereas Spo11-core alone can bind DSB sites. Red1 shows similar distribution to pro-crossover factors and binds DSB sites in a DSB-dependent manner, implicating a coordinated action of Red1 and pro-crossover factors in post-DSB processes. At large scale, all ten DSB proteins and both axial proteins are enriched at DSB-hot domains 20 to 40 kb wide that can range multiple axis-loop units. Further analysis suggests distinct mechanisms of chromosomal assembly of MRX from RMM and Hop1-dependent mechanisms in defining large DSB-hot domains. In mouse spermatocytes, MEI4 and a Hop1 homolog HORMAD1 are enriched at large DSB-hot domains 1 to 3 Mb wide, and their large-scale distributions are distinctly controlled from their local assembly, like budding yeast. Our results elucidate multilayered mechanisms of chromosomal assembly of the DSB machinery in shaping the DSB landscape in yeast and mouse.",
+   "url": "https://doi.org/10.1073/pnas.2624221123",
+   "published": "2026-12-17",
+   "id": "fc818ce7da80",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "35db3ec8e426": {
+   "doi": "10.1073/pnas.2625112123",
+   "title": "Overcoming systematic data biases enables accurate prediction of enzyme k cat fold changes for computational protein design",
+   "authors": [
+    "Yvan Rousset",
+    "Alexander Kroll",
+    "Martin J. Lercher"
+   ],
+   "abstract": "Machine learning is increasingly used to guide protein engineering by predicting how mutations affect desired properties. Recent models for predicting enzyme turnover numbers ( k cat ) report high accuracy, suggesting that mutation effects can be inferred directly from protein sequence. However, these approaches are typically evaluated on heterogeneous datasets of enzyme variants, where closely related sequences and systematic reporting patterns may confound model performance. A central challenge is therefore to determine whether current models truly capture mutation-specific effects or instead exploit statistical regularities in the data. Here we show that much of the reported accuracy in mutant k cat prediction arises from two pervasive biases: variants of the same enzyme occupy a narrow activity range, and mutations within a group often share a common direction of change. Simple baselines that exploit these biases match or exceed the performance of existing models, indicating that high apparent accuracy does not imply mechanistic understanding. To address this limitation, we introduce a bias-aware framework that reformulates prediction as a pairwise fold-change task and evaluates performance on unseen mutant–mutant pairs, thereby isolating mutation-specific signal. A proof-of-principle implementation explains approximately one-third of the variance under these conditions and outperforms existing models on leakage-controlled benchmarks. More broadly, this work establishes a general strategy for evaluating and modeling mutation effects in biochemical datasets, with implications for protein engineering and related fields.",
+   "url": "https://doi.org/10.1073/pnas.2625112123",
+   "published": "2026-12-17",
+   "id": "35db3ec8e426",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "256ffafb20c5": {
+   "doi": "10.1073/pnas.2627749123",
+   "title": "Structural dynamics of the intrinsically disordered linker region of cardiac troponin T",
+   "authors": [
+    "Jasmine Cubuk",
+    "Lina Greenberg",
+    "Akiva E. Greenberg",
+    "Ella I. Mozier",
+    "Artur Meller",
+    "Ryan J. Emenecker",
+    "Melissa D. Stuchell-Brereton",
+    "Alex S. Holehouse",
+    "Andrea Soranno",
+    "Michael J. Greenberg"
+   ],
+   "abstract": "The cardiac troponin complex, composed of troponins I, T, and C, plays a central role in regulating the calcium-dependent interactions between myosin and the thin filament. High-resolution structures of the thin filament revealed critical insights into troponin’s structure–function relationship, but large segments of troponin remain unresolved or poorly resolved, including the troponin T linker region, a hotspot for cardiomyopathy mutations. This linker is predicted to be intrinsically disordered in isolation; however, this has not been experimentally tested, and it is unknown whether the linker remains disordered and dynamic in the thin filament. Critically, disordered regions show different sequence-function behaviors than structured regions, and as such, tools used for interpreting pathogenicity of variants in these regions have limited accuracy. Here, we used single-molecule FRET, molecular dynamics simulations, and functional reconstitution assays to investigate the troponin T linker region. We show that in the context of both isolated troponin and the fully-regulated thin filament, the linker behaves as a dynamic, intrinsically disordered region, explaining several observations about the thin filament. This region undergoes polyampholyte expansion in the presence of high salt and distinct conformational changes during troponin complex assembly. We also demonstrate that the ΔE160 hypertrophic cardiomyopathy mutation in the linker allosterically alters intermolecular interactions between troponin complex subunits and rewires interactions between the linker and the thin filament, contributing to molecular hypercontractility. Taken together, our results highlight the need to move away from a structure-only viewpoint when interpreting variants in troponin’s disordered regions.",
+   "url": "https://doi.org/10.1073/pnas.2627749123",
+   "published": "2026-12-17",
+   "id": "256ffafb20c5",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "13bd302c55e3": {
+   "doi": "10.1073/pnas.2629072123",
+   "title": "Developing stem cell–derived allogeneic T cells through TCR/CAR dual engineering to overcome immune evasion in solid tumor",
+   "authors": [
+    "Yichen Zhu",
+    "Xinyuan Shen",
+    "Annabel S. Zhao",
+    "Yuning Chen",
+    "Siyu Lin",
+    "Nathan Ma",
+    "Catherine Zhang",
+    "Yanxin Tian",
+    "Lovelyn Cave",
+    "Jie Huang",
+    "Thomas Yuen",
+    "Aijun Wang"
+   ],
+   "abstract": "Solid tumors evade adoptive T cell therapies through heterogeneous antigen expression, antigen loss, and impaired human leukocyte antigen (HLA)-dependent recognition. To address these escape mechanisms, we developed an off-the-shelf T cell platform designed to preserve tumor control despite these escape routes. Cord blood hematopoietic stem and progenitor cells (HSPCs) were engineered to coexpress a New York esophageal squamous cell carcinoma 1 (NY-ESO-1)-specific T cell receptor (TCR) and a mesothelin-targeting chimeric antigen receptor (CAR) and then differentiated through a 6-wk feeder-free process into allogeneic TCR/CAR dual-engineered T ( Allo15 MCAR-ESO-T) cells. This approach generated a highly pure, clonally defined cytotoxic product with enhanced effector and natural killer (NK)-like programs. Functional studies demonstrated tumor recognition through three complementary pathways: TCR-mediated detection of HLA-A2/NY-ESO-1, CAR-mediated recognition of mesothelin, and NK receptor-dependent signaling. Across ovarian and lung cancer models with variable antigen profiles, Allo15 MCAR-ESO-T cells efficiently eliminated antigen-diverse tumor populations, limited antigen-escape outgrowth, and showed enhanced infiltration and activation in tumor spheroids. In vivo, Allo15 MCAR-ESO-T cells also achieved durable tumor control and prolonged survival in both dual-antigen-high and dual-antigen-negative models without detectable graft-vs.-host disease. These findings establish stem cell–derived TCR/CAR dual-engineered T cells as a scalable multireceptor platform for overcoming antigen heterogeneity and immune evasion in solid tumors.",
+   "url": "https://doi.org/10.1073/pnas.2629072123",
+   "published": "2026-12-17",
+   "id": "13bd302c55e3",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "a775ffddb814": {
+   "doi": "10.1073/pnas.2629868123",
+   "title": "Clonal microcolonies recruit individual planktonic colonizers using extracellular matrix factors to assemble Vibrio cholerae pellicles",
+   "authors": [
+    "Hasreet K. Gill",
+    "Bonnie L. Bassler"
+   ],
+   "abstract": "Pellicles, expansive bacterial communities that form on liquid surfaces, contain residents that incorporate asynchronously and exist in distinct physiological states. How interactions between cell populations convert segregated founder pellicle microcolonies into a contiguous, macroscale structure is unknown. Using high-resolution timelapse microscopy of Vibrio cholerae pellicle formation, we show that the confluent community forms through the recruitment of individual planktonic cells to regions between founder microcolonies. In addition to Type IV MSHA pili, individual planktonic V. cholerae cells attach to the air–liquid interface using their cell-surface-bound Vibrio polysaccharide (VPS), which binds to the Bap1 and RbmC adhesins secreted by existing pellicle micro-colonies. Planktonic V. cholerae cells readily attach to the interface by VPS–adhesin binding when they exist in the low-cell-density quorum-sensing state because this is the mode that promotes VPS production. Single-molecule FISH of V. cholerae pellicles reveals that regions near pellicle microcolonies, where secreted Bap1 and RbmC adhesin levels are the highest, recruit a larger proportion of VPS-producing planktonic cells than do more distant regions. Thus, existing pellicle microcolony inhabitants in an advanced phase of sessile growth prime the surface for new colonizer cell attachment, driving a spatial pattern of gene expression within the pellicle community.",
+   "url": "https://doi.org/10.1073/pnas.2629868123",
+   "published": "2026-12-17",
+   "id": "a775ffddb814",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "0eb6a712a082": {
+   "doi": "10.1038/s41467-026-80422-x",
+   "title": "Zinc finger protein 469 (ZNF469) deletion attenuates inflammation and fibrosis in mice",
+   "authors": [
+    "Monika Janikova",
+    "Michal Pastorek",
+    "Eva Csizmadia",
+    "Lubica Janovicova",
+    "Ryosuke Ueda",
+    "Liam Geyer",
+    "Cherith Yoder",
+    "Emma Skybova",
+    "Filip Baran",
+    "Shun Fujinuma",
+    "Imad Nasser",
+    "Jonathan Hecht"
+   ],
+   "abstract": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-80422-x Excessive inflammation and collagen production contribute to organ scarring. Here, the authors show that deleting ZNF469 reduces liver and kidney fibrosis in mice, with myeloid cells contributing to its effects on inflammatory cell recruitment and liver scarring.",
+   "url": "https://www.nature.com/articles/s41467-026-80422-x",
+   "published": "2026-12-17",
+   "id": "0eb6a712a082",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "0b08faa6dd68": {
+   "doi": "10.1038/s41467-026-80352-8",
+   "title": "Structural basis for glutaminase-enabled function of Best3 as a Ca 2+ -activated anion channel",
+   "authors": [
+    "Yan Wang",
+    "Alec Kittredge",
+    "Zhen Gong",
+    "Sihua Cheng",
+    "Yu Zhang",
+    "Tingting Yang"
+   ],
+   "abstract": "Nature Communications, Published online: 17 December 2026; doi:10.1038/s41467-026-80352-8 Best3 is a poorly understood ion channel. Here, authors reveal that glutaminase, a mitochondrial enzyme, interacts with and activates Best3, enabling transport of its metabolic product, glutamate. This coupling provides a mechanism linking metabolic activity to membrane signaling.",
+   "url": "https://www.nature.com/articles/s41467-026-80352-8",
+   "published": "2026-12-17",
+   "id": "0b08faa6dd68",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "f55f409a1dea": {
+   "doi": "10.1287/mnsc.2022.02063",
+   "title": "Jumping to Conclusions: The Myopic Feedback Effect of Credit Score Reminders",
+   "authors": [
+    "Anat Bracha"
+   ],
+   "abstract": "This study experimentally examines the effect of text message reminders on credit scores of low-to-moderate-income individuals in the United States. The results are heterogeneous: Reminders significantly increase credit scores for initially low-score individuals—mainly through reduction of debt—but decrease credit scores for high-score individuals because of more accounts in collection. We explain this result by proposing that reminders create a “myopic feedback” effect; that is, individuals jump to conclusions, interpreting reminders as feedback when there is none. This leads low-score individuals to try harder and high-score individuals to relax financially, resulting in unintended consequences. We provide evidence for the myopic feedback effect, which is a new mechanism to consider that highlights the potential limits of reminders. This paper was accepted by Yan Chen, behavioral economics and decision analysis. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2022.02063 .",
+   "url": "https://doi.org/10.1287/mnsc.2022.02063",
+   "published": "2026-12-17",
+   "id": "f55f409a1dea",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-17"
+  },
+  "16cea2bf58ae": {
+   "doi": "10.1287/mnsc.2024.08865",
+   "title": "Dynamic Resource Allocation with Recovering Rewards Under Nonstationary Arrivals",
+   "authors": [
+    "Mika Sumida"
+   ],
+   "abstract": "In many resource allocation settings, the value derived from resources depends on their usage history, with resources that have sufficient recovery or idle periods between allocations often providing greater utility or reward. This paper studies a resource allocation problem in which resource rewards recover over time following each use. Motivated by settings such as content recommendation, service platforms, and renewable energy management, we consider a dynamic matching problem with nonstationary arrivals, where customer types and matching preferences vary over time. Each arriving customer must be immediately and irrevocably matched to a resource or lost. The reward from matching a resource is nondecreasing in the time since its previous use. The goal is to maximize the expected reward collected from all arrivals over a finite time horizon. Computing the optimal policy for this problem is computationally intractable as the number of resources grows. While the greedy policy achieves at least [Formula: see text] of the optimal total expected revenue for subadditive reward functions, it performs arbitrarily poorly for general nondecreasing reward functions. To address this, we propose an approximate policy based on a novel value function approximation that achieves a [Formula: see text] performance guarantee for arbitrary nondecreasing reward functions. Our approximation leverages resource-specific dynamic programs that incorporate each resource’s recovery level as a state. For the more general setting where rewards depend on both the matched resource and customer type, we design a heuristic and show that the same [Formula: see text] guarantee holds in special cases. This paper was accepted by Srikanth Jagabathula, market design, platform, and demand analytics. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.08865 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.08865",
+   "published": "2026-12-17",
+   "id": "16cea2bf58ae",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-17"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-17T15:13:48+00:00",
+   "checked": "2026-12-17T20:38:56+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-17T15:13:59+00:00",
+   "checked": "2026-12-17T20:39:00+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-17T15:14:11+00:00",
+   "checked": "2026-12-17T20:39:04+00:00",
    "new": 0,
    "seen": 6
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-17T15:14:22+00:00",
+   "checked": "2026-12-17T20:39:08+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-17T15:14:30+00:00",
+   "checked": "2026-12-17T20:39:12+00:00",
    "new": 0,
    "seen": 3
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-17T15:14:40+00:00",
+   "checked": "2026-12-17T20:39:16+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-17T15:14:59+00:00",
+   "checked": "2026-12-17T20:39:20+00:00",
    "new": 0,
    "seen": 3
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-17T15:15:10+00:00",
+   "checked": "2026-12-17T20:39:24+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-17T15:15:23+00:00",
+   "checked": "2026-12-17T20:39:28+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-17T15:15:37+00:00",
+   "checked": "2026-12-17T20:39:32+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-17T15:15:45+00:00",
+   "checked": "2026-12-17T20:39:36+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-17T15:15:56+00:00",
+   "checked": "2026-12-17T20:39:40+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-17T15:16:06+00:00",
+   "checked": "2026-12-17T20:39:44+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-17T15:16:18+00:00",
+   "checked": "2026-12-17T20:39:48+00:00",
    "new": 0,
    "seen": 29
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-17T15:16:30+00:00",
-   "new": 0,
-   "seen": 85
+   "checked": "2026-12-17T20:39:52+00:00",
+   "new": 1,
+   "seen": 86
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-17T15:16:41+00:00",
+   "checked": "2026-12-17T20:39:56+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-17T15:16:52+00:00",
+   "checked": "2026-12-17T20:40:00+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-17T15:17:02+00:00",
+   "checked": "2026-12-17T20:40:06+00:00",
    "new": 0,
    "seen": 4
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-17T15:17:15+00:00",
+   "checked": "2026-12-17T20:40:10+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-17T15:17:16+00:00",
+   "checked": "2026-12-17T20:40:11+00:00",
    "new": 0,
    "seen": 36
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-17T15:17:17+00:00",
-   "new": 2,
+   "checked": "2026-12-17T20:40:12+00:00",
+   "new": 0,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-17T15:17:30+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-17T20:40:15+00:00",
+   "new": 1,
+   "seen": 1
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-17T15:17:31+00:00",
+   "checked": "2026-12-17T20:40:17+00:00",
    "new": 0,
    "seen": 6
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-17T15:17:32+00:00",
-   "new": 2,
+   "checked": "2026-12-17T20:40:17+00:00",
+   "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-17T15:17:34+00:00",
-   "new": 1,
+   "checked": "2026-12-17T20:40:18+00:00",
+   "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-17T15:17:35+00:00",
-   "new": 0,
-   "seen": 34
+   "checked": "2026-12-17T20:40:18+00:00",
+   "new": 1,
+   "seen": 33
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-17T15:17:35+00:00",
-   "new": 0,
+   "checked": "2026-12-17T20:40:19+00:00",
+   "new": 39,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-17T15:17:48+00:00",
-   "new": 0,
-   "seen": 60
+   "checked": "2026-12-17T20:40:22+00:00",
+   "new": 11,
+   "seen": 71
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-17T15:17:49+00:00",
-   "new": 7,
+   "checked": "2026-12-17T20:40:24+00:00",
+   "new": 2,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-17T15:17:58+00:00",
+   "checked": "2026-12-17T20:40:27+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-17T15:18:07+00:00",
+   "checked": "2026-12-17T20:40:30+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-17T15:18:24+00:00",
+   "checked": "2026-12-17T20:40:34+00:00",
    "new": 0,
-   "seen": 4
+   "seen": 5
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-17T15:18:36+00:00",
-   "new": 0,
-   "seen": 11
+   "checked": "2026-12-17T20:40:38+00:00",
+   "new": 2,
+   "seen": 13
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-17T15:18:45+00:00",
+   "checked": "2026-12-17T20:40:42+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-17T15:18:46+00:00",
+   "checked": "2026-12-17T20:40:43+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-17T15:18:47+00:00"
+ "updated": "2026-12-17T20:40:43+00:00"
 }
