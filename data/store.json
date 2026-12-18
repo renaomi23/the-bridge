@@ -33152,219 +33152,627 @@
    "source": "quanta",
    "group": "comm",
    "first_seen": "2026-12-18"
+  },
+  "fd3b3d02718d": {
+   "doi": "10.1016/j.jdeveco.2026.103988",
+   "title": "Economic inclusion, gender gaps, and intra-household outcomes: Experimental evidence from Afghanistan",
+   "authors": [
+    "Guadalupe Bedoya",
+    "Aidan Coville",
+    "Johannes Haushofer",
+    "Mohammad Isaqzadeh",
+    "Jeremy Shapiro"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.103988",
+   "published": "2026-12-01",
+   "id": "fd3b3d02718d",
+   "source": "jde",
+   "group": "econ",
+   "first_seen": "2026-12-18"
+  },
+  "bfde09450c2d": {
+   "doi": "",
+   "title": "DP22302 Search Advertising and the Cold-Start Problem",
+   "authors": [
+    "Maarten Janssen",
+    "Thomas Jungbauer",
+    "Cole Williams"
+   ],
+   "abstract": "New firms struggle to gain consumer exposure because intermediaries lack information about their products and may favor established alternatives. This paper shows how search advertising addresses this cold-start problem in the digital age. Selling prominent positions through auctions lets entrants signal private information, while online platforms’ vast consumer data allows them to sell prominence for particular audiences. Promising new products gain sales, facilitating the commercialization of innovation, while weak products lose exposure. Relative to optimal experimentation, search advertising raises consumer surplus, total surplus, and platform profit, although firms earn less on average. Strong entrants can nevertheless earn higher profits.",
+   "url": "https://cepr.org/publications/dp22302",
+   "published": "2026-12-18",
+   "id": "bfde09450c2d",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-18"
+  },
+  "643b5d29ae44": {
+   "doi": "10.5089/9798229067126.001",
+   "title": "Interpretable Machine Learning for Macroeconomics and Finance",
+   "authors": [
+    "Lamya Kejji",
+    "Gunnar König",
+    "Iyke Maduako",
+    "Yunhui Zhao"
+   ],
+   "abstract": "Methodological advances and improved data availability enable machine learning (ML) to enhance forecasting and analysis in macroeconomics and finance. However, real-world adoption of ML models remains constrained by concerns over their transparency and interpretability. This paper examines the applicability of some frequently used interpretable machine learning (IML) methods. Our results suggest that standard IML implementations are often ill-equipped to handle common challenges of macroeconomic and financial data, such as high correlations. Specifically, we use controlled simulations with a known “ground truth” to show how commonly used IML methods fall into an extrapolation trap, a dilution trap, and a small-sample trap, and we test practical remedies, notably the leave-one-group-out (LOGO) method. We then combine the LOGO with Bayesian Neural Network (BNN) in real-data nowcasting applications. Overall, we show that IML, when appropriately implemented, can guide variable selection, quantify feature importance, and explain nowcast and forecast revisions. We also share practical lessons on implementation, including why correlation should generally be addressed first.",
+   "url": "https://doi.org/10.5089/9798229067126.001",
+   "published": "2026-12-01",
+   "id": "643b5d29ae44",
+   "source": "imfwp",
+   "group": "wp",
+   "first_seen": "2026-12-18"
+  },
+  "5cb4f307a48c": {
+   "doi": "10.5089/9798229069267.001",
+   "title": "Firm Sourcing After a Border Closure",
+   "authors": [
+    "Andrew Bernard",
+    "Arnaud Dyèvre",
+    "John Spray"
+   ],
+   "abstract": "The 2019–2022 Rwanda–Uganda border closure cut off a major sourcing origin for Rwandan importers. Using linked customs and VAT records, we find surviving exposed Rwandan firms show fast substitution toward Tanzania. For a fully exposed firm, one that sourced all its 2013–15 imports from Uganda, the probability of importing from Tanzania almost doubles. Almost half of the firms importing from Tanzania after the border closure had no recorded Tanzanian imports in 2016-18. Product-level records show the limits of this adjustment. Only one disrupted firm–product pair in ten is re-sourced within a year, so import baskets are reallocated rather than restored. There is a large increase in firm exit following the closure, the exit hazard for a fully exposed firm rises more than 50%.",
+   "url": "https://doi.org/10.5089/9798229069267.001",
+   "published": "2026-12-01",
+   "id": "5cb4f307a48c",
+   "source": "imfwp",
+   "group": "wp",
+   "first_seen": "2026-12-18"
+  },
+  "e63d1c057f91": {
+   "doi": "10.5089/wpiea2026268-s001.001",
+   "title": "Firm Sourcing After a Border Closure",
+   "authors": [
+    "Andrew Bernard",
+    "Arnaud Dyèvre",
+    "John Spray"
+   ],
+   "abstract": "The 2019–2022 Rwanda–Uganda border closure cut off a major sourcing origin for Rwandan importers. Using linked customs and VAT records, we find surviving exposed Rwandan firms show fast substitution toward Tanzania. For a fully exposed firm, one that sourced all its 2013–15 imports from Uganda, the probability of importing from Tanzania almost doubles. Almost half of the firms importing from Tanzania after the border closure had no recorded Tanzanian imports in 2016-18. Product-level records show the limits of this adjustment. Only one disrupted firm–product pair in ten is re-sourced within a year, so import baskets are reallocated rather than restored. There is a large increase in firm exit following the closure, the exit hazard for a fully exposed firm rises more than 50%.",
+   "url": "https://doi.org/10.5089/wpiea2026268-s001.001",
+   "published": "2026-12-01",
+   "id": "e63d1c057f91",
+   "source": "imfwp",
+   "group": "wp",
+   "first_seen": "2026-12-18"
+  },
+  "2f42a7dbc70e": {
+   "doi": "10.5089/9798229070843.001",
+   "title": "Powering AI",
+   "authors": [
+    "Filippo Maria D'Arcangelo",
+    "Micol Galante"
+   ],
+   "abstract": "Artificial intelligence is driving a new wave of data-center investment in Europe, with facilities becoming larger and more electricity demanding. This paper studies how these changes are reshaping the economic geography of data centers and, in particular, whether energy conditions are becoming more important for location decisions. We combine country-level evidence on the determinants of data-center investment with an investment-level conditional-logit analysis that compares alternative host countries for individual projects. Established market advantages, including technology demand and existing data-center activity, remain important. But energy and grid conditions have become more closely associated with investment in recent years, especially through grid-access conditions. At the investment level, electricity prices have become less important for the average data center project, but they remain consequential for firms that typically build facilities with higher power capacity and for large projects with substantial power requirements, including those associated with AI. The results suggest that as AI workloads require more power, Europe’s digital-infrastructure expansion will depend increasingly on the availability, cost, and location of electricity and grid capacity.",
+   "url": "https://doi.org/10.5089/9798229070843.001",
+   "published": "2026-12-01",
+   "id": "2f42a7dbc70e",
+   "source": "imfwp",
+   "group": "wp",
+   "first_seen": "2026-12-18"
+  },
+  "b1287f574042": {
+   "doi": "10.5089/9798229064125.001",
+   "title": "Pricing Artificial Intelligence",
+   "authors": [
+    "Burcu Hacibedel",
+    "Tara Iyer"
+   ],
+   "abstract": "The rapid rise in AI-related stock prices has sparked debate over whether markets are pricing improvements in expected fundamentals or responding to a technology narrative. The release of ChatGPT in November 2022 provides a natural setting to study this question. Conceptually, a hype-driven repricing should generate abnormal returns, herding and widening valuations without subsequent earnings validation, while a fundamentals-driven repricing should be accompanied by improvements in earnings expectations or realized earnings. We therefore employ a two-part empirical framework: event-study and difference-in-differences estimates test for abnormal AI-related returns, while valuation diagnostics and earnings regressions assess whether those price gains are supported by fundamentals. We find that U.S. AI-exposed firms earn large and persistent abnormal returns and exhibit a marked upward valuation shift around ChatGPT’s release, with subsequent earnings evidence partly validating the repricing. By contrast, the European response is positive but more muted and less closely linked to near-term earnings. Overall, the evidence is consistent with a technology-narrative shock that accelerated the repricing of expected future profitability, with a meaningful fundamentals component in the United States.",
+   "url": "https://doi.org/10.5089/9798229064125.001",
+   "published": "2026-12-01",
+   "id": "b1287f574042",
+   "source": "imfwp",
+   "group": "wp",
+   "first_seen": "2026-12-18"
+  },
+  "3648801ee0d5": {
+   "doi": "10.5089/9798229070423.001",
+   "title": "AI-Driven Insights into Bank Credit Conditions",
+   "authors": [
+    "Sankhya Basu",
+    "Li Lin"
+   ],
+   "abstract": "We develop novel text-based measures of U.S. bank lending standards and sentiment using earnings call transcripts and advanced natural language processing techniques, including the Generative Pretrained Transformer (GPT) model. At the aggregate level, our lending standards indicators are strongly correlated with the Federal Reserve’s Senior Loan Officer Opinion Survey (SLOOS) and contain information on credit supply conditions. Notably, the GPT-based indicator contains incremental information on macroeconomic dynamics beyond that captured by the SLOOS. A key advantage of our approach is providing publicly available, bank-level measures of credit conditions, as bank-level SLOOS responses remain confidential and accessible only to official-sector users. The granularity of the data allows us to uncover important heterogeneity across banks. In addition, it provides official-sector users with a convenient way to monitor credit conditions among many small banks not covered by the SLOOS. Finally, we construct a lending sentiment indicator that predicts future loan growth at the bank level. Our findings highlight the value of textual analysis in monitoring credit conditions and forecasting macro-financial outcomes.",
+   "url": "https://doi.org/10.5089/9798229070423.001",
+   "published": "2026-12-01",
+   "id": "3648801ee0d5",
+   "source": "imfwp",
+   "group": "wp",
+   "first_seen": "2026-12-18"
+  },
+  "f7db211f16c2": {
+   "doi": "10.1038/s41586-026-11216-w",
+   "title": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+   "authors": [
+    "Olga Martins de Brito",
+    "Luca Scorrano"
+   ],
+   "abstract": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11216-w Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+   "url": "https://www.nature.com/articles/s41586-026-11216-w",
+   "published": "2026-12-18",
+   "id": "f7db211f16c2",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "29bb17fdd639": {
+   "doi": "10.1038/s41586-026-11410-w",
+   "title": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+   "authors": [
+    "Zexu Li",
+    "Wenxuan Wang",
+    "Fajie Wang",
+    "Zaizhe Zhang",
+    "Qiu Yang",
+    "Kenji Watanabe",
+    "Takashi Taniguchi",
+    "X. C. Xie",
+    "Jie Wang",
+    "Kaihui Liu",
+    "Zhida Song",
+    "Xiaobo Lu"
+   ],
+   "abstract": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11410-w Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+   "url": "https://www.nature.com/articles/s41586-026-11410-w",
+   "published": "2026-12-18",
+   "id": "29bb17fdd639",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "4fdece8c724b": {
+   "doi": "10.1073/pnas.2535282123",
+   "title": "Limits of learning node classes with message passing in graph neural networks",
+   "authors": [
+    "Jonathan Rubin",
+    "Sahil Loomba",
+    "Nick S. Jones"
+   ],
+   "abstract": "Message passing neural networks (MPNNs) are powerful models for node classification but suffer from performance limitations under heterophily (low same-class connectivity) and structural bottlenecks in the graph. We provide a unifying statistical framework exposing the relationship between heterophily and bottlenecks through the signal-to-noise ratio (SNR) of MPNN representations. The SNR decomposes model performance into feature-dependent parameters and feature-independent sensitivities. We prove that the sensitivity to class-wise signals is bounded by higher-order homophily—a generalization of classical homophily to multi-hop neighborhoods—and show that low higher-order homophily manifests locally as the interaction between structural bottlenecks and class labels (class-bottlenecks). Through analysis of graph ensembles, we provide a further quantitative decomposition of bottlenecking into underreaching (lack of depth implying signals cannot arrive) and oversquashing (lack of breadth implying signals arriving on fewer paths) with closed-form expressions. We prove that optimal graph structures for maximizing higher-order homophily are disjoint unions of single-class and two-class-bipartite clusters. This yields Block Resampling from Inference-Derived Graph Ensembles, a graph ensemble-based rewiring algorithm that achieves near-perfect classification accuracy across all homophily regimes on synthetic benchmarks and significant improvements on real-world benchmarks, by eliminating the “mid-homophily pitfall” where MPNNs typically struggle, surpassing current standard rewiring techniques from the literature. Our framework, whose code we make available for public use, provides both diagnostic tools for assessing MPNN performance, and simple yet effective methods for enhancing performance through principled graph modification.",
+   "url": "https://doi.org/10.1073/pnas.2535282123",
+   "published": "2026-12-18",
+   "id": "4fdece8c724b",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "a4ff693db767": {
+   "doi": "10.1073/pnas.2602665123",
+   "title": "Single-stranded and noncanonical DNA formation in human and other ape cells with telomere-to-telomere genomes",
+   "authors": [
+    "Jacob P. Sieg",
+    "Huiqing Zeng",
+    "Hana Pálová",
+    "Linnéa Smeds",
+    "Saswat K. Mohanty",
+    "Angelika Lahnsteiner",
+    "Francesca Chiaromonte",
+    "Kateryna D. Makova"
+   ],
+   "abstract": "Noncanonical (non-B) DNA secondary structures, such as G-quadruplexes, Z-DNA, cruciforms, and triplex DNA, are mutation hotspots and genome regulators that contribute to evolution and disease. Yet they remain undercharacterized in live cells. Here, we exploited the fact that many non-B DNA structures form single-stranded DNA (ssDNA). Using permanganate/S1 footprinting across 15 cell lines, we generated and analyzed ssDNA profiles for human and six nonhuman ape telomere-to-telomere (T2T) genomes. Our analyses revealed three major findings. First, Hidden Markov Models applied to our multispecies ssDNA data demonstrated that approximately 11% of ape genomes exist in a state with a high ssDNA level that is conserved across species. These conserved ssDNA loci correspond to genomic domains with specific functions—e.g., replication, transcription, and recombination—each enriched in distinct non-B DNA types. This finding implicates non-B DNA conformations in the regulation of these fundamental genomic processes. Second, in human embryonic and cancer cells, ssDNA was decreased at promoters and enhancers but increased at transposable elements, indicating altered structural regulation during development and cancer. Third, elevated ssDNA levels were found at satellite arrays (ribosomal DNA, centromeres, HSat3, and multiple species-specific satellites), which vary widely among species and were unresolved prior to T2T assemblies. ssDNA was enriched at many satellite arrays, and we confirmed non-B DNA formation using orthogonal biophysical methods for select arrays. Thus, non-B DNA can contribute to satellite expansion and function. Taken together, our ssDNA analyses across ape T2T genomes uncovered conserved and species-specific DNA structural dynamics central to genome regulation.",
+   "url": "https://doi.org/10.1073/pnas.2602665123",
+   "published": "2026-12-18",
+   "id": "a4ff693db767",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "b872a216f8b6": {
+   "doi": "10.1073/pnas.2610617123",
+   "title": "Rock diversity drives river network reorganization with implications for biotic diversification in continent interiors",
+   "authors": [
+    "Pedro Val",
+    "Daniel Peifer",
+    "Camila C. Ribas"
+   ],
+   "abstract": "River captures and drainage divide migration are dynamic processes of river basin reorganization widely observed in tectonically quiescent continental interiors. Because the frequency and magnitude of river-capture events may influence hydrographic connectivity through time, they have important implications for landscape evolution and continental biogeography. Despite these broad implications, a mechanism capable of sustaining repeated drainage reorganization in tectonically quiescent settings has remained elusive. Using numerical models, we show that the exhumation of resistant rocks can trigger widespread drainage divide motion and precondition landscapes to river capture, including in areas far upstream of the lithologic contrast. This modeled mechanism suggests that recurrent drainage reorganizations can be sustained under persistent lithologic and/or effective-erodibility contrasts. Selected landscapes in South and North America display topographic patterns and model-derived relationships consistent with these predictions. Together, the results reveal how lithologic heterogeneity can sustain recurrent river network reorganization through geologic time and provide spatial and temporal predictions for testing its contribution to continental biogeography.",
+   "url": "https://doi.org/10.1073/pnas.2610617123",
+   "published": "2026-12-18",
+   "id": "b872a216f8b6",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "5c34e530168f": {
+   "doi": "10.1073/pnas.2627320123",
+   "title": "Bcl11a preserves DN2 thymocyte competitive fitness to prevent thymus autonomy and T-ALL",
+   "authors": [
+    "Kairui Li",
+    "Jie Zheng",
+    "Liangjie Wang",
+    "Xinya Zou",
+    "Haiyun Wang",
+    "Bing Xu",
+    "Jie Zha",
+    "Yong Yu"
+   ],
+   "abstract": "T cell acute lymphoblastic leukemia (T-ALL) arises when thymic checkpoints fail, but the molecular regulators guarding these barriers are unknown. Here, we show that Vav1-Cre -mediated pan-hematopoietic deletion of Bcl11a induces a rapidly fatal, transplantable T-ALL whose Notch1 mutations recapitulate those of human T-ALL. In bone marrow chimeras, Bcl11a -deficient progenitors fail to replace resident thymocytes, and the resulting thymus autonomy drives host-origin, non-cell-autonomous T-ALL. Mechanistically, Bcl11a maintains DN2 progenitor identity and restrains premature differentiation at the DN2-to-DN3 transition and, together with Runx1, calibrates the timing of commitment to the DN3 stage, thereby sustaining DN2 competitive fitness and preventing thymus autonomy. Using a newly generated Scin-Cre driver, we confirm a DN2-intrinsic requirement for Bcl11a, and mosaic overexpression reveals that heterogeneous Bcl11a levels govern both intrinsic fitness and non-cell-autonomous differentiation of neighboring cells. Our findings unveil a transcription factor–mediated cell-competition circuit that protects the thymus from malignant transformation, offering a robust preclinical model for mechanistic and therapeutic studies.",
+   "url": "https://doi.org/10.1073/pnas.2627320123",
+   "published": "2026-12-18",
+   "id": "5c34e530168f",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "859db70bf009": {
+   "doi": "10.1073/pnas.2632265123",
+   "title": "SpaceExpress enables differential spatial transcriptomics with natural coordinate systems",
+   "authors": [
+    "Yeojin Kim",
+    "Abhishek Ojha",
+    "Alex Schrader",
+    "Juyeon Lee",
+    "Zijun Wu",
+    "Ian M. Traniello",
+    "Saumya Jain",
+    "Gene E. Robinson",
+    "Hee Sun Han",
+    "Sihai D. Zhao",
+    "Saurabh Sinha"
+   ],
+   "abstract": "Spatial transcriptomics (ST) technologies have enabled new explorations into the spatial organization of tissues and their functional implications. However, one of the most fundamental analyses—comparative analysis of spatial gene expression across phenotypes—remains a formidable challenge. We introduce SpaceExpress, a statistical tool for detecting phenotype-associated changes in spatial expression patterns. SpaceExpress employs a neural network to embed multiple ST samples in a common latent space, enabling robust cross-sample comparisons despite structural and technical variations. It then uses spline regression to test differential spatial expression of genes between conditions with rigorous false discovery control and handling of multiple replicates per condition. It includes visualization tools to help interpret spatial pattern differences, identifying specific regions of the tissue where expression patterns diverge. We demonstrate the tool’s effectiveness on synthetic and real ST datasets, revealing mechanistic insights into behavior- and development-related neurogenomic changes in honey bees and mice. Our work extends the highly influential paradigm of differential gene expression analysis to spatial omics.",
+   "url": "https://doi.org/10.1073/pnas.2632265123",
+   "published": "2026-12-18",
+   "id": "859db70bf009",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "d93a7721adf0": {
+   "doi": "10.1073/pnas.2529370123",
+   "title": "The spatial shock of the great wealth transfer: A social science agenda",
+   "authors": [
+    "Tom Kemeny",
+    "Dylan S. Connor",
+    "Michael Storper"
+   ],
+   "abstract": "Baby Boomers, a large generation that came of age in postwar prosperity and held homes and financial assets through decades of rising prices, are poised to pass on up to $124 trillion to their heirs. That wealth was built disproportionately in a small set of prosperous metropolitan areas, where high-paying industries concentrated and housing appreciated. The transfer will therefore be a spatial shock. Where heirs settle, whom they partner with, and where they deploy inherited assets could either disperse capital across regions or entrench existing geographic divides. Current research, however, lacks the spatial demographic perspective required to anticipate these trajectories. We propose four priority research areas: tracing the mechanisms of geographic wealth concentration; tracking intergenerational transmission across space and family structures; evaluating community-level consequences for fiscal capacity and economic opportunity; and building the integrated data infrastructure required to study these dynamics. Carrying out this research would transform our understanding of spatial-economic inequality and provide the empirical foundation required for regional and fiscal policymaking.",
+   "url": "https://doi.org/10.1073/pnas.2529370123",
+   "published": "2026-12-18",
+   "id": "d93a7721adf0",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "46c764b99af4": {
+   "doi": "10.1073/pnas.2625521123",
+   "title": "Identification and mechanistic analysis of 2’-fluoro-arabinosyl-pyrimidine nucleosides as effective inhibitors of MPXV",
+   "authors": [
+    "Ye Li",
+    "Na Wang",
+    "Fabao Zhao",
+    "Guoyi Wu",
+    "Lanlan Jing",
+    "Wenbo Zhang",
+    "Zhenzhen Zhou",
+    "Steven De Jonghe",
+    "Yanyang Qin",
+    "Li Chai",
+    "Mutian Jia",
+    "Yang Yang"
+   ],
+   "abstract": "Our study identified 2’-fluoro-5-methyl-beta-D-arabinofuranosyluracil (compound 2a) as a potent inhibitor of monkeypox virus (MPXV) replication, exhibiting an EC 50 of 0.42 µM and no significant cytotoxicity (CC 50 ≥ 100 µM). Mechanistic studies demonstrated that the phosphorylated form of 2a (2a-TP) competes with deoxynucleoside triphosphates (dNTPs) for incorporation into viral DNA, effectively inhibiting viral DNA synthesis. Cryoelectron microscopy analysis of the MPXV DNA polymerase complex with 2a-TP provided a structural basis for its inhibitory mechanism, highlighting its specificity as an antiviral agent. Notably, 2a demonstrated broad-spectrum activity against orthopoxviruses and exhibited robust efficacy in postexposure MPXV-infected mouse models, including under a delayed-treatment regimen initiated at 3 days postinfection, leading to improved survival, reduced pulmonary viral loads, and alleviated lung pathology. Additionally, the lipophilic prodrug 4f of 2a displayed a favorable and distinct resistance profile against drug-resistant strains of vaccinia virus. Taken together, the robust in vivo efficacy of 2a, along with its favorable pharmacokinetic properties and acceptable safety profile, supports its further development as a therapeutic candidate against MPXV and potentially other orthopoxviruses.",
+   "url": "https://doi.org/10.1073/pnas.2625521123",
+   "published": "2026-12-18",
+   "id": "46c764b99af4",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "7e5c26cc99ae": {
+   "doi": "10.1073/pnas.2638367123",
+   "title": "Whose self-schema? Distinguishing self-models from learned models of human self-report in AI",
+   "authors": [
+    "Carlos Acuña"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2638367123",
+   "published": "2026-12-18",
+   "id": "7e5c26cc99ae",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "8166b473542e": {
+   "doi": "10.1073/pnas.2641780123",
+   "title": "Editor’s Note for Liao et al., Nf2 orchestrates β-arrestin2-biased PTH1R signaling to couple bone mass with skeletal integrity",
+   "authors": [
+    "May R. Berenbaum"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2641780123",
+   "published": "2026-12-18",
+   "id": "8166b473542e",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "94bfb4506997": {
+   "doi": "10.1073/pnas.2536104124",
+   "title": "Rooting the deep divergence of land plants",
+   "authors": [
+    "Hengchi Chen",
+    "Jan de Vries"
+   ],
+   "abstract": "Unraveling the deep phylogenetic structure of embryophytes is essential for understanding their evolutionary success on land. However, pronounced phylogenetic dispute remains: While a majority of recent phylogenomic studies have recovered the monophyly of extant bryophytes in the presence of algal outgroups, the paraphyly of extant bryophytes has been shown to be the most supported scenario when using outgroup-free rooting methods. Here, we assembled a large-scale genome dataset encompassing 243 embryophyte species and 12 representative algal species to test the hypothesis of extant bryophyte monophyly. Across different substitution models, data recoding and trimming schemes, and species-tree inference methods, we recover strong support for bryophyte monophyly in the presence of multiple algal outgroup representatives; by varying the algal outgroup composition, we identified a notable outgroup effect that may significantly alter the inferred deep phylogenetic structure of embryophytes. We show that 1) the outgroup effect may be underpinned by a range of site-wise and branch-wise factors that can lead to systematic bias; 2) bryophyte monophyly is consistently the best-supported scenario across three distinct outgroup-free rooting methods; and 3) there are prevalent phylogenomic discordance across genes and sites. Our data may help explain decades of difficulty in resolving the deep dichotomy of land plants. We propose that bryophyte monophyly may not be an artifact by outgroups but underpinned by genuine phylogenomic signals.",
+   "url": "https://doi.org/10.1073/pnas.2536104124",
+   "published": "2026-12-18",
+   "id": "94bfb4506997",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "a6b2f9fa8e12": {
+   "doi": "10.1073/pnas.2611659124",
+   "title": "Seismic sliding in gouge-rich faults is locally discontinuous",
+   "authors": [
+    "Guilhem Mollon",
+    "Nathalie Casas"
+   ],
+   "abstract": "When building theoretical or numerical models of earthquakes, it is convenient to separate the physical scale of the fault interface (hosting frictional processes) from that of the surrounding crust (storing and releasing tectonic energy through dynamic rupture). We present a numerical model that simulates both scales in a monolithic framework and investigate the phenomenology that emerges when these scales are allowed to interact. We show that gouge-rich faults exhibit quasi-periodic localization patterns and demonstrate that their ruptures differ from established shear crack models in that they are highly discontinuous and leap from one site to the next. This peculiar propagation mode leads to a dynamic stress drop that strongly differs from the drop in frictional strength measured by direct shear test on the same synthetic gouge layer. This indicates that the functional form of the dynamic friction law is not an intrinsic property of the gouge layer, but emerges during rupture through its interaction with the compliance of the loading medium.",
+   "url": "https://doi.org/10.1073/pnas.2611659124",
+   "published": "2026-12-18",
+   "id": "a6b2f9fa8e12",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "306d126d5130": {
+   "doi": "10.1073/pnas.2615680124",
+   "title": "A green leaf volatile reduces caterpillar olfactory–driven dopamine signaling to inhibit escape from parasitoids",
+   "authors": [
+    "Xi Zhang",
+    "Zhilong Xiong",
+    "Shan He",
+    "Rujing Liu",
+    "Jiong Liu",
+    "Lu Li",
+    "Yongkang Huang",
+    "Wenjie Chen",
+    "Ted C. J. Turlings",
+    "Shutang Zhou"
+   ],
+   "abstract": "Herbivore-induced plant volatiles (HIPVs) are widely recognized as indirect plant defense signals that recruit natural enemies of herbivores. However, their role in directly manipulating herbivore defensive behavior is not well understood. Here, we investigated the role of highly conserved, wound-induced green leaf volatiles in the interaction between maize, the pest oriental armyworm ( Mythimna separata ) and its principal parasitoid Microplitis mediator . Field experiments revealed that ( Z )-3-hexen-1-yl acetate (HAC) significantly enhances parasitoid success. Unexpectedly, this benefit did not arise from parasitoid attraction or caterpillar resistance, but from the suppression of caterpillar escape responses from parasitoids. HAC specifically suppressed caterpillar mobility in response to ovipositor stings. CRISPR/Cas9 knockout of the oriental armyworm olfactory coreceptor demonstrated that caterpillar olfactory perception of HAC is required for the suppression of escape responses. Further analyses revealed that HAC perception leads to the suppression of the dopamine pathway, and thereby reduces the escape responses of caterpillars upon parasitoid attack. Our study uncovers that HIPVs can enhance parasitoid success by “calming” caterpillars. This finding enhances our understanding of plant–herbivore–parasitoid interactions and offers new opportunities to improve biological control through HIPVs.",
+   "url": "https://doi.org/10.1073/pnas.2615680124",
+   "published": "2026-12-18",
+   "id": "306d126d5130",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "35d6e16127d9": {
+   "doi": "10.1038/s41467-026-80605-6",
+   "title": "Photocatalyzed tail-to-tail olefin cross-coupling",
+   "authors": [
+    "Qin Zheng",
+    "Guoqiang Lin",
+    "Valerio Morlacci",
+    "Luna Raineri",
+    "Lilan Liu",
+    "Luca Capaldo",
+    "Ting Wan"
+   ],
+   "abstract": "Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-80605-6 Olefin cross-coupling offers a versatile route to C(sp³)–C(sp³) bond formation, but controlling tail-to-tail regioselectivity remains challenging. Here, the authors report a modular photoredox strategy that harnesses in situ hydroboration and radical addition to enable regioselective coupling of abundant alkenes into sp³-rich molecules.",
+   "url": "https://www.nature.com/articles/s41467-026-80605-6",
+   "published": "2026-12-18",
+   "id": "35d6e16127d9",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-18"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-18T15:08:44+00:00",
+   "checked": "2026-12-18T20:39:04+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-18T15:08:51+00:00",
+   "checked": "2026-12-18T20:39:08+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-18T15:09:00+00:00",
+   "checked": "2026-12-18T20:39:12+00:00",
    "new": 0,
    "seen": 6
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-18T15:09:10+00:00",
+   "checked": "2026-12-18T20:39:16+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-18T15:09:16+00:00",
+   "checked": "2026-12-18T20:39:19+00:00",
    "new": 0,
    "seen": 3
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-18T15:09:23+00:00",
+   "checked": "2026-12-18T20:39:23+00:00",
    "new": 0,
    "seen": 10
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-18T15:09:30+00:00",
+   "checked": "2026-12-18T20:39:26+00:00",
    "new": 0,
    "seen": 4
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-18T15:09:35+00:00",
+   "checked": "2026-12-18T20:39:30+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-18T15:09:41+00:00",
+   "checked": "2026-12-18T20:39:33+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-18T15:09:47+00:00",
+   "checked": "2026-12-18T20:39:37+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-18T15:09:55+00:00",
+   "checked": "2026-12-18T20:39:41+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-18T15:10:01+00:00",
+   "checked": "2026-12-18T20:39:44+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-18T15:10:10+00:00",
+   "checked": "2026-12-18T20:39:48+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-18T15:10:15+00:00",
+   "checked": "2026-12-18T20:39:52+00:00",
    "new": 0,
    "seen": 29
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-18T15:10:20+00:00",
-   "new": 0,
-   "seen": 87
+   "checked": "2026-12-18T20:39:56+00:00",
+   "new": 1,
+   "seen": 89
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-18T15:10:27+00:00",
+   "checked": "2026-12-18T20:39:59+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-18T15:10:32+00:00",
+   "checked": "2026-12-18T20:40:04+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-18T15:10:39+00:00",
+   "checked": "2026-12-18T20:40:08+00:00",
    "new": 0,
    "seen": 4
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-18T15:10:45+00:00",
+   "checked": "2026-12-18T20:40:12+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-18T15:10:46+00:00",
+   "checked": "2026-12-18T20:40:13+00:00",
    "new": 0,
    "seen": 36
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-18T15:10:47+00:00",
-   "new": 3,
+   "checked": "2026-12-18T20:40:14+00:00",
+   "new": 1,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-18T15:10:52+00:00",
-   "new": 0,
-   "seen": 1
+   "checked": "2026-12-18T20:40:17+00:00",
+   "new": 6,
+   "seen": 7
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-18T15:10:53+00:00",
+   "checked": "2026-12-18T20:40:18+00:00",
    "new": 0,
    "seen": 8
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-18T15:10:54+00:00",
-   "new": 1,
+   "checked": "2026-12-18T20:40:18+00:00",
+   "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-18T15:10:54+00:00",
+   "checked": "2026-12-18T20:40:19+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-18T15:10:56+00:00",
-   "new": 0,
-   "seen": 32
+   "checked": "2026-12-18T20:40:19+00:00",
+   "new": 2,
+   "seen": 29
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-18T15:10:57+00:00",
+   "checked": "2026-12-18T20:40:20+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-18T15:11:05+00:00",
-   "new": 0,
-   "seen": 71
+   "checked": "2026-12-18T20:40:23+00:00",
+   "new": 12,
+   "seen": 83
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-18T15:11:07+00:00",
-   "new": 8,
+   "checked": "2026-12-18T20:40:24+00:00",
+   "new": 1,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-18T15:11:13+00:00",
+   "checked": "2026-12-18T20:40:27+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-18T15:11:19+00:00",
+   "checked": "2026-12-18T20:40:31+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-18T15:11:25+00:00",
+   "checked": "2026-12-18T20:40:35+00:00",
    "new": 0,
    "seen": 5
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-18T15:11:34+00:00",
+   "checked": "2026-12-18T20:40:41+00:00",
    "new": 0,
    "seen": 13
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-18T15:11:43+00:00",
+   "checked": "2026-12-18T20:40:45+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-18T15:11:45+00:00",
-   "new": 1,
+   "checked": "2026-12-18T20:40:46+00:00",
+   "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-18T15:11:45+00:00"
+ "updated": "2026-12-18T20:40:47+00:00"
 }
