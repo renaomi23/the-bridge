@@ -32507,219 +32507,611 @@
    "source": "mnsc",
    "group": "math",
    "first_seen": "2026-12-17"
+  },
+  "e7fde2373ceb": {
+   "doi": "10.1162/rest.a.1903",
+   "title": "Causal Inference in Possibly Nonlinear Factor Models",
+   "authors": [
+    "Yingjie Feng"
+   ],
+   "abstract": "This paper develops a causal inference method for treatment effects models in which many noisy proxies are linked with latent confounders through an unknown, possibly nonlinear factor structure. Using a local principal subspace approximation that combines K-nearest-neighbor matching and principal component analysis, we construct estimators of average treatment effects and counterfactual distributions and establish their large-sample properties. Our results require joint informativeness of proxies but allow an unknown subset to be uninformative; measurement errors may correlate with outcomes or treatment. We illustrate our method with an empirical application studying the effect of political connections on stock returns of financial firms.",
+   "url": "https://doi.org/10.1162/rest.a.1903",
+   "published": "2026-12-08",
+   "id": "e7fde2373ceb",
+   "source": "restat",
+   "group": "econ",
+   "first_seen": "2026-12-17"
+  },
+  "3d18d3feb586": {
+   "doi": "10.1162/rest.a.1904",
+   "title": "Bounds on Average Effects in Discrete Choice Panel Data Models",
+   "authors": [
+    "Cavit Pakel",
+    "Martin Weidner"
+   ],
+   "abstract": "In discrete choice panel data, average effects are crucial for quantifying the effect of covariates, and for policy evaluation and counterfactual analysis. However, in short panels with individual-specific effects, challenges arise due to partial identification and the incidental parameter problem. In particular, estimating the sharp identified set of average effects becomes impractical when covariates have large support sets, such as when they are continuous. We propose outer bounds on the identified set that are easy to construct, converge at the parametric rate, and remain computationally feasible even for moderately large samples. Asymptotically valid confidence intervals are also provided.",
+   "url": "https://doi.org/10.1162/rest.a.1904",
+   "published": "2026-12-08",
+   "id": "3d18d3feb586",
+   "source": "restat",
+   "group": "econ",
+   "first_seen": "2026-12-17"
+  },
+  "dde2a6526cdc": {
+   "doi": "10.1162/rest.a.1907",
+   "title": "Tax Heterogeneity and Misallocation",
+   "authors": [
+    "Barış Kaymak",
+    "Immo Schott"
+   ],
+   "abstract": "There is substantial asymmetry in effective corporate income tax rates across firms. While tax asymmetries reduce productivity in frictionless economies, they can improve efficiency in distorted economies by alleviating other frictions. We develop a framework to estimate the productivity effects of tax asymmetries in distorted economies. Using U.S. firm-level balance sheet data alongside measures of marginal tax rates, we find a positive correlation between tax rates and factor productivity, suggesting that tax asymmetries exacerbate other economic frictions. Our model implies significant aggregate productivity gains from eliminating tax asymmetries.",
+   "url": "https://doi.org/10.1162/rest.a.1907",
+   "published": "2026-12-08",
+   "id": "dde2a6526cdc",
+   "source": "restat",
+   "group": "econ",
+   "first_seen": "2026-12-17"
+  },
+  "ce6287056949": {
+   "doi": "10.1162/rest.a.1909",
+   "title": "A Flexible, Heterogeneous Treatment Effects Difference-in-Differences Estimator for Repeated Cross-Sections",
+   "authors": [
+    "Partha Deb",
+    "Edward C. Norton",
+    "Jeffrey M. Wooldridge",
+    "Jeffrey E. Zabel"
+   ],
+   "abstract": "We propose a method to estimate treatment effects in difference-in-differences study designs for repeated cross-sectional data with staggered treatment start times and heterogeneous treatment effects by group, time, and observation-level covariates. We show that a linearin- parameters regression specification with a sufficiently flexible functional form yields consistent estimates of heterogeneous treatment effects under general conditions. Our method is identical to an imputation estimator. Under homoskedasticity, the estimator is efficient, and aggregation of the treatment effects and inference are straightforward. We illustrate the use of this flexible linear model estimated by OLS with covariates (X) – FLEX –and provide comparisons to other estimators.",
+   "url": "https://doi.org/10.1162/rest.a.1909",
+   "published": "2026-12-08",
+   "id": "ce6287056949",
+   "source": "restat",
+   "group": "econ",
+   "first_seen": "2026-12-17"
+  },
+  "c71460f77a03": {
+   "doi": "10.1162/rest.a.1910",
+   "title": "Affirmative Action’s Cumulative Fractional Assignments",
+   "authors": [
+    "Manshu Khanna",
+    "Haydar Evren"
+   ],
+   "abstract": "India’s reservation policy entitles designated groups to fixed fractions of faculty positions. Positions are indivisible, arrive over time across departments, and appointments are irreversible. We show that no rule can keep cumulative reserved counts nondecreasing while rounding entitlements to adjacent integers at both the department and university levels; universitylevel compliance forces department-level errors that grow without bound. This impossibility explains why both solutions practiced in India provoked litigation and protests. A randomroster solution preserves irreversibility and department-level compliance, matches entitlements in expectation, and concentrates university-level errors. Dropping cumulative accounting restores exact rounding at both levels.",
+   "url": "https://doi.org/10.1162/rest.a.1910",
+   "published": "2026-12-08",
+   "id": "c71460f77a03",
+   "source": "restat",
+   "group": "econ",
+   "first_seen": "2026-12-17"
+  },
+  "26114e4c1b6f": {
+   "doi": "10.1162/rest.a.1911",
+   "title": "Policy Design in Experiments with Unknown Interference",
+   "authors": [
+    "Davide Viviano",
+    "Jess Rudder"
+   ],
+   "abstract": "This paper studies experimental designs for estimation and inference on policies with spillover effects. Units are organized into a finite number of large clusters and interact in unknown ways within each cluster. First, we introduce a single-wave experiment that estimates the marginal effect of a change in treatment probabilities, taking spillover effects into account. Using the marginal effect, we propose a policy optimality test and improve the population’s average outcome through marginal changes. Second, we design a multiple-wave experiment to estimate optimal treatment rules, with strong regret guarantees. We provide an implementation in a large-scale field experiment studying climate adaptation.",
+   "url": "https://doi.org/10.1162/rest.a.1911",
+   "published": "2026-12-08",
+   "id": "26114e4c1b6f",
+   "source": "restat",
+   "group": "econ",
+   "first_seen": "2026-12-17"
+  },
+  "f32b35620aef": {
+   "doi": "10.1162/rest.a.1912",
+   "title": "A Rationalization of the Weak Generalized Axiom of Revealed Preference",
+   "authors": [
+    "Victor H. Aguiar",
+    "Per Hjertstrand",
+    "Roberto Serrano",
+    "Özgür Evren"
+   ],
+   "abstract": "As an alternative to rational consumer behavior, the weak generalized axiom of revealed preference –WGARP– only rules out strict binary choice cycles. We study how WGARPconsistent choices can be rationalized. Our main result is a WGARP-analogue of Afriat’s theorem: choices are consistent with WGARP if and only if they can be rationalized by an asymmetric and strictly monotonic preference function. Equivalently, they can be rationalized by a preference function that admits a coalitional multi-utility representation that aggregates the preferences of multiple “selves” within the consumer. Associated preference relations comply with WGARP although they may be incomplete, intransitive and nonconvex.",
+   "url": "https://doi.org/10.1162/rest.a.1912",
+   "published": "2026-12-08",
+   "id": "f32b35620aef",
+   "source": "restat",
+   "group": "econ",
+   "first_seen": "2026-12-17"
+  },
+  "e40cfffa2c88": {
+   "doi": "10.1162/rest.a.1905",
+   "title": "The Econometrics of Crosswalks: With an Application to Political Polarization",
+   "authors": [
+    "Daniel L. Millimet"
+   ],
+   "abstract": "With the increasing availability of data, scientific discovery often rests on the ability of researchers to combine multiple data sources. A frequent challenge is that different data sources employ different, non-nested units of observation, requiring a crosswalk to allocate units from one data source to another. Many crosswalks are ad hoc, a feature often ignored by researchers. I show that using an incorrect crosswalk induces nonclassical measurement error. I discuss the consequences of this error in linear regression models, present two specification tests, propose econometric solutions, and apply these methods to assess the effects of social media on political polarization.",
+   "url": "https://doi.org/10.1162/rest.a.1905",
+   "published": "2026-12-08",
+   "id": "e40cfffa2c88",
+   "source": "restat",
+   "group": "econ",
+   "first_seen": "2026-12-17"
+  },
+  "dee19cb49c98": {
+   "doi": "10.1162/rest.a.1906",
+   "title": "Heterogeneous Impacts of Trade Shocks on Workers",
+   "authors": [
+    "Patrick Arni",
+    "Peter H. Egger",
+    "Katharina Erhardt",
+    "Matthias Gubler",
+    "Philip Sauré"
+   ],
+   "abstract": "We study how trade shocks affect workers' earnings through their employers' exposure to input and output markets. Our identification exploits a panel of matched employer-employee data around a pronounced appreciation of the Swiss franc in 2015. We account for the competing labor-substituting and labor-complementing effects of imported inputs by distinguishing between processed inputs and materials. Estimates of these effects are comparable in magnitude to those of increased competition in output markets at home and abroad. Input-market-driven effects are strongest in routine tasks and, to some degree, for less skilled workers. Our findings are consistent with a parsimonious model of firm-specific labor demand.",
+   "url": "https://doi.org/10.1162/rest.a.1906",
+   "published": "2026-12-08",
+   "id": "dee19cb49c98",
+   "source": "restat",
+   "group": "econ",
+   "first_seen": "2026-12-17"
+  },
+  "56045235e98a": {
+   "doi": "10.1162/rest.a.1908",
+   "title": "Inference in Auctions with Many Bidders Using Transaction Prices",
+   "authors": [
+    "Federico A. Bugni",
+    "Yulong Wang"
+   ],
+   "abstract": "This paper studies inference in first-price and second-price sealed-bid auctions with many bidders, using an asymptotic framework where the number of bidders increases while the number of auctions remains fixed. Our approach enables asymptotically exact inference on key features, such as the winners expected utility, the sellers expected revenue, and the tail of the valuation distribution, using only transaction price data. Our simulations demonstrate the accuracy of the methods in finite samples. We apply our methods to Hong Kong vehicle license auctions, focusing on high-priced, singleletter plates. Other relevant applications include online and art auctions.",
+   "url": "https://doi.org/10.1162/rest.a.1908",
+   "published": "2026-12-08",
+   "id": "56045235e98a",
+   "source": "restat",
+   "group": "econ",
+   "first_seen": "2026-12-17"
+  },
+  "bb577ec65d5a": {
+   "doi": "10.1093/jeea/jvag083",
+   "title": "The Transmission of Foreign Demand Shocks,",
+   "authors": [
+    "Jeppe Druedahl",
+    "Sren Hove Ravn",
+    "Laura Sunder-Plassmann",
+    "Jacob Sundram",
+    "Nicolai Waldstrm"
+   ],
+   "abstract": "We show that incorporating household heterogeneity enables a New Keynesian model of a small open economy to match key stylized facts about the transmission of foreign demand shocks. In representative-agent versions of the model, a shortfall in foreign demand leads to a counterfactual increase in domestic consumption, as the central bank lowers interest rates in response to the shock. By contrast, with empirically plausible marginal propensities to consume, household heterogeneity generates a strong labor-income channel, leading to a decline in domestic consumption, including of both tradable and non-tradable goods, consistent with the data. As a result, foreign demand shocks play a substantially larger role in domestic business cycles than implied by existing models that abstract from such heterogeneity. While monetary policy is well suited to counteract such shocks, traditional fiscal policies are less effective, as they provide insufficient stimulus to the tradable sector. This shortcoming is particularly relevant for economies with a fixed exchange rate or in a monetary union.",
+   "url": "https://doi.org/10.1093/jeea/jvag083",
+   "published": "2026-12-17",
+   "id": "bb577ec65d5a",
+   "source": "jeea",
+   "group": "econ",
+   "first_seen": "2026-12-17"
+  },
+  "2b32fb49e3fe": {
+   "doi": "",
+   "title": "Housing as Economic Infrastructure: Estimating the Housing Sector’s Contribution to Global GDP (With Longitudinal Evidence from the Republic of Korea)",
+   "authors": [],
+   "abstract": "This paper estimates the direct contribution of the housing sector to gross domestic product across 85 countries, addressing the systematic underestimation of housing's economic weight in national accounts, particularly in low- and middle-income countries. Using System of National Accounts definitions, the study disaggregates housing's contribution into two components — investment (construction and improvement of dwellings) and services (actual and imputed rents, maintenance, and utilities) — applying direct measures where country-level data permit and imputed measures elsewhere. The analysis finds that housing accounts for an average of 15 percent of gross domestic product: approximately 5 percent attributable to investment and 10 percent to housing services. This share is comparable in scale to agriculture (11 percent) or manufacturing (12 percent) for the low- and middle-income countries covered. A longitudinal Shapley decomposition using 50 years of Korean data highlights that housing investment can function as an engine of growth in early development stages. These findings call for recognizing housing as strategic economic infrastructure and for sequencing housing policy interventions according to a country's stage of development.",
+   "url": "http://documents.worldbank.org/curated/en/099014412182633051",
+   "published": "2026-12-17",
+   "id": "2b32fb49e3fe",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-17"
+  },
+  "b5514fd4ac12": {
+   "doi": "",
+   "title": "Firms' Preferences for Emission Reduction Policies and Measuresv: A Quantitative Analysis for India",
+   "authors": [],
+   "abstract": "Industrial firms are the primary sources of emissions in India, with more than 80 percent of the fossil fuel–based carbon dioxide emissions coming from the productive sectors, including food and agriculture, mining, manufacturing, construction, electricity generation, public transportation, and the service sectors. Reducing emissions from industrial firms is essential to meet the country’s targets for reducing various emissions, including those under its Nationally Determined Contribution net-zero emission goal. An understanding of the policies and measures preferred by industrial firms is essential for policy makers to design effective policies that meet emission reduction targets. This study conducted a survey to understand whether and how Indian firms will reduce their emissions and how they will respond to the introduction of market-based policy instruments. The findings show that Indian firms realize the importance of reducing their emissions and are willing to undertake various measures to reduce them. While firms’ preferences for reducing emissions are heterogeneous, most of the surveyed firms favor investment in cleaner technologies and fuels, rather than paying taxes on emissions.",
+   "url": "http://documents.worldbank.org/curated/en/099211212172639378",
+   "published": "2026-12-17",
+   "id": "b5514fd4ac12",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-17"
+  },
+  "2435cd5cbfdc": {
+   "doi": "",
+   "title": "Wealth inequality: Opportunity for some but not for others",
+   "authors": [
+    "Michael Haliassos",
+    "Thomas Jansson",
+    "Yigitcan Karabulut"
+   ],
+   "abstract": "Does living among the very wealthy persuade people that they too can climb the wealth ladder, or that the top is reserved for others? This column uses Sweden’s quasi-random placement of refugees in the late 1980s to show that starting out in a municipality with high wealth concentration and frequent turnover at the top raises the long-run wealth rank of the better-educated, but not of the less educated. The educated take more financial, real-asset, and entrepreneurial risk – the same routes followed by the neighbours who made it to the top.",
+   "url": "https://cepr.org/voxeu/columns/wealth-inequality-opportunity-some-not-others",
+   "published": "2026-12-18",
+   "id": "2435cd5cbfdc",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-17"
+  },
+  "182072e6e3d6": {
+   "doi": "",
+   "title": "A blueprint for a tokenised euro-denominated benchmark bill facility",
+   "authors": [
+    "Maarten Verwey"
+   ],
+   "abstract": "Strengthening the international role of the euro has become a strategic imperative, but the fragmentation of capital markets in the euro area remains one of the biggest challenges. This column argues that the creation of a euro area facility for the issuance of Tokenised Euro-denominated Benchmark Bills would give a renewed push to the integration of Europe’s capital markets. This facility would expand the volume of euro-denominated high-quality collateral assets and set the standard for a truly European digital capital market. If the EU fails to act convincingly, it risks further increasing its dependence on foreign financial services.",
+   "url": "https://cepr.org/voxeu/columns/blueprint-tokenised-euro-denominated-benchmark-bill-facility",
+   "published": "2026-12-18",
+   "id": "182072e6e3d6",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-17"
+  },
+  "76bf72ca1a93": {
+   "doi": "10.1038/s41467-026-80611-8",
+   "title": "Photoredox-catalyzed 18 F/ 19 F-arene deoxyfluorination via traceless nucleofuges",
+   "authors": [
+    "Zhengbo Zhu",
+    "Richard W. Russell",
+    "Chia-Yu Huang",
+    "Peyton Kinon",
+    "Yifan Mao",
+    "Sameer M. Joshi",
+    "Xuedan Wu",
+    "David A. Nicewicz",
+    "Zibo Li"
+   ],
+   "abstract": "Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-80611-8 Positron emission tomography enables real-time, non-invasive visualization of metabolism in vivo, but access to diverse radiotracers remains synthetically challenging. The authors report a charged nucleofuge strategy that enables regioselective radiofluorination of arenes while facilitating precursor–product separation.",
+   "url": "https://www.nature.com/articles/s41467-026-80611-8",
+   "published": "2026-12-18",
+   "id": "76bf72ca1a93",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "52b6ff87b98f": {
+   "doi": "10.1038/s41467-026-79978-5",
+   "title": "Minute-scale volatile responses to volcanic conduit processes revealed by apatite",
+   "authors": [
+    "Hou-Bin Chen",
+    "Wei-Ran Li",
+    "Jia-Long Hao",
+    "Olivier Bernard"
+   ],
+   "abstract": "Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-79978-5 This study finds that apatite volatile zoning can reveal water (super)saturation in rising magmas during (ultra-)violent volcanic eruptions, and the mineral chronometer enables reinterpretation of volcano monitoring data to advance eruption forecast.",
+   "url": "https://www.nature.com/articles/s41467-026-79978-5",
+   "published": "2026-12-18",
+   "id": "52b6ff87b98f",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "9acb0f2b8748": {
+   "doi": "10.1038/s41467-026-80580-y",
+   "title": "Cardiac contractions maintain endocardial identity by locally repressing venous fate",
+   "authors": [
+    "Hannah Arnold",
+    "Shivam Govind Jha",
+    "Ritvik Gupta",
+    "Ivana Zlatanova",
+    "Marco Tarasco",
+    "Priyanka Sharma",
+    "Shaoqiu Zhang",
+    "Beata Filipek-Górniok",
+    "Armand Stoe",
+    "Stefan Guenther",
+    "Brian L. Black",
+    "Rubén Marín-Juez"
+   ],
+   "abstract": "Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-80580-y The authors show in zebrafish that heart muscle contractions, rather than blood flow, prevent the endocardial cells from adopting a vein-like identity. This local mechanical cue maintains the distinct identity of the heart’s inner lining.",
+   "url": "https://www.nature.com/articles/s41467-026-80580-y",
+   "published": "2026-12-18",
+   "id": "9acb0f2b8748",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "367b74106030": {
+   "doi": "10.1038/s41467-026-81151-x",
+   "title": "All-solution-processed tandem quantum-dot light-emitting diodes with exceptional efficiency and stability",
+   "authors": [
+    "Xuelian Pu",
+    "Dawei Yang",
+    "Daocheng Pan",
+    "Bingsuo Zou",
+    "Heng Zhang"
+   ],
+   "abstract": "Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-81151-x Solution-processed tandem quantum-dot light-emitting diodes combine high efficiency with poor durability. Pu et al. used transfer printing to improve charge generation, enabling efficient, stable and precisely patterned devices.",
+   "url": "https://www.nature.com/articles/s41467-026-81151-x",
+   "published": "2026-12-18",
+   "id": "367b74106030",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "2fdd23903901": {
+   "doi": "10.1038/s41467-026-81253-6",
+   "title": "Antiphase boundary-engineered ferroelectric domain wall hopping and electronic transport",
+   "authors": [
+    "Haoze Zhang",
+    "Liqiang He",
+    "Liqiang Xu",
+    "Chao Li",
+    "Dong Wang",
+    "Feng Chen",
+    "Pankaj Sharma"
+   ],
+   "abstract": "Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-81253-6 Ferroelectric thin films promise ultralow-energy electronics and in-memory computing, but reliable polarization switching with low leakage currents remains challenging. Here, the authors show that extended crystal defects like antiphase boundaries mediate discrete domain wall pinning-depinning transitions and suppress conduction.",
+   "url": "https://www.nature.com/articles/s41467-026-81253-6",
+   "published": "2026-12-18",
+   "id": "2fdd23903901",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "8c464ff6e6f4": {
+   "doi": "10.1038/s41467-026-81133-z",
+   "title": "Electroencephalographic activity patterns distinguish interdigitated default and frontoparietal networks",
+   "authors": [
+    "Aaron Kucyi",
+    "David Braun",
+    "Lotus Shareef-Trudeau",
+    "Amir Adler",
+    "Dimitrios Pantazis"
+   ],
+   "abstract": "Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-81133-z The “default network” is not actually a single network when closely inspected within each person’s brain. Using simultaneous EEG-fMRI, Kucyi et al. show that two distinct default networks have unique relationships with electrophysiology.",
+   "url": "https://www.nature.com/articles/s41467-026-81133-z",
+   "published": "2026-12-18",
+   "id": "8c464ff6e6f4",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "4e7c60541b8c": {
+   "doi": "10.1038/s41467-026-81275-0",
+   "title": "Trade-off between anaerobic methane oxidation and nitrogen removal in terrestrial and coastal soils and sediments",
+   "authors": [
+    "Zetao Dai",
+    "Feiyang Huang",
+    "Feifei Wang",
+    "Yifei Fan",
+    "Qiqi Wei",
+    "Shengchang Yang",
+    "Wenzhi Cao"
+   ],
+   "abstract": "Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-81275-0 Denitrification and anammox are important in N removal. Here, the authors show the potential of nitrite-dependent AMO for N removal when N availability is low, implying a trade-off between N removal and methane mitigation in soils and sediments.",
+   "url": "https://www.nature.com/articles/s41467-026-81275-0",
+   "published": "2026-12-18",
+   "id": "4e7c60541b8c",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-17"
+  },
+  "572fd089542e": {
+   "doi": "10.1038/s41467-026-81244-7",
+   "title": "Acoustic cavity engineering of coherent tunable terahertz emission in multiferroic BiFeO₃",
+   "authors": [
+    "Sylvain Massabeau",
+    "Amr Abdelsamie",
+    "Holger Grisk",
+    "Florian Godel",
+    "Filip Miljevic",
+    "Noela Rezi",
+    "Pascale Gemeiner",
+    "Karim Bouzehouane",
+    "Thomas Buttiens",
+    "Sukhdeep Dhillon",
+    "Thomas Maroutian",
+    "Elzbieta Gradauskaite"
+   ],
+   "abstract": "Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-81244-7 Ultrafast vibrations can generate terahertz radiation by driving electric and magnetic oscillations. Here, the authors show that a thin platinum layer acts as an acoustic cavity, driving frequency-tunable terahertz emission near the electromagnon branch of multiferroic bismuth ferrite.",
+   "url": "https://www.nature.com/articles/s41467-026-81244-7",
+   "published": "2026-12-18",
+   "id": "572fd089542e",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-17"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-17T20:38:56+00:00",
+   "checked": "2026-12-18T05:39:00+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-17T20:39:00+00:00",
+   "checked": "2026-12-18T05:39:14+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-17T20:39:04+00:00",
+   "checked": "2026-12-18T05:39:23+00:00",
    "new": 0,
    "seen": 6
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-17T20:39:08+00:00",
+   "checked": "2026-12-18T05:39:34+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-17T20:39:12+00:00",
+   "checked": "2026-12-18T05:39:48+00:00",
    "new": 0,
    "seen": 3
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-17T20:39:16+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-18T05:40:07+00:00",
+   "new": 10,
+   "seen": 10
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-17T20:39:20+00:00",
-   "new": 0,
-   "seen": 3
+   "checked": "2026-12-18T05:40:17+00:00",
+   "new": 1,
+   "seen": 4
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-17T20:39:24+00:00",
+   "checked": "2026-12-18T05:40:28+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-17T20:39:28+00:00",
+   "checked": "2026-12-18T05:40:39+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-17T20:39:32+00:00",
+   "checked": "2026-12-18T05:40:48+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-17T20:39:36+00:00",
+   "checked": "2026-12-18T05:40:59+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-17T20:39:40+00:00",
+   "checked": "2026-12-18T05:41:12+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-17T20:39:44+00:00",
+   "checked": "2026-12-18T05:41:25+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-17T20:39:48+00:00",
+   "checked": "2026-12-18T05:41:34+00:00",
    "new": 0,
    "seen": 29
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-17T20:39:52+00:00",
-   "new": 1,
-   "seen": 86
+   "checked": "2026-12-18T05:41:47+00:00",
+   "new": 0,
+   "seen": 87
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-17T20:39:56+00:00",
+   "checked": "2026-12-18T05:41:57+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-17T20:40:00+00:00",
+   "checked": "2026-12-18T05:42:04+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-17T20:40:06+00:00",
+   "checked": "2026-12-18T05:42:15+00:00",
    "new": 0,
    "seen": 4
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-17T20:40:10+00:00",
+   "checked": "2026-12-18T05:42:30+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-17T20:40:11+00:00",
+   "checked": "2026-12-18T05:42:32+00:00",
    "new": 0,
    "seen": 36
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-17T20:40:12+00:00",
+   "checked": "2026-12-18T05:42:33+00:00",
    "new": 0,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-17T20:40:15+00:00",
-   "new": 1,
+   "checked": "2026-12-18T05:42:45+00:00",
+   "new": 0,
    "seen": 1
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-17T20:40:17+00:00",
-   "new": 0,
-   "seen": 6
+   "checked": "2026-12-18T05:42:46+00:00",
+   "new": 2,
+   "seen": 8
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-17T20:40:17+00:00",
-   "new": 0,
+   "checked": "2026-12-18T05:42:46+00:00",
+   "new": 2,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-17T20:40:18+00:00",
+   "checked": "2026-12-18T05:42:47+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-17T20:40:18+00:00",
-   "new": 1,
+   "checked": "2026-12-18T05:42:48+00:00",
+   "new": 0,
    "seen": 33
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-17T20:40:19+00:00",
-   "new": 39,
+   "checked": "2026-12-18T05:42:48+00:00",
+   "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-17T20:40:22+00:00",
-   "new": 11,
+   "checked": "2026-12-18T05:43:01+00:00",
+   "new": 0,
    "seen": 71
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-17T20:40:24+00:00",
-   "new": 2,
+   "checked": "2026-12-18T05:43:02+00:00",
+   "new": 8,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-17T20:40:27+00:00",
+   "checked": "2026-12-18T05:43:12+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-17T20:40:30+00:00",
+   "checked": "2026-12-18T05:43:23+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-17T20:40:34+00:00",
+   "checked": "2026-12-18T05:43:41+00:00",
    "new": 0,
    "seen": 5
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-17T20:40:38+00:00",
-   "new": 2,
+   "checked": "2026-12-18T05:43:55+00:00",
+   "new": 0,
    "seen": 13
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-17T20:40:42+00:00",
+   "checked": "2026-12-18T05:44:06+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-17T20:40:43+00:00",
+   "checked": "2026-12-18T05:44:07+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-17T20:40:43+00:00"
+ "updated": "2026-12-18T05:44:08+00:00"
 }
