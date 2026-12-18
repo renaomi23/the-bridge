@@ -32899,219 +32899,472 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-17"
+  },
+  "cfd9d1ae8cc8": {
+   "doi": "",
+   "title": "DP22300 Generative AI and Unemployment",
+   "authors": [
+    "David Dorn",
+    "Giulian Etingin-Frati",
+    "Jeremias Klaeui",
+    "Andreas I. Mueller",
+    "Michael Siegenthaler"
+   ],
+   "abstract": "This paper studies the effect of GenAI on unemployment in Switzerland, where workplace AI use is among the highest in Europe and employment protection is weak. Using unemployment insurance records on unemployment stocks and flows by detailed occupation and industry, we compare occupations with different GenAI exposure within the same industry in an event-study design. Between ChatGPT's release in November 2022 and October 2026, unemployment in occupations at the 90th percentile of exposure rose 44 percent more than in those at the 10th percentile. The effects appear broadly across age and experience groups, and are largest among university-educated workers and in industries that adopted AI most widely. Two-thirds of the increase reflects higher inflows into unemployment, and the rest lower outflows. Because cross-occupation comparisons identify only relative effects, we use industry variation in AI adoption to estimate the effect on unexposed occupations: their unemployment rose no faster -- if anything, slightly more slowly -- in high-adoption industries. Assuming no effect in non-adopting industries, GenAI raised the unemployment rate by 0.8 percentage points, accounting for more than half of the observed increase in private-sector unemployment, with little sign of leveling off.",
+   "url": "https://cepr.org/publications/dp22300",
+   "published": "2026-12-18",
+   "id": "cfd9d1ae8cc8",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-18"
+  },
+  "fc00aacf89bf": {
+   "doi": "",
+   "title": "DP22299 Unlocking central banks’ vaults: Dollar dominance and the reserves of nations",
+   "authors": [
+    "Serkan Arslanalp",
+    "Hiro Ito",
+    "Alexandre Lauwers",
+    "Arnaud Mehl"
+   ],
+   "abstract": "We revisit the evidence on US dollar dominance in global foreign exchange reserves, drawing on the most comprehensive, up-to-date, and harmonized dataset, covering up to 168 economies and 31 currencies over 2000–25. Our disaggregated data reveal that the aggregate decline in dollar dominance had three distinct phases. Among central banks that diversified, a net majority shifted away from the dollar during the 2000s, then toward the dollar at the expense of the euro during the 2010s, followed by a partial reversal in the 2020s. We introduce a new decomposition that separates diversification patterns away from the Big Four currencies from reallocations within them. The first involves the well-established shift away from major reserve currencies, notably the dollar and euro, toward nontraditional currencies, which is broad-based. Equally important, we uncover two previously hidden, opposing reallocations within the Big Four: numerous smaller reserve holders shifted from particularly the euro toward the dollar, while a few large holders, primarily China and Russia, moved in the opposite direction, outweighing the former in aggregate data in the 2010s. This suggests the diversification from the dollar in that decade was less pronounced than what the aggregate data show. Amid recently heightened geopolitical tensions, diversification away from the dollar appears to have intensified and broadened. As a further application of our dataset, we revisit estimates of the security premium on dollar reserves.",
+   "url": "https://cepr.org/publications/dp22299",
+   "published": "2026-12-18",
+   "id": "fc00aacf89bf",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-18"
+  },
+  "6b5ac46a917d": {
+   "doi": "",
+   "title": "DP22301 Don’t Differentiate Your Future Self: Deep Learning with Best-Response Gradients for a Markov Perfect Equilibrium",
+   "authors": [
+    "Mahdi Ebrahimi Kahou",
+    "Lilia Maliar"
+   ],
+   "abstract": "The optimal growth model with quasi-geometric discounting, as a dynamic game, has resisted reliable computation for a quarter century. We solve it with two ingredients, the best-response gradient and the spectral bias of neural networks. The equilibrium condition, a generalized Euler equation, contains the future self’s marginal propensity to invest, the term that reflects the game between the selves. In minimizing the residual of this equation, the best-response gradient takes this term as given, as the current self does. It recovers the closed-form solution where one exists. Ordinary and Chebyshev polynomials and splines oscillate, while neural networks do not, due to their spectral bias. We show the same results hold in another dynamic game, the great fish war. Keywords: present bias, quasi-geometric discounting, Markov perfect equilibrium, generalized Euler equation, deep learning, best-response gradient.",
+   "url": "https://cepr.org/publications/dp22301",
+   "published": "2026-12-18",
+   "id": "6b5ac46a917d",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-18"
+  },
+  "c7e99a7b500f": {
+   "doi": "",
+   "title": "Completing Capital Markets Union",
+   "authors": [],
+   "abstract": "In 1966, a group of experts told the European Commission that its capital market was the part of economic union making the least progress. Sixty years later, we're still working towards unions for capital and banking markets. Loriana Pelizzon (SAFE, Goethe University Frankfurt, CEPR) tells Tim Phillips that the future might not be a capital markets union (CMU), but not a collapse either. She calls it a state of mediocrity. Tokenised payments and dollar stablecoins make completing CMU more urgent. How long does Europe have to stop being mediocre? The third of five VoxTalks Economics episodes on Europe 2050, recorded at the CEPR Annual Symposium in Paris.",
+   "url": "https://cepr.org/multimedia/completing-capital-markets-union",
+   "published": "2026-12-18",
+   "id": "c7e99a7b500f",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-18"
+  },
+  "419a5d58a53e": {
+   "doi": "10.1038/s41467-026-80698-z",
+   "title": "Adaptive restructuring of Plasmodium falciparum populations associated with malaria resurgence in Rwanda",
+   "authors": [
+    "Mariama Telly Diallo",
+    "Edgar Mutebwa Kalimba",
+    "Jean-Bosco Mbonimpa",
+    "Aimee Nadine Nsengiyumva Ishimwe",
+    "Aloysie Basoma Biryuwenze",
+    "Emelyne Uwase",
+    "Sandra Noukimi Fankem",
+    "Mamadou Samb Yade",
+    "Thierno Safaiou Diallo",
+    "Arsene Musana Habimana",
+    "Valbona Selimaj Kontoni",
+    "Louis de Mont Fort Ntwali Mugisha"
+   ],
+   "abstract": "Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-80698-z The authors analyse 1,176 malaria parasite isolates from Rwanda and identify temporal genomic restructuring and enrichment of K189-containing backgrounds in culture, highlighting variants requiring functional validation",
+   "url": "https://www.nature.com/articles/s41467-026-80698-z",
+   "published": "2026-12-18",
+   "id": "419a5d58a53e",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "b28a24827403": {
+   "doi": "10.1038/s41467-026-80370-6",
+   "title": "Anthropogenic emissions amplify global soil moisture seasonality",
+   "authors": [
+    "Zimeng Wang",
+    "Jiangfeng Wei",
+    "Yufeng Shan",
+    "Hongyun Ma",
+    "Wei Li",
+    "Yi Deng",
+    "Haishan Chen"
+   ],
+   "abstract": "Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-80370-6 Wang et al. show that greenhouse gases and aerosols alter precipitation and evapotranspiration, driving asymmetric changes in wet- and dry-season water balances. Soil moisture integrates these signals, enhancing global soil moisture seasonality.",
+   "url": "https://www.nature.com/articles/s41467-026-80370-6",
+   "published": "2026-12-18",
+   "id": "b28a24827403",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "debb27de4669": {
+   "doi": "10.1038/s41467-026-80271-8",
+   "title": "Estrogens increase efferocytosis of cancer cells by macrophages to establish an immunosuppressive tumor microenvironment",
+   "authors": [
+    "Binita Chakraborty",
+    "Caleb McIver",
+    "Prabuddha Chakraborty",
+    "Michael C. Brown",
+    "Daniel Crowder",
+    "Aditi Goyal",
+    "Rachid Safi",
+    "Christina Colwell",
+    "Sandeep Artham",
+    "Megan Kirkland",
+    "Alessandro Racioppi",
+    "Patrick K. Juras"
+   ],
+   "abstract": "Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-80271-8 ‘Previously, oestrogens have been shown to promote an immune-suppressive tumour microenvironment. Here, the authors report that oestrogen does so by promoting CX3CR1 upregulation in macrophages, increasing efferocytosis of apoptotic tumour cells and limiting type I interferon signaling",
+   "url": "https://www.nature.com/articles/s41467-026-80271-8",
+   "published": "2026-12-18",
+   "id": "debb27de4669",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "38aac7bd1fd1": {
+   "doi": "10.1038/s41467-026-80474-z",
+   "title": "Targeted delivery of selective BET inhibitors",
+   "authors": [
+    "Rui Traquete",
+    "Elizabeth Henderson",
+    "Cong Tang",
+    "Sarah Picaud",
+    "Takao Fujisawa",
+    "Ana Guerreiro",
+    "João Conde",
+    "Victoria J. Tyrrell",
+    "Daniela O. Costa",
+    "Tiago Rodrigues",
+    "Marta C. Marques",
+    "João D. Seixas"
+   ],
+   "abstract": "Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-80474-z Cancer treatments targeting BET proteins can be effective but are often limited by toxicity on healthy tissues. Here, the authors develop a prostate-specific membrane antigen-targeted BET inhibitor conjugate that selectively delivers and re-leases the drug in prostate cancer tumours, suppressing tumour growth in mice while eliminating distribution in non-tumour tissues, thus reducing toxicity.",
+   "url": "https://www.nature.com/articles/s41467-026-80474-z",
+   "published": "2026-12-18",
+   "id": "38aac7bd1fd1",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "bfff8065a547": {
+   "doi": "10.1038/s41467-026-80163-x",
+   "title": "Transcriptional bridge converts DNA lesion geometries into polarized R-loop transcripts",
+   "authors": [
+    "Gunhyoung Lim",
+    "Dongwon Joo",
+    "Changwon Kang",
+    "Sungchul Hohng"
+   ],
+   "abstract": "Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-80163-x Cotranscriptional R-loops are critical for genome integrity. Here, the authors show that E. coli RNA polymerase bypasses certain DNA template defects via an intramolecular template switch to generate R-loops with transcripts polarized by DNA template geometry. This influences DNA repair route triage.",
+   "url": "https://www.nature.com/articles/s41467-026-80163-x",
+   "published": "2026-12-18",
+   "id": "bfff8065a547",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "a6b1879889dd": {
+   "doi": "10.1038/s41467-026-80069-8",
+   "title": "More equable past and future warm climates in unprecedented high-resolution simulations",
+   "authors": [
+    "Jiang Zhu",
+    "Bette L. Otto-Bliesner",
+    "Jessica E. Tierney",
+    "Esther C. Brady",
+    "Isla R. Simpson",
+    "David B. Bonan",
+    "Daniel J. Lunt"
+   ],
+   "abstract": "Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-80069-8 This study finds that a high-resolution climate model better captures the Eocene’s mild polar temperatures and warm winters, suggesting that conventional models may underestimate regional and seasonal warming in past and future warm climates.",
+   "url": "https://www.nature.com/articles/s41467-026-80069-8",
+   "published": "2026-12-18",
+   "id": "a6b1879889dd",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "60f465bca0a8": {
+   "doi": "10.1038/s41467-026-80088-5",
+   "title": "3D genome remodeling during in vitro human hematopoietic development is linked to disease trait genetics",
+   "authors": [
+    "Rong Qiu",
+    "Khanh B. Trang",
+    "Carson Shalaby",
+    "James A. Pippin",
+    "James Garifallou",
+    "Struan F. A. Grant",
+    "Christopher S. Thom"
+   ],
+   "abstract": "Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-80088-5 Three-dimensional genome organization helps coordinate gene regulation during development. Here, the authors map chromatin reorganization during human blood cell formation, showing that changes in genome topology precede activation of hematopoietic regulatory programs and identifying molecular motors as regulators of hematopoietic progenitor emergence.",
+   "url": "https://www.nature.com/articles/s41467-026-80088-5",
+   "published": "2026-12-18",
+   "id": "60f465bca0a8",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "999decfab226": {
+   "doi": "10.1038/s41467-026-80529-1",
+   "title": "4’-fluorouridine is a potent inhibitor of Oropouche virus in vitro and in animal infection models",
+   "authors": [
+    "Martin Ferrié",
+    "Maïlis Darmuzey",
+    "Itona Tarillon",
+    "Thibault Tubiana",
+    "Mona Khan",
+    "Tania Roskams",
+    "Birgit Weynand",
+    "Dietmar Rudolf Thal",
+    "Niels Cremers",
+    "Stijn Hendrickx",
+    "Kim Donckers",
+    "Thayara Morais Portal"
+   ],
+   "abstract": "Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-80529-1 Here, the authors show that 4’-Fluorouridine potently inhibits OROV replication in vitro by promoting premature chain termination during viral replication, and that treatment is associated to a high barrier to the emergence of resistance and complete protection in animal models of infection.",
+   "url": "https://www.nature.com/articles/s41467-026-80529-1",
+   "published": "2026-12-18",
+   "id": "999decfab226",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "223864660bd3": {
+   "doi": "",
+   "title": "Why Does Nature Rhyme?",
+   "authors": [
+    "Natalie Wolchover"
+   ],
+   "abstract": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine",
+   "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+   "published": "2026-12-18",
+   "id": "223864660bd3",
+   "source": "quanta",
+   "group": "comm",
+   "first_seen": "2026-12-18"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-18T05:39:00+00:00",
+   "checked": "2026-12-18T15:08:44+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-18T05:39:14+00:00",
+   "checked": "2026-12-18T15:08:51+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-18T05:39:23+00:00",
+   "checked": "2026-12-18T15:09:00+00:00",
    "new": 0,
    "seen": 6
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-18T05:39:34+00:00",
+   "checked": "2026-12-18T15:09:10+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-18T05:39:48+00:00",
+   "checked": "2026-12-18T15:09:16+00:00",
    "new": 0,
    "seen": 3
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-18T05:40:07+00:00",
-   "new": 10,
+   "checked": "2026-12-18T15:09:23+00:00",
+   "new": 0,
    "seen": 10
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-18T05:40:17+00:00",
-   "new": 1,
+   "checked": "2026-12-18T15:09:30+00:00",
+   "new": 0,
    "seen": 4
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-18T05:40:28+00:00",
+   "checked": "2026-12-18T15:09:35+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-18T05:40:39+00:00",
+   "checked": "2026-12-18T15:09:41+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-18T05:40:48+00:00",
+   "checked": "2026-12-18T15:09:47+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-18T05:40:59+00:00",
+   "checked": "2026-12-18T15:09:55+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-18T05:41:12+00:00",
+   "checked": "2026-12-18T15:10:01+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-18T05:41:25+00:00",
+   "checked": "2026-12-18T15:10:10+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-18T05:41:34+00:00",
+   "checked": "2026-12-18T15:10:15+00:00",
    "new": 0,
    "seen": 29
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-18T05:41:47+00:00",
+   "checked": "2026-12-18T15:10:20+00:00",
    "new": 0,
    "seen": 87
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-18T05:41:57+00:00",
+   "checked": "2026-12-18T15:10:27+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-18T05:42:04+00:00",
+   "checked": "2026-12-18T15:10:32+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-18T05:42:15+00:00",
+   "checked": "2026-12-18T15:10:39+00:00",
    "new": 0,
    "seen": 4
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-18T05:42:30+00:00",
+   "checked": "2026-12-18T15:10:45+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-18T05:42:32+00:00",
+   "checked": "2026-12-18T15:10:46+00:00",
    "new": 0,
    "seen": 36
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-18T05:42:33+00:00",
-   "new": 0,
+   "checked": "2026-12-18T15:10:47+00:00",
+   "new": 3,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-18T05:42:45+00:00",
+   "checked": "2026-12-18T15:10:52+00:00",
    "new": 0,
    "seen": 1
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-18T05:42:46+00:00",
-   "new": 2,
+   "checked": "2026-12-18T15:10:53+00:00",
+   "new": 0,
    "seen": 8
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-18T05:42:46+00:00",
-   "new": 2,
+   "checked": "2026-12-18T15:10:54+00:00",
+   "new": 1,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-18T05:42:47+00:00",
+   "checked": "2026-12-18T15:10:54+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-18T05:42:48+00:00",
+   "checked": "2026-12-18T15:10:56+00:00",
    "new": 0,
-   "seen": 33
+   "seen": 32
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-18T05:42:48+00:00",
+   "checked": "2026-12-18T15:10:57+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-18T05:43:01+00:00",
+   "checked": "2026-12-18T15:11:05+00:00",
    "new": 0,
    "seen": 71
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-18T05:43:02+00:00",
+   "checked": "2026-12-18T15:11:07+00:00",
    "new": 8,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-18T05:43:12+00:00",
+   "checked": "2026-12-18T15:11:13+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-18T05:43:23+00:00",
+   "checked": "2026-12-18T15:11:19+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-18T05:43:41+00:00",
+   "checked": "2026-12-18T15:11:25+00:00",
    "new": 0,
    "seen": 5
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-18T05:43:55+00:00",
+   "checked": "2026-12-18T15:11:34+00:00",
    "new": 0,
    "seen": 13
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-18T05:44:06+00:00",
+   "checked": "2026-12-18T15:11:43+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-18T05:44:07+00:00",
-   "new": 0,
+   "checked": "2026-12-18T15:11:45+00:00",
+   "new": 1,
    "seen": 5
   }
  },
- "updated": "2026-12-18T05:44:08+00:00"
+ "updated": "2026-12-18T15:11:45+00:00"
 }

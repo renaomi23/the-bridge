@@ -1,0 +1,21 @@
+{
+ "id": "2b32fb49e3fe",
+ "role": "flagship",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "",
+  "title": "Housing as Economic Infrastructure: Estimating the Housing Sector’s Contribution to Global GDP (With Longitudinal Evidence from the Republic of Korea)",
+  "authors": [],
+  "abstract": "This paper estimates the direct contribution of the housing sector to gross domestic product across 85 countries, addressing the systematic underestimation of housing's economic weight in national accounts, particularly in low- and middle-income countries. Using System of National Accounts definitions, the study disaggregates housing's contribution into two components — investment (construction and improvement of dwellings) and services (actual and imputed rents, maintenance, and utilities) — applying direct measures where country-level data permit and imputed measures elsewhere. The analysis finds that housing accounts for an average of 15 percent of gross domestic product: approximately 5 percent attributable to investment and 10 percent to housing services. This share is comparable in scale to agriculture (11 percent) or manufacturing (12 percent) for the low- and middle-income countries covered. A longitudinal Shapley decomposition using 50 years of Korean data highlights that housing investment can function as an engine of growth in early development stages. These findings call for recognizing housing as strategic economic infrastructure and for sequencing housing policy interventions according to a country's stage of development.",
+  "url": "http://documents.worldbank.org/curated/en/099014412182633051",
+  "published": "2026-12-17",
+  "id": "2b32fb49e3fe",
+  "source": "wbprwp",
+  "group": "wp",
+  "first_seen": "2026-12-17"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-18",
+ "written_at": "2026-12-18T15:11:46+00:00"
+}

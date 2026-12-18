@@ -1,0 +1,26 @@
+{
+ "id": "ce6287056949",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1162/rest.a.1909",
+  "title": "A Flexible, Heterogeneous Treatment Effects Difference-in-Differences Estimator for Repeated Cross-Sections",
+  "authors": [
+   "Partha Deb",
+   "Edward C. Norton",
+   "Jeffrey M. Wooldridge",
+   "Jeffrey E. Zabel"
+  ],
+  "abstract": "We propose a method to estimate treatment effects in difference-in-differences study designs for repeated cross-sectional data with staggered treatment start times and heterogeneous treatment effects by group, time, and observation-level covariates. We show that a linearin- parameters regression specification with a sufficiently flexible functional form yields consistent estimates of heterogeneous treatment effects under general conditions. Our method is identical to an imputation estimator. Under homoskedasticity, the estimator is efficient, and aggregation of the treatment effects and inference are straightforward. We illustrate the use of this flexible linear model estimated by OLS with covariates (X) – FLEX –and provide comparisons to other estimators.",
+  "url": "https://doi.org/10.1162/rest.a.1909",
+  "published": "2026-12-08",
+  "id": "ce6287056949",
+  "source": "restat",
+  "group": "econ",
+  "first_seen": "2026-12-17"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-18",
+ "written_at": "2026-12-18T15:11:46+00:00"
+}
