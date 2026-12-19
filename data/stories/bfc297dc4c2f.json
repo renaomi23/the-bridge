@@ -1,0 +1,21 @@
+{
+ "id": "bfc297dc4c2f",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "",
+  "title": "The Effects of Teacher-Facing Generative AI: National K-12 Evidence -- by Christopher Campos, Eric Chyn, Ryan Lee, John Singleton",
+  "authors": [],
+  "abstract": "Generative artificial intelligence (AI) is rapidly reshaping schools and education markets, but its effects on student learning remain uncertain. We provide the first nationwide evidence on the effects of school district adoption of teacher-facing AI platforms on student achievement. Using newly collected procurement records linked to school-level achievement, we estimate impacts relying on variation in adoption timing in a staggered difference-indifferences framework. We find that district adoption increases achievement in both mathematics and English language arts, with gains reaching 0.066 standard deviations two years after adoption. The gains are largest in middle schools, where the estimated effect is 0.136 standard deviations after two years. An original survey of principals reveals greater teacher AI use in adopting districts, and administrative data from a leading teacher-facing platform show sharp increases in teacher activity following adoption. To explore mechanisms driving achievement gains, our analysis of the survey and platform records reveals two main findings. First, principals in adopting districts report more differentiated or small-group instruction, while the platform records show that teachers frequently use AI to tailor instructional materials to particular student needs. Second, adopting districts also report greater availability of AI-related training and professional development. In line with this finding, schools reporting more differentiation and stronger professional development tend to have larger achievement gains. Importantly, the achievement impacts we document are large relative to annual platform license costs, which are typically only a few dollars per student. More broadly, our findings demonstrate that generative AI can improve student learning by supporting teachers, even as concerns about the consequences of student-facing AI have prompted growing restrictions on its use in schools.",
+  "url": "https://www.nber.org/papers/w36146#fromrss",
+  "published": null,
+  "id": "bfc297dc4c2f",
+  "source": "nber",
+  "group": "wp",
+  "first_seen": "2026-12-16"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-19",
+ "written_at": "2026-12-19T14:25:05+00:00"
+}

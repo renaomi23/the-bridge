@@ -33743,219 +33743,396 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-18"
+  },
+  "c5df61616aee": {
+   "doi": "10.1016/j.jdeveco.2026.103986",
+   "title": "Bargaining power and joint decision-making in human capital investment",
+   "authors": [
+    "Yonas Alem",
+    "Simon Schürz"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.103986",
+   "published": "2026-12-01",
+   "id": "c5df61616aee",
+   "source": "jde",
+   "group": "econ",
+   "first_seen": "2026-12-19"
+  },
+  "031b491263ed": {
+   "doi": "",
+   "title": "DP22303 Measuring Biodiversity Loss Like a Trade Economist: Zeros, Index Numbers, Substitution and the Living Planet Index",
+   "authors": [
+    "Céline Azémar",
+    "Rodolphe Desbordes",
+    "Markus Eberhardt"
+   ],
+   "abstract": "According to the Living Planet Index (LPI), widely used to quantify biodiversity loss and inform economic valuation, monitored vertebrate populations have on average declined by 73% since 1970. The LPI multiplies annual mean changes, arbitrarily records vanished populations, and leaves unstated how far gains offset losses. We construct an index with tools from international economics: Poisson pseudo-maximum likelihood, multilateral index numbers, and constant-elasticity-of-substitution aggregation. On public data, the LPI falls by 74% and our index by 44% if gains fully offset losses (around 50% at experimental estimates). Our proposed methodology has implications for biodiversity measurement well beyond the LPI.",
+   "url": "https://cepr.org/publications/dp22303",
+   "published": "2026-12-19",
+   "id": "031b491263ed",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-19"
+  },
+  "3419487211d4": {
+   "doi": "10.1038/s41467-026-80566-w",
+   "title": "Ecodesigned soft pressure sensors for closed-loop recyclable and digitally traceable electronic-skin platforms",
+   "authors": [
+    "Haechan Park",
+    "Donghyung Shin",
+    "Hyegyeong Hwang",
+    "Kihyun Sim",
+    "Minji Kim",
+    "Yerin Kim",
+    "Jihyeon Jang",
+    "Jiwoo Kim",
+    "Juyeong Lee",
+    "Jinyeong Park",
+    "Sehyun Kim",
+    "Junmin Lee"
+   ],
+   "abstract": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-80566-w Soft pressure sensors are promising for interactive tactile systems, though conventional architectures pose challenges for sustainable electronics design. Here, the authors design a recyclable soft pressure sensor system using nonsolvent-induced phase separation to form a hollow dome-shaped dielectric layer, based solely on styrene-isoprene-styrene and silver flakes.",
+   "url": "https://www.nature.com/articles/s41467-026-80566-w",
+   "published": "2026-12-19",
+   "id": "3419487211d4",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-19"
+  },
+  "e28c467c14ce": {
+   "doi": "10.1038/s41467-026-81005-6",
+   "title": "Cnidarian HOX-DNA binding preferences reveal the shared logic of eumetazoan axial patterning",
+   "authors": [
+    "Carlos Sanchez-Higueras",
+    "Shaoxun Liu",
+    "Melanie Weilert",
+    "Julia Zeitlinger",
+    "Harmen J. Bussemaker",
+    "James C-G Hombría",
+    "Richard S. Mann",
+    "Matthew C. Gibson"
+   ],
+   "abstract": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-81005-6 Here they reveal shared DNA-binding preferences between sea anemone and bilaterian HOX proteins, supporting an ancient molecular framework for animal body-axis patterning.",
+   "url": "https://www.nature.com/articles/s41467-026-81005-6",
+   "published": "2026-12-19",
+   "id": "e28c467c14ce",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-19"
+  },
+  "552ebfe95b6f": {
+   "doi": "10.1038/s41467-026-80223-2",
+   "title": "Exposure to untrustworthy and AI-generated untrustworthy websites in the 2024 U.S. election",
+   "authors": [
+    "Ross Dahlke",
+    "Ryan C. Moore",
+    "Jeffrey T. Hancock"
+   ],
+   "abstract": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-80223-2 Web-browsing data from a national sample of Americans show that fewer people visited untrustworthy websites in the 2024 election than in 2020 or 2016, while those who did visited more often. AI-generated sites reached more people but remained rare.",
+   "url": "https://www.nature.com/articles/s41467-026-80223-2",
+   "published": "2026-12-19",
+   "id": "552ebfe95b6f",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-19"
+  },
+  "f35ab1935070": {
+   "doi": "10.1038/s41467-026-80459-y",
+   "title": "Massively parallel reporter assays for CYP3A4 enhancer variants alongside their native promoter",
+   "authors": [
+    "Yelena Guttman",
+    "Beniamin Krupkin",
+    "Nadav Ahituv"
+   ],
+   "abstract": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-80459-y Massively parallel reporter assays to investigate cis regulatory elements typically use a minimal promoter. Here, the authors investigate six regulatory regions for CYP3A4 using the native promoter, identifying variants with regulatory effects.",
+   "url": "https://www.nature.com/articles/s41467-026-80459-y",
+   "published": "2026-12-19",
+   "id": "f35ab1935070",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-19"
+  },
+  "68cd0a782cd6": {
+   "doi": "10.1038/s41467-026-80466-z",
+   "title": "Selective small molecule Kv1.3 inhibitors stabilize the channel in a C-type inactive conformation",
+   "authors": [
+    "Joachim Vilstrup",
+    "Matilde Trabuco",
+    "Elmeri M. Jokinen",
+    "Gavin Whitlock",
+    "Lars Christian B. Rønn",
+    "Marianne Terndrup Pedersen",
+    "Mathieu Botte",
+    "Florian Delbart",
+    "Christoph P. Sager",
+    "Olli T. Pentikäinen",
+    "Michael Hennig",
+    "Jakob Busch-Petersen"
+   ],
+   "abstract": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-80466-z Kv1.3 is an ion channel with potential therapeutic relevance, but selective small molecule inhibition has proven challenging. Here, the authors show how selective small molecules bind Kv1.3 and stabilize a C-type inactive channel conformation.",
+   "url": "https://www.nature.com/articles/s41467-026-80466-z",
+   "published": "2026-12-19",
+   "id": "68cd0a782cd6",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-19"
+  },
+  "97b0e7a8da02": {
+   "doi": "10.1038/s41467-026-80068-9",
+   "title": "DNAzyme chimera-catalyzed interpeptides’ dityrosine bonding for customized DNA/Peptide assembly",
+   "authors": [
+    "Yifei Wan",
+    "Zixiang Wei",
+    "Fu Zhou",
+    "Nan Yang",
+    "Na Li",
+    "Fuqiang Zhang",
+    "Xiaochen Dong",
+    "Leilei Tian",
+    "Guangfeng Wang"
+   ],
+   "abstract": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-80068-9 Programable biomaterials can be made using DNA and peptide assemblies. Here, the authors report on a DNAzyme-catalysed DNA/peptide nano-assembly with customisable structures and functions, demonstrating use for gene delivery.",
+   "url": "https://www.nature.com/articles/s41467-026-80068-9",
+   "published": "2026-12-19",
+   "id": "97b0e7a8da02",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-19"
+  },
+  "e3d6ddedfca9": {
+   "doi": "10.1038/s41467-026-80858-1",
+   "title": "Hydrothermal mobilization of marine dissolved black carbon from deep subsurface sediments",
+   "authors": [
+    "Melina Knoke",
+    "Thorsten Dittmar",
+    "Jutta Niggemann",
+    "Sasha Wagner",
+    "Oliver Förster",
+    "Ahlyia J. Leclerc",
+    "Andreas Teske",
+    "Michael Seidel"
+   ],
+   "abstract": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-80858-1 Hydrothermal alteration of Guaymas Basin sediments produces dissolved black carbon with a marine isotopic signature and mobilizes it into porewaters. Elevated levels above an active vent field point to its potential export into the deep ocean.",
+   "url": "https://www.nature.com/articles/s41467-026-80858-1",
+   "published": "2026-12-19",
+   "id": "e3d6ddedfca9",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-19"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-19T05:29:12+00:00",
+   "checked": "2026-12-19T14:22:50+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-19T05:29:16+00:00",
+   "checked": "2026-12-19T14:22:54+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-19T05:29:21+00:00",
+   "checked": "2026-12-19T14:23:00+00:00",
    "new": 0,
    "seen": 6
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-19T05:29:26+00:00",
+   "checked": "2026-12-19T14:23:05+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-19T05:29:30+00:00",
+   "checked": "2026-12-19T14:23:10+00:00",
    "new": 0,
-   "seen": 3
+   "seen": 2
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-19T05:29:34+00:00",
+   "checked": "2026-12-19T14:23:15+00:00",
    "new": 0,
    "seen": 10
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-19T05:29:38+00:00",
+   "checked": "2026-12-19T14:23:19+00:00",
    "new": 0,
-   "seen": 4
+   "seen": 2
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-19T05:29:42+00:00",
+   "checked": "2026-12-19T14:23:24+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-19T05:29:46+00:00",
+   "checked": "2026-12-19T14:23:28+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-19T05:29:50+00:00",
+   "checked": "2026-12-19T14:23:33+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-19T05:29:55+00:00",
+   "checked": "2026-12-19T14:23:38+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-19T05:29:59+00:00",
+   "checked": "2026-12-19T14:23:43+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-19T05:30:04+00:00",
+   "checked": "2026-12-19T14:23:47+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-19T05:30:09+00:00",
+   "checked": "2026-12-19T14:23:51+00:00",
    "new": 0,
    "seen": 29
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-19T05:30:13+00:00",
-   "new": 0,
-   "seen": 89
+   "checked": "2026-12-19T14:23:56+00:00",
+   "new": 1,
+   "seen": 90
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-19T05:30:17+00:00",
+   "checked": "2026-12-19T14:24:00+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-19T05:30:21+00:00",
+   "checked": "2026-12-19T14:24:07+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-19T05:30:25+00:00",
+   "checked": "2026-12-19T14:24:12+00:00",
    "new": 0,
    "seen": 4
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-19T05:30:29+00:00",
+   "checked": "2026-12-19T14:24:17+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-19T05:30:38+00:00",
+   "checked": "2026-12-19T14:24:19+00:00",
    "new": 0,
    "seen": 36
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-19T05:30:39+00:00",
-   "new": 0,
+   "checked": "2026-12-19T14:24:19+00:00",
+   "new": 1,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-19T05:30:42+00:00",
+   "checked": "2026-12-19T14:24:22+00:00",
    "new": 0,
    "seen": 7
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-19T05:30:44+00:00",
-   "new": 3,
-   "seen": 11
+   "checked": "2026-12-19T14:24:24+00:00",
+   "new": 0,
+   "seen": 9
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-19T05:30:44+00:00",
-   "new": 1,
+   "checked": "2026-12-19T14:24:25+00:00",
+   "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-19T05:30:45+00:00",
+   "checked": "2026-12-19T14:24:25+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-19T05:30:45+00:00",
+   "checked": "2026-12-19T14:24:25+00:00",
    "new": 0,
    "seen": 28
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-19T05:30:46+00:00",
+   "checked": "2026-12-19T14:24:26+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-19T05:30:49+00:00",
+   "checked": "2026-12-19T14:24:33+00:00",
    "new": 0,
-   "seen": 83
+   "seen": 61
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-19T05:30:52+00:00",
-   "new": 6,
+   "checked": "2026-12-19T14:24:35+00:00",
+   "new": 7,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-19T05:30:55+00:00",
+   "checked": "2026-12-19T14:24:39+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-19T05:30:59+00:00",
+   "checked": "2026-12-19T14:24:45+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-19T05:31:03+00:00",
+   "checked": "2026-12-19T14:24:51+00:00",
    "new": 0,
-   "seen": 5
+   "seen": 4
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-19T05:31:07+00:00",
+   "checked": "2026-12-19T14:24:57+00:00",
    "new": 0,
-   "seen": 13
+   "seen": 7
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-19T05:31:11+00:00",
+   "checked": "2026-12-19T14:25:03+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-19T05:31:12+00:00",
+   "checked": "2026-12-19T14:25:04+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-19T05:31:12+00:00"
+ "updated": "2026-12-19T14:25:04+00:00"
 }

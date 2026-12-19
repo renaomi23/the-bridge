@@ -1,0 +1,25 @@
+{
+ "id": "b872a216f8b6",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1073/pnas.2610617123",
+  "title": "Rock diversity drives river network reorganization with implications for biotic diversification in continent interiors",
+  "authors": [
+   "Pedro Val",
+   "Daniel Peifer",
+   "Camila C. Ribas"
+  ],
+  "abstract": "River captures and drainage divide migration are dynamic processes of river basin reorganization widely observed in tectonically quiescent continental interiors. Because the frequency and magnitude of river-capture events may influence hydrographic connectivity through time, they have important implications for landscape evolution and continental biogeography. Despite these broad implications, a mechanism capable of sustaining repeated drainage reorganization in tectonically quiescent settings has remained elusive. Using numerical models, we show that the exhumation of resistant rocks can trigger widespread drainage divide motion and precondition landscapes to river capture, including in areas far upstream of the lithologic contrast. This modeled mechanism suggests that recurrent drainage reorganizations can be sustained under persistent lithologic and/or effective-erodibility contrasts. Selected landscapes in South and North America display topographic patterns and model-derived relationships consistent with these predictions. Together, the results reveal how lithologic heterogeneity can sustain recurrent river network reorganization through geologic time and provide spatial and temporal predictions for testing its contribution to continental biogeography.",
+  "url": "https://doi.org/10.1073/pnas.2610617123",
+  "published": "2026-12-18",
+  "id": "b872a216f8b6",
+  "source": "pnas",
+  "group": "sci",
+  "first_seen": "2026-12-18"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-19",
+ "written_at": "2026-12-19T14:25:05+00:00"
+}

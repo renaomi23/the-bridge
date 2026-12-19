@@ -1,0 +1,27 @@
+{
+ "id": "dee19cb49c98",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1162/rest.a.1906",
+  "title": "Heterogeneous Impacts of Trade Shocks on Workers",
+  "authors": [
+   "Patrick Arni",
+   "Peter H. Egger",
+   "Katharina Erhardt",
+   "Matthias Gubler",
+   "Philip Sauré"
+  ],
+  "abstract": "We study how trade shocks affect workers' earnings through their employers' exposure to input and output markets. Our identification exploits a panel of matched employer-employee data around a pronounced appreciation of the Swiss franc in 2015. We account for the competing labor-substituting and labor-complementing effects of imported inputs by distinguishing between processed inputs and materials. Estimates of these effects are comparable in magnitude to those of increased competition in output markets at home and abroad. Input-market-driven effects are strongest in routine tasks and, to some degree, for less skilled workers. Our findings are consistent with a parsimonious model of firm-specific labor demand.",
+  "url": "https://doi.org/10.1162/rest.a.1906",
+  "published": "2026-12-08",
+  "id": "dee19cb49c98",
+  "source": "restat",
+  "group": "econ",
+  "first_seen": "2026-12-17"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-19",
+ "written_at": "2026-12-19T14:25:05+00:00"
+}

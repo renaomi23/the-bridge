@@ -1,0 +1,25 @@
+{
+ "id": "d93a7721adf0",
+ "role": "flagship",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1073/pnas.2529370123",
+  "title": "The spatial shock of the great wealth transfer: A social science agenda",
+  "authors": [
+   "Tom Kemeny",
+   "Dylan S. Connor",
+   "Michael Storper"
+  ],
+  "abstract": "Baby Boomers, a large generation that came of age in postwar prosperity and held homes and financial assets through decades of rising prices, are poised to pass on up to $124 trillion to their heirs. That wealth was built disproportionately in a small set of prosperous metropolitan areas, where high-paying industries concentrated and housing appreciated. The transfer will therefore be a spatial shock. Where heirs settle, whom they partner with, and where they deploy inherited assets could either disperse capital across regions or entrench existing geographic divides. Current research, however, lacks the spatial demographic perspective required to anticipate these trajectories. We propose four priority research areas: tracing the mechanisms of geographic wealth concentration; tracking intergenerational transmission across space and family structures; evaluating community-level consequences for fiscal capacity and economic opportunity; and building the integrated data infrastructure required to study these dynamics. Carrying out this research would transform our understanding of spatial-economic inequality and provide the empirical foundation required for regional and fiscal policymaking.",
+  "url": "https://doi.org/10.1073/pnas.2529370123",
+  "published": "2026-12-18",
+  "id": "d93a7721adf0",
+  "source": "pnas",
+  "group": "sci",
+  "first_seen": "2026-12-18"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-19",
+ "written_at": "2026-12-19T14:25:05+00:00"
+}
