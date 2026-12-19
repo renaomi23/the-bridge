@@ -33560,219 +33560,402 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-18"
+  },
+  "69dbab500658": {
+   "doi": "",
+   "title": "Adopting Fast and Slow : Cross-Country Evidence on Business Adoption of Artificial Intelligence",
+   "authors": [],
+   "abstract": "This paper presents nine stylized facts on the use of artificial intelligence drawn from nationally representative surveys of 4,205 firms in seven economies: India, Jordan, Kenya, Mexico, Nigeria, Thailand, and the United States. The findings indicate a fast trend in the adoption of artificial intelligence by firms across the world. Evidence suggests that artificial intelligence is used for a wide range of business tasks and functions, consistent with it being a general-purpose technology. While artificial intelligence adoption rates of firms nearly tripled between 2024 and 2025, suggesting fast diffusion, the diffusion of sophisticated use cases remained slow and highly concentrated. The early evidence shows little impact on labor markets in developing economies, while in contrast, layoffs and hiring freezes due to artificial intelligence are more common in the United States. Looking forward, firm managers expect artificial intelligence adoption to have a positive effect on their employment levels and productivity over the next three years.",
+   "url": "http://documents.worldbank.org/curated/en/099222112182686499",
+   "published": "2026-12-18",
+   "id": "69dbab500658",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-18"
+  },
+  "429ef3a49027": {
+   "doi": "",
+   "title": "Quantifying the Economic Impacts of Heightened Global Uncertainty on Developing Economies : Firm-Level and Macro Evidence",
+   "authors": [],
+   "abstract": "This paper studies the transmission of global uncertainty shocks to emerging market and developing economies at the firm and aggregate levels. The analysis uses daily equity returns and quarterly financials for 22,000 publicly listed firms across 61 emerging market and developing economies over 2000–24. The findings indicate that uncertainty shocks immediately depress firm valuations and subsequently reduce investment and employment. Firms with higher trade network exposure and tighter financial constraints experience amplified contractions. Consistent with the micro evidence, panel small-open-economy structural vector autoregression estimates show that a one-standard-deviation global uncertainty shock reduces emerging market and developing economy investment by 0.8–1.6 percent and consumption by 0.3–0.5 percent within two quarters.",
+   "url": "http://documents.worldbank.org/curated/en/099154312182638635",
+   "published": "2026-12-18",
+   "id": "429ef3a49027",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-18"
+  },
+  "63f787b4bc0c": {
+   "doi": "",
+   "title": "Artificial Intelligence Interventions to Support Frontline health care Workers in Low-Resource Settings : A Review",
+   "authors": [],
+   "abstract": "Low-resource health care settings face large deficits in staffing, diagnostic access, and quality of care. Artificial intelligence (AI) could improve health care quality and extend frontline capacity. This review examines the evidence base on AI-enabled interventions for frontline and primary health care in low- and middle-income economies. Among 81,019 screened records, only 18 described AI tools intended to support primary care physicians or frontline staff, evaluated with real users and patients in a low-resource setting, and compared with a workflow without AI. The evidence is concentrated in a small number of clinical domains, especially screening based on medical images or signals (ECG, stethoscope, retinal images, chest x-ray), and only two applications use generative AI. Some patterns emerge: for example, AI applications that expand the provider’s expertise, including “task shifting” from experts to frontline, have clearer benefits than implementations that provide quality nudges and risk flags; and there are distinct reporting differences on local model performance in studies of locally developed systems vs. commercial applications. Screening for diabetic retinopathy with AI-enabled devices is a well-studied “task shifting” application that demonstrates gains in screening uptake, referral, detection, and specialist productivity. While most studies report improvements in immediate measures of health care quality—such as in detection, referral uptake, guideline adherence, and triage—there is limited information on downstream patient benefits, cost effectiveness, or system-wide impacts. From a policy perspective, the qualifying literature is still small, and reporting gaps create barriers for informed adoption decisions.",
+   "url": "http://documents.worldbank.org/curated/en/099101112182650740",
+   "published": "2026-12-18",
+   "id": "63f787b4bc0c",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-18"
+  },
+  "1a3e6d776b3e": {
+   "doi": "",
+   "title": "Tariffs, investment, and the missing trade collapse",
+   "authors": [
+    "Francesco Ferrante",
+    "Andrea Raffo",
+    "Michael Waugh"
+   ],
+   "abstract": "In 2025, US tariffs rose to levels not seen since the Great Depression. Yet, the economy proved resilient, and imports increased rather than collapsed. This column argues that the missing trade collapse is not a puzzle, but simply the result of two offsetting macroeconomic developments: the uneven distribution of higher tariffs – which largely spared equipment critical to AI infrastructure – and the AI investment boom. The analysis also shows that the macroeconomic effects of tariffs depend critically on which goods are taxed. While tariffs on consumption and intermediate goods are stagflationary, tariffs on capital goods depress both activity and inflation. These findings have important implications for stabilisation policies.",
+   "url": "https://cepr.org/voxeu/columns/tariffs-investment-and-missing-trade-collapse",
+   "published": "2026-12-19",
+   "id": "1a3e6d776b3e",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-18"
+  },
+  "61000e9a56c2": {
+   "doi": "10.1038/s41467-026-80998-4",
+   "title": "Disulfonated stilbene promotes exciton dissociation in cobalt single-atom COFs for photo-fenton-like water decontamination",
+   "authors": [
+    "Minghao Fan",
+    "Conghui Wang",
+    "Zhuoya Fang",
+    "Junjun Pei",
+    "Shenglian Luo",
+    "Kai Yin",
+    "Jinming Luo"
+   ],
+   "abstract": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-80998-4 Incorporating a disulfonated stilbene skeleton within cobalt single-atom COFs strengthens the internal electric field, to achieve ultrafast charge transfer and accelerated catalytic kinetics for selective photocatalytic pollutant oxidation.",
+   "url": "https://www.nature.com/articles/s41467-026-80998-4",
+   "published": "2026-12-19",
+   "id": "61000e9a56c2",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "5a4400e146c8": {
+   "doi": "10.1038/s41467-026-81245-6",
+   "title": "Genome-wide dual mapping unveils novel self-cleaving ribozymes in the human genome",
+   "authors": [
+    "Zhe Zhang",
+    "Jian Zhan",
+    "Yaoqi Zhou"
+   ],
+   "abstract": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-81245-6 Self-cleaving ribozymes are rare in the human genome. Here, the authors develop a genome-wide dual-mapping platform and discover four novel human ribozymes, expanding the catalog from 5 to 9 and revealing new RNA regulatory complexity.",
+   "url": "https://www.nature.com/articles/s41467-026-81245-6",
+   "published": "2026-12-19",
+   "id": "5a4400e146c8",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "d5426a537558": {
+   "doi": "10.1038/s41467-026-81105-3",
+   "title": "Dynamics of ribosomal RNA transcription and abundance in normal and leukemic hematopoiesis",
+   "authors": [
+    "Eleanor I. Sams",
+    "Victoria K. Feist",
+    "Erin M. Gray",
+    "Subin S. George",
+    "Charles Antony",
+    "Jill A. Henrich",
+    "Kiyan Alrobaire",
+    "Putzer J. Hung",
+    "Yulia Gonskikh",
+    "Sydney L. Moore",
+    "Dishari Ghatak",
+    "Julia Wald"
+   ],
+   "abstract": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-81105-3 Cell-type-specific regulation of rRNA synthesis and ribosome biogenesis remains largely unexplored. Here, the authors reveal ten-fold variation in rRNA levels across haematopoiesis, elevated levels in leukaemia, and a role in maintaining cell identity.",
+   "url": "https://www.nature.com/articles/s41467-026-81105-3",
+   "published": "2026-12-19",
+   "id": "d5426a537558",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "b31d1f1a132d": {
+   "doi": "10.1038/s41467-026-81157-5",
+   "title": "Cu 2+ -mediated Pt 1 Cu nanocluster alloy for anaerobic photoconversion of propane",
+   "authors": [
+    "Xiaomin Lao",
+    "Xinyu Song",
+    "Huanmin Liu",
+    "Zhuizhui Su",
+    "Chen Yang",
+    "Peng Zhou",
+    "Shaojun Guo"
+   ],
+   "abstract": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-81157-5 Aqueous Cu2+ drives activation of an atomically dispersed Pt-decorated Cu nanoclusters alloy on TiO2, forming robust Pt–Cu active sites to promote propane C(sp3)–H cleavage.",
+   "url": "https://www.nature.com/articles/s41467-026-81157-5",
+   "published": "2026-12-19",
+   "id": "b31d1f1a132d",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "9935de953848": {
+   "doi": "10.1038/s41467-026-81131-1",
+   "title": "Multimodal modelling of the brain age gap reveals geographical disparities in healthy aging and cognitive decline",
+   "authors": [
+    "Josephine Cruzat",
+    "Raul Gonzalez-Gomez",
+    "Joaquin Migeot",
+    "Álvaro Deleglise",
+    "Ruben Herzog",
+    "Carlos Coronel-Oliveros",
+    "Agustina Legaz",
+    "Vicente Medel",
+    "Sebastian Moguilner",
+    "Hernan Hernández",
+    "Marcelo Adrián Maito",
+    "María E. Godoy"
+   ],
+   "abstract": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-81131-1 Cruzat et al. studied interactions between biological and contextual factors in aging. Combining a multimodal brain age predictor with biophysical models showed that geographical origin modulated aging trajectories and their underlying mechanisms.",
+   "url": "https://www.nature.com/articles/s41467-026-81131-1",
+   "published": "2026-12-19",
+   "id": "9935de953848",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-18"
+  },
+  "65dda0168392": {
+   "doi": "10.1038/s41467-026-81238-5",
+   "title": "Synergistic electrolyte–negative electrode co-design for dendrite-free all-solid-state lithium metal batteries under low stack pressure",
+   "authors": [
+    "Chaochao Wei",
+    "Jiayue Peng",
+    "Tianyu Lei",
+    "Bingkun Hu",
+    "Ranhao Wu",
+    "Pengwen Xiong",
+    "Ben Xu",
+    "Ze Chen",
+    "Yuanhang Wang",
+    "Yang Shao",
+    "Linfeng Peng",
+    "Xi Chen"
+   ],
+   "abstract": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-81238-5 Solid-state lithium-metal batteries can fail as lithium dendrites grow within the electrolyte and at interfaces. In this work, iodine-coated electrolyte particles are combined with an iodine–indium-modified lithium electrode to suppress dendrite growth, enabling stable cycling under low pressure.",
+   "url": "https://www.nature.com/articles/s41467-026-81238-5",
+   "published": "2026-12-19",
+   "id": "65dda0168392",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-18"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-18T20:39:04+00:00",
+   "checked": "2026-12-19T05:29:12+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-18T20:39:08+00:00",
+   "checked": "2026-12-19T05:29:16+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-18T20:39:12+00:00",
+   "checked": "2026-12-19T05:29:21+00:00",
    "new": 0,
    "seen": 6
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-18T20:39:16+00:00",
+   "checked": "2026-12-19T05:29:26+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-18T20:39:19+00:00",
+   "checked": "2026-12-19T05:29:30+00:00",
    "new": 0,
    "seen": 3
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-18T20:39:23+00:00",
+   "checked": "2026-12-19T05:29:34+00:00",
    "new": 0,
    "seen": 10
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-18T20:39:26+00:00",
+   "checked": "2026-12-19T05:29:38+00:00",
    "new": 0,
    "seen": 4
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-18T20:39:30+00:00",
+   "checked": "2026-12-19T05:29:42+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-18T20:39:33+00:00",
+   "checked": "2026-12-19T05:29:46+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-18T20:39:37+00:00",
+   "checked": "2026-12-19T05:29:50+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-18T20:39:41+00:00",
+   "checked": "2026-12-19T05:29:55+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-18T20:39:44+00:00",
+   "checked": "2026-12-19T05:29:59+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-18T20:39:48+00:00",
+   "checked": "2026-12-19T05:30:04+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-18T20:39:52+00:00",
+   "checked": "2026-12-19T05:30:09+00:00",
    "new": 0,
    "seen": 29
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-18T20:39:56+00:00",
-   "new": 1,
+   "checked": "2026-12-19T05:30:13+00:00",
+   "new": 0,
    "seen": 89
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-18T20:39:59+00:00",
+   "checked": "2026-12-19T05:30:17+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-18T20:40:04+00:00",
+   "checked": "2026-12-19T05:30:21+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-18T20:40:08+00:00",
+   "checked": "2026-12-19T05:30:25+00:00",
    "new": 0,
    "seen": 4
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-18T20:40:12+00:00",
+   "checked": "2026-12-19T05:30:29+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-18T20:40:13+00:00",
+   "checked": "2026-12-19T05:30:38+00:00",
    "new": 0,
    "seen": 36
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-18T20:40:14+00:00",
-   "new": 1,
+   "checked": "2026-12-19T05:30:39+00:00",
+   "new": 0,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-18T20:40:17+00:00",
-   "new": 6,
+   "checked": "2026-12-19T05:30:42+00:00",
+   "new": 0,
    "seen": 7
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-18T20:40:18+00:00",
-   "new": 0,
-   "seen": 8
+   "checked": "2026-12-19T05:30:44+00:00",
+   "new": 3,
+   "seen": 11
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-18T20:40:18+00:00",
-   "new": 0,
+   "checked": "2026-12-19T05:30:44+00:00",
+   "new": 1,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-18T20:40:19+00:00",
+   "checked": "2026-12-19T05:30:45+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-18T20:40:19+00:00",
-   "new": 2,
-   "seen": 29
+   "checked": "2026-12-19T05:30:45+00:00",
+   "new": 0,
+   "seen": 28
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-18T20:40:20+00:00",
+   "checked": "2026-12-19T05:30:46+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-18T20:40:23+00:00",
-   "new": 12,
+   "checked": "2026-12-19T05:30:49+00:00",
+   "new": 0,
    "seen": 83
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-18T20:40:24+00:00",
-   "new": 1,
+   "checked": "2026-12-19T05:30:52+00:00",
+   "new": 6,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-18T20:40:27+00:00",
+   "checked": "2026-12-19T05:30:55+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-18T20:40:31+00:00",
+   "checked": "2026-12-19T05:30:59+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-18T20:40:35+00:00",
+   "checked": "2026-12-19T05:31:03+00:00",
    "new": 0,
    "seen": 5
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-18T20:40:41+00:00",
+   "checked": "2026-12-19T05:31:07+00:00",
    "new": 0,
    "seen": 13
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-18T20:40:45+00:00",
+   "checked": "2026-12-19T05:31:11+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-18T20:40:46+00:00",
+   "checked": "2026-12-19T05:31:12+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-18T20:40:47+00:00"
+ "updated": "2026-12-19T05:31:12+00:00"
 }
