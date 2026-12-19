@@ -33920,219 +33920,317 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-19"
+  },
+  "505b8f847b70": {
+   "doi": "",
+   "title": "DP22304 The College Wage Premium in the Generative AI Era",
+   "authors": [
+    "José Azar",
+    "Mireia Giné",
+    "Javier Sanz Espín"
+   ],
+   "abstract": "After four decades of expansion and a decade of stability, the U.S. college wage premium has contracted since 2022. Using the March Current Population Survey, we show that the composition-adjusted premium fell by 3.5 log points between 2022 and 2025 and returned to its level of 2004. In a canonical supply-and-demand framework, the decline reflects a break in the growth of relative demand for college labor, which slowed from 2.2 log points per year in 1999-2022 to 0.5 log points per year in 2022-2025. The variance of log wages declined over this period, almost entirely because of the narrowing gap between college and non-college workers. The premium also fell after 2022 in the United Kingdom and, by smaller amounts, in Denmark, Finland, Norway and Sweden. College workers are much more exposed to generative AI (GenAI) than non-college workers. In an accounting exercise, differences in exposure account for about half of the decline in the premium.",
+   "url": "https://cepr.org/publications/dp22304",
+   "published": "2026-12-19",
+   "id": "505b8f847b70",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-19"
+  },
+  "5bffd3fff53e": {
+   "doi": "10.1038/s41467-026-80752-w",
+   "title": "Physiological viscosity enhances cell metabolism and migration via LAT1/mTORC1",
+   "authors": [
+    "Alexander Kiepas",
+    "Emma S. Buxton",
+    "Wakako Endo",
+    "Kirsten E. Overdahl",
+    "Yan Wang",
+    "Andrew D. Doyle",
+    "Alan K. Jarmusch",
+    "Rei Sekiguchi",
+    "Kenneth M. Yamada"
+   ],
+   "abstract": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-80752-w Cell migration is an energy-intensive process regulated by physical cues. The authors find that physiological viscosity (5.5 cP) promotes migration by enhancing mitochondrial energetics through LAT1-dependent mTORC1 signaling.",
+   "url": "https://www.nature.com/articles/s41467-026-80752-w",
+   "published": "2026-12-19",
+   "id": "5bffd3fff53e",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-19"
+  },
+  "acbdda0f968d": {
+   "doi": "10.1038/s41467-026-80536-2",
+   "title": "Hidden mononuclear catalysis within dirhodium(II)/phosphine systems revealing mechanism, active species, and stereoselectivity",
+   "authors": [
+    "Sapna Rawat",
+    "Debopam Sarkar",
+    "Priyotosh Das",
+    "Abhishake Mondal",
+    "Garima Jindal"
+   ],
+   "abstract": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-80536-2 Dirhodium(II) carboxylates are important catalysts, yet the origins of enantioselectivity in ligand-modified systems remain poorly understood. Here, the authors identify a chiral, orthometalated Rh(III) monomer formed through Rh–Rh bond cleavage as the catalytically active species, challenging established mechanistic assumptions.",
+   "url": "https://www.nature.com/articles/s41467-026-80536-2",
+   "published": "2026-12-19",
+   "id": "acbdda0f968d",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-19"
+  },
+  "050e10b8ee67": {
+   "doi": "10.1038/s41467-026-79419-3",
+   "title": "Rapid Clearance of Carbapenem-Resistant Acinetobacter baumannii Guided by Epidemiology-Based Virtual PhageBank Susceptibility Testing in a Bronchopleural Fistula Patient",
+   "authors": [
+    "Beidi Zhu",
+    "Lizhen Xuan",
+    "Mengjun Cheng",
+    "Jianfang Liu",
+    "Dandan Li",
+    "Shengyu Hao",
+    "Linli Wang",
+    "Zilong Liu",
+    "Chunmei Zhou",
+    "Lijuan Hu",
+    "Yuan Wu",
+    "Nannan Wu"
+   ],
+   "abstract": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-79419-3 This report describes successful rapid phage therapy guided by epidemiology-based virtual phage matching in a bronchopleural fistula patient with carbapenem-resistant Acinetobacter baumannii infection.",
+   "url": "https://www.nature.com/articles/s41467-026-79419-3",
+   "published": "2026-12-19",
+   "id": "050e10b8ee67",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-19"
+  },
+  "18035d0cb8d3": {
+   "doi": "10.1038/s41467-026-80989-5",
+   "title": "Selective methanol amination to monomethylamine over cage-based small-pore zeolites",
+   "authors": [
+    "Xuechao Tan",
+    "Pablo González-Durán",
+    "German Sastre",
+    "Suk Bong Hong"
+   ],
+   "abstract": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-80989-5 Selective monomethylamine synthesis is challenging in methanol amination. Here, the authors achieve 99% monomethylamine selectivity over H-LTA zeolites, linked to a shift towards a hydrocarbon pool pathway as the Si/Al ratio increases.",
+   "url": "https://www.nature.com/articles/s41467-026-80989-5",
+   "published": "2026-12-19",
+   "id": "18035d0cb8d3",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-19"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-19T14:22:50+00:00",
+   "checked": "2026-12-19T19:53:52+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-19T14:22:54+00:00",
+   "checked": "2026-12-19T19:53:58+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-19T14:23:00+00:00",
+   "checked": "2026-12-19T19:54:04+00:00",
    "new": 0,
    "seen": 6
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-19T14:23:05+00:00",
+   "checked": "2026-12-19T19:54:10+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-19T14:23:10+00:00",
+   "checked": "2026-12-19T19:54:16+00:00",
    "new": 0,
    "seen": 2
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-19T14:23:15+00:00",
+   "checked": "2026-12-19T19:54:23+00:00",
    "new": 0,
    "seen": 10
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-19T14:23:19+00:00",
+   "checked": "2026-12-19T19:54:31+00:00",
    "new": 0,
    "seen": 2
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-19T14:23:24+00:00",
+   "checked": "2026-12-19T19:54:37+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-19T14:23:28+00:00",
+   "checked": "2026-12-19T19:54:42+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-19T14:23:33+00:00",
+   "checked": "2026-12-19T19:54:50+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-19T14:23:38+00:00",
+   "checked": "2026-12-19T19:54:56+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-19T14:23:43+00:00",
+   "checked": "2026-12-19T19:55:05+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-19T14:23:47+00:00",
+   "checked": "2026-12-19T19:55:12+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-19T14:23:51+00:00",
+   "checked": "2026-12-19T19:55:19+00:00",
    "new": 0,
    "seen": 29
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-19T14:23:56+00:00",
-   "new": 1,
+   "checked": "2026-12-19T19:55:26+00:00",
+   "new": 0,
    "seen": 90
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-19T14:24:00+00:00",
+   "checked": "2026-12-19T19:55:32+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-19T14:24:07+00:00",
+   "checked": "2026-12-19T19:55:37+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-19T14:24:12+00:00",
+   "checked": "2026-12-19T19:55:45+00:00",
    "new": 0,
    "seen": 4
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-19T14:24:17+00:00",
+   "checked": "2026-12-19T19:55:51+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-19T14:24:19+00:00",
+   "checked": "2026-12-19T19:55:58+00:00",
    "new": 0,
    "seen": 36
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-19T14:24:19+00:00",
+   "checked": "2026-12-19T19:55:58+00:00",
    "new": 1,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-19T14:24:22+00:00",
+   "checked": "2026-12-19T19:56:03+00:00",
    "new": 0,
    "seen": 7
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-19T14:24:24+00:00",
+   "checked": "2026-12-19T19:56:05+00:00",
    "new": 0,
    "seen": 9
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-19T14:24:25+00:00",
+   "checked": "2026-12-19T19:56:05+00:00",
    "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-19T14:24:25+00:00",
+   "checked": "2026-12-19T19:56:06+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-19T14:24:25+00:00",
+   "checked": "2026-12-19T19:56:07+00:00",
    "new": 0,
-   "seen": 28
+   "seen": 27
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-19T14:24:26+00:00",
+   "checked": "2026-12-19T19:56:07+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-19T14:24:33+00:00",
+   "checked": "2026-12-19T19:56:18+00:00",
    "new": 0,
    "seen": 61
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-19T14:24:35+00:00",
-   "new": 7,
+   "checked": "2026-12-19T19:56:21+00:00",
+   "new": 4,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-19T14:24:39+00:00",
+   "checked": "2026-12-19T19:56:26+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-19T14:24:45+00:00",
+   "checked": "2026-12-19T19:56:34+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-19T14:24:51+00:00",
+   "checked": "2026-12-19T19:56:41+00:00",
    "new": 0,
    "seen": 4
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-19T14:24:57+00:00",
+   "checked": "2026-12-19T19:56:49+00:00",
    "new": 0,
    "seen": 7
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-19T14:25:03+00:00",
+   "checked": "2026-12-19T19:56:55+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-19T14:25:04+00:00",
+   "checked": "2026-12-19T19:56:57+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-19T14:25:04+00:00"
+ "updated": "2026-12-19T19:56:57+00:00"
 }
