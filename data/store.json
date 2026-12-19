@@ -34018,219 +34018,237 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-19"
+  },
+  "0a8f538e546c": {
+   "doi": "10.1038/s41467-026-80814-z",
+   "title": "Scalable and cost-effective crystal violet lactam mechanophores with tunable mechanochromism and reversibility",
+   "authors": [
+    "Xin Cheng",
+    "Wenjie Liu",
+    "Yiqing Niu",
+    "Deao Xu",
+    "Hai Qian"
+   ],
+   "abstract": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-80814-z Mechanochromic mechanophores provide a powerful means to visualize and interrogate the mechanical history of polymers, yet their broader application is limited by synthetic complexity, poor scalability, and sensitivity to non-mechanical perturbations. Here, the authors report a family of structurally simple and scalable crystal violet lactam mechanophores.",
+   "url": "https://www.nature.com/articles/s41467-026-80814-z",
+   "published": "2026-12-19",
+   "id": "0a8f538e546c",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-19"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-19T19:53:52+00:00",
+   "checked": "2026-12-19T23:12:22+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-19T19:53:58+00:00",
+   "checked": "2026-12-19T23:12:26+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-19T19:54:04+00:00",
+   "checked": "2026-12-19T23:12:29+00:00",
    "new": 0,
    "seen": 6
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-19T19:54:10+00:00",
+   "checked": "2026-12-19T23:12:33+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-19T19:54:16+00:00",
+   "checked": "2026-12-19T23:12:37+00:00",
    "new": 0,
    "seen": 2
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-19T19:54:23+00:00",
+   "checked": "2026-12-19T23:12:40+00:00",
    "new": 0,
    "seen": 10
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-19T19:54:31+00:00",
+   "checked": "2026-12-19T23:12:44+00:00",
    "new": 0,
    "seen": 2
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-19T19:54:37+00:00",
+   "checked": "2026-12-19T23:12:47+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-19T19:54:42+00:00",
+   "checked": "2026-12-19T23:12:51+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-19T19:54:50+00:00",
+   "checked": "2026-12-19T23:12:54+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-19T19:54:56+00:00",
+   "checked": "2026-12-19T23:12:58+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-19T19:55:05+00:00",
+   "checked": "2026-12-19T23:13:01+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-19T19:55:12+00:00",
+   "checked": "2026-12-19T23:13:06+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-19T19:55:19+00:00",
+   "checked": "2026-12-19T23:13:10+00:00",
    "new": 0,
    "seen": 29
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-19T19:55:26+00:00",
+   "checked": "2026-12-19T23:13:14+00:00",
    "new": 0,
    "seen": 90
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-19T19:55:32+00:00",
+   "checked": "2026-12-19T23:13:17+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-19T19:55:37+00:00",
+   "checked": "2026-12-19T23:13:21+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-19T19:55:45+00:00",
+   "checked": "2026-12-19T23:13:25+00:00",
    "new": 0,
    "seen": 4
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-19T19:55:51+00:00",
+   "checked": "2026-12-19T23:13:28+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-19T19:55:58+00:00",
+   "checked": "2026-12-19T23:13:30+00:00",
    "new": 0,
    "seen": 36
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-19T19:55:58+00:00",
-   "new": 1,
+   "checked": "2026-12-19T23:13:30+00:00",
+   "new": 0,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-19T19:56:03+00:00",
+   "checked": "2026-12-19T23:13:33+00:00",
    "new": 0,
    "seen": 7
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-19T19:56:05+00:00",
+   "checked": "2026-12-19T23:13:35+00:00",
    "new": 0,
    "seen": 9
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-19T19:56:05+00:00",
+   "checked": "2026-12-19T23:13:35+00:00",
    "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-19T19:56:06+00:00",
+   "checked": "2026-12-19T23:13:35+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-19T19:56:07+00:00",
+   "checked": "2026-12-19T23:13:36+00:00",
    "new": 0,
    "seen": 27
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-19T19:56:07+00:00",
+   "checked": "2026-12-19T23:13:36+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-19T19:56:18+00:00",
+   "checked": "2026-12-19T23:13:39+00:00",
    "new": 0,
    "seen": 61
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-19T19:56:21+00:00",
-   "new": 4,
+   "checked": "2026-12-19T23:13:42+00:00",
+   "new": 1,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-19T19:56:26+00:00",
+   "checked": "2026-12-19T23:13:44+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-19T19:56:34+00:00",
+   "checked": "2026-12-19T23:13:48+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-19T19:56:41+00:00",
+   "checked": "2026-12-19T23:13:52+00:00",
    "new": 0,
    "seen": 4
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-19T19:56:49+00:00",
+   "checked": "2026-12-19T23:13:56+00:00",
    "new": 0,
    "seen": 7
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-19T19:56:55+00:00",
+   "checked": "2026-12-19T23:13:59+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-19T19:56:57+00:00",
+   "checked": "2026-12-19T23:14:01+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-19T19:56:57+00:00"
+ "updated": "2026-12-19T23:14:01+00:00"
 }
