@@ -34036,219 +34036,271 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-19"
+  },
+  "81117248d71d": {
+   "doi": "10.1016/j.jdeveco.2026.103989",
+   "title": "Multidimensional poverty: Why not make up the missing joint distribution data?",
+   "authors": [
+    "Benoit Decerf",
+    "Mery Ferrando",
+    "Balint Menyhert"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.103989",
+   "published": "2026-12-01",
+   "id": "81117248d71d",
+   "source": "jde",
+   "group": "econ",
+   "first_seen": "2026-12-19"
+  },
+  "95b442cf35e7": {
+   "doi": "",
+   "title": "A credible no-bailout rule needs a federal centre",
+   "authors": [
+    "Juha Kilponen",
+    "Jarmo Kontulainen"
+   ],
+   "abstract": "Fiscal union and market discipline are usually presented as rivals in the Economic and Monetary Union debate. This column argues the first is a precondition for the second: only a centre with its own taxing power can afford to refuse a bailout. That requires a new treaty among willing member states.",
+   "url": "https://cepr.org/voxeu/columns/credible-no-bailout-rule-needs-federal-centre",
+   "published": "2026-12-20",
+   "id": "95b442cf35e7",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-19"
+  },
+  "183b99d760b4": {
+   "doi": "10.1038/s41467-026-81268-z",
+   "title": "Nitrogen trifluoride as an effective and broadly applicable reaction gas for in situ beta-decay geochronology",
+   "authors": [
+    "Hao Wang",
+    "Yao-Qi Yan",
+    "Chao Huang",
+    "Shi-Tou Wu",
+    "Yue-Heng Yang",
+    "Lei Xu",
+    "Lie-Wen Xie",
+    "Jin-Hui Yang"
+   ],
+   "abstract": "Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-81268-z In situ beta-decay dating is hindered by isobaric interferences, and no single reaction gas works across isotopic systems. Here, the authors show that nitrogen trifluoride efficiently separates parent–daughter isotopes for K–Ca, Rb–Sr, La–Ba/Ce and Lu–Hf dating, except Re–Os, simplifying workflows.",
+   "url": "https://www.nature.com/articles/s41467-026-81268-z",
+   "published": "2026-12-20",
+   "id": "183b99d760b4",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-19"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-19T23:12:22+00:00",
+   "checked": "2026-12-20T05:21:08+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-19T23:12:26+00:00",
+   "checked": "2026-12-20T05:21:12+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-19T23:12:29+00:00",
+   "checked": "2026-12-20T05:21:16+00:00",
    "new": 0,
    "seen": 6
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-19T23:12:33+00:00",
+   "checked": "2026-12-20T05:21:20+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-19T23:12:37+00:00",
+   "checked": "2026-12-20T05:21:24+00:00",
    "new": 0,
    "seen": 2
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-19T23:12:40+00:00",
+   "checked": "2026-12-20T05:21:28+00:00",
    "new": 0,
    "seen": 10
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-19T23:12:44+00:00",
+   "checked": "2026-12-20T05:21:33+00:00",
    "new": 0,
    "seen": 2
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-19T23:12:47+00:00",
+   "checked": "2026-12-20T05:21:37+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-19T23:12:51+00:00",
+   "checked": "2026-12-20T05:21:41+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-19T23:12:54+00:00",
+   "checked": "2026-12-20T05:21:45+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-19T23:12:58+00:00",
+   "checked": "2026-12-20T05:21:49+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-19T23:13:01+00:00",
+   "checked": "2026-12-20T05:21:53+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-19T23:13:06+00:00",
+   "checked": "2026-12-20T05:21:57+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-19T23:13:10+00:00",
+   "checked": "2026-12-20T05:22:01+00:00",
    "new": 0,
    "seen": 29
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-19T23:13:14+00:00",
-   "new": 0,
-   "seen": 90
+   "checked": "2026-12-20T05:22:06+00:00",
+   "new": 1,
+   "seen": 91
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-19T23:13:17+00:00",
+   "checked": "2026-12-20T05:22:10+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-19T23:13:21+00:00",
+   "checked": "2026-12-20T05:22:14+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-19T23:13:25+00:00",
+   "checked": "2026-12-20T05:22:19+00:00",
    "new": 0,
    "seen": 4
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-19T23:13:28+00:00",
+   "checked": "2026-12-20T05:22:23+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-19T23:13:30+00:00",
+   "checked": "2026-12-20T05:22:25+00:00",
    "new": 0,
    "seen": 36
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-19T23:13:30+00:00",
+   "checked": "2026-12-20T05:22:25+00:00",
    "new": 0,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-19T23:13:33+00:00",
+   "checked": "2026-12-20T05:22:29+00:00",
    "new": 0,
    "seen": 7
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-19T23:13:35+00:00",
+   "checked": "2026-12-20T05:22:31+00:00",
    "new": 0,
    "seen": 9
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-19T23:13:35+00:00",
-   "new": 0,
+   "checked": "2026-12-20T05:22:31+00:00",
+   "new": 1,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-19T23:13:35+00:00",
+   "checked": "2026-12-20T05:22:32+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-19T23:13:36+00:00",
+   "checked": "2026-12-20T05:22:32+00:00",
    "new": 0,
    "seen": 27
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-19T23:13:36+00:00",
+   "checked": "2026-12-20T05:22:33+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-19T23:13:39+00:00",
+   "checked": "2026-12-20T05:22:37+00:00",
    "new": 0,
    "seen": 61
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-19T23:13:42+00:00",
+   "checked": "2026-12-20T05:22:39+00:00",
    "new": 1,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-19T23:13:44+00:00",
+   "checked": "2026-12-20T05:22:44+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-19T23:13:48+00:00",
+   "checked": "2026-12-20T05:22:50+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-19T23:13:52+00:00",
+   "checked": "2026-12-20T05:22:57+00:00",
    "new": 0,
    "seen": 4
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-19T23:13:56+00:00",
+   "checked": "2026-12-20T05:23:04+00:00",
    "new": 0,
    "seen": 7
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-19T23:13:59+00:00",
+   "checked": "2026-12-20T05:23:09+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-19T23:14:01+00:00",
+   "checked": "2026-12-20T05:23:10+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-19T23:14:01+00:00"
+ "updated": "2026-12-20T05:23:11+00:00"
 }
