@@ -34296,219 +34296,321 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-20"
+  },
+  "4703ff81dff8": {
+   "doi": "",
+   "title": "DP22308 In Search of Geoeconomic Payoffs",
+   "authors": [
+    "Andrei Levchenko",
+    "Nitya Pandalai-Nayar",
+    "Henry Young"
+   ],
+   "abstract": "We estimate and quantify the geoeconomic payoffs of foreign aid during the Cold War period (1962-1989). Using aid flows from 26 donor countries including newly digitized data for the Soviet Union and China, we find that higher bilateral aid significantly raises exports from the donor to the recipient, by 0.46 dollars per dollar of aid on impact, and by 1.37 dollars after five years. Aid also reduces recipient imports from the rival Cold War bloc and moves the recipient's UN voting closer to the donor. In a quantitative trade model calibrated to the Cold War period, we find that welfare gains to the donors from improved market access amount to 30\\% of the direct cost of disbursement. During this period, less than 1\\% of global aid fully paid for itself through the donor's improved market access. Aid at the Cold War scale also never changed a recipient's geopolitical camp, as measured by UN vote alignment. Thus, the geoeconomic payoffs we could quantify with our setting exist but fall short of justifying the full cost of aid during the Cold War.",
+   "url": "https://cepr.org/publications/dp22308",
+   "published": "2026-12-20",
+   "id": "4703ff81dff8",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-20"
+  },
+  "3c4aa6f3ac53": {
+   "doi": "",
+   "title": "DP22310 Population Diversity and the Deep Origins of Political Institutions",
+   "authors": [
+    "Oded Galor",
+    "Marc Klemp"
+   ],
+   "abstract": "This research advances the hypothesis that population diversity has shaped the emergence and nature of political institutions in pre-industrial societies and governed their persistence into the modern era. The theory suggests that greater diversity has undermined social cohesion, amplifying the demand for political institutions that could foster cooperation. Yet diversity in productive traits widened inequality, strengthening both the capacity and the incentives of the elite to form these institutions, expanding the scope for domination and extraction. The interplay of these forces shaped the nature of political institutions, favoring autocracy in more diverse societies. Enduring diversity and the legacy of early institutions have contributed to the persistence of these institutional differences into the modern era. Drawing on various measures of population diversity and political institutions, the analysis establishes that greater diversity was associated with earlier statehood, more extensive jurisdictional hierarchy, deeper social stratification, and greater concentration of political power. Moreover, it further establishes that greater population diversity and a more autocratic institutional heritage are associated with lower levels of democracy, weaker executive constraints, and greater autocracy across contemporary nations, suggesting that institutional persistence reflects both the enduring nature of population diversity and the legacy of early political institutions.",
+   "url": "https://cepr.org/publications/dp22310",
+   "published": "2026-12-20",
+   "id": "3c4aa6f3ac53",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-20"
+  },
+  "032c2e7a9cc6": {
+   "doi": "",
+   "title": "DP22309 Political Effects of Social Media",
+   "authors": [
+    "Ruben Enikolopov",
+    "Maria Petrova"
+   ],
+   "abstract": "This chapter examines the political effects of social media, focusing on its impact on voting behavior, political accountability, misinformation, polarization, extremism, and collective action, as well as the strategies employed by autocratic regimes in using social media for oppression and propaganda. Empirical evidence indicates that social media has potential for promoting accountability, especially in less democratic environments, but is also associated with the rise in extremism. The effect of misinformation and ideological segregation seems to be limited on average, but much more substantial for highly partisan users. Individual behavior and network structure seem to play the most important role in spreading misinformation and toxic content, but policy interventions such as digital literacy programs or priming accuracy considerations seem effective in limiting these negative effects. Overall, the impact of social media on politics is highly context-dependent, requiring a tailored approach to balance its democratic benefits and risks.",
+   "url": "https://cepr.org/publications/dp22309",
+   "published": "2026-12-20",
+   "id": "032c2e7a9cc6",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-20"
+  },
+  "aeb973f92787": {
+   "doi": "",
+   "title": "DP22311 The Interpersonal Transmission of Bias in Expert Judgement: Theory and Evidence",
+   "authors": [
+    "Davin Chor",
+    "Filipe Campante"
+   ],
+   "abstract": "We examine how bias can spread in settings where panels exercise expert judgment, even when institutions and rules are designed to limit its impact. Motivated by the empirical context of international ski jumping, we study a model where judges balance in-group (national) favoritism against a cost of misalignment with their co-panelists. We show that: (i) conformity incentives induce transmission of bias from in- to out-group panelists; (ii) interpersonal transmission makes bias harder for the econometrician to detect, by dispersing it across judges; and (iii) this weakens policies meant to curb the influence of individually-biased evaluators. Our empirical findings confirm compatriot bias while uncovering evidence of transmission to non-compatriot panelists; this transmission weakens with linguistic distance, pointing to a role for interpersonal communication. We also show how to recover an estimate of the magnitude of bias while accounting for transmission: conventional methods would underestimate total bias by a factor of three.",
+   "url": "https://cepr.org/publications/dp22311",
+   "published": "2026-12-20",
+   "id": "aeb973f92787",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-20"
+  },
+  "6e43e812feab": {
+   "doi": "",
+   "title": "DP22307 Estimating Strategic Response in Sequential Data",
+   "authors": [
+    "Daniel Klinenberg",
+    "Eli Berman",
+    "Esteban Klor"
+   ],
+   "abstract": "Social scientists often estimate how actors respond to each other. However, data are usually aggregated temporally, into days, weeks, or years, even though responses occur at higher frequency. How does temporal aggregation affect standard regression estimates? We show that when response is faster than the aggregation interval, aggregation distorts vector autoregressions through two channels. First, responses that arrive within the observation period enter the contemporaneous residual covariance, where no lagged coefficient interacts with them. Second, actions that span several periods can generate own-lag persistence. We provide analytic derivations, simple examples, and empirical Monte Carlo simulations. We conclude by examining how temporal aggregation would distort our understanding of the Israel-Gaza conflict from 2007 to 2017.",
+   "url": "https://cepr.org/publications/dp22307",
+   "published": "2026-12-20",
+   "id": "6e43e812feab",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-20"
+  },
+  "5eb5ee1e1573": {
+   "doi": "10.1038/s41467-026-80748-6",
+   "title": "AllerMap enables allergen-independent, epitope-resolved IgE profiling and candidate allergen nomination at population scale",
+   "authors": [
+    "Wen-jing Du",
+    "Chao Wang",
+    "Zi-gan Sha",
+    "Zhangkai J. Cheng",
+    "Liu Yang",
+    "Jun-mei Yang",
+    "Meng Zhang",
+    "Jun-biao Xue",
+    "Huan Qi",
+    "Ming-liang Ma",
+    "Chuan-sheng Hu",
+    "Yang Li"
+   ],
+   "abstract": "Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-80748-6 Systems for screening allergic persons help to define allergen specificity. Here the authors present AllerMap a platform that isolates IgE and then screens the IgE against a phage displayed random peptide library and shows sequence patterns across allergic persons and proposes potential candidate antigens.",
+   "url": "https://www.nature.com/articles/s41467-026-80748-6",
+   "published": "2026-12-20",
+   "id": "5eb5ee1e1573",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-20"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-20T14:41:45+00:00",
+   "checked": "2026-12-20T20:11:40+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-20T14:41:53+00:00",
+   "checked": "2026-12-20T20:11:45+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-20T14:42:00+00:00",
+   "checked": "2026-12-20T20:11:49+00:00",
    "new": 0,
    "seen": 3
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-20T14:42:11+00:00",
+   "checked": "2026-12-20T20:11:53+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-20T14:42:18+00:00",
+   "checked": "2026-12-20T20:11:57+00:00",
    "new": 0,
    "seen": 1
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-20T14:42:26+00:00",
+   "checked": "2026-12-20T20:12:01+00:00",
    "new": 0,
    "seen": 10
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-20T14:42:34+00:00",
+   "checked": "2026-12-20T20:12:06+00:00",
    "new": 0,
    "seen": 2
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-20T14:42:42+00:00",
+   "checked": "2026-12-20T20:12:10+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-20T14:42:49+00:00",
+   "checked": "2026-12-20T20:12:14+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-20T14:42:56+00:00",
+   "checked": "2026-12-20T20:12:18+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-20T14:43:02+00:00",
+   "checked": "2026-12-20T20:12:22+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-20T14:43:10+00:00",
+   "checked": "2026-12-20T20:12:26+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-20T14:43:19+00:00",
+   "checked": "2026-12-20T20:12:30+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-20T14:43:28+00:00",
+   "checked": "2026-12-20T20:12:34+00:00",
    "new": 0,
    "seen": 29
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-20T14:43:37+00:00",
+   "checked": "2026-12-20T20:12:38+00:00",
    "new": 0,
    "seen": 91
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-20T14:43:43+00:00",
+   "checked": "2026-12-20T20:12:42+00:00",
    "new": 0,
    "seen": 0
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-20T14:43:51+00:00",
+   "checked": "2026-12-20T20:12:49+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-20T14:43:57+00:00",
+   "checked": "2026-12-20T20:12:54+00:00",
    "new": 0,
    "seen": 4
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-20T14:44:05+00:00",
+   "checked": "2026-12-20T20:13:01+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-20T14:44:07+00:00",
+   "checked": "2026-12-20T20:13:03+00:00",
    "new": 0,
    "seen": 36
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-20T14:44:08+00:00",
-   "new": 2,
+   "checked": "2026-12-20T20:13:03+00:00",
+   "new": 5,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-20T14:44:14+00:00",
+   "checked": "2026-12-20T20:13:08+00:00",
    "new": 0,
    "seen": 7
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-20T14:44:16+00:00",
+   "checked": "2026-12-20T20:13:09+00:00",
    "new": 0,
    "seen": 8
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-20T14:44:16+00:00",
+   "checked": "2026-12-20T20:13:10+00:00",
    "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-20T14:44:17+00:00",
+   "checked": "2026-12-20T20:13:11+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-20T14:44:17+00:00",
+   "checked": "2026-12-20T20:13:11+00:00",
    "new": 0,
    "seen": 27
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-20T14:44:17+00:00",
+   "checked": "2026-12-20T20:13:12+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-20T14:44:25+00:00",
+   "checked": "2026-12-20T20:13:15+00:00",
    "new": 0,
    "seen": 42
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-20T14:44:28+00:00",
-   "new": 8,
+   "checked": "2026-12-20T20:13:16+00:00",
+   "new": 1,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-20T14:44:34+00:00",
+   "checked": "2026-12-20T20:13:20+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-20T14:44:41+00:00",
+   "checked": "2026-12-20T20:13:23+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-20T14:44:49+00:00",
+   "checked": "2026-12-20T20:13:27+00:00",
    "new": 0,
    "seen": 4
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-20T14:44:56+00:00",
+   "checked": "2026-12-20T20:13:31+00:00",
    "new": 0,
    "seen": 5
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-20T14:45:04+00:00",
+   "checked": "2026-12-20T20:13:35+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-20T14:45:05+00:00",
+   "checked": "2026-12-20T20:13:36+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-20T14:45:06+00:00"
+ "updated": "2026-12-20T20:13:36+00:00"
 }
