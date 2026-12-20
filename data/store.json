@@ -34398,219 +34398,314 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-20"
+  },
+  "353fe60a7189": {
+   "doi": "",
+   "title": "DP22317 Firm-to-Firm Financial Linkages and Dollar Risk Transmission",
+   "authors": [
+    "Bryan Hardy",
+    "Felipe Saffie",
+    "Ina Simonovska"
+   ],
+   "abstract": "We study how U.S. dollar fluctuations transmit through domestic supply chains in emerging markets. Large firms borrow in foreign currency and extend trade credit to domestic partners, exposing the supply chain to exchange rate risk. We develop a model where financially constrained suppliers pass through shocks to buyers, while unconstrained firms absorb them. Using quarterly firm-level data from 19 emerging markets, we test and confirm the model’s predictions. We find that even highly exposed firms reduce trade credit only modestly following a depreciation, while accepting large profit losses, suggesting that firm-to-firm credit relationships partially shield downstream firms from financial shocks.",
+   "url": "https://cepr.org/publications/dp22317",
+   "published": "2026-12-20",
+   "id": "353fe60a7189",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-20"
+  },
+  "bbd6bd27742f": {
+   "doi": "",
+   "title": "DP22313 International Currency Competition",
+   "authors": [
+    "Jesse Schreger",
+    "Matteo Maggiori",
+    "Christopher Clayton",
+    "Amanda Dos Santos"
+   ],
+   "abstract": "We study how countries compete to become an international safe asset provider. In our model, governments borrow from a common pool of investors and can build a reputation as safe issuers by forgoing ex post expropriation. Competition lowers the exorbitant privilege that high reputation earns and so weakens incentives to build it, leaving more countries stuck at low reputation levels. An established incumbent can exploit this effect, increasing its issuance to deter the emergence of competitors at the cost of part of its own privilege. The model delivers a measure of reputation that we estimate from investor portfolio holdings. We use it to rank countries by reputation and to track the evolution of their reputation over time.",
+   "url": "https://cepr.org/publications/dp22313",
+   "published": "2026-12-20",
+   "id": "bbd6bd27742f",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-20"
+  },
+  "85d9d44413ca": {
+   "doi": "",
+   "title": "DP22315 Contract Enforcement and Young Firm Capital Structure: A Global Perspective",
+   "authors": [
+    "Gonzalo Basante",
+    "Ina Simonovska"
+   ],
+   "abstract": "We develop a framework to measure the severity of financial constraints for young firms across countries. Using ORBIS balance-sheet data for 23 economies, we show that short-term leverage rises while long-term leverage falls early in firms’ life cycles, with this pattern persisting longer where contract enforcement is weaker. We build a model of optimal financing under limited enforcement with endogenous debt maturity and blueprint capacity that matches these patterns and enables structural measurement of financial constraints. The framework decomposes the funding gap into within-firm borrowing constraints that ease with repayment history and a scale distortion identifiable through cross-country comparisons.",
+   "url": "https://cepr.org/publications/dp22315",
+   "published": "2026-12-20",
+   "id": "85d9d44413ca",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-20"
+  },
+  "3147b26719e5": {
+   "doi": "",
+   "title": "DP22314 Strategic Vulnerability and Optimal Tariffs: Theory and Evidence on De-risking",
+   "authors": [
+    "Ina Simonovska",
+    "Ahmad Lashkaripour"
+   ],
+   "abstract": "We develop a theory of optimal tariffs based on strategic risk, defined as the risk that a foreign supplier restricts exports in response to the importer’s dependence on it. Our framework rationalizes tariffs as a policy instrument for reducing excessive dependence on a single, potentially adversarial foreign supplier. Private import-sourcing decisions fail to internalize that an adversarial country’s export policy responds to aggregate import dependence. This generates a strategic-dependence externality: individual firms’ sourcing decisions collectively determine aggregate import dependence and exposure to policy-driven supply disruptions, such as export restrictions, imposing costs on other firms. We show that the optimal tariff comprises two components: a standard terms-of-trade term that is uniform across sectors, and a strategic-risk component that targets sectors with high aggregate import dependence. Calibrating the model to the U.S. and EU economies, we find that the strategic-risk component creates substantial cross-industry tariff variation. This variation explains the structure of the 2018 U.S. tariffs on China, which are difficult to explain using terms-of-trade considerations alone.",
+   "url": "https://cepr.org/publications/dp22314",
+   "published": "2026-12-20",
+   "id": "3147b26719e5",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-20"
+  },
+  "8b46e0e86db0": {
+   "doi": "",
+   "title": "DP22312 Diagnostic expectations in the foreign exchange market",
+   "authors": [
+    "Benjamin Born",
+    "Gernot Müller",
+    "Niklas Schüler",
+    "Martin Wolf"
+   ],
+   "abstract": "Exchange rates are excessively volatile and largely disconnected from fundamentals. We offer an empirically disciplined account that links aggregate exchange rate dynamics to micro-level evidence on expectation formation in the foreign exchange market. First, using a large survey of professional forecasters, we establish that exchange rate expectations overreact to news. Second, we embed diagnostic expectations in a macro-finance model and show that they rationalize this overreaction, generate excess exchange rate volatility, and account for the Meese-Rogoff and forward-premium puzzles. Finally, we show that diagnostic expectations, calibrated to our survey evidence, allow our model to fully account for short-run exchange rate volatility by amplifying fundamental demand and supply shocks, without relying on financial shocks that originate directly in the foreign exchange market.",
+   "url": "https://cepr.org/publications/dp22312",
+   "published": "2026-12-20",
+   "id": "8b46e0e86db0",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-20"
+  },
+  "48badaebdc76": {
+   "doi": "",
+   "title": "DP22316 Trade Models, Trade Elasticities, and the Gains from Trade",
+   "authors": [
+    "Michael Waugh",
+    "Ina Simonovska"
+   ],
+   "abstract": "We consider five models of international trade that belong to the class of models in which the trade elasticity and domestic trade share are sufficient statistics for the welfare cost of autarky. Three are fixed-variety models featuring increasing micro-level margins of adjustment: versions of the Armington model, the Ricardian model, and its variable-markup counterpart. Two are endogenous-variety models featuring monopolistic competition: versions of the Krugman model and the Melitz model. For the three fixed-variety models, we show theoretically that, although they imply the same mapping from the trade elasticity to welfare, they imply different mappings from the trade elasticity to observed order statistics of price gaps of identical goods across countries. This result implies that choosing the parameter that governs the elasticity of trade to match the same order statistics in the data differentially impacts each model's measured welfare cost of autarky. We quantify these differences for all five models.",
+   "url": "https://cepr.org/publications/dp22316",
+   "published": "2026-12-20",
+   "id": "48badaebdc76",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-20"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-20T20:11:40+00:00",
+   "checked": "2026-12-20T23:43:07+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-20T20:11:45+00:00",
+   "checked": "2026-12-20T23:43:12+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-20T20:11:49+00:00",
+   "checked": "2026-12-20T23:43:17+00:00",
    "new": 0,
    "seen": 3
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-20T20:11:53+00:00",
+   "checked": "2026-12-20T23:43:21+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-20T20:11:57+00:00",
+   "checked": "2026-12-20T23:43:26+00:00",
    "new": 0,
    "seen": 1
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-20T20:12:01+00:00",
+   "checked": "2026-12-20T23:43:31+00:00",
    "new": 0,
    "seen": 10
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-20T20:12:06+00:00",
+   "checked": "2026-12-20T23:43:35+00:00",
    "new": 0,
    "seen": 2
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-20T20:12:10+00:00",
+   "checked": "2026-12-20T23:43:40+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-20T20:12:14+00:00",
+   "checked": "2026-12-20T23:43:45+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-20T20:12:18+00:00",
+   "checked": "2026-12-20T23:43:49+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-20T20:12:22+00:00",
+   "checked": "2026-12-20T23:43:53+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-20T20:12:26+00:00",
+   "checked": "2026-12-20T23:43:58+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-20T20:12:30+00:00",
+   "checked": "2026-12-20T23:44:02+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-20T20:12:34+00:00",
+   "checked": "2026-12-20T23:44:07+00:00",
    "new": 0,
    "seen": 29
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-20T20:12:38+00:00",
+   "checked": "2026-12-20T23:44:13+00:00",
    "new": 0,
    "seen": 91
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-20T20:12:42+00:00",
+   "checked": "2026-12-20T23:44:18+00:00",
    "new": 0,
    "seen": 0
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-20T20:12:49+00:00",
+   "checked": "2026-12-20T23:44:23+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-20T20:12:54+00:00",
+   "checked": "2026-12-20T23:44:27+00:00",
    "new": 0,
    "seen": 4
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-20T20:13:01+00:00",
+   "checked": "2026-12-20T23:44:31+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-20T20:13:03+00:00",
+   "checked": "2026-12-20T23:44:33+00:00",
    "new": 0,
    "seen": 36
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-20T20:13:03+00:00",
-   "new": 5,
+   "checked": "2026-12-20T23:44:34+00:00",
+   "new": 6,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-20T20:13:08+00:00",
+   "checked": "2026-12-20T23:44:37+00:00",
    "new": 0,
    "seen": 7
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-20T20:13:09+00:00",
+   "checked": "2026-12-20T23:44:38+00:00",
    "new": 0,
    "seen": 8
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-20T20:13:10+00:00",
+   "checked": "2026-12-20T23:44:39+00:00",
    "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-20T20:13:11+00:00",
+   "checked": "2026-12-20T23:44:39+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-20T20:13:11+00:00",
+   "checked": "2026-12-20T23:44:40+00:00",
    "new": 0,
    "seen": 27
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-20T20:13:12+00:00",
+   "checked": "2026-12-20T23:44:40+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-20T20:13:15+00:00",
+   "checked": "2026-12-20T23:44:46+00:00",
    "new": 0,
    "seen": 42
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-20T20:13:16+00:00",
-   "new": 1,
+   "checked": "2026-12-20T23:44:48+00:00",
+   "new": 0,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-20T20:13:20+00:00",
+   "checked": "2026-12-20T23:44:51+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-20T20:13:23+00:00",
+   "checked": "2026-12-20T23:44:56+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-20T20:13:27+00:00",
+   "checked": "2026-12-20T23:45:01+00:00",
    "new": 0,
    "seen": 4
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-20T20:13:31+00:00",
+   "checked": "2026-12-20T23:45:09+00:00",
    "new": 0,
    "seen": 5
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-20T20:13:35+00:00",
+   "checked": "2026-12-20T23:45:14+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-20T20:13:36+00:00",
+   "checked": "2026-12-20T23:45:15+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-20T20:13:36+00:00"
+ "updated": "2026-12-20T23:45:15+00:00"
 }
