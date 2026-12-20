@@ -1,0 +1,25 @@
+{
+ "id": "1a3e6d776b3e",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "",
+  "title": "Tariffs, investment, and the missing trade collapse",
+  "authors": [
+   "Francesco Ferrante",
+   "Andrea Raffo",
+   "Michael Waugh"
+  ],
+  "abstract": "In 2025, US tariffs rose to levels not seen since the Great Depression. Yet, the economy proved resilient, and imports increased rather than collapsed. This column argues that the missing trade collapse is not a puzzle, but simply the result of two offsetting macroeconomic developments: the uneven distribution of higher tariffs – which largely spared equipment critical to AI infrastructure – and the AI investment boom. The analysis also shows that the macroeconomic effects of tariffs depend critically on which goods are taxed. While tariffs on consumption and intermediate goods are stagflationary, tariffs on capital goods depress both activity and inflation. These findings have important implications for stabilisation policies.",
+  "url": "https://cepr.org/voxeu/columns/tariffs-investment-and-missing-trade-collapse",
+  "published": "2026-12-19",
+  "id": "1a3e6d776b3e",
+  "source": "voxeu",
+  "group": "comm",
+  "first_seen": "2026-12-18"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-20",
+ "written_at": "2026-12-20T14:45:06+00:00"
+}
