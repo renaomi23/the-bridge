@@ -34766,219 +34766,886 @@
    "source": "voxeu",
    "group": "comm",
    "first_seen": "2026-12-20"
+  },
+  "aea97fb9ad70": {
+   "doi": "10.1016/j.jmoneco.2026.104041",
+   "title": "Discussion of “Cash transfers in developing countries: Local multipliers, aggregate effects, and external adjustment” by Arthur Mendes, Wataru Miyamoto, Thuy Lan Nguyen, and Steven Pennings",
+   "authors": [
+    "Jeffrey R. Campbell"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jmoneco.2026.104041",
+   "published": "2026-12-01",
+   "id": "aea97fb9ad70",
+   "source": "jme",
+   "group": "econ",
+   "first_seen": "2026-12-21"
+  },
+  "25f5e18cb8cf": {
+   "doi": "10.1016/j.jdeveco.2026.103996",
+   "title": "Innovating like China: A Historical Perspective on National Development and the Dynamics of Technical Talent",
+   "authors": [
+    "Ling Huang",
+    "Dongmin Kong",
+    "Zhiyang Lin"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.103996",
+   "published": "2026-12-01",
+   "id": "25f5e18cb8cf",
+   "source": "jde",
+   "group": "econ",
+   "first_seen": "2026-12-21"
+  },
+  "38d73b5b21cf": {
+   "doi": "",
+   "title": "DP22318 Sovereign Bond Restructuring: Commitment vs Flexibility",
+   "authors": [
+    "Giorgia Piacentino",
+    "Jason Donaldson",
+    "Lukas Kremens"
+   ],
+   "abstract": "Policies facilitating sovereign bond restructuring are said to help countries emerge from distress and even reduce negative spillovers across classes of bonds. We use natural experiments to assess such policies. Our findings suggest they can backfire: Committing not to restructure one class of bonds is valuable not only for that class, but for others too. We develop a model to rationalize these positive spillovers. It points to a system of cross-bond equations that, we show, can be exploited to estimate unobservable elasticities in terms of a few sufficient statistics. We use this method to quantify how much commitment decreases default costs.",
+   "url": "https://cepr.org/publications/dp22318",
+   "published": "2026-12-21",
+   "id": "38d73b5b21cf",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "8692ab8dbea3": {
+   "doi": "",
+   "title": "DP22320 The Deposit Demand Channel of Quantitative Easing",
+   "authors": [
+    "Ragnar Juelsrud",
+    "Kjetil Stiansen",
+    "Plamen Nenov",
+    "Olav Syrstad"
+   ],
+   "abstract": "We study how quantitative easing (QE) affects bank lending through a deposit demand channel. When the central bank buys Treasuries from a non-bank seller, the seller’s bank receives central bank reserves and credits the seller with a new deposit, so both sides of its balance sheet expand. Banks differ in how much of this settlement activity they intermediate, and therefore in how much of the new deposits they receive. We exploit this heterogeneity in a shift-share design that combines pre-period income from securities brokerage services, as the cross-sectional exposure, with residualized changes in Fed Treasury holdings, as the aggregate shift. Deposits at more exposed banks rise persistently while their deposit rates fall. The inflow is concentrated in insured savings and time deposits while uninsured deposits rise immediately and then fall back. In addition, lending rises, off-balance-sheet commitments expand, and equity grows through retained earnings. A simple equilibrium model shows that QE-induced deposit demand raises deposit quantities while lowering deposit rates, whereas cheaper reserves raise both. The data point to the demand effect, and to stable deposits that need little reserve backing.",
+   "url": "https://cepr.org/publications/dp22320",
+   "published": "2026-12-21",
+   "id": "8692ab8dbea3",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "0e03acc72310": {
+   "doi": "",
+   "title": "DP22326 Talking the ESG Tightrope: Between Greenwashing and Greenhushing",
+   "authors": [
+    "Robin Döttling",
+    "Sehoon Kim",
+    "Magdalena Rola-Janicka"
+   ],
+   "abstract": "Using a large language model (LLM), we characterize key stylized facts about the context and depth of corporate communication on climate and DEI related issues in quarterly earnings calls for firms across Europe and North America. Both climate and DEI discourse rise strongly until 2021 and decline thereafter. In general, communications on climate change issues are conducted substantively and in terms of its financial impact by firms with worse emissions profiles, and are followed by subsequent emission reductions. In contrast, DEI discussions are made tangentially and in terms of their societal impact by firms with greater board and employee diversity, and are not followed by further increases in diversity. We interpret these empirical patterns through the lens of a theoretical framework in which firms choose the substance of communication to provide financially material information and to cater to investor preferences, each consistent as a dominant explanation for the stylized patterns of climate and DEI communication, respectively. Guided by this framework, we use the 2018 EU ETS reform and 2021 U.S. ESG backlash as quasi-natural experiments for how financial materiality and investor preferences causally affect firms' E&S communication, respectively. Our model and empirical evidence point to a chilling effect of the post-2021 anti-ESG legislations on firms' willingness to provide even financially material and substantive information, implying perverse consequences for financial investors.",
+   "url": "https://cepr.org/publications/dp22326",
+   "published": "2026-12-21",
+   "id": "0e03acc72310",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "c84b5341187b": {
+   "doi": "",
+   "title": "DP22335 The Iron Rations of the Banking System: Liquid Asset Requirements, Buffers, and Usability",
+   "authors": [
+    "Mark Carlson",
+    "Kilian Rieder"
+   ],
+   "abstract": "We study how banks manage their liquid reserves in normal times and amid shocks using novel bank-level data for New York Clearing House (NYCH) members from 1883 to 1912. Banks typically adjusted reserves to deposit flows and to meet minimum liquidity requirements. This behavior did not change during anticipated liquidity squeezes associated with the agricultural season. In major panics, banks below the requirement rebuilt reserves faster, whereas banks above it ran them down faster. The issuance of emergency liquidity by the NYCH appears to have supported reserve deployment in these stress episodes.",
+   "url": "https://cepr.org/publications/dp22335",
+   "published": "2026-12-21",
+   "id": "c84b5341187b",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "6753de8568dd": {
+   "doi": "",
+   "title": "DP22334 Corporate Organizational Structure and Decarbonization",
+   "authors": [
+    "Lukas Roth",
+    "Henri Servaes",
+    "Ane Tamayo"
+   ],
+   "abstract": "We examine how organizational structure affects carbon emissions. Using the introduction of the Market Stability Reserve (MSR) in the EU Emissions Trading System (EU ETS), we show that more centralized firms reduce emissions more when increases in carbon prices make capital-intensive abatement economically viable. In particular, the decline in emissions is larger for installations linked to legal entities with larger portfolios of regulated installations and lower when the regulated installations are dispersed across more legal entities under the same ultimate owner. The results are stronger among organizations with layered ownership structures, ultimate owners located within the EU ETS, and in sectors where abatement requires coordinated capital investment. Overall, our evidence indicates that cap-and-trade systems are more effective when the organizational structure of the firm facilitates coordination. Corporate decarbonization is therefore not only a regulatory challenge, but also an organizational one.",
+   "url": "https://cepr.org/publications/dp22334",
+   "published": "2026-12-21",
+   "id": "6753de8568dd",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "b6bdcb55a0fc": {
+   "doi": "",
+   "title": "DP22324 Finance and the Politics of Corporate Externalities",
+   "authors": [
+    "Nadya Malenko"
+   ],
+   "abstract": "Can financial markets help address corporate externalities when the rules under which firms operate are themselves shaped by politics? Much of the finance literature studies how investors influence corporate externalities through capital allocation and corporate governance, taking these rules as given. However, regulation itself can respond to investors’ actions and citizens’ financial holdings. Differences in whose preferences are represented in corporate and political decision-making can provoke political opposition to investor action, while the global reach of finance can create tensions with local political interests. This paper discusses several directions for future research arising from these interactions between finance and politics, with applications to climate change, artificial intelligence, financial stability, and other corporate externalities.",
+   "url": "https://cepr.org/publications/dp22324",
+   "published": "2026-12-21",
+   "id": "b6bdcb55a0fc",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "2f01bb0cc489": {
+   "doi": "",
+   "title": "DP22322 Trade Credit: From Bilateral Contracts to Production Networks",
+   "authors": [
+    "Mariassunta Giannetti"
+   ],
+   "abstract": "Trade credit, the deferral of payment that suppliers grant their customers, is the largest source of short-term financing for nonfinancial firms and the financial infrastructure of production networks. This review takes stock of three decades of research on why suppliers lend to their customers and on how trade credit shapes industrial structure and shock transmission. I first summarize what the literature has established about why non-financial firms act as financial intermediaries: suppliers hold informational and enforcement advantages over financial intermediaries, and trade credit transfers surplus to powerful buyers without distorting their marginal incentives. I then review evidence that trade credit redistributes the incidence of monetary policy and financial shocks across firms, insures supply chains against temporary disruptions while propagating solvency shocks, and shapes entry, concentration, and prices largely outside the sight of antitrust authorities. I conclude by discussing the changing institutional landscape of supply chain finance, newly available data, and open questions for future research.",
+   "url": "https://cepr.org/publications/dp22322",
+   "published": "2026-12-21",
+   "id": "2f01bb0cc489",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "dc0da58d9d18": {
+   "doi": "",
+   "title": "DP22337 Predistribute Education or Redistribute Income: What do More Than 100 Studies on Optimal Income Taxation and Education Subsidies Tell Us?",
+   "authors": [
+    "Ravi Kanbur",
+    "Jukka Pirttilä",
+    "Terhi Ravaska",
+    "Matti Tuomala"
+   ],
+   "abstract": "There appears to be growing support in the policy discourse for a move away from progressive income taxation and towards equalization of educational provision including through educational subsidies. Does economic analysis support such a shift? The central question is whether education policy, as a form of predistribution, should substitute for or complement fiscal redistribution. This paper reviews 115 studies on the optimal design of educational subsidies and progressive taxation, identified through a systematic literature search. The literature generally supports subsidizing education, often at relatively high rates. At the same time, most studies find that progressive income taxation remains desirable, although optimal progressivity is typically lower than when skills are exogenous. The evidence is most divided on whether educational subsidies should be progressive or regressive, with many studies favouring subsidies that are tilted towards higher-skilled individuals. Overall, the literature offers little support for replacing redistribution through the tax system with predistribution through education policy; rather, it points to the importance of using both instruments jointly.",
+   "url": "https://cepr.org/publications/dp22337",
+   "published": "2026-12-21",
+   "id": "dc0da58d9d18",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "ada2e402ded7": {
+   "doi": "",
+   "title": "DP22327 THE VALUE GAP: EUROPE CANNOT SCALE",
+   "authors": [
+    "Bo Becker",
+    "Efraim Benmelech",
+    "Joao Monteiro"
+   ],
+   "abstract": "In 2008, the aggregate market value of U.S.-listed firms was roughly one-third higher than that of European-listed firms. By 2023, it was more than 200% higher, a difference of $34 trillion. The valuation gap is broad-based, rather than concentrated among a few superstar firms, and is driven by differences in firm values, not in the number of listed firms. Across sectors, the gap is larger in R&D-intensive industries and in industries with high returns to scale. European firms’ sales move closely with home-country GDP, whereas U.S. firms’ sales are unrelated to home-state GDP. Smaller European firms also face a particularly large cost-of-capital gap and do not appear able to substitute debt for limited access to equity financing, including venture capital. Taken together, these facts suggest that financial and product-market frictions constrain European firms’ ability to scale.",
+   "url": "https://cepr.org/publications/dp22327",
+   "published": "2026-12-21",
+   "id": "ada2e402ded7",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "5dd8baa59633": {
+   "doi": "",
+   "title": "DP22325 The Inefficient Markets Hypothesis: A Theory of Casino Capitalism",
+   "authors": [
+    "Christian Hellwig"
+   ],
+   "abstract": "I develop a general equilibrium model of investment and equity markets in which departures from the Efficient Markets Hypothesis generate “Casino Capitalism”: time-inconsistent, short-termist firm decisions, firm-level over-investment coupled with inefficient liquidation of positive-NPV projects, and aggregate under-investment with depressed stock prices and distorted savings. These distortions arise even if all investors are fully rational and forward-looking. At the firm level, the wedge between market-implied and fundamental returns causes an endogenous preference reversal that renders the Laissez-faire outcome time-inconsistent and Pareto-inferior. In the aggregate, firm-level attempts to boost stock prices are self-defeating via an aggregate investment wedge that turns firm-level over-investment into aggregate under-investment. Restoring time consistency by empowering shareholders can worsen aggregate outcomes and precipitate a complete capital market shutdown.",
+   "url": "https://cepr.org/publications/dp22325",
+   "published": "2026-12-21",
+   "id": "5dd8baa59633",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "f3e0818755d0": {
+   "doi": "",
+   "title": "DP22332 Ethics and Trust in the Market for Financial Advisors",
+   "authors": [
+    "John Thanassoulis"
+   ],
+   "abstract": "We construct an overlapping generations model of financial advisors, who have ethics, are hired competitively, interact with strategic investment funds, and are regulated. Misconduct is the outcome of the tension between the endogenous career concerns created by a competitive labor market rewarding good advisor behavior and, the strategic investment fund which can frustrate clients' inference by paying commissions to alter advisor incentives. We study regulatory skill, advisor ethics and business cycles, and we characterize conditions leading to high misconduct. We offer a prediction as to the pattern of commissions and misconduct as the proportion best served by high-fee funds declines.",
+   "url": "https://cepr.org/publications/dp22332",
+   "published": "2026-12-21",
+   "id": "f3e0818755d0",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "132019968558": {
+   "doi": "",
+   "title": "DP22328 The Political Consequences of Stakeholder Governance",
+   "authors": [
+    "Doron Levit",
+    "Paul Voss"
+   ],
+   "abstract": "We study the political economy of stakeholder governance and corporate lobbying. Lobbying shifts policy toward outcomes that increase the firm's profitability, but it also provokes a backlash from advocacy groups, which push policy back toward the median citizen's preferred outcome. When lobbying is opaque, this backlash generates a ratchet effect: lobbying and backlash escalate, fueling political polarization and instability with little or no policy gain for the firm. To buy quiet, firms adopt stakeholder governance, delegating lobbying to a manager who places less weight on profits and more on citizens' welfare and therefore lobbies less. When the conflict between the firm and society is small, stakeholder governance leads to more socially responsible policies without sacrificing the firm's profits. Paradoxically, when the conflict is large, delegating to a more socially minded manager benefits the firm at society's expense, producing more extreme, socially harmful policies, even when the delegation creates no new agency problems. Our results suggest that stakeholder governance can have unintended political consequences and offer novel implications for corporate governance and lobbying regulation.",
+   "url": "https://cepr.org/publications/dp22328",
+   "published": "2026-12-21",
+   "id": "132019968558",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "b3485384de5f": {
+   "doi": "",
+   "title": "DP22331 The Impact of Financial Education: Evidence from a Randomized Trial Linked to Administrative Data",
+   "authors": [
+    "Miguel Ferreira",
+    "Diogo Mendes",
+    "Andre F. Silva"
+   ],
+   "abstract": "We study adult financial education using a randomized trial with over 10,000 participants in Portugal, linked to administrative data. Six months after a ten-hour personal finance course, treated individuals have greater financial knowledge, report better attitudes and behaviors, and participate more in capital markets without holding more speculative assets. Credit register data show effects on the intensive margin: treated borrowers reduce revolving credit card balances while preserving credit limits, downsize credit lines, prepay high-cost auto loans, refinance mortgages at lower spreads, and have fewer revolving credit delinquencies. Our findings suggest financial education improves financial decision-making even among relatively affluent individuals.",
+   "url": "https://cepr.org/publications/dp22331",
+   "published": "2026-12-21",
+   "id": "b3485384de5f",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "ed337d437d3f": {
+   "doi": "",
+   "title": "DP22330 Investor heterogeneity in corporate governance",
+   "authors": [
+    "Doron Levit",
+    "Nadya Malenko"
+   ],
+   "abstract": "Growing evidence shows that shareholders have different objectives for the firms they own. This raises a central governance question: whose preferences do corporate decisions reflect? This survey reviews the literature on corporate governance with heterogeneous investor preferences. We examine how differences in shareholder objectives affect voting, delegation, and incentives to build stakes and monitor firms, and how recent developments in asset management and stewardship change the way preferences are aggregated. These differences also shape how boards and the market for corporate control allocate decision-making authority, and how firms incentivize managers and disclose information to investors. We highlight open questions and directions for future research.",
+   "url": "https://cepr.org/publications/dp22330",
+   "published": "2026-12-21",
+   "id": "ed337d437d3f",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "483e732fe772": {
+   "doi": "",
+   "title": "DP22323 Hedging Risk May Not Hedge Uncertainty: The Case of Venture Capital",
+   "authors": [
+    "Paolo Fulghieri",
+    "David Dicks"
+   ],
+   "abstract": "Investors selecting the composition of their portfolios face both risk and (\"Knightian\") uncertainty. In this paper we study the effect of risk and uncertainty on venture capital investment. While risk concerns penalize intra-industry concentration due to correlated shocks, we argue that the structural constraints governing uncertainty can make focused portfolios the superior hedge against uncertainty. We show that focusing investment allows the VCs to hedge industry-specific uncertainty, even though investment within industry has inferior risk diversification. In addition, in industries with high uncertainty more focused VCs offer greater valuations and more value-enhancing activities. Lastly, in the presence of uncertainty, higher-skill VCs find focused investment more attractive.",
+   "url": "https://cepr.org/publications/dp22323",
+   "published": "2026-12-21",
+   "id": "483e732fe772",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "23d3d868711a": {
+   "doi": "",
+   "title": "DP22329 Beyond the Mandate: Personal Risk Preferences and Fund Risk-Taking",
+   "authors": [
+    "Gianpaolo Parise",
+    "Kim Peijnenburg"
+   ],
+   "abstract": "We examine whether fund managers’ personal risk preferences are reflected in the portfolios they hold, even when mandates and benchmarks are designed to constrain managerial discretion. We proxy for risk tolerance by tracing U.S.-born managers’ ancestry through historical records and linking it to experimentally validated preference measures. Exploiting within-fund manager turnover, we find that more risk-tolerant managers hold riskier portfolios. Yet they earn lower risk-adjusted returns. The effect is larger for managers personally exposed to risk through large stakes in their own fund or fully variable compensation. These results support incorporating managerial risk aversion into models of delegated portfolio management.",
+   "url": "https://cepr.org/publications/dp22329",
+   "published": "2026-12-21",
+   "id": "23d3d868711a",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "15c5c249b37c": {
+   "doi": "",
+   "title": "DP22319 Systemic Risk in Financial Networks Revisited: Debt Dilution as a Backdoor Bail-in",
+   "authors": [
+    "Giorgia Piacentino",
+    "Jason Donaldson",
+    "Xiaobo Yu"
+   ],
+   "abstract": "We develop a model of interbank networks with random liquidity shocks. Networks of dilutable debt—e.g., long-term, unsecured—facilitate efficient liquidity transfers: Shocked banks pledge interbank claims as collateral for new senior debt, diluting existing debt. Unlike with non-dilutable debt, indebtedness and connectedness are sources of stability, not fragility. Dilution is thus a “backdoor bail-in” that reallocates losses absent a resolution authority, trigger security, or ex post renegotiation. We uncover a class of networks, “exponential networks,” that implement optimal contingent transfers via plain debt. Yet exponential networks are not pairwise stable, whereas some core–periphery networks are, rationalizing observed interbank structures and their underinsurance against crises.",
+   "url": "https://cepr.org/publications/dp22319",
+   "published": "2026-12-21",
+   "id": "15c5c249b37c",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "b1d395751fbb": {
+   "doi": "",
+   "title": "DP22338 Is Altruism Futile? Altruistic Career Choices in General Equilibrium",
+   "authors": [
+    "Martin Mattsson"
+   ],
+   "abstract": "When choosing a career, many people care not only about income but also about contributing to a better world. This paper studies such altruistic preferences in general equilibrium. Firms differ in the negative externalities they generate, and some altruistic workers internalize these externalities when choosing where to work. First, a futility result emerges: when labor is homogeneous and altruists are few, avoidance of high-externality firms has no effect on outcomes, because every altruist who leaves such a firm is replaced by a non-altruistic worker. This futility breaks as the model is extended: the externality is reduced when altruists are numerous enough to overcrowd the cleanest firm, when they can donate to a non-profit, or when workers are imperfect substitutes. Four insights follow. First, there is no free lunch: altruism that costs nothing also achieves nothing, and when altruists reduce the externality they necessarily consume less than other workers. Second, with many firms a small share of altruists suffices to reduce the externality by concentrating in the cleanest firm, whereas a boycott of the dirtiest firm has no effect. Third, no career strategy is best for every altruist. Whether an altruist should work at a clean firm, work at a non-profit, or take a high-paying job and donate depends on her comparative advantage relative to other altruists. Fourth, \"warm-glow\" altruists, who care only about the harm and good they cause directly, behave like altruists who care about the total externality when their preference weights are set appropriately.",
+   "url": "https://cepr.org/publications/dp22338",
+   "published": "2026-12-21",
+   "id": "b1d395751fbb",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "ff1724f9ff4b": {
+   "doi": "",
+   "title": "DP22339 Fertility and Growth: Past, Present, and Future",
+   "authors": [
+    "Michèle Tertilt",
+    "Minki Kim",
+    "Tom Vogl"
+   ],
+   "abstract": "Why did economists once see high birth rates as an obstacle to development and now worry that low birth rates threaten prosperity? The reversal tracks three themes that research on fertility and economic growth has emphasized over time. Early work focused on the demographic transition, in which fewer children mean more human capital and higher income per person. Attention then turned to women, as scholars and policymakers stressed their role in development and fertility decline. Most recently, the view that people produce ideas has turned population decline into a threat to growth, suggesting a move from family planning to pronatalism. This chapter reviews the three perspectives—human capital, gender, and ideas—in a common framework, documents the facts behind each, and shows how population policies have evolved around them.",
+   "url": "https://cepr.org/publications/dp22339",
+   "published": "2026-12-21",
+   "id": "ff1724f9ff4b",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "fac744943e09": {
+   "doi": "",
+   "title": "DP22333 Cross-asset Risk Allocation of Dealer Banks",
+   "authors": [
+    "Wenxin Du",
+    "Falk Bräuning",
+    "Hillary Stein"
+   ],
+   "abstract": "We study the interrelation between trading desk risk limits and asset market dynam- ics across multiple asset classes. We first show that desk limits respond endogenously to risk-adjusted intermediation income. We then document significant spillovers between the limits of different asset classes, using a causal identification scheme that hinges on exogenous desk closures and associated loss in intermediation capacity. In response to idiosyncratic desk closures, remaining desks in a given asset market experience higher trading margins, and banks increase trading limits in these assets, but the increase comes at the expense of a limit reduction in other asset classes. Overall, the results highlight a novel channel linking asset markets through the internal capital allocation of dealer banks.",
+   "url": "https://cepr.org/publications/dp22333",
+   "published": "2026-12-21",
+   "id": "fac744943e09",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "1737a0b2f1fa": {
+   "doi": "",
+   "title": "DP22336 How Capital Can Increase the Efficiency of Production",
+   "authors": [
+    "Kate Orkin",
+    "Paul Brimble",
+    "Rob Garlick"
+   ],
+   "abstract": "We experimentally study the interaction between two canonical barriers to economic development: limited capital and market frictions. In rural Kenya, market frictions distort households’ production and consumption decisions. Large unconditional cash transfers allow households to alleviate these distortions, raise capital use and capital intensity, raise labour productivity and labour supply, and ultimately increase the efficiency of their production. These specific patterns are more consistent with frictional capital and labour markets than alternative explanations. Capital injections for households facing frictional markets can thus contribute to economic development by enabling more efficient production, beyond their direct wealth effects.",
+   "url": "https://cepr.org/publications/dp22336",
+   "published": "2026-12-21",
+   "id": "1737a0b2f1fa",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "ebcbb2c6059d": {
+   "doi": "",
+   "title": "DP22321 How Large Is Private Debt in Europe? Narrow and Broad Definitions and the Reporting Gap",
+   "authors": [
+    "Sascha Steffen"
+   ],
+   "abstract": "Public estimates of the size of private debt in Europe range from about €100 billion to more than $650 billion. I show that the dispersion follows from three choices that each figure makes: whose ``Europe'' it measures (the manager's, the fund's domicile, the investor's or the borrower's), which lending it counts, and which measure it uses. For one stated case, corporate direct lending to European borrowers including the UK, I estimate about €300--400 billion of deployed loans at the end of 2025 and about €400--500 billion of lending capacity including dry powder. Global figures of $30--40 trillion describe all private markets or an ``addressable market'' of existing credit. EU fund reporting has no private credit fund type, so no official series measures the market. I propose a labelling standard for size figures, publication of the ECB's loan/credit fund series, a private credit category in the AIFMD reporting standards due in 2027, and a standardised loan-level schedule for loan-originating funds, public for ELTIFs marketed to retail investors.",
+   "url": "https://cepr.org/publications/dp22321",
+   "published": "2026-12-21",
+   "id": "ebcbb2c6059d",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "7209dfbd3366": {
+   "doi": "10.1038/s41586-026-11555-8",
+   "title": "Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
+   "authors": [
+    "Kwang-Soo Kim",
+    "Cory Gardner",
+    "Alissa Cullen",
+    "Jalin A. Stelzer",
+    "Kevin Cho",
+    "Ashish Sharma",
+    "Mati T. Nemera",
+    "Travis Law",
+    "Huma Naz",
+    "Guoyan Zhao",
+    "Harrison W. Gabel",
+    "Gary J. Patti"
+   ],
+   "abstract": "Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11555-8 Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
+   "url": "https://www.nature.com/articles/s41586-026-11555-8",
+   "published": "2026-12-21",
+   "id": "7209dfbd3366",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "6f9d0a302e2e": {
+   "doi": "10.1038/s41586-026-11551-y",
+   "title": "Author Correction: Towards autonomous medical artificial intelligence agents",
+   "authors": [
+    "Dyke Ferber",
+    "Lars Hilgers",
+    "Christiane Höper",
+    "Benedict Kinny-Köster",
+    "Jan-Niklas Eckardt",
+    "Katharina Egger-Heidrich",
+    "Marius Bill",
+    "Martin M. K. Schneider",
+    "Jan Clusmann",
+    "Lejla Kadric",
+    "Marcel Oehme",
+    "Maximilian Mayrhofer-Schmid"
+   ],
+   "abstract": "Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11551-y Author Correction: Towards autonomous medical artificial intelligence agents",
+   "url": "https://www.nature.com/articles/s41586-026-11551-y",
+   "published": "2026-12-21",
+   "id": "6f9d0a302e2e",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "581da4d1b95a": {
+   "doi": "10.1038/s41467-026-80780-6",
+   "title": "Spatiotemporal programming for sustainable urea electrosynthesis via electrochemical carbon capture",
+   "authors": [
+    "Qingshuo Li",
+    "Bincheng Xu",
+    "Yahui Li",
+    "Jinli Fan",
+    "Ying Wang"
+   ],
+   "abstract": "Nature Communications, Published online: 21 December 2026; doi:10.1038/s41467-026-80780-6 Electrocatalytic coupling of carbon dioxide and nitrate offers a sustainable route to urea synthesis. Here, the authors report a pulsed electrochemical carbon capture strategy to enrich carbon dioxide near active sites and coordinate reactive intermediate generation for urea synthesis.",
+   "url": "https://www.nature.com/articles/s41467-026-80780-6",
+   "published": "2026-12-21",
+   "id": "581da4d1b95a",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "59ee008bc70a": {
+   "doi": "10.1038/s41467-026-78750-z",
+   "title": "Author Correction: Inhibition of cytoplasmic EZH2 induces antitumor activity through stabilization of the DLC1 tumor suppressor protein",
+   "authors": [
+    "Brajendra K. Tripathi",
+    "Meghan F. Anderman",
+    "Disha Bhargava",
+    "Luciarita Boccuzzi",
+    "Xiaolan Qian",
+    "Dunrui Wang",
+    "Marian E. Durkin",
+    "Alex G. Papageorge",
+    "Fernando J. de Miguel",
+    "Katerina Politi",
+    "Kylie J. Walters",
+    "James H. Doroshow"
+   ],
+   "abstract": "Nature Communications, Published online: 21 December 2026; doi:10.1038/s41467-026-78750-z Author Correction: Inhibition of cytoplasmic EZH2 induces antitumor activity through stabilization of the DLC1 tumor suppressor protein",
+   "url": "https://www.nature.com/articles/s41467-026-78750-z",
+   "published": "2026-12-21",
+   "id": "59ee008bc70a",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "4a244eedbe68": {
+   "doi": "10.1038/s41467-026-80584-8",
+   "title": "Author Correction: Spectral decoupling regulation through targeted ion migration in electro-optical resonators",
+   "authors": [
+    "Min Li",
+    "Yaowu Li",
+    "Shan Cong",
+    "Jing Zhang",
+    "Huifang Li",
+    "Taoyang Zhang",
+    "Dongmei Hu",
+    "Zhenzhong Yong",
+    "Qingwen Li",
+    "Zhen Wang",
+    "Zhigang Zhao"
+   ],
+   "abstract": "Nature Communications, Published online: 21 December 2026; doi:10.1038/s41467-026-80584-8 Author Correction: Spectral decoupling regulation through targeted ion migration in electro-optical resonators",
+   "url": "https://www.nature.com/articles/s41467-026-80584-8",
+   "published": "2026-12-21",
+   "id": "4a244eedbe68",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "3487cd0d24a6": {
+   "doi": "10.1038/s41467-026-81061-y",
+   "title": "Author Correction: Towards efficient perturbation for the noncoding genome",
+   "authors": [
+    "Han Zhang",
+    "Shijie Luo",
+    "Xiaofeng Wang",
+    "Liquan Lin",
+    "Ruipu Liang",
+    "Chunge Zhong",
+    "Yunhan Zhang",
+    "Wenchang Zhao",
+    "Zhisong Chen",
+    "Xiaoya Liu",
+    "Yunyan Gao",
+    "Feng Chen"
+   ],
+   "abstract": "Nature Communications, Published online: 21 December 2026; doi:10.1038/s41467-026-81061-y Author Correction: Towards efficient perturbation for the noncoding genome",
+   "url": "https://www.nature.com/articles/s41467-026-81061-y",
+   "published": "2026-12-21",
+   "id": "3487cd0d24a6",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "5ef367e74ecb": {
+   "doi": "10.1038/s41467-026-80658-7",
+   "title": "OnSight Pathology as a real time platform agnostic computational pathology companion for histopathology",
+   "authors": [
+    "Jinzhen Hu",
+    "Kevin Faust",
+    "Parsa Babaei Zadeh",
+    "Adrienn Bourkas",
+    "Shane Eaton",
+    "Andrew Young",
+    "Anzar Alvi",
+    "Nader Alhejaily",
+    "Dimitrios George Oreopoulos",
+    "Ameesha Paliwal",
+    "Assem Saleh Alrumeh",
+    "Andrew Gao"
+   ],
+   "abstract": "Nature Communications, Published online: 21 December 2026; doi:10.1038/s41467-026-80658-7 Artificial intelligence (AI) has shown promise in enhancing histological analysis; however, limitations such as accessibility act as a barrier to real-world deployment of such models. Here, the authors show that their open and freely downloadable software “OnSight Pathology” can use customized continuous screen capture from a personal computer’s display to provide real-time AI inferences as users review whole slide images for cancer diagnosis and classification.",
+   "url": "https://www.nature.com/articles/s41467-026-80658-7",
+   "published": "2026-12-21",
+   "id": "5ef367e74ecb",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "bac9c680801b": {
+   "doi": "10.1038/s41467-026-80578-6",
+   "title": "Differentially evolved sesquiterpene synthases contribute to natural variation of dendrobine accumulation in Dendrobium plants",
+   "authors": [
+    "Ming-Yue Shang",
+    "Jie Wang",
+    "Xue Tang",
+    "Xian-Jing Zhang",
+    "Shu-Rui Zhao",
+    "Yu Zheng",
+    "Xiao-Yi Wang",
+    "Peng Zhang",
+    "Qin-Qin Shen",
+    "Hai-Qiong Cao",
+    "Yuan-Feng Yan",
+    "Kai-Jin Wang"
+   ],
+   "abstract": "Nature Communications, Published online: 21 December 2026; doi:10.1038/s41467-026-80578-6 This study identifies committed (+)-copaborneol synthases for dendrobine biosynthesis in Dendrobium and elucidates the catalytic mechanism and evolution. Microbial production enables evaluation of lifespan-extending and lipid-reducing effects of (+)-copaborneol.",
+   "url": "https://www.nature.com/articles/s41467-026-80578-6",
+   "published": "2026-12-21",
+   "id": "bac9c680801b",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "0aefcb16e4c4": {
+   "doi": "10.1038/s41467-026-80458-z",
+   "title": "Super-lubrication suppresses interfacial friction-induced Piezo1-mediated cell apoptosis to promote cartilage repair",
+   "authors": [
+    "Zhen Yang",
+    "Yanran Zhao",
+    "Qiyuan Lin",
+    "Xiaoke Li",
+    "Jiming Liu",
+    "Ziye Zhang",
+    "Jiao Jiao Li",
+    "Weicheng Guo",
+    "Chuan Li",
+    "Hongxin Shi",
+    "Zhihao Wang",
+    "Fanfan Zhou"
+   ],
+   "abstract": "Nature Communications, Published online: 21 December 2026; doi:10.1038/s41467-026-80458-z Friction can damage cells involved in cartilage repair. Here, the authors show that friction triggers Piezo1-dependent death of mesenchymal stromal cells in vitro, while a lubricating hydrogel protects these cells and improves cartilage repair in rabbits and non-human primates.",
+   "url": "https://www.nature.com/articles/s41467-026-80458-z",
+   "published": "2026-12-21",
+   "id": "0aefcb16e4c4",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "edb08128dbec": {
+   "doi": "10.1038/s41467-026-80790-4",
+   "title": "Solar-driven arene cleavage with CO 2 consumption for wastewater treatment",
+   "authors": [
+    "Fangbo Yu",
+    "Yilong Ren",
+    "Junxiang Wu",
+    "Boxu Chen",
+    "Yuting Yin",
+    "Feng Wang",
+    "Shengjie Bai",
+    "Eric Lichtfouse",
+    "Ya Liu",
+    "Liejin Guo"
+   ],
+   "abstract": "Nature Communications, Published online: 21 December 2026; doi:10.1038/s41467-026-80790-4 A solar-driven process converts aromatics into syngas while consuming CO2. Under natural light, the catalyst, iron–indium sulfide on titanium dioxide, removed over 93% of aromatics in wastewater, enabling sustainable waste treatment.",
+   "url": "https://www.nature.com/articles/s41467-026-80790-4",
+   "published": "2026-12-21",
+   "id": "edb08128dbec",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "8ad67157e16d": {
+   "doi": "10.1287/mnsc.2024.05538",
+   "title": "Switchback Experiments Under Geometric Mixing",
+   "authors": [
+    "Yuchen Hu",
+    "Stefan Wager"
+   ],
+   "abstract": "The switchback is an experimental design that measures treatment effects by repeatedly turning an intervention on and off for a whole system. Switchback experiments are a robust way to overcome cross-unit spillover effects; however, they are vulnerable to bias from temporal carryovers. In this paper, we consider properties of switchback experiments in Markovian systems that mix at a geometric rate. We find that, in this setting, standard switchback designs suffer considerably from carryover bias: their estimation error decays as [Formula: see text] in terms of the experiment horizon T, whereas in the absence of carryovers, a faster rate of [Formula: see text] would have been possible. We also show, however, that judicious use of burn-in periods can considerably improve the situation and enable errors that decay as [Formula: see text]. Our formal results are mirrored in an empirical evaluation. This paper was accepted by Vivek Farias, data science. Funding: This work was supported by the National Science Foundation [Grant SES-2242876]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05538 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.05538",
+   "published": "2026-12-21",
+   "id": "8ad67157e16d",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-21"
+  },
+  "edef2bb6ae30": {
+   "doi": "10.1287/mnsc.2025.00184",
+   "title": "Does Knowledge Protection Spur Common Ownership?",
+   "authors": [
+    "Jiaying Li",
+    "Jiajun Tao"
+   ],
+   "abstract": "This paper examines whether the quest for information sharing drives the rise in common ownership. Our empirical setting exploits a state-level trade secret protection law that creates information frictions by restricting the mobility of knowledgeable workers across firms. Using a difference-in-differences framework, we find that these information frictions significantly increase common ownership, particularly in industries with greater human capital dependence, employee mobility, and technology spillover potential. The effect is driven predominantly by long-term and active investors, who have stronger incentives to influence corporate strategies. We further show that increased common ownership under the Inevitable Disclosure Doctrine (IDD) is associated with improved innovation outcomes, stronger operating performance, and greater interfirm knowledge diffusion. Overall, our findings suggest that the need for information sharing can be an important driver of common ownership. This paper was accepted by Maria Guadalupe, business strategy Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00184 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.00184",
+   "published": "2026-12-21",
+   "id": "edef2bb6ae30",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-21"
+  },
+  "71cec6cf18bd": {
+   "doi": "10.1287/mnsc.2025.01338",
+   "title": "Revisiting the Cause of Algorithm Aversion: Algorithm Feedback Asymmetry in the Field and Lab",
+   "authors": [
+    "Wilson Lin",
+    "Song-Hee Kim",
+    "Jordan Tong"
+   ],
+   "abstract": "Algorithm aversion captures the idea that people may avoid algorithms even when the algorithm generally performs better than oneself. Other authors have theorized and presented experimental evidence that a cause of algorithm aversion is algorithm feedback asymmetry: People lose confidence in algorithms more quickly than in themselves after seeing them make the same mistake. We interpret and test this hypothesis using field data from more than 221,000 insulin-dosing decisions and fail to find support for it, with suggestive evidence instead in the opposite direction: Patients decrease algorithm use less after an algorithm mistake than they increase it after their own mistake. Two laboratory experiments reconcile this apparent contradiction by showing that these results reflect two phenomena. In one-shot decisions, we replicate the previous result that initial exposure to performance feedback reduces subsequent algorithm use relative to no feedback, which we call algorithm feedback-exposure asymmetry. In repeated decisions, however, we find no evidence of a corresponding dynamic algorithm feedback asymmetry against algorithms: People do not respond more negatively to the algorithm’s prior-period performance than to their own and may weakly favor the algorithm. Moreover, the algorithm feedback-exposure effect varies with elicited prior beliefs about the algorithm: It is strongest among participants with relatively favorable beliefs and is statistically insignificant among those with relatively low beliefs. Our findings suggest that people’s response to performance feedback does not uniformly generate algorithm aversion. Instead, its effects vary with decision context and prior beliefs, and in repeated settings, people may weakly favor the algorithm over the self. This paper was accepted by Elena Katok, operations management. Funding: This work was supported by the Ministry of Education of the Republic of Korea and the National Research Foundation of Korea (NRF-2025S1A3A2A07022526), as well as by the Institute of Management Research at Seoul National University. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2025.01338 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.01338",
+   "published": "2026-12-21",
+   "id": "71cec6cf18bd",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-21"
+  },
+  "45a6ab484b57": {
+   "doi": "",
+   "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+   "authors": [
+    "Erica Klarreich"
+   ],
+   "abstract": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine",
+   "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+   "published": "2026-12-21",
+   "id": "45a6ab484b57",
+   "source": "quanta",
+   "group": "comm",
+   "first_seen": "2026-12-21"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-21T05:55:45+00:00",
+   "checked": "2026-12-21T17:59:38+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-21T05:55:50+00:00",
+   "checked": "2026-12-21T17:59:46+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-21T05:55:55+00:00",
+   "checked": "2026-12-21T17:59:52+00:00",
    "new": 0,
-   "seen": 3
+   "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-21T05:56:00+00:00",
+   "checked": "2026-12-21T17:59:57+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-21T05:56:06+00:00",
+   "checked": "2026-12-21T18:00:04+00:00",
    "new": 0,
-   "seen": 1
+   "seen": 0
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-21T05:56:11+00:00",
+   "checked": "2026-12-21T18:00:13+00:00",
    "new": 0,
    "seen": 10
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-21T05:56:18+00:00",
-   "new": 0,
-   "seen": 2
-  },
-  "ej": {
-   "ok": true,
-   "checked": "2026-12-21T05:56:24+00:00",
+   "checked": "2026-12-21T18:00:21+00:00",
    "new": 0,
    "seen": 1
   },
+  "ej": {
+   "ok": true,
+   "checked": "2026-12-21T18:00:28+00:00",
+   "new": 0,
+   "seen": 0
+  },
   "jep": {
    "ok": true,
-   "checked": "2026-12-21T05:56:29+00:00",
+   "checked": "2026-12-21T18:00:35+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-21T05:56:35+00:00",
+   "checked": "2026-12-21T18:00:41+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-21T05:56:41+00:00",
+   "checked": "2026-12-21T18:00:47+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-21T05:56:49+00:00",
+   "checked": "2026-12-21T18:00:54+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-21T05:56:55+00:00",
+   "checked": "2026-12-21T18:01:00+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-21T05:57:00+00:00",
-   "new": 0,
-   "seen": 29
+   "checked": "2026-12-21T18:01:08+00:00",
+   "new": 1,
+   "seen": 28
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-21T05:57:08+00:00",
-   "new": 0,
+   "checked": "2026-12-21T18:01:16+00:00",
+   "new": 1,
    "seen": 91
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-21T05:57:15+00:00",
+   "checked": "2026-12-21T18:01:23+00:00",
    "new": 0,
    "seen": 0
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-21T05:57:21+00:00",
+   "checked": "2026-12-21T18:01:28+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-21T05:57:28+00:00",
+   "checked": "2026-12-21T18:01:35+00:00",
    "new": 0,
    "seen": 4
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-21T05:57:36+00:00",
+   "checked": "2026-12-21T18:01:42+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-21T05:57:38+00:00",
-   "new": 20,
+   "checked": "2026-12-21T18:01:44+00:00",
+   "new": 0,
    "seen": 20
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-21T05:57:38+00:00",
-   "new": 0,
+   "checked": "2026-12-21T18:01:45+00:00",
+   "new": 22,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-21T05:57:44+00:00",
+   "checked": "2026-12-21T18:01:54+00:00",
    "new": 0,
    "seen": 7
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-21T05:57:46+00:00",
+   "checked": "2026-12-21T18:01:55+00:00",
    "new": 0,
-   "seen": 8
+   "seen": 5
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-21T05:57:47+00:00",
-   "new": 2,
+   "checked": "2026-12-21T18:01:56+00:00",
+   "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-21T05:57:47+00:00",
+   "checked": "2026-12-21T18:01:56+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-21T05:57:48+00:00",
-   "new": 0,
-   "seen": 27
+   "checked": "2026-12-21T18:01:58+00:00",
+   "new": 2,
+   "seen": 21
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-21T05:57:48+00:00",
+   "checked": "2026-12-21T18:01:59+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-21T05:57:55+00:00",
+   "checked": "2026-12-21T18:02:07+00:00",
    "new": 0,
-   "seen": 42
+   "seen": 23
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-21T05:57:56+00:00",
-   "new": 0,
+   "checked": "2026-12-21T18:02:09+00:00",
+   "new": 8,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-21T05:58:03+00:00",
+   "checked": "2026-12-21T18:02:15+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-21T05:58:09+00:00",
+   "checked": "2026-12-21T18:02:24+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-21T05:58:17+00:00",
+   "checked": "2026-12-21T18:02:31+00:00",
    "new": 0,
-   "seen": 4
+   "seen": 1
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-21T05:58:22+00:00",
-   "new": 0,
+   "checked": "2026-12-21T18:02:41+00:00",
+   "new": 3,
    "seen": 5
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-21T05:58:27+00:00",
+   "checked": "2026-12-21T18:02:48+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-21T05:58:29+00:00",
-   "new": 0,
+   "checked": "2026-12-21T18:02:49+00:00",
+   "new": 1,
    "seen": 5
   }
  },
- "updated": "2026-12-21T05:58:29+00:00"
+ "updated": "2026-12-21T18:02:49+00:00"
 }

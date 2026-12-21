@@ -1,0 +1,23 @@
+{
+ "id": "ebcbb2c6059d",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "",
+  "title": "DP22321 How Large Is Private Debt in Europe? Narrow and Broad Definitions and the Reporting Gap",
+  "authors": [
+   "Sascha Steffen"
+  ],
+  "abstract": "Public estimates of the size of private debt in Europe range from about €100 billion to more than $650 billion. I show that the dispersion follows from three choices that each figure makes: whose ``Europe'' it measures (the manager's, the fund's domicile, the investor's or the borrower's), which lending it counts, and which measure it uses. For one stated case, corporate direct lending to European borrowers including the UK, I estimate about €300--400 billion of deployed loans at the end of 2025 and about €400--500 billion of lending capacity including dry powder. Global figures of $30--40 trillion describe all private markets or an ``addressable market'' of existing credit. EU fund reporting has no private credit fund type, so no official series measures the market. I propose a labelling standard for size figures, publication of the ECB's loan/credit fund series, a private credit category in the AIFMD reporting standards due in 2027, and a standardised loan-level schedule for loan-originating funds, public for ELTIFs marketed to retail investors.",
+  "url": "https://cepr.org/publications/dp22321",
+  "published": "2026-12-21",
+  "id": "ebcbb2c6059d",
+  "source": "cepr",
+  "group": "wp",
+  "first_seen": "2026-12-21"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-21",
+ "written_at": "2026-12-21T18:02:50+00:00"
+}
