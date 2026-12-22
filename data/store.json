@@ -35433,219 +35433,843 @@
    "source": "quanta",
    "group": "comm",
    "first_seen": "2026-12-21"
+  },
+  "a7e5ee7f7642": {
+   "doi": "10.1086/743915",
+   "title": "The Macroeconomic Dynamics of Labor Market Policies",
+   "authors": [
+    "Erik Hurst",
+    "Patrick J. Kehoe",
+    "Elena Pastorino",
+    "Thomas Winberry"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1086/743915",
+   "published": "2026-12-21",
+   "id": "a7e5ee7f7642",
+   "source": "jpe",
+   "group": "econ",
+   "first_seen": "2026-12-21"
+  },
+  "0e0f79698720": {
+   "doi": "10.1093/jeea/jvag084",
+   "title": "Self-fulfilling Volatility, Taylor Rules, and Equilibrium Selection,",
+   "authors": [
+    "Seung Joo Lee",
+    "Marc Dordal i Carreras"
+   ],
+   "abstract": "We show that the canonical New Keynesian model admits multiple bounded global equilibria driven by self-fulfilling aggregate volatility: when households anticipate more volatile future consumption, they raise precautionary saving, so that output falls, and their state-contingent plans for future consumption confirm the same volatility they fear. Conventional Taylor rules restore determinacy only locally and cannot select among these global solutions, so uniqueness must instead be restored by other means. Two modifications of the baseline environment select the stabilized path as the unique bounded equilibrium: small behavioral frictions that weaken coordination on expected future outcomes, and a state-contingent fiscal intervention.",
+   "url": "https://doi.org/10.1093/jeea/jvag084",
+   "published": "2026-12-21",
+   "id": "0e0f79698720",
+   "source": "jeea",
+   "group": "econ",
+   "first_seen": "2026-12-21"
+  },
+  "5cdb105848cb": {
+   "doi": "",
+   "title": "DP22341 Peace Rules! The impact of a rules-based international order on peace",
+   "authors": [
+    "Francisco Eslava",
+    "Rui Esteves",
+    "Dominic Rohner"
+   ],
+   "abstract": "Rules-based multilateral governance is currently under severe pressure, which some see as reason for alarm and others as ground for rejoicing. To investigate conflicting claims on the causal impact of the rules-based multilateral architecture on peace, we assemble a novel global dataset of international treaties covering the years 1805-2014. We draw on exogenous variation from the heterogeneous impact of global shifts in the frequency of international treaties and in regional networks. We find that exogenous surges in multilateralism foster peace in asymmetric dyads, protecting small countries from wars with greater powers. Using large language models, we are able to investigate the mechanisms at work and the key peace-promoting ingredients of international treaties.",
+   "url": "https://cepr.org/publications/dp22341",
+   "published": "2026-12-21",
+   "id": "5cdb105848cb",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "ee956f2090d0": {
+   "doi": "",
+   "title": "DP22340 The Equilibrium Effects of Automatic Enrollment in Health Insurance",
+   "authors": [
+    "Giancarlo Buitrago",
+    "Paul Rodríguez-Lesmes",
+    "Natalia Serna",
+    "Marcos Vera-Hernández"
+   ],
+   "abstract": "This paper shows that automatic enrollment rules shape insurer competition and long-run equilibrium outcomes in health insurance markets. We evaluate several enrollment rules following the termination of Colombia's largest insurer, using an equilibrium model in which insurers compete on provider networks and consumers exhibit inertia and adverse selection. Reassigning consumers randomly to incumbent insurers in equal proportions raises social surplus and broadens both hospital and non-hospital networks while modestly increasing spending, because it induces healthy consumers to switch actively in the year after reassignment. Failing to endogenize insurers' supply decisions reverses the conclusions about which rules improve welfare.",
+   "url": "https://cepr.org/publications/dp22340",
+   "published": "2026-12-21",
+   "id": "ee956f2090d0",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "c29438a10aa7": {
+   "doi": "10.5089/9798229068437.001",
+   "title": "Investment Now, Productivity Later",
+   "authors": [
+    "Thiago Christiano Silva",
+    "Kei Moriya",
+    "Romain Veyrune"
+   ],
+   "abstract": "How do central banks assess artificial intelligence (AI) in light of their mandates, and how do they use it themselves? We identify every passage in which 164 central banks discuss AI in their publications of 2017–2026 and use large language models to record the effects each passage states, with their direction, timing and certainty. The paper adds what central banks expect from AI to the research that models its effects, covers monetary policy publications, financial stability reports, annual reports and speeches, and extends text measures of central bank communication from counts and tone to stated mechanisms. Central banks see AI as an investment boom today and a productivity gain later. In monetary policy, the discussion turned from jobs to investment and demand, and the fall in inflation that central banks expected from productivity was joined in 2026 by a near-term rise from investment. In 2026, AI is the second most cited driver of the natural rate of interest, after productivity and growth, and most central banks that relate AI to the natural rate expect it to raise the rate. Few central banks draw a conclusion for the policy rate, and most of them state it only through individual policymakers, not in a report of the institution. In financial stability, the concern turned from the models that financial firms use to the valuation of AI assets and the debt that finances the buildout. Central banks cite rules for the use of AI in finance. For valuations and debt, they monitor exposures and test whether banks would withstand a fall in AI asset prices, and almost none cites a rule that would limit the exposures. In their own work, the use of AI spread from models for analysis and supervision to tools for all staff, and central banks describe the same outcomes of AI more favorably for their own use than for the firms they supervise.",
+   "url": "https://doi.org/10.5089/9798229068437.001",
+   "published": "2026-12-01",
+   "id": "c29438a10aa7",
+   "source": "imfwp",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "8318e406a9e2": {
+   "doi": "10.5089/9798229069779.001",
+   "title": "Corporate Bond Issuance and the Repricing of Sovereign Debt",
+   "authors": [
+    "Natasha Che",
+    "Gabriel Hegab",
+    "Marcos Poplawski Ribeiro",
+    "Jianding Zhang"
+   ],
+   "abstract": "Corporate bond issuances have grown larger recently, most visibly in borrowing to fund AI infrastructure. This paper studies how corporate bond issuance shocks affect US Treasury yields. We identify these shocks from high-frequency Treasury futures returns around corporate bond launches. The shocks raise Treasury yields across maturities, and the increase persists for months. Expected short rates rise early, consistent with issuance revealing news about aggregate demand and shifting expectations for monetary policy. Term premia increase more persistently, consistent with investors facing limited risk-bearing capacity and requiring higher compensation to absorb additional duration.",
+   "url": "https://doi.org/10.5089/9798229069779.001",
+   "published": "2026-12-01",
+   "id": "8318e406a9e2",
+   "source": "imfwp",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "8cb07813d32d": {
+   "doi": "",
+   "title": "Scaling Literacy Instruction in Fragile Settings : Experimental Evidence on Teacher Coaching",
+   "authors": [],
+   "abstract": "A growing body of evidence shows that structured pedagogy interventions can produce large gains in foundational literacy in low-income settings. However, many of these programs rely heavily on external coaches and monitoring teams, raising the question of whether their effects can survive delivery through a country’s own, more limited administrative capacity. This paper provides experimental evidence on this question, evaluating a comprehensive early-grade reading intervention in Haiti, a low-income country with limited government capacity, that combined teacher training, coaching, supervision, and school materials. To test whether routine teacher coaching can be delegated from external coaches to school principals, the study randomly assigned schools to a costlier “Full” version, in which external coaches led routine teacher coaching, or a “Light” version, approximately 20 percent less costly, in which routine coaching was led by school principals instead. By endline, 18 months after the start of the intervention, the findings showed effects of approximately 0.3 standard deviation on student reading outcomes, relative to the control group. Critically, the Light version replaces routine external coaching with existing school leadership, which is the hardest input to scale in this class of interventions. Even so, the findings showed no statistically significant difference between the Light and Full versions across every dimension of learning measured. These findings suggest that reliance on external staff may not be a binding constraint on scaling comprehensive literacy interventions, and point to a practical, lower-cost pathway for delivering sustainable pedagogical support within existing school leadership structures in fragile settings.",
+   "url": "http://documents.worldbank.org/curated/en/099118012212611358",
+   "published": "2026-12-21",
+   "id": "8cb07813d32d",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-21"
+  },
+  "30d7a2fd06f9": {
+   "doi": "",
+   "title": "Who owns growth: Household portfolios and political support for AI",
+   "authors": [
+    "Luigi Maria Briglia",
+    "Ralph Luetticke",
+    "Lukasz Rachel"
+   ],
+   "abstract": "Artificial intelligence promises substantial productivity gains, yet the public remains sceptical. This column argues they have a point. In the authors’ general equilibrium model of automation and portfolio choice that generates the distribution of wealth observed in the data, an AI boom that raises GDP by 10% leaves 61% of Americans and 68% of Europeans worse off. Wages take decades to recover and gains accrue to the few pre-existing owners of productive capital; plus, in Europe, AI profits flow elsewhere. Taxing machine use to finance cash transfers wins wide majorities.",
+   "url": "https://cepr.org/voxeu/columns/who-owns-growth-household-portfolios-and-political-support-ai",
+   "published": "2026-12-22",
+   "id": "30d7a2fd06f9",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-21"
+  },
+  "1cc0c6d72625": {
+   "doi": "",
+   "title": "The rising concentration of award-winning economists",
+   "authors": [
+    "Richard Freeman",
+    "Danxia Xie",
+    "Hanzhe Zhang",
+    "Hanzhang Zhou"
+   ],
+   "abstract": "Economics is the only field in which the concentration of major prizewinners in high-prestige universities has risen since 1960. This column documents this pattern and explores the reasons behind it. Prizes in economics reward a lifetime of work more than a single finding, so institutional affiliation signals value. Economics papers are also more alike in their methods and less alike in their subjects, indicating the application of similar thinking to a wider set of topics, which may discourage new approaches. The implications for scientific progress remain to be explored.",
+   "url": "https://cepr.org/voxeu/columns/rising-concentration-award-winning-economists",
+   "published": "2026-12-22",
+   "id": "1cc0c6d72625",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-21"
+  },
+  "09071ebd5ef2": {
+   "doi": "10.1073/pnas.2509533123",
+   "title": "Spatiotemporal program learning in human adults, children, and monkeys",
+   "authors": [
+    "Tracey Mills",
+    "Nicole Coates",
+    "Alessandra A. Silva",
+    "Kaylee Ji",
+    "Stephen Ferrigno",
+    "Laura E. Schulz",
+    "Joshua B. Tenenbaum",
+    "Samuel J. Cheyette"
+   ],
+   "abstract": "People learn languages, music, games, mathematics, and a seemingly limitless assortment of other structures across domains. How do we learn such a large variety of richly structured representations efficiently? One possibility is that people “learn by programming,” synthesizing data-generating algorithms to explain what they observe. We examine the nature and origins of structure learning mechanisms in human adults, human children, and nonhuman primates (rhesus macaques), using a highly unconstrained sequence prediction task. Human adults and older children (4 to 7 y.o.) learned many richly structured sequences, while monkeys and younger children (3 y.o.) succeeded mostly on simple, continuously varying sequences (e.g. linear or approximately linear patterns). We test multiple learning models and find that adults and older children are best explained by an inference model that generates programs in a “Language of Thought” with motor and geometry primitives, while monkeys are best explained by local linear extrapolation strategies. Younger children exhibit variation in strategies but pattern more closely with monkeys than adults. By age 4, children show strong program-like inductive biases similar to adults and are best fit in aggregate by the LoT model.",
+   "url": "https://doi.org/10.1073/pnas.2509533123",
+   "published": "2026-12-21",
+   "id": "09071ebd5ef2",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "4329808a72d6": {
+   "doi": "10.1073/pnas.2521801123",
+   "title": "The neural basis of spatial exploration and decision-making",
+   "authors": [
+    "Vit Piskovsky",
+    "August Paula",
+    "Dan Gorbonos",
+    "Philip K. Maini",
+    "Iain D. Couzin"
+   ],
+   "abstract": "Understanding how animals encode movement strategies is a central challenge in behavioral research. Here, we model the connection between animal movement and the neural dynamics of ring attractors, a key architecture in navigational circuits. We derive a minimal ring attractor model from basic anatomical and functional postulates and use it to investigate how neural activity both shapes and is shaped by movement decisions, that is, how animals’ time-varying goals are established. Our analysis reveals three regimes of neural dynamics: a) decision-making, enabling discrimination between the quality and angular width of discrete options such as food sources, shelters, or potential mates; b) excitatory search, characterized by persistent internally generated activity that produces structured trajectories, including zigzag and looping patterns; and c) inhibitory search, characterized by inhibited noise-driven neural activity which generates stochastic patterns including run-and-tumble and correlated random walks. We show how animals can transition spontaneously to search behavior in the absence of sensory cues, how external cues drive transitions to decision-making, and how search can also emerge despite the presence of cues, for example, to facilitate broader exploration or dispersal. In this context, we show that classical spiral and expanding looping search can arise from a gradual weakening of goal-directed activity, whether due to cue loss or active inhibition. Together, our work provides a generative mathematical theory of spatial search and decision-making, identifying how fundamental behavioral regimes emerge from, and reciprocally influence, underlying neural dynamics.",
+   "url": "https://doi.org/10.1073/pnas.2521801123",
+   "published": "2026-12-21",
+   "id": "4329808a72d6",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "a9829781d765": {
+   "doi": "10.1073/pnas.2521802123",
+   "title": "The same but different: Neuroplastic differentiation of language and toolmaking",
+   "authors": [
+    "Suhas Vijayakumar",
+    "Cheng Liu",
+    "Shay Pezzulo",
+    "Sonia Singh",
+    "Christopher M. Conway",
+    "Justin Pargeter",
+    "Nada Khreisheh",
+    "Dietrich Stout",
+    "Erin E. Hecht"
+   ],
+   "abstract": "The development of language and complex toolmaking abilities are considered hallmarks of human cognitive evolution. Both capacities rely on complex sequencing, executive control, and motor coordination, and have been linked to the expansion and lateralization of dorsal-stream pathways, particularly the arcuate fasciculus (AF) and superior longitudinal fasciculus (SLF). However, competing hypotheses propose that these behaviors either share a common neural substrate, differentiate from overlapping circuits, or reflect parallel, domain-specific systems. We investigate these possibilities by studying neuroanatomical changes in the AF and SLF in participants undergoing intensive training in Paleolithic stone tool production using diffusion-weighted imaging and behavioral assessments, including toolmaking performance, PCA-based handaxe morphology, and artificial grammar learning. At baseline, we observe leftward AF and rightward SLF II/III asymmetry, along with pretraining associations of toolmaking skill with SLF II/III terminations in left supramarginal gyrus. Toolmaking training significantly shifted SLF II/III termination asymmetry in BA44 rightward, and we found trends suggesting focal decreases in left-hemisphere terminations of both AF and SLF II/III, particularly in Broca’s area (BA44/45). However, artificial grammar learning performance that tapped into complex sequencing did not predict toolmaking performance or learning. These findings suggest that shared dorsal-stream architecture is shaped into functionally distinct systems through experience-dependent plasticity. These findings help explain how complex cognitive domains may have emerged from shared anatomical substrates without converging in function.",
+   "url": "https://doi.org/10.1073/pnas.2521802123",
+   "published": "2026-12-21",
+   "id": "a9829781d765",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "a4adbcc178e9": {
+   "doi": "10.1073/pnas.2521804123",
+   "title": "Costly curiosity: Children and adults resolve explore–exploit conflicts differently",
+   "authors": [
+    "Annya Dahmani",
+    "Justine Krieger",
+    "Grace Keene",
+    "Alison Gopnik",
+    "Dorsa Amir"
+   ],
+   "abstract": "A key instance of diverse intelligences appears in development. A common picture in the past saw development as a simple progression from a less intelligent to more intelligent state. However, recent research suggests that childhood has its own distinctive intelligence: one oriented toward exploration, which trades off against the exploitation-focused intelligence of adulthood. How do learners navigate this tradeoff across development? Across six preregistered studies, we used a simple explore–exploit paradigm in which participants chose between a guaranteed reward (exploit) and an uncertain reward (explore). An exploit strategy would consistently choose the guaranteed reward and do so more when the reward was greater. An explore strategy would choose the uncertain reward more often. Across studies, we manipulated the expected value costs of exploring, goal framing, social context, and information value to assess how these parameters influenced decision-making across development. We found that children explored at significantly higher rates than adults regardless of condition. Adults, but not children, also dramatically reduced exploration as costs increased, consistent with expected-value maximization. Making information value salient did not significantly change exploration in either children (Study 5) or adults (Study 6), though children explored far more than adults. Control trials where outcomes were certain confirmed task comprehension and reward maximization when there was no countervailing motivation to explore. Together, these results demonstrate a shift in how humans navigate the explore–exploit tradeoff. Children may be treating exploration as intrinsically rewarding and forgoing material rewards in search of information while adults focus on exploitation and maximizing rewards.",
+   "url": "https://doi.org/10.1073/pnas.2521804123",
+   "published": "2026-12-21",
+   "id": "a4adbcc178e9",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "0d135bce1e29": {
+   "doi": "10.1073/pnas.2521805123",
+   "title": "Kea parrots and bottlenose dolphins show contextual flexibility in play-associated calls, while chimpanzees show contextual specificity",
+   "authors": [
+    "Daan W. Laméris",
+    "Gal Badihi",
+    "Thomas G. Jenks",
+    "Joclyn Villegas",
+    "Stefano Furlati",
+    "Alexander A. Grabham",
+    "Catherine Hobaiter",
+    "Lydia R. W. McLean",
+    "Patrick Neilands",
+    "Julie N. Oswald",
+    "Jill Pruetz",
+    "Colin Allen"
+   ],
+   "abstract": "Play-associated vocalizations are often discussed as indicators of positive affect in animals, yet it remains unclear whether such signals reflect broader positive affective states experienced across contexts or are instead tightly linked to play. We tested whether play-associated vocalizations can serve as flexible indicators of positive affect by examining their expression across behavioral and environmental contexts in three phylogenetically distant but socially and cognitively complex species: kea parrots, bottlenose dolphins, and chimpanzees. We found evidence of the use of play vocalizations in positive nonplay contexts in kea and dolphins, but not in chimpanzees. Kea produced warble calls more frequently in sunny conditions as compared to overcast conditions, independent of play. Dolphins produced burst pulses with increasing click rates mostly during play, and a modified version that added a decreasing click rate to the increasing one in both play and other positive contexts. In contrast, chimpanzees produced laughter exclusively during play, and used acoustically-similar panting in ambiguous contexts. These results provide evidence for contextual specificity in play-associated vocalizations in chimpanzees, but more contextual flexibility in kea and dolphins. This suggests that in kea and dolphins these calls likely convey positive affective states more broadly across contexts. This work demonstrates that play-associated vocalizations differ across species in their contextual specificity and flexibility, emphasizing important differences in how positive states are vocally expressed. These results open opportunities to study the evolution and function of positive signaling.",
+   "url": "https://doi.org/10.1073/pnas.2521805123",
+   "published": "2026-12-21",
+   "id": "0d135bce1e29",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "b4127b342be2": {
+   "doi": "10.1073/pnas.2521806123",
+   "title": "Cognitive capacity and control in the evolution of intelligence",
+   "authors": [
+    "Cameron Rouse Turner",
+    "Evan M. Russek",
+    "Amanda Seed",
+    "Emma Suvi McEwen",
+    "Natalia Vélez",
+    "Thomas J. H. Morgan",
+    "Thomas L. Griffiths"
+   ],
+   "abstract": "A diversity of intelligences arises from the constraints under which animals evolve. However, characterizing how constraints shape intelligence is challenging because it requires relating the restrictions on cognitive mechanisms to those that affect their evolution. We demonstrate the potentially complex interaction between constraints by considering the case study of working memory. Here, information-processing capability is limited by the storage capacity available to hold representations, and the degree of control over those representations. We present an evolutionary model that is mechanistically detailed enough to capture the interactions between capacity and control. This allows us to make quantitative predictions about the distinct patterns of information processing that might be observed across animals. Further, our model’s cognitive detail allows us to fit recall performance on the retrocue task, illustrating how model predictions can be tested by comparing humans and rhesus monkeys ( Macaca mulatta ). We find that capacity and control are synergistic and amplify each other’s effects. However, evolution prioritizes investment in capacity because it is required for control to be effective. The strength of synergy varies due to interactions between these cognitive components depending on task complexity, cue reliability, and the availability of metabolic energy. Consequently, our model predicts diversity in investment in capacity and control across animals, and identifies a small number of regimes into which lineages could evolve. We discuss how the computational structure of tasks exerts selection on cognitive designs.",
+   "url": "https://doi.org/10.1073/pnas.2521806123",
+   "published": "2026-12-21",
+   "id": "b4127b342be2",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "72bba4dea70d": {
+   "doi": "10.1073/pnas.2521807123",
+   "title": "The challenge of human-like abstraction in contemporary AI",
+   "authors": [
+    "Melanie Mitchell",
+    "Jacob G. Foster",
+    "Claas Beger",
+    "Ryan Yi",
+    "Shuhao Fu",
+    "Kaleda K. Denton",
+    "Alessandro B. Palmarini"
+   ],
+   "abstract": "Contemporary AI models have matched or exceeded human performance on many benchmarks meant to assess general human-like reasoning abilities, including the prominent Abstraction and Reasoning Corpus (ARC). However, it is often unclear whether these models achieve high accuracy by reasoning with the abstractions these benchmarks were designed to evaluate, or through other non-human-like strategies that focus on surface-level patterns. Here, we articulate cognitive-science-inspired evaluation principles to investigate the abstraction abilities of AI models and human participants. As a case study, we use ConceptARC, a benchmark in the ARC domain that assesses abstract reasoning using isolated “core-knowledge” concepts. In addition to measuring accuracy, we evaluate the natural-language rules that models and humans generate to explain their solutions, allowing us to distinguish between solutions using intended abstractions and those relying on surface-level patterns. While some models exceed human accuracy on textual versions of the tasks, their rules are substantially less likely than human-generated rules to capture intended abstractions. When given visual inputs, the accuracy of these models decreases dramatically; in numerous cases they are able to abstract a correct rule but fail to apply it to form a correct output. These findings illustrate that evaluations based on accuracy alone are not reliable indicators of a model’s general capabilities, and that humans still exhibit a greater propensity for abstract reasoning than AI models. The evaluation principles we articulate can provide a more rigorous assessment of AI models’ capabilities than measures based solely on accuracy.",
+   "url": "https://doi.org/10.1073/pnas.2521807123",
+   "published": "2026-12-21",
+   "id": "72bba4dea70d",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "04fbe7546c38": {
+   "doi": "10.1073/pnas.2521811123",
+   "title": "AI models can predict and collaboratively modulate human memory search",
+   "authors": [
+    "Eric Lacosse",
+    "Mariana Duarte",
+    "Graham Todd",
+    "Peter M. Todd",
+    "Daniel C. McNamee"
+   ],
+   "abstract": "Large language models (LLMs) exhibit unprecedented natural language generation and many text-based problem-solving capabilities. Indeed, in many language-based tasks, for example routine coding, these artificial intelligence models have reduced, or even eliminated, the need for human input. But rather than replacing human cognitive effort, LLMs may instead serve as cognitive tools to extend human abilities, particularly when they are engaged in a task requiring open-ended conceptual exploration and creative ideation. However, we are yet to understand how these models may enhance such generative human cognitive abilities in human–AI interactions. In this study, we explore and evaluate the ability of LLMs to follow and enhance human mental trajectories during semantic memory search. To test this, we use the semantic fluency task, a classic cognitive paradigm requiring generative semantic memory retrieval that has long served to characterize convergent and divergent thinking in humans. We demonstrate that an LLM’s abilities to track and predict human memory trajectories in this task exceed those of other humans. Building on these results, we provide evidence regarding how collaborative LLM memory partners may improve human semantic memory processing, beyond what is achieved in human–human collaborations. This contributes a step toward designing collaborative human–AI engagements that amplify generative human cognitive abilities and bridge between diverse intelligences.",
+   "url": "https://doi.org/10.1073/pnas.2521811123",
+   "published": "2026-12-21",
+   "id": "04fbe7546c38",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "a9fc3aed05e6": {
+   "doi": "10.1073/pnas.2527985123",
+   "title": "Model-based analyses of chimpanzee prey pursuit behavior in 3D virtual environments",
+   "authors": [
+    "Sarah E. Koopman",
+    "Emilie Rapport Munro",
+    "Kenneth Schweller",
+    "Josep Call",
+    "Francine L. Dolins",
+    "Anka Hu",
+    "Richard Lewis",
+    "Lauren M. Robinson",
+    "Max Kleiman-Weiner"
+   ],
+   "abstract": "Understanding how animals pursue mobile prey is important for understanding their social cognitive capacities. A key question concerns the extent to which animals simply follow prey directly or anticipate their future movements and execute intercept paths. Such behavior is difficult to study empirically because even when interception might be advantageous, a single pursuit may be a dynamic and complex mix of direct following and other sophisticated strategies. We address this challenge in two experiments in which chimpanzees interact with a touchscreen interface to pursue and catch prey in a first-person three-dimensional (3D) virtual environment (VE); the VE affords tight control over the speed and path of prey. We use both success-outcome analyses and fine-grained computational model-based analyses. The latter provide moment-by-moment quantitative estimates of the degree to which the observed behavior is consistent with different pursuit strategies. Our analyses reveal striking individual differences in our sample of nine chimpanzees. We find clear support for the systematic and flexible use of intercepting strategies in two chimpanzees and support for the systematic use of a simple following strategy in the remainder. These studies provide direct experimental evidence for intercept-based pursuit in chimpanzees chasing realistic virtual prey, and the first-person 3D VE method coupled with model-based analyses provide a foundation for new studies of more complex ecologically relevant behaviors.",
+   "url": "https://doi.org/10.1073/pnas.2527985123",
+   "published": "2026-12-21",
+   "id": "a9fc3aed05e6",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "fff363e6bff9": {
+   "doi": "10.1073/pnas.2530197123",
+   "title": "Evidence for discrimination in the gig economy: Equal list prices lead to unequal outcomes for minority workers in online labor markets",
+   "authors": [
+    "David P. Daniels",
+    "Polly Kang"
+   ],
+   "abstract": "The rise of the gig economy and online labor markets has transformed how millions find work. Proponents of online labor platforms claim they “serve as an equalizer of salaries” and create a “true meritocracy” where economic outcomes do not depend on ethnicity. A key mechanism behind this claim is that all workers must post list prices (proposed salaries) on their profiles. If platforms represent “meritocracy,” then equal list prices should lead to equal final salary outcomes among workers with comparable qualifications, regardless of ethnicity. However, in analyzing >19,000 platform-worker profiles, we find the opposite: Equal list prices lead to unequal outcomes depending on a worker’s ethnicity. Our quasi-experimental investigation leverages the fact that when list prices move just past a round-number threshold, even when the difference is very small (e.g., $19.99 per hour vs. $20.01 per hour), it triggers a strong anchoring effect that influences final salaries. Importantly, the variation driving this effect appears quasi-random (it is uncorrelated with skills, experience, ratings, or ethnicity). We find that when a worker’s list price surpasses a round-number threshold, they receive a $2–$3 per hour jump in their final salary, but this anchoring advantage is 30% smaller for minority workers compared to White workers (controlling for workers’ résumé characteristics). Furthermore, this disparity is amplified when a minority worker’s ethnicity is less prototypical (i.e., more underrepresented in the worker’s specific labor market). Our results reveal that online labor markets are not free from discrimination, and they have broad implications for negotiations and first offers.",
+   "url": "https://doi.org/10.1073/pnas.2530197123",
+   "published": "2026-12-21",
+   "id": "fff363e6bff9",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "07db5bd89bf7": {
+   "doi": "10.1073/pnas.2601367123",
+   "title": "A model of transcriptional bursting dynamics based on coupling between chromatin and enhancer states",
+   "authors": [
+    "Ofri Axelrod",
+    "Udi Binshtok",
+    "Liran Raanan Cohen",
+    "Brian Gebelein",
+    "Hernan G. Garcia",
+    "David Sprinzak"
+   ],
+   "abstract": "In recent years, it has become evident that transcription is not always a continuous process. Rather, many genes exhibit bursting behaviors characterized by discrete periods of transcriptional activity and inactivity. While transcriptional bursting has been broadly observed across different organisms, from bacteria to mammals, we lack a mechanistic understanding of the molecular events that regulate this widespread process. Specifically, how the expression of a “bursty” gene is quantitatively determined by different molecular factors such as the concentration of transcription factors (TF) and architecture of the enhancers is not well understood. Here, we introduce a model based on the interplay between chromatin state and TF binding in order to describe bursting dynamics. We leverage the widespread Monod–Wyman–Changeux two-state model to predict the dependence of transcriptional bursting dynamics on TF concentration, binding affinity, and number of TF binding sites. We use the model to quantitatively reproduce the behavior of bursting dynamics observed in the Caenorhabditis elegans gonad and in estrogen-responsive cells. Overall, we provide a tractable model for transcriptional bursting that offers mechanistic insights into the factors regulating transcriptional bursting and generates experimentally testable predictions capable of uncovering the molecular basis of this widespread process.",
+   "url": "https://doi.org/10.1073/pnas.2601367123",
+   "published": "2026-12-21",
+   "id": "07db5bd89bf7",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "1c3ccc0c45e6": {
+   "doi": "10.1073/pnas.2619162123",
+   "title": "Longitudinal evidence that helminth infection lowers cardiometabolic risk in the Tsimane, attenuated by the APOE-E4 allele",
+   "authors": [
+    "Jacob E. Aronoff",
+    "Tianyu Cao",
+    "Ivan Maldonado Suarez",
+    "Daniel Eid Rodriguez",
+    "Bret Beheim",
+    "Daniel K. Cummings",
+    "Paul L. Hooper",
+    "Thomas K. Kraft",
+    "Samuel Wann",
+    "Michael I. Miyamoto",
+    "David E. Michalik",
+    "Caleb E. Finch"
+   ],
+   "abstract": "Cardiometabolic diseases have become a leading cause of morbidity and mortality globally over the last century. While increasingly sedentary lifestyles and obesogenic diets are important contributors, another possible but underexplored factor is reduction in helminth infection, which alters host metabolism. Further, genotypic variation at known metabolism-related loci might interact with this relationship. The apolipoprotein-ε4 (APOE-ε4) allele in particular increases circulating LDL cholesterol and risk for cardiometabolic disease and dementia; however, it might have been maintained for its cholesterol-buffering effect in energy-limited and infection-heavy environments. We tested for effects of helminths on cardiometabolic health, including APOE genotype interaction, in a longitudinal sample of Tsimane forager-horticulturalists in the Bolivian Amazon spanning two decades (2004–2025). Cardiometabolic diseases are rare in this population, while helminth infection is common. We used fixed effects panel models to test whether infection predicted cardiometabolic health within-individuals over time. This approach improves causal inference because it controls for stable confounders between individuals. Triglycerides, glucose, and systolic blood pressure all decreased with infection, while only non-ε4 carriers showed a decrease in LDL with infection. Reduced infections over the last decade partly explained population increases in triglycerides and glucose in the full sample, as well as LDL among non-ε4 carriers. Sensitivity analyses suggested our results were robust to potential confounding from coinciding lifestyle changes. Our findings suggest that rising cardiometabolic risk partly reflects an evolutionary mismatch with industrialized environments in which helminth exposures are less common. They also suggest that genetic variation is an important modifier of this mismatch relationship.",
+   "url": "https://doi.org/10.1073/pnas.2619162123",
+   "published": "2026-12-21",
+   "id": "1c3ccc0c45e6",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "3d371bb73006": {
+   "doi": "10.1073/pnas.2620142123",
+   "title": "Multicontinental distribution of an enigmatic avialan clade increases known richness and ecological breadth of Late Cretaceous birds",
+   "authors": [
+    "Lauren N. Wilson",
+    "John P. Wilson",
+    "Jacob D. Gardner",
+    "Brian J. Pickles",
+    "Phil R. Bell",
+    "Denver W. Fowler",
+    "Elizabeth Freedman Fowler",
+    "Chris L. Organ",
+    "Tobin L. Hieronymus",
+    "Deanna Neff",
+    "Stephanie C. Lechki",
+    "Lisa S. Freisem"
+   ],
+   "abstract": "Late Cretaceous avialans are critical for contextualizing the evolution and diversification of modern birds. Late Cretaceous bird diversity is traditionally thought to have been dominated by the Enantiornithes, Ichthyornithes, Hesperornithes, and rarely, ambiguous near-crown or crown birds. However, an untold number of taxa are known from fragmentary, isolated elements, precluding our understanding of the true richness and global distribution of avialans at the end of the Mesozoic. Here, we describe a suite of avialan fossils from several Late Cretaceous North American formations that are morphologically congruent with the enigmatic Mongolian avialan Apsaravis . Together, these fossils position the previously understudied Palintropiformes as a widespread clade of Late Cretaceous ornithurine birds, resolving decades of ambiguity surrounding the placement of Apsaravis . Phylogenetically informed predictions demonstrate that these birds evolved extreme adult body size disparity, including one of the largest known Mesozoic avialans. Further, while enantiornithines are traditionally considered the dominant land birds of the Mesozoic, the Palintropiformes exhibit a terrestrial ecology, representing a deviation from the typical shorebird ecology exhibited by ornithurines. In addition to this fossil material, we present a robust, Bayesian tip-dated phylogenies for Mesozoic avialans alongside a refined dataset of temporal ranges. These findings reposition Palintropiformes as a prominent terrestrial clade and demonstrate that Apsaravis , after decades of phylogenetic uncertainty, and the Palintropiformes represent a derived clade within Ornithurae. All together, these fossils provide strong evidence for an adaptive radiation in a group of peculiar Mesozoic avialans prior to the diversification of crown-group birds.",
+   "url": "https://doi.org/10.1073/pnas.2620142123",
+   "published": "2026-12-21",
+   "id": "3d371bb73006",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "e161d7df37ea": {
+   "doi": "10.1073/pnas.2623742123",
+   "title": "500-year forest fire history in Sweden reveals significant and nonmonotonic relationships to population density and precipitation",
+   "authors": [
+    "Daniela Robles",
+    "Yves Bergeron",
+    "Donald Falk",
+    "Alexander Kryshen",
+    "Lennart A. Palm",
+    "Nina Ryzhkova",
+    "Gavin L. Simpson",
+    "Igor Drobyshev"
+   ],
+   "abstract": "Climate variability and human land use are critical controls of forest fire activity across the European boreal zone. However, quantitative assessments of their relative importance remain limited by a sparsity of records with adequate spatiotemporal resolution. Here, we disentangled climatic and human influences on forest fire occurrence from 1559–2000 using a network of dendrochronological fire reconstructions primarily from Sweden, long municipality-level population records, and gridded summer precipitation data. Unlike previous studies that primarily have isolated the climate signal by treating human influence as noise, we explicitly modeled both drivers simultaneously within a unified framework. Human population density significantly affected fire occurrence, but the direction and strength of this relationship changed through time. From 1766 to 1951, fire activity increased at low to intermediate population densities and declined at higher population densities. During the same period, fire activity decreased with increasing summer precipitation (June–August). The persistence of the climatic effect into the late 19th and early 20th centuries challenges the idea that increasing human impact overshadowed climatic controls. We found a strong south-to-north gradient in the onset of the fire-free period in Sweden, consistent with regional patterns of timber extraction and changing land-use practices. Our findings provide a long-term perspective on changing climatic and human influences on fire activity in the Nordic region, with implications for understanding disturbance regimes under ongoing environmental change in high-latitude ecosystems.",
+   "url": "https://doi.org/10.1073/pnas.2623742123",
+   "published": "2026-12-21",
+   "id": "e161d7df37ea",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "57568609fef7": {
+   "doi": "10.1073/pnas.2630457123",
+   "title": "How are evolutionarily young and old proteins distributed in sequence space?",
+   "authors": [
+    "Lars A. Eicholt",
+    "Agnes Toth-Petroczy",
+    "Richard A. Goldstein",
+    "Erich Bornberg-Bauer"
+   ],
+   "abstract": "Protein sequence space is vast due to the combinatorial diversity of 20 amino acids. However, evolution has generated a limited set of “old” canonical protein families sharing evolutionary ancestry, structures, and functions. It remains unclear how canonical sequences are placed in sequence space, how recently evolved “young” proteins compare to them, and whether random, young, and canonical sequences can interconvert along evolutionarily plausible paths, and which biophysical properties distinguish or link these sequences. Here, we analyze naturally occurring de novo proteins from yeast and flies, which originate from noncoding DNA and thus have experienced limited evolutionary selection. They serve as a model for examining the relationships between evolutionarily young proteins, older canonical proteins, and their randomized counterparts. Because de novo and randomized sequences lack detectable homology, we use an alignment-free k-mer-based distance approach. Randomization shifts distance distributions toward expected random behavior in all sequence classes, but natural, nonrandomized sequence classes, including most intergenic sequences, remain distinct, indicating nonrandom residue organization. Each class exhibits characteristic k-mer patterns, with de novo proteins clearly separated from both canonical and all randomized sequences. Sequences bridging these classes are enriched for predicted transmembrane helices. De novo proteins are thus not random samples of sequence space. Instead, they occupy constrained yet evolutionarily accessible regions defined by residue order and biophysical constraints, suggesting a plausible pathway for the emergence and diversification of new proteins.",
+   "url": "https://doi.org/10.1073/pnas.2630457123",
+   "published": "2026-12-21",
+   "id": "57568609fef7",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "4720ff9e7296": {
+   "doi": "10.1073/pnas.2631375123",
+   "title": "Bottom-boundary-layer dynamics and the fate of particle-borne releases from Komsomolets",
+   "authors": [
+    "Erika E. McPhee-Shaw",
+    "Arthur R. M. Nowell"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2631375123",
+   "published": "2026-12-21",
+   "id": "4720ff9e7296",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "6700c79b219f": {
+   "doi": "10.1073/pnas.2631477123",
+   "title": "The self-assembling brain: Emergent routing and its open challenges",
+   "authors": [
+    "Dongsung Huh"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2631477123",
+   "published": "2026-12-21",
+   "id": "6700c79b219f",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "cbed283523b5": {
+   "doi": "10.1073/pnas.2633878123",
+   "title": "Reply to McPhee-Shaw and Nowell: The release of radionuclides from the sunken nuclear submarine Komsomolets",
+   "authors": [
+    "Justin P. Gwynn",
+    "Hilde Elise Heldal",
+    "Hans-Christian Teien",
+    "Ole Christian Lind"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2633878123",
+   "published": "2026-12-21",
+   "id": "cbed283523b5",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "99cdbe2d4597": {
+   "doi": "10.1073/pnas.2637877123",
+   "title": "The science of diverse intelligences",
+   "authors": [
+    "Jacob G. Foster",
+    "Erica A. Cartmill",
+    "Susan Goldin-Meadow"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2637877123",
+   "published": "2026-12-21",
+   "id": "99cdbe2d4597",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "f44b50f23f5b": {
+   "doi": "10.1073/pnas.2600145123",
+   "title": "Long-term hominin occupation supported by stable temperate biomes under monsoon variability in the Qinling Mountains, central East Asia",
+   "authors": [
+    "Danfeng Zhang",
+    "Xianyan Wang",
+    "Jiaoyang Ruan",
+    "Shejiang Wang",
+    "Shuangwen Yi",
+    "Xuefeng Sun",
+    "Gaike Zhang",
+    "Huayu Lu"
+   ],
+   "abstract": "Long-term hominin occupation in Eurasia during the Pleistocene is influenced by environmental stability and adaptive strategies. The Qinling Mountains in central East Asia exhibit one of the longest documented sequences of hominin presences, extending back to ~1.6 Ma, yet the ecological drivers remain unclear. Here, we integrate climate-biome simulations, paleoclimate proxies, and a dataset of 625 Paleolithic sites to show that hominins were most frequently associated with stable, relatively low diversity temperate forest and grassland mosaics. Enhanced monsoon variability during the Mid-Pleistocene Transition (~1.25 to 0.6 Ma) was associated with expanded open habitats, a pattern consistent with increased habitat tracking within complex topography. Around 300 ka, the emergence of Acheulean-like Large Cutting Tools technology coincided with broader use of open landscapes, which may have contributed to sustained occupation despite heightened climatic fluctuations. The findings suggest that the interplay between stable temperate biomes, landscape complexity, and technological change may have contributed to long-term hominin occupation in central East Asia, highlighting the potential role of ecological mosaics and adaptive behaviors in Pleistocene hominin biogeography.",
+   "url": "https://doi.org/10.1073/pnas.2600145123",
+   "published": "2026-12-21",
+   "id": "f44b50f23f5b",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "fb33a1e865e2": {
+   "doi": "10.1073/pnas.2613556123",
+   "title": "Resolving the century-long Dunhuang debate: Radiocarbon modeling places the closure of the Library Cave at AD 1002–1022",
+   "authors": [
+    "Qinglin Guo",
+    "Alan Mark Pollard",
+    "Yanlin Zhao",
+    "Francesca Monteith",
+    "Xiaogang Zhang",
+    "Zongren Yu",
+    "Richard Staff",
+    "Bomin Su",
+    "Ruiliang Liu"
+   ],
+   "abstract": "Archives are among the most powerful “memory technologies” in human societies, yet the moment when an archive is deliberately closed—sealed, decommissioned, or withdrawn from circulation—is rarely datable. In Buddhist contexts, closure is not merely administrative: texts, images, and ritual objects may be subject to practices of sacred custody, Dharma offering, funerary commemoration, and ritual deposition. The Library Cave (Cave 17) at the United Nations Educational, Scientific and Cultural Organization (UNESCO) World Heritage Site of Dunhuang Mogao, discovered with >60,000 manuscripts and artworks, is a paradigmatic “accidental archive” in a wall, foundational not only to Buddhist studies but also to the history of medieval Eurasia, Silk Roads, and the study of art, languages, and scripts. But over a century of scholarship has debated when and why it was concealed. Here we provide direct chronological evidence for the physical act of concealment by radiocarbon dating, integrating plaster stratigraphy and the date of its latest manuscript within Bayesian modeling. The results date the sealing plaster to cal AD 1002–1022 (95.4% probability), distinguishing earlier construction and renovation episodes from the final closure event. The new chronology rejects several long-standing scenarios tied to later invasions and focuses the debate on early 11th-century institutional choices within the polity of Return-to-Allegiance Army and its transregional Buddhist networks.",
+   "url": "https://doi.org/10.1073/pnas.2613556123",
+   "published": "2026-12-21",
+   "id": "fb33a1e865e2",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "d2fb48b86c88": {
+   "doi": "10.1073/pnas.2616895123",
+   "title": "Aviation’s stratospheric SO 2 and aerosol signature revealed by a decade of in situ measurements",
+   "authors": [
+    "Andrew W. Rollins",
+    "Adam T. Ahern",
+    "Charles A. Brock",
+    "Zachary C. J. Decker",
+    "Sebastian Eastham",
+    "Colin Gurganus",
+    "Agnieszka Kupc",
+    "Ming Lyu",
+    "Gordon Novak",
+    "Pamela Rickly",
+    "Joshua P. Schwarz",
+    "Troy D. Thornberry"
+   ],
+   "abstract": "Using aircraft-based measurements spanning 10 y and a wide geographical region, we have mapped the vertical and latitudinal extent of civil aviation’s sulfur dioxide (SO 2 ) and aerosol impact on the upper troposphere and lower stratosphere (UT/LS). Our analysis shows that SO 2 is a key and persistent signature of aviation emissions in the northern LS which generate a roughly fivefold enhancement in stratospheric SO 2 . While little is known about sulfur emissions from global aircraft operations due to a lack of current data on fuel sulfur, our observations show that atmospheric perturbations due to the current fleet include ubiquitous and dramatic increases in SO 2 and changes in aerosol number and size distributions throughout the northern LS. Direct emissions of particles in jet exhaust are unlikely to explain the observed aerosol concentrations, and instead new particle formation from diluted trace gas emissions from aviation in the stratosphere likely contributes to increased numbers of nucleation and accumulation mode particles. This has important consequences for the understanding of the aerosol optical depth of the stratosphere in its current state, and additionally under stratospheric aerosol injection (SAI) climate intervention scenarios. The dispersal of SO 2 into the LS using aircraft is frequently discussed as a potential SAI method, and the current fleet is affecting the northern LS in a manner that may be comparable to an early SAI scenario. This region of the atmosphere could be targeted for future measurements to refine understanding of chemical and microphysical processes controlling how SO 2 -SAI might impact the climate and stratospheric chemistry.",
+   "url": "https://doi.org/10.1073/pnas.2616895123",
+   "published": "2026-12-21",
+   "id": "d2fb48b86c88",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "aceb9fa3b7a4": {
+   "doi": "10.1038/s41467-026-81371-1",
+   "title": "Nuclear basket GBPL3 is essential for meiotic nuclear envelope reformation and chromosome condensation/decondensation in Arabidopsis",
+   "authors": [
+    "Yang Xu",
+    "Bingyue Geng",
+    "Jiaxing Sun",
+    "Yingtang Ma",
+    "Xiao Liu",
+    "Mingming Guan",
+    "Hongze Liao",
+    "Dingrong Jin",
+    "Xueqin Zhang",
+    "Benhui Shi",
+    "Jiaqi Sun",
+    "Yu Tang"
+   ],
+   "abstract": "Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-81371-1 Meiosis ensures genetic diversity through tightly regulated chromatin dynamics. Here by the authors show that GBPL3, a nuclear basket protein with dynamin-like GTPase activity, couples chromatin decondensation and nuclear envelope reformation at the end of meiosis.",
+   "url": "https://www.nature.com/articles/s41467-026-81371-1",
+   "published": "2026-12-22",
+   "id": "aceb9fa3b7a4",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-21"
+  },
+  "ddad51d5e106": {
+   "doi": "10.1038/s41467-026-81372-0",
+   "title": "Molecular architecture and activation mechanism of the Vpb4Ea1 insecticidal protein from Bacillus thuringiensis",
+   "authors": [
+    "Ting Zhao",
+    "Ying Zhang",
+    "Zheng Liu",
+    "Liru Chen",
+    "Jie Zhang",
+    "Lili Geng",
+    "Peng Chen"
+   ],
+   "abstract": "Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-81372-0 In this study, the authors identify an insecticidal protein Vpb4Ea1 and resolve its pore-forming heptameric structure, showing that tuning the pore alters toxicity and providing a framework for insecticide engineering.",
+   "url": "https://www.nature.com/articles/s41467-026-81372-0",
+   "published": "2026-12-22",
+   "id": "ddad51d5e106",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-21"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-21T17:59:38+00:00",
+   "checked": "2026-12-22T02:14:35+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-21T17:59:46+00:00",
+   "checked": "2026-12-22T02:14:45+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-21T17:59:52+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-22T02:15:16+00:00",
+   "new": 1,
+   "seen": 1
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-21T17:59:57+00:00",
+   "checked": "2026-12-22T02:15:33+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-21T18:00:04+00:00",
+   "checked": "2026-12-22T02:15:44+00:00",
    "new": 0,
    "seen": 0
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-21T18:00:13+00:00",
+   "checked": "2026-12-22T02:16:02+00:00",
    "new": 0,
    "seen": 10
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-21T18:00:21+00:00",
-   "new": 0,
-   "seen": 1
+   "checked": "2026-12-22T02:16:15+00:00",
+   "new": 1,
+   "seen": 2
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-21T18:00:28+00:00",
+   "checked": "2026-12-22T02:16:34+00:00",
    "new": 0,
    "seen": 0
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-21T18:00:35+00:00",
+   "checked": "2026-12-22T02:16:48+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-21T18:00:41+00:00",
+   "checked": "2026-12-22T02:17:02+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-21T18:00:47+00:00",
+   "checked": "2026-12-22T02:17:38+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-21T18:00:54+00:00",
+   "checked": "2026-12-22T02:17:53+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-21T18:01:00+00:00",
+   "checked": "2026-12-22T02:18:04+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-21T18:01:08+00:00",
-   "new": 1,
+   "checked": "2026-12-22T02:18:18+00:00",
+   "new": 0,
    "seen": 28
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-21T18:01:16+00:00",
-   "new": 1,
-   "seen": 91
+   "checked": "2026-12-22T02:18:33+00:00",
+   "new": 0,
+   "seen": 92
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-21T18:01:23+00:00",
+   "checked": "2026-12-22T02:18:54+00:00",
    "new": 0,
    "seen": 0
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-21T18:01:28+00:00",
+   "checked": "2026-12-22T02:19:14+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-21T18:01:35+00:00",
+   "checked": "2026-12-22T02:19:28+00:00",
    "new": 0,
    "seen": 4
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-21T18:01:42+00:00",
+   "checked": "2026-12-22T02:19:49+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-21T18:01:44+00:00",
+   "checked": "2026-12-22T02:19:51+00:00",
    "new": 0,
    "seen": 20
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-21T18:01:45+00:00",
-   "new": 22,
+   "checked": "2026-12-22T02:19:52+00:00",
+   "new": 2,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-21T18:01:54+00:00",
-   "new": 0,
-   "seen": 7
+   "checked": "2026-12-22T02:20:04+00:00",
+   "new": 2,
+   "seen": 9
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-21T18:01:55+00:00",
-   "new": 0,
-   "seen": 5
+   "checked": "2026-12-22T02:20:05+00:00",
+   "new": 1,
+   "seen": 6
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-21T18:01:56+00:00",
-   "new": 0,
+   "checked": "2026-12-22T02:20:06+00:00",
+   "new": 2,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-21T18:01:56+00:00",
+   "checked": "2026-12-22T02:20:07+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-21T18:01:58+00:00",
-   "new": 2,
-   "seen": 21
+   "checked": "2026-12-22T02:20:07+00:00",
+   "new": 0,
+   "seen": 20
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-21T18:01:59+00:00",
+   "checked": "2026-12-22T02:20:08+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-21T18:02:07+00:00",
-   "new": 0,
-   "seen": 23
+   "checked": "2026-12-22T02:20:29+00:00",
+   "new": 22,
+   "seen": 45
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-21T18:02:09+00:00",
-   "new": 8,
+   "checked": "2026-12-22T02:20:32+00:00",
+   "new": 2,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-21T18:02:15+00:00",
+   "checked": "2026-12-22T02:20:47+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-21T18:02:24+00:00",
+   "checked": "2026-12-22T02:21:09+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-21T18:02:31+00:00",
+   "checked": "2026-12-22T02:21:29+00:00",
    "new": 0,
    "seen": 1
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-21T18:02:41+00:00",
-   "new": 3,
+   "checked": "2026-12-22T02:21:42+00:00",
+   "new": 0,
    "seen": 5
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-21T18:02:48+00:00",
+   "checked": "2026-12-22T02:22:02+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-21T18:02:49+00:00",
-   "new": 1,
+   "checked": "2026-12-22T02:22:03+00:00",
+   "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-21T18:02:49+00:00"
+ "updated": "2026-12-22T02:22:04+00:00"
 }
