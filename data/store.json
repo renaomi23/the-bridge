@@ -36294,219 +36294,647 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-22"
+  },
+  "74ac20ac87f8": {
+   "doi": "10.1093/restud/rdag143",
+   "title": "Precautionary Mismatch",
+   "authors": [
+    "Jincheng (Eric) Huang",
+    "Xincheng Qiu"
+   ],
+   "abstract": "We document that poorer workers are more mismatched with their jobs. We develop a model with two-sided heterogeneity, search frictions, and incomplete markets, in which precautionary motives lead poor workers to exit unemployment faster by accepting a wider range of jobs—precautionary mismatch. Calibrating the model to the US economy, we find that mismatch lowers aggregate labor productivity by about 3%, of which precautionary mismatch accounts for roughly one-fifth.",
+   "url": "https://doi.org/10.1093/restud/rdag143",
+   "published": "2026-12-22",
+   "id": "74ac20ac87f8",
+   "source": "restud",
+   "group": "econ",
+   "first_seen": "2026-12-22"
+  },
+  "d153f71ca43b": {
+   "doi": "10.1093/ej/ueag156",
+   "title": "The Algo Taming Effect: Mitigating Negative Reactions to Unfavourable Work Decisions",
+   "authors": [
+    "Brice Corgnet"
+   ],
+   "abstract": "This paper reports two incentivised laboratory experiments on the use of algorithms in workplace allocation decisions, focusing on two settings: organisational dismissals, where allocation is authority-based, and team bonus bargaining, where it is peer-based. Our results provide evidence for the algo taming effect: negative behavioural reactions to disadvantageous allocations, in which one party receives less than another, are substantially weaker when decisions are made by algorithms rather than humans, eliminating 50% to 65% of the resulting losses in output and earnings. We identify spite as the primary mechanism driving this effect, with perceived distributive injustice playing a more modest role. Our findings suggest that output-based algorithmic rules can limit the revenue losses triggered by unfavourable workplace allocation decisions.",
+   "url": "https://doi.org/10.1093/ej/ueag156",
+   "published": "2026-12-22",
+   "id": "d153f71ca43b",
+   "source": "ej",
+   "group": "econ",
+   "first_seen": "2026-12-22"
+  },
+  "ca3b9924fdb6": {
+   "doi": "10.1016/j.jinteco.2026.104365",
+   "title": "Oligopolies in trade and transportation: Implications for the gains from trade",
+   "authors": [
+    "Enrico Cristoforoni",
+    "Marco Errico",
+    "Federico Rodari",
+    "Edoardo Tolva"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jinteco.2026.104365",
+   "published": "2026-12-01",
+   "id": "ca3b9924fdb6",
+   "source": "jie",
+   "group": "econ",
+   "first_seen": "2026-12-22"
+  },
+  "f6385f589cf4": {
+   "doi": "",
+   "title": "DP22345 Skill Scarcity and the Price of Artificial Intelligence",
+   "authors": [
+    "Francesco Amodio"
+   ],
+   "abstract": "Can generative AI alleviate skill shortages in developing countries? Suppose AI allows less-skilled workers to perform tasks otherwise assigned to college graduates. At a given less-skilled wage, a higher college wage premium raises firms’ willingness to pay for AI. Yet in poorer countries, skilled labor is expensive in relative terms but cheap in absolute terms. Across 164 countries, subscription prices vary little in dollars but substantially in purchasing power and hours of skilled labor. Holding less-skilled hours fixed, the productivity gain required to cover the fee is nearly twelve times as large in the median low-income country as in the median high-income country.",
+   "url": "https://cepr.org/publications/dp22345",
+   "published": "2026-12-22",
+   "id": "f6385f589cf4",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-22"
+  },
+  "29b84043b31f": {
+   "doi": "",
+   "title": "DP22346 Mainstreaming Tokenized Finance: How Money Market Funds are Going Digital",
+   "authors": [
+    "Matteo Aquilina",
+    "Alfred Lehar",
+    "Federico Ravenna",
+    "lorenzo Schönleber"
+   ],
+   "abstract": "Tokenized money market funds (TMMFs) are blockchain-native claims on conventional funds, combining on-chain settlement with off-chain short-term safe assets. We study their role in digital finance using wallet-level data on the TMMF and stablecoin holdings of about 2,100 wallets. Following identified negative shocks to cryptocurrency markets, TMMF holdings rise within wallets, while stablecoin balances show no persistent response. Stablecoin positions are held for much shorter periods than TMMF positions and turn over faster after shocks, consistent with their role as a medium of exchange. TMMF holdings also rise after stablecoin depeg episodes, and the response persists when we control for the yield differential between TMMFs and stablecoin lending. These results suggest that TMMFs increasingly serve as a store of value within digital finance, to which investors turn when crypto markets are under stress.",
+   "url": "https://cepr.org/publications/dp22346",
+   "published": "2026-12-22",
+   "id": "29b84043b31f",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-22"
+  },
+  "9697eea01916": {
+   "doi": "10.1073/pnas.2605563123",
+   "title": "Characterization and evaluation of a transmembrane-targeted human STING agonist as a potent adjuvant for antiviral vaccines",
+   "authors": [
+    "Jianli Tang",
+    "Ying Xue",
+    "Sheng Liu",
+    "Xuefeng Zhang",
+    "Mengyuan Zhang",
+    "Guijun Shang",
+    "Xiaoli Xu",
+    "Defen Lu"
+   ],
+   "abstract": "The cyclic GMP-AMP synthase (cGAS)-stimulator of interferon genes (STING) signaling pathway plays a central role in innate immunity. Activation of the cGAS–STING axis is essential for antiviral and antitumor immunity. Most current STING agonists target the ligand-binding domain of STING, which could induce the death of the immune cell such as T cell, presenting significant limitations. Emerging evidence suggests that the transmembrane domain (TMD) of STING is an attractive alternative target for STING agonist development, offering potent efficacy and a more favorable pharmacological profile. Here, we report the characterization of C92, a potent small-molecule agonist of human STING that selectively engages the TMD. Similar to the TMD agonist C53, it binds to the lower STING TMD and blocks the proton channel. However, C92 interacts with STING more extensively and exhibits higher binding affinity. We demonstrate that C92 elicits robust innate immune responses both in vitro and in vivo. Furthermore, C92 shows substantial potential as a vaccine adjuvant, including for vaccines targeting SARS-CoV-2 and H1N1. Using a combination vaccination strategy, C92-adjuvanted vaccines induced strong systemic immunity and robust humoral and cellular responses in the lung mucosa. Interestingly, we further demonstrate that C92 promotes trained immunity, a mechanism that reprograms the innate immune system and may enhance vaccine efficacy. Collectively, these findings highlight C92 as a promising candidate for the development of STING TMD-targeting adjuvants. Moreover, our results introduce an approach to enhancing both systemic and mucosal immunity, addressing key challenges in current vaccine design.",
+   "url": "https://doi.org/10.1073/pnas.2605563123",
+   "published": "2026-12-22",
+   "id": "9697eea01916",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-22"
+  },
+  "fa8f755c9153": {
+   "doi": "10.1073/pnas.2606586123",
+   "title": "Slc38a9–mTORC1 regulates anxiety-like behavior by maintaining neurotransmitter homeostasis and lysosomal integrity in zebrafish",
+   "authors": [
+    "Jican Zhao",
+    "Yingzi Sun",
+    "Ranran Zhao",
+    "Yaqian Wang",
+    "Zhiyuan Gong",
+    "Zifan Wang",
+    "Jincheng Wang",
+    "Jie Hu",
+    "Huihui Zhou",
+    "Xuan Wang",
+    "Kangsen Mai",
+    "Dong An"
+   ],
+   "abstract": "Mental health disorders, particularly anxiety and depressive conditions, have emerged as primary determinants of global health-related quality of life. While metabolic states are increasingly recognized as critical regulators of mental health, the precise molecular pathways linking intracellular nutrient sensors to emotional behavior remain poorly understood. The lysosome functions as a central metabolic hub that integrates amino acid availability with the mechanistic target of rapamycin complex 1 (mTORC1) signaling pathway. Here, we developed a zebrafish model deficient in the lysosomal arginine sensor slc38a9 to investigate the neurobiological basis of nutrient sensing in affective states. We demonstrate that the loss of slc38a9 leads to profound anxiety-like endophenotype, characterized by context-dependent alterations in locomotor activity, avoidance of novel environments and reduced social interactions. These behavioral deficits coincide with structural lysosomal dysfunction, autophagic impairment, and a severe imbalance in brain neurotransmitters, specifically elevated acetylcholine and dopamine alongside reduced gamma-aminobutyric acid. Calcium imaging further revealed heightened neuronal activity specifically in the hindbrain of slc38a9 mutants. Pharmacological modulation demonstrated that restoration of mTORC1 signaling ameliorates behavioral abnormalities, while domain-specific analysis of Slc38a9 revealed that its mTORC1-regulatory function, rather than amino acid transport activity, is critical for behavioral regulation. Analysis of human transcriptomic datasets further suggested an association between altered SLC38A9 expression and psychiatric disease states. Together, these findings identify lysosomal SLC38A9–mTORC1 signaling as a conserved regulator of anxiety-related behavioral states.",
+   "url": "https://doi.org/10.1073/pnas.2606586123",
+   "published": "2026-12-22",
+   "id": "fa8f755c9153",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-22"
+  },
+  "0abd1ae21c42": {
+   "doi": "10.1073/pnas.2607426123",
+   "title": "Filling gaps in the global atmospheric monitoring of gaseous elemental mercury",
+   "authors": [
+    "Frank Wania",
+    "Xiufeng Yin",
+    "M. Isabel Quant",
+    "Aryeh Feinberg",
+    "Natalie Szponar",
+    "Bridget A. Bergquist",
+    "Bondi Gevao",
+    "Marcos F. Andrade",
+    "Beatriz H. Aristizabal",
+    "Amaro de Azevedo",
+    "Carlos E. Calleja-Amador",
+    "Paromita Chakraborty"
+   ],
+   "abstract": "The atmosphere disperses the neurotoxin mercury globally as gaseous elemental mercury (GEM). Atmospheric monitoring of GEM is heavily biased toward North America, Europe, and East Asia, hampering efforts to evaluate emissions in other regions contributing substantially to the global mercury load. We demonstrate that passive air sampling networks, at the national, regional, and continental scale, can help fill these data gaps by providing long term averages of the concentrations and isotope composition of atmospheric GEM. Comparisons of measurements with predictions by the GEOS-Chem model suggest that current inventories overestimate South American emissions yet underestimate emissions in the Persian Gulf. The measurements confirm that the Trans-Himalayan region has notable sources of atmospheric GEM, especially in urban areas, resulting in isotopic signatures across Nepal and the Southern Tibetan plateau that deviate from Northern hemispheric background. By revealing the spatial heterogeneity in the concentrations and isotope composition of GEM at local, regional, and continental scales, passive sampling networks can make a cost-efficient contribution to the evaluation of the Minamata Convention’s effectiveness in lowering GEM emissions.",
+   "url": "https://doi.org/10.1073/pnas.2607426123",
+   "published": "2026-12-22",
+   "id": "0abd1ae21c42",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-22"
+  },
+  "7ece4903a9ec": {
+   "doi": "10.1073/pnas.2609984123",
+   "title": "Cognitive adaptations for collaboration",
+   "authors": [
+    "Dylan Benkley",
+    "John Tooby",
+    "Leda Cosmides"
+   ],
+   "abstract": "Cooperation in human societies takes distinct forms, such as exchange, risk-pool cooperation, and collaboration. Whether these variations arise from the same cognitive system or several specialized ones remains unresolved. Here we test the hypothesis that cognitive adaptations specialized for collaboration exist, with properties distinct from adaptations for risk-pool cooperation. Contrasting the sharing rules, motivations, and emotions elicited by these two domains of cooperation provides a strong test of the specialization hypothesis. In a virtual fishing task, partners either collaborated in assembling their traps or worked independently. To activate risk-pool cooperation, luck created unequal catches (9 vs. 3), allowing us to distinguish generosity (giving 1 to 2 fish) from equality (giving 3) from hypergenerosity (giving 4 to 9 fish). Participants could reallocate by giving fish—or taking them—from their partner. Because an unlucky collaborator’s willingness to take was untested, we compared lucky and unlucky allocators across three closely matched experimental conditions. These conditions disentangled the effects of two potential cues to collaboration: interdependent outcomes (success is linked) and coordinated joint action. Collaborating triggered a specific preference for equal sharing—distinct from the generosity elicited by risk-pool cooperation. Collaborators both took and gave fish to achieve equality, and those who took to equalize were still seen as good cooperative partners. Allocations, partner choice motivations, gratitude, and anger were functionally organized in both domains but—crucially—the organization elicited by collaboration varied, in principled ways, from that elicited by risk-pool cooperation. Functional design this domain-specific is evidence of computational adaptations specialized for collaboration.",
+   "url": "https://doi.org/10.1073/pnas.2609984123",
+   "published": "2026-12-22",
+   "id": "7ece4903a9ec",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-22"
+  },
+  "837ec88fa656": {
+   "doi": "10.1073/pnas.2617285123",
+   "title": "Peptide-induced membrane remodeling as a key to their cell-penetrating activity",
+   "authors": [
+    "Katarína L. Baxová",
+    "Mattia I. Morandi",
+    "Nadav Scher",
+    "Patrik Kula",
+    "Ondrej Tichacek",
+    "Itay Schachter",
+    "Petro Busko",
+    "Jiri Zahradnik",
+    "Mario Vazdar",
+    "Jovi Koikkara",
+    "Christoph Allolio",
+    "Ori Avinoam"
+   ],
+   "abstract": "Arginine-rich peptides can spontaneously cross cellular membranes, making them promising candidates for drug and cargo delivery. Yet, the molecular mechanisms underlying their cellular penetration remain elusive. Here, we investigate the modes of action of nonaarginine (R 9 ) across membranes of increasing compositional and biological complexity. We combine computational, fluorescence microscopy, and cryoelectron microscopy approaches to both visualize the membrane structural changes arising from peptide–lipid interactions and provide a molecular rationale for the observed effects. In large unilamellar vesicles, R 9 preferentially interacts with anionic and PE-rich membranes, inducing lipid reorganization, and driving pronounced membrane remodeling, including budding, bifurcations, and time-dependent formation of multilamellar stacks. In cell-derived extracellular vesicles, R 9 -induced remodeling is largely confined to bilamellar bifurcations. In live cells, fluorescently labeled R 9 forms surface puncta that precede cytosolic entry. Correlative cryo-fluorescence and electron tomography reveal that these puncta correspond to strongly folded, multilamellar membrane structures. Together, these findings support a unified mechanism in which R 9 induces membrane folding and stacking, with context-dependent outcomes determined by the pool of accessible membrane.",
+   "url": "https://doi.org/10.1073/pnas.2617285123",
+   "published": "2026-12-22",
+   "id": "837ec88fa656",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-22"
+  },
+  "37100d5bfd3f": {
+   "doi": "10.1073/pnas.2617570123",
+   "title": "Submesoscale eddy trapping supports planktonic activity beyond the coastal upwelling zone",
+   "authors": [
+    "Élise Beaudin",
+    "Dante A. Capone",
+    "Sarah E. Lang",
+    "Melissa M. Omand",
+    "Emanuele Di Lorenzo",
+    "Moira Décima",
+    "Mara A. Freilich"
+   ],
+   "abstract": "Eastern boundary current systems are among the most productive marine ecosystems, sustained by coastal upwelling that brings cold, nutrient-rich waters to the surface. This process fuels high primary productivity nearshore, yet the offshore region remains nutrient-depleted. While mesoscale eddies ( ∼ 100 km) are well known for their role in offshore nutrient transport, quantifying the role of submesoscale eddies ( ∼ 10 km) has been more challenging due to their size and ephemeral persistence. Recent high-resolution satellite imagery reveals that these eddies can also contain elevated chlorophyll at their cores. Here, using multiplatform observations from in situ and airborne measurements, we show that submesoscale eddies support primary production offshore. We extensively surveyed a submesoscale eddy about 300 km off the US west coast that transported and sustained elevated chlorophyll concentrations over several weeks, demonstrating strong biophysical coupling. Moreover, we find that the export flux of organic material from submesoscale eddies is comparable to that of mesoscale eddies, indicating that submesoscale eddies are integral to eddy-driven lateral advection across gyre margins and into the depleted subtropical gyres. This study provides observational evidence that submesoscale eddies act as localized ecological niches that shape and sustain productivity beyond the coastal upwelling zone, and should therefore be considered in assessments of the ocean’s carbon transport and cycling.",
+   "url": "https://doi.org/10.1073/pnas.2617570123",
+   "published": "2026-12-22",
+   "id": "37100d5bfd3f",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-22"
+  },
+  "6de313f5ba1b": {
+   "doi": "10.1073/pnas.2620943123",
+   "title": "Seasonal and vitamin D 3 -mediated methylome reprogramming of peripheral immune cells and viral responses",
+   "authors": [
+    "Abhimanyu",
+    "François Lefebvre",
+    "Elisa Nemes",
+    "Nina G. Jablonski",
+    "Robert J. Wilkinson",
+    "Anna K. Coussens"
+   ],
+   "abstract": "Seasonality of inflammatory and infectious diseases is associated with several factors, including serum vitamin D fluctuations and immunological state. We longitudinally investigated peripheral blood mononuclear cell (PBMC) methylomes of healthy South African adults in summer, winter, and after 6-wk high-dose winter vitamin D 3 supplementation to determine whether seasonal temporality in vitamin D 3 modulates seasonal epigenetic variations and whether these underpin reported seasonal transcriptional oscillations. We found PBMC DNA methylomes underwent extensive seasonal remodeling, with winter characterized by relative hypermethylation and increased methylation variability. Vitamin D 3 supplementation reduced this variability and partially recapitulated the summer methylome, while also inducing distinct methylation changes, identifying vitamin D 3 as a contributing modulator of seasonal immune state. Seasonal and vitamin D 3 -induced methylation converged on interconnected processes including metabolism, epigenome regulation, cell death, and virus-host interactions. Ferroptosis emerged as a process at the intersection of convergent pathways, with the transcriptional impact of this regulation by vitamin D 3 confirmed in in vitro HIV-1 infected PBMC. Findings were further orthogonally validated against independent datasets of seasonal and vitamin D-targeted transcriptomic and chromatin-accessibility changes. Seasonal and vitamin D induced methylome changes also mapped to host proteins that directly interact with HIV-1 and Severe acute respiratory syndrome coronavirus 2 proteins and intersect with host transcriptional responses to influenza A and respiratory syncytial virus. Together, these findings uncover an underappreciated epigenetic dimension of seasonal immunity, linking environmental seasonality and temporal variation in vitamin D status to the modulation of immune cell methylation states that influence infectious and inflammatory disease responses.",
+   "url": "https://doi.org/10.1073/pnas.2620943123",
+   "published": "2026-12-22",
+   "id": "6de313f5ba1b",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-22"
+  },
+  "2e258f33b8c4": {
+   "doi": "10.1073/pnas.2624707123",
+   "title": "Assessing inhibition as a major cause of forgetting",
+   "authors": [
+    "Anirudh Doppalapudi",
+    "Richard Shiffrin"
+   ],
+   "abstract": "Forgetting of events from long-term memory is known to be caused by competition from similar events and by context change. One type of forgetting is termed Retrieval-Induced Forgetting (RIF): reduced later retrieval of event A when initially cued to retrieve event B. Competition and context change are accepted explanations of what happens when a response to B occurs (usually a correct response). In debate is what happens to traces that are inappropriate responses to the cue for B and are not reported. Anderson et al. , J. Exp. Psychol. Learn. Mem. Cogn. 20 , 1063–1087 (1994) showed RIF for word A when a word B is cued with its first two letters. They proposed that A had been retrieved during testing for B, and inhibited, causing RIF. The present studies used a variant of their design that controlled for the possibility that RIF was caused by competition or selective use of context. The results, if anything, showed the opposite of RIF, and supported enhancement theory, that an undesired, unreported retrieval or activation of A causes it to be stored and/or strengthened, improving future remembering. The present results also speak to a theory that inhibition only operates when undesired traces are activated weakly: It is argued that this form of inhibition, if it exists, is very unlikely to be a major cause of forgetting.",
+   "url": "https://doi.org/10.1073/pnas.2624707123",
+   "published": "2026-12-22",
+   "id": "2e258f33b8c4",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-22"
+  },
+  "dab835c1210f": {
+   "doi": "10.1073/pnas.2626240123",
+   "title": "Macropinocytosis-mediated delivery of lipid nanoparticles enables systemic genome editing in dystrophic muscle",
+   "authors": [
+    "Luan N. M. Nguyen",
+    "Yuxuan Chen",
+    "Arnab Rudra",
+    "Kaelan Reed",
+    "Akash Gupta",
+    "Margaret Bisher",
+    "Abigail Lytton-Jean",
+    "Robert Langer",
+    "Daniel G. Anderson"
+   ],
+   "abstract": "Duchenne muscular dystrophy (DMD) is a fatal genetic disorder caused by mutations in the dystrophin gene. Viral vectors are the leading delivery vehicles for genetic therapy, but are limited by cargo capacity and immunogenicity. Here we develop lipid nanoparticles (LNPs) for systemic delivery of genetic medicines to dystrophic skeletal muscle. We show that LNPs preferentially accumulate in dystrophic muscle through enhanced endothelial macropinocytosis. Guided by this mechanism, we engineered LNP formulations that deliver Cas9 and microdystrophin mRNAs to muscle fibers. Cas9 LNPs achieved therapeutically relevant levels of genome editing and dystrophin restoration, while microdystrophin LNPs achieved widespread protein expression in dystrophic skeletal muscle. LNP treatments restored muscle strength and running speed to as much as 83% and 93% of healthy levels respectively. Together, this work establishes a macropinocytosis-guided LNP strategy for systemic delivery of genetic medicines to dystrophic skeletal muscle and provides design principles for engineering nonviral delivery vehicles for DMD.",
+   "url": "https://doi.org/10.1073/pnas.2626240123",
+   "published": "2026-12-22",
+   "id": "dab835c1210f",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-22"
+  },
+  "a9d910245768": {
+   "doi": "10.1073/pnas.2634415123",
+   "title": "Fast low-temperature diffusion in barite interacting with aqueous solutions",
+   "authors": [
+    "Chen Zhu",
+    "Youxue Zhang",
+    "Donald J. DePaolo",
+    "Kai-Yun Chen",
+    "Honglin Yuan",
+    "Tao Yang",
+    "Lei Gong"
+   ],
+   "abstract": "The prevailing view that diffusion is negligible in minerals at low temperature is challenged by secondary ion mass spectrometry depth profiles documenting diffusion of Ba isotopes in natural hydrothermal barite (BaSO 4 ) held in aqueous solution for 0.9 to 1.2 y at 80 °C. Measured effective diffusivities of 1 to 8 ×10 −24 m 2 s −1 from isotopic profiles extending 20 to 75 nm into the solid are >20 orders of magnitude faster than estimates from extrapolation of >500 °C measurements on preannealed minerals like calcite. There is a possibility that the fast diffusion in barite may be due to true lattice diffusion of Ba in barite containing higher densities of defects and vacancies in minerals than in minerals annealed at high temperatures. However, a very small fraction of connected pore fluids in isotope equilibrium with surrounding barite is also able to generate such high effective diffusivity, which is our preferred explanation. Regardless, such high effective diffusivity and diffusion-aided mineral–fluid exchange must be considered in evaluating the chemical and isotopic composition and other material properties in low-temperature crystalline materials, including biogenic minerals held in contact with fluids.",
+   "url": "https://doi.org/10.1073/pnas.2634415123",
+   "published": "2026-12-22",
+   "id": "a9d910245768",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-22"
+  },
+  "bd079e2a0dd6": {
+   "doi": "10.1038/s41467-026-80539-z",
+   "title": "Posterior cingulate cortex-centered default mode network dynamics encode shared affective appraisal during narrative comprehension",
+   "authors": [
+    "Seohyun Park",
+    "Hayoung Ryu",
+    "Seohyeon Lee",
+    "Lian Yoo",
+    "Jihye Jeon",
+    "M. Justin Kim"
+   ],
+   "abstract": "Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-80539-z Shared emotional meaning need not rely on identical brain connectivity. People who agree on how a movie feels show more synchronized activity in a brain network involved in understanding stories, while its connectivity patterns can remain diverse.",
+   "url": "https://www.nature.com/articles/s41467-026-80539-z",
+   "published": "2026-12-22",
+   "id": "bd079e2a0dd6",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-22"
+  },
+  "39b54aa7ea80": {
+   "doi": "10.1038/s41467-026-80768-2",
+   "title": "SimMOF: AI agent for automated MOF simulations",
+   "authors": [
+    "Jaewoong Lee",
+    "Taeun Bae",
+    "Jihan Kim"
+   ],
+   "abstract": "Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-80768-2 This study introduces SimMOF, a large language model (LLM)-based multi-agent framework that automates simulations of metal-organic frameworks, making computational materials research more accessible and efficient.",
+   "url": "https://www.nature.com/articles/s41467-026-80768-2",
+   "published": "2026-12-22",
+   "id": "39b54aa7ea80",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-22"
+  },
+  "ddb26d05715f": {
+   "doi": "10.1038/s41467-026-80681-8",
+   "title": "Effective strategies to control a large chikungunya fever outbreak in China",
+   "authors": [
+    "Jianguo Zhao",
+    "Yulun Xie",
+    "Yanshu Ke",
+    "Fang Xie",
+    "Meng Zhang",
+    "Buasiyamu Abudunaibi",
+    "Wentao Song",
+    "Jiahui Li",
+    "Hongjie Wei",
+    "Kangguo Li",
+    "Yanhua Su",
+    "Qiuping Chen"
+   ],
+   "abstract": "Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-80681-8 This is a modeling study of China’s 2025 chikungunya outbreak, which found that early and combined interventions, particularly vector control plus bite reduction, were most effective at limiting the scale of the epidemic.",
+   "url": "https://www.nature.com/articles/s41467-026-80681-8",
+   "published": "2026-12-22",
+   "id": "ddb26d05715f",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-22"
+  },
+  "5f24525a6b17": {
+   "doi": "10.1038/s41467-026-80526-4",
+   "title": "A mobile ULF magnetoelectric antenna array with record-long-distance communication in cross-medium mine environment",
+   "authors": [
+    "Ziye Wang",
+    "Junru Li",
+    "Jingwen Zheng",
+    "Yuhang Wang",
+    "Ziyun Chen",
+    "Jie Jiao",
+    "Tianxiang Nan",
+    "Qianxin Wang",
+    "Du Li",
+    "Xiangwei Zhu"
+   ],
+   "abstract": "Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-80526-4 Authors show that a compact magnetoelectric antenna array significantly improves the performance of deep-underground communication by enabling ultralow-frequency signal transmission over 660 m and supporting data communication at 60 bps over 420 m in a mine.",
+   "url": "https://www.nature.com/articles/s41467-026-80526-4",
+   "published": "2026-12-22",
+   "id": "5f24525a6b17",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-22"
+  },
+  "8420d164bbd4": {
+   "doi": "10.1038/s41467-026-80856-3",
+   "title": "Aqueous-operable organic neuromorphic devices for biointerfaced sensing and computing",
+   "authors": [
+    "Peng Wei",
+    "Yuting Zheng",
+    "Lindong Wu",
+    "Wenxi Sun",
+    "Peiyun Li",
+    "Xun Lei",
+    "Yuda Wu",
+    "Xiran Pan",
+    "Guanyu Jin",
+    "Xinyue Wang",
+    "Pan Gu",
+    "Yiheng Chen"
+   ],
+   "abstract": "Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-80856-3 Wei et al. used organic semiconductor materials and organic electrochemical transistor architectures to develop an ion-trapping and blocking strategy, creating low-voltage, biocompatible neuromorphic devices that work in water-based solutions for biointerfaced sensing and computing.",
+   "url": "https://www.nature.com/articles/s41467-026-80856-3",
+   "published": "2026-12-22",
+   "id": "8420d164bbd4",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-22"
+  },
+  "3c9aeac8bb21": {
+   "doi": "10.1038/s41467-026-80910-0",
+   "title": "Mechanism of human NTCP inhibition by high-affinity inhibitor",
+   "authors": [
+    "Jiaxuan Xu",
+    "Haowen Zhang",
+    "Miao Wei",
+    "Yuliang Tang",
+    "Xianhe Zhang",
+    "Xiaoguang Lei",
+    "Lei Chen"
+   ],
+   "abstract": "Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-80910-0 NTCP transports bile acids and serves as the entry receptor for hepatitis B and D viruses. Here, authors reveal how a high-affinity selective small-molecular inhibitor locks NTCP in an inward-facing conformation, blocking bile acid transport and virus binding.",
+   "url": "https://www.nature.com/articles/s41467-026-80910-0",
+   "published": "2026-12-22",
+   "id": "3c9aeac8bb21",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-22"
+  },
+  "4546e1eb9b03": {
+   "doi": "10.1287/trsc.2025.0293",
+   "title": "Rural School Bus Routing and Scheduling",
+   "authors": [
+    "Prabhat Hegde",
+    "Vikrant Vaze"
+   ],
+   "abstract": "Long school bus rides adversely affect student performance and well-being. Rural school bus rides are particularly long, incentivizing parents to drive their children to school rather than to opt for the school bus. This, in turn, exacerbates the traffic congestion around schools, further compounding the problem of long bus rides, creating a vicious cycle. It also results in underutilized school buses and higher bus operating costs per rider. To address these challenges, this paper focuses on the design of rural school bus routes and schedules, a particularly challenging problem because of its unique operational complexities, including mixed loading and irregular road networks. We formalize a rural school bus routing and scheduling model that tackles these complexities, minimizing the total commute time of students. We develop an original road network–aware, cluster-then-route heuristic that leverages our problem formulation to produce high-quality solutions and demonstrate its superior performance through extensive ablation studies. For real-world case studies, our approach outperforms status quo solutions by reducing the commute times of students by 22%–25%. Our solutions also make the school bus more attractive, helping address both the underutilization of school buses and the prevalence of car commutes. Our routing and scheduling approach can improve school bus use by 14%–15% and reduce car trips that induce congestion near schools by 10%–13%. Many rural school districts share the operational characteristics modeled in this study, including long bus rides, high operational expenditures, mixed loading, and a high proportion of car-based school commutes, suggesting the broad applicability of our approach. Ultimately, by reducing student travel times, increasing school bus utilization, and alleviating congestion near schools, our approach enables rural school district planners to address transportation-related barriers to student performance and well-being. Funding: This work was supported by the Division of Civil, Mechanical and Manufacturing Innovation [Grant 1750587].",
+   "url": "https://doi.org/10.1287/trsc.2025.0293",
+   "published": "2026-12-22",
+   "id": "4546e1eb9b03",
+   "source": "trsc",
+   "group": "math",
+   "first_seen": "2026-12-22"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-22T11:50:36+00:00",
+   "checked": "2026-12-22T19:28:51+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-22T11:51:11+00:00",
+   "checked": "2026-12-22T19:29:09+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-22T11:51:49+00:00",
+   "checked": "2026-12-22T19:29:22+00:00",
    "new": 0,
    "seen": 1
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-22T11:51:59+00:00",
+   "checked": "2026-12-22T19:29:35+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-22T11:52:23+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-22T19:29:54+00:00",
+   "new": 1,
+   "seen": 1
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-22T11:52:46+00:00",
+   "checked": "2026-12-22T19:30:10+00:00",
    "new": 0,
    "seen": 10
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-22T11:53:05+00:00",
+   "checked": "2026-12-22T19:30:26+00:00",
    "new": 0,
    "seen": 1
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-22T11:53:17+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-22T19:30:37+00:00",
+   "new": 1,
+   "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-22T11:53:30+00:00",
+   "checked": "2026-12-22T19:30:54+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-22T11:53:44+00:00",
+   "checked": "2026-12-22T19:31:06+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-22T11:53:58+00:00",
+   "checked": "2026-12-22T19:31:23+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-22T11:54:27+00:00",
+   "checked": "2026-12-22T19:31:42+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-22T11:54:45+00:00",
+   "checked": "2026-12-22T19:32:03+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-22T11:55:17+00:00",
+   "checked": "2026-12-22T19:32:19+00:00",
    "new": 0,
    "seen": 29
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-22T11:55:32+00:00",
-   "new": 1,
+   "checked": "2026-12-22T19:32:40+00:00",
+   "new": 0,
    "seen": 92
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-22T11:55:50+00:00",
+   "checked": "2026-12-22T19:32:51+00:00",
    "new": 0,
    "seen": 0
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-22T11:56:03+00:00",
+   "checked": "2026-12-22T19:33:02+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-22T11:56:25+00:00",
-   "new": 0,
-   "seen": 4
+   "checked": "2026-12-22T19:33:28+00:00",
+   "new": 1,
+   "seen": 5
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-22T11:56:36+00:00",
+   "checked": "2026-12-22T19:33:45+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-22T11:56:37+00:00",
+   "checked": "2026-12-22T19:33:47+00:00",
    "new": 0,
    "seen": 20
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-22T11:56:38+00:00",
-   "new": 3,
+   "checked": "2026-12-22T19:33:47+00:00",
+   "new": 2,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-22T11:56:55+00:00",
+   "checked": "2026-12-22T19:34:05+00:00",
    "new": 0,
    "seen": 8
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-22T11:56:56+00:00",
+   "checked": "2026-12-22T19:34:07+00:00",
    "new": 0,
    "seen": 4
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-22T11:56:57+00:00",
+   "checked": "2026-12-22T19:34:07+00:00",
    "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-22T11:56:57+00:00",
+   "checked": "2026-12-22T19:34:08+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-22T11:56:58+00:00",
+   "checked": "2026-12-22T19:34:08+00:00",
    "new": 0,
-   "seen": 16
+   "seen": 13
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-22T11:56:58+00:00",
+   "checked": "2026-12-22T19:34:09+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-22T11:57:40+00:00",
-   "new": 0,
-   "seen": 34
+   "checked": "2026-12-22T19:34:25+00:00",
+   "new": 10,
+   "seen": 44
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-22T11:57:43+00:00",
-   "new": 8,
+   "checked": "2026-12-22T19:34:26+00:00",
+   "new": 6,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-22T11:58:16+00:00",
+   "checked": "2026-12-22T19:34:35+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-22T11:58:43+00:00",
+   "checked": "2026-12-22T19:35:00+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-22T11:58:55+00:00",
+   "checked": "2026-12-22T19:35:15+00:00",
    "new": 0,
    "seen": 0
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-22T11:59:31+00:00",
+   "checked": "2026-12-22T19:35:32+00:00",
    "new": 0,
    "seen": 3
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-22T11:59:58+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-22T19:35:48+00:00",
+   "new": 1,
+   "seen": 1
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-22T11:59:59+00:00",
+   "checked": "2026-12-22T19:35:49+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-22T11:59:59+00:00"
+ "updated": "2026-12-22T19:35:49+00:00"
 }
