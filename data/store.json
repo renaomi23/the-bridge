@@ -35443,7 +35443,7 @@
     "Elena Pastorino",
     "Thomas Winberry"
    ],
-   "abstract": "",
+   "abstract": "We develop a dynamic macroeconomic framework with worker heterogeneity, putty-clay adjustment frictions, and firm monopsony power to study the distributional impact of labor market policies over time. Our framework reconciles the well-known tension between low short-run and high long-run elasticities of substitution across inputs of production, especially among workers with different skills within a same education group. We use this framework to evaluate the effects of redistributive policies such as the minimum wage and the Earned Income Tax Credit. We argue that since these policies generate slow transition dynamics that can differ greatly in the short and long run, a serious assessment of their overall impact must take account of the entire time path of the responses they induce. Institutional subscribers to the NBER working paper series, and residents of developing countries may download this paper without additional charge at www.nber.org.",
    "url": "https://doi.org/10.1086/743915",
    "published": "2026-12-21",
    "id": "a7e5ee7f7642",
@@ -36057,219 +36057,456 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-21"
+  },
+  "29324d400bac": {
+   "doi": "10.1016/j.jdeveco.2026.103991",
+   "title": "Adoption of Credence Technologies: Experimental Evidence from Kenya",
+   "authors": [
+    "Nina Jovanovic",
+    "Jacob Ricker-Gilbert",
+    "Jonathan Bauchet"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.103991",
+   "published": "2026-12-01",
+   "id": "29324d400bac",
+   "source": "jde",
+   "group": "econ",
+   "first_seen": "2026-12-22"
+  },
+  "434d6b6e5fd2": {
+   "doi": "",
+   "title": "DP22342 The Price of Luck: Cultural Superstitions and Price Setting",
+   "authors": [
+    "Yuriy Gorodnichenko",
+    "Oleksandr Talavera",
+    "Zhuangchen Wu"
+   ],
+   "abstract": "Using data from online shopping platforms in China, the United States, and the United Kingdom, we explore how price digits affect price-setting behavior. The estimates for the Chinese sample reveal novel evidence of superstitious price-setting. Chinese sellers frequently use the lucky number 8 in price endings. This pricing point introduces various frictions. Prices with the lucky 8 digits are about 1–4 percentage points less likely to be adjusted. The size of negative price changes to lucky prices is larger and adjustments are more likely to include 8, indicating lucky prices are used to gain extra demand and higher margin. Depending on the price level, lucky pricing can generate profit gains of about 0.1% to 2.0%. We find no evidence of superstitious pricing or significant impacts of numerology on pricing patterns in the U.S. or U.K. Our findings document a novel source of behavioral frictions in price setting.",
+   "url": "https://cepr.org/publications/dp22342",
+   "published": "2026-12-22",
+   "id": "434d6b6e5fd2",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-22"
+  },
+  "5296b28d53f8": {
+   "doi": "",
+   "title": "DP22343 Inflation at Work: Greasing the Wheels or Throwing Sand in the Gears?",
+   "authors": [
+    "Jafet Baca",
+    "Isaac Baley",
+    "Andres Blanco",
+    "Andres Drenik"
+   ],
+   "abstract": "When does inflation grease the wheels of the labor market? We develop a search model in which changing pay on an existing job requires mutual agreement and unemployed workers seek starting wages based on imperfect information. An inflation surprise can avert layoffs before workers and firms agree on a wage cut. It can also encourage hiring by lowering real starting wages. We calibrate the model to wage changes within and across jobs in Argentine administrative data. It accounts for much of the rise and fall in unemployment around the 2002 inflation surge. The deeper the recession, the more jobs a given surge saves. As the surge grows, fewer layoffs remain to avert, and more workers quit. Inflation can also throw sand in the gears. Holding the realized surge fixed, welfare gains disappear when workers and firms expect inflation to persist.",
+   "url": "https://cepr.org/publications/dp22343",
+   "published": "2026-12-22",
+   "id": "5296b28d53f8",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-22"
+  },
+  "31982b198964": {
+   "doi": "",
+   "title": "DP22344 The Innovation Engel Curve",
+   "authors": [
+    "Vasco Carvalho",
+    "Nir Jaimovich",
+    "Sergio Rebelo"
+   ],
+   "abstract": "Linking U.S. household purchases to firms’ sales and patent records, we find that firms deriving a disproportionate share of their revenue from affluent households are less innovation-intensive than firms serving broader markets. We incorporate this pattern into a general equilibrium model to quantify how income concentration affects growth and welfare. When artificial intelligence raises research productivity but concentrates income gains at the top, weaker demand for mass-market products can offset or reverse the growth gains from higher research productivity. Even when g",
+   "url": "https://cepr.org/publications/dp22344",
+   "published": "2026-12-22",
+   "id": "31982b198964",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-22"
+  },
+  "bb74980d13cc": {
+   "doi": "10.1038/s41467-026-80379-x",
+   "title": "Beyond methodological gaps, financial and societal barriers to aquatic eDNA deployment need to be addressed",
+   "authors": [
+    "Opale Coutant",
+    "Vincent Prié",
+    "Manuel Lopes-Lima",
+    "Pedro Beja",
+    "Sébastien Brosse"
+   ],
+   "abstract": "Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-80379-x Beyond methodological gaps, societal, financial, and infrastructural barriers continue to limit eDNA adoption in aquatic ecosystem conservation. Here, we examine the key obstacles and advocate for more horizontal eDNA frameworks that adhere to common methodological principles and encourage collaboration, mutual understanding, and knowledge exchange among scientists, local experts, and conservation stakeholders.",
+   "url": "https://www.nature.com/articles/s41467-026-80379-x",
+   "published": "2026-12-22",
+   "id": "bb74980d13cc",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-22"
+  },
+  "f39f82780e83": {
+   "doi": "10.1038/s41467-026-80597-3",
+   "title": "Replication initiation by the origin-binding protein UL9 in herpes simplex",
+   "authors": [
+    "Pep Cunill-Subiranas",
+    "Eva Kummer"
+   ],
+   "abstract": "Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-80597-3 DNA replication in herpes simplex virus initiates when the helicase UL9 and ICP8 bind to replication origins. Here, the authors reveal that the UL9 dimer is activated through origin specific sequences, leading to ejection of one protomer. The active, loaded UL9 monomer then cooperates with ICP8 to drive origin unwinding.",
+   "url": "https://www.nature.com/articles/s41467-026-80597-3",
+   "published": "2026-12-22",
+   "id": "f39f82780e83",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-22"
+  },
+  "9118434ece16": {
+   "doi": "10.1038/s41467-026-80614-5",
+   "title": "Mapping the exposure of global Pandemic Sciences Research to US public funding contraction and cuts",
+   "authors": [
+    "Rodrigo Furst",
+    "Emilia Antonio",
+    "Susan Khader Ibrahim",
+    "Thomas Mendy",
+    "Margaux Chavardes",
+    "Derek Fleming",
+    "Adrian Bucher",
+    "Angela K. Ulrich",
+    "Yazdan Yazdanpanah",
+    "Alice Norton"
+   ],
+   "abstract": "Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-80614-5 This study reveals substantial global reliance on US funding for infectious disease research, with several disease areas particularly exposed to sustained US public funding contraction and potential long-term disruption of the research pipeline.",
+   "url": "https://www.nature.com/articles/s41467-026-80614-5",
+   "published": "2026-12-22",
+   "id": "9118434ece16",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-22"
+  },
+  "ec16dce3544c": {
+   "doi": "10.1038/s41467-026-80581-x",
+   "title": "Synchrony of the Wrangellia large igneous province and the Carnian Pluvial Episode",
+   "authors": [
+    "Andrea Boscaini",
+    "Maria Ovtcharova",
+    "Jacopo Dal Corso",
+    "Thomas Blanchet-Gavouyère",
+    "Luke Ootes",
+    "Martyn L. Golding",
+    "Kate M. Grosswiler",
+    "Brian M. Kelley",
+    "Andrea Marzoli",
+    "Joshua H.F.L. Davies"
+   ],
+   "abstract": "Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-80581-x Precise dating of magmatic rocks in British Columbia shows that the emplacement of the Wrangellia large igneous province coincided with the Carnian Pluvial Episode, supporting a volcanic trigger for this Late Triassic environmental and biotic crisis.",
+   "url": "https://www.nature.com/articles/s41467-026-80581-x",
+   "published": "2026-12-22",
+   "id": "ec16dce3544c",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-22"
+  },
+  "104fcf6cd961": {
+   "doi": "10.1038/s41467-026-79883-x",
+   "title": "An intelligent vision sensor for hyperspectral imaging and computing",
+   "authors": [
+    "Fakun Wang",
+    "Chong Wang",
+    "Yue Zhang",
+    "Jianbo Yu",
+    "Shi Fang",
+    "Wenduo Chen",
+    "Bihan Wen",
+    "Qi Jie Wang"
+   ],
+   "abstract": "Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-79883-x A single black phosphorus device unites infrared spectral reconstruction and hyperspectral imaging in a compact platform for intelligent vision.",
+   "url": "https://www.nature.com/articles/s41467-026-79883-x",
+   "published": "2026-12-22",
+   "id": "104fcf6cd961",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-22"
+  },
+  "cb3ca3b5b8c6": {
+   "doi": "10.1038/s41467-026-80645-y",
+   "title": "Maternal tissue polarity guides asymmetric division across generations during Ceratopteris embryogenesis",
+   "authors": [
+    "Sjoerd Woudenberg",
+    "Andrew R. G. Plackett",
+    "Zhaodong Hao",
+    "Yuki Hata",
+    "Hidemasa Suzuki",
+    "Luis Alonso Baez",
+    "Cecilia Borassi",
+    "Thorsten Hamann",
+    "Minako Ueda",
+    "Jane A. Langdale",
+    "Joris Sprakel",
+    "Jasper van der Gucht"
+   ],
+   "abstract": "Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-80645-y How developing plant embryos establish their orientation within maternal tissues is not fully understood. Here, the authors show that mechanical patterns in fern maternal tissue are associated with asymmetric zygote division and orientation of the embryo body axis.",
+   "url": "https://www.nature.com/articles/s41467-026-80645-y",
+   "published": "2026-12-22",
+   "id": "cb3ca3b5b8c6",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-22"
+  },
+  "69847ec82f36": {
+   "doi": "10.1038/s41467-026-80334-w",
+   "title": "The super elongation complex drives collective cell migration through a self-reinforcing transcriptional circuit",
+   "authors": [
+    "Maimaitiaili Abudunasier",
+    "Shuhan Si",
+    "Shiqi Zhu",
+    "Junhua Geng",
+    "Ding Qiu",
+    "Yang Yu",
+    "Chengqi Lin",
+    "Wei Xie",
+    "Zhuojuan Luo"
+   ],
+   "abstract": "Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-80334-w The authors identify that the Super Elongation Complex (SEC) drives collective migration of Drosophila border cells. SEC and Stat92E form a self-reinforcing circuit to activate Hsp70 genes and cytoskeletal genes essential for morphogenesis.",
+   "url": "https://www.nature.com/articles/s41467-026-80334-w",
+   "published": "2026-12-22",
+   "id": "69847ec82f36",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-22"
+  },
+  "ff4e3cb70e85": {
+   "doi": "10.1038/s41467-026-80742-y",
+   "title": "Flexible sensitive PtSe 2 photodetector array with GHz bandwidth and wide operational temperature range",
+   "authors": [
+    "Zhiyong Zhu",
+    "Hon Ki Tsang",
+    "Yi Wang",
+    "Sheng Wang",
+    "Haoyu Zhang",
+    "Hui Wang",
+    "Dehui Li",
+    "Chenchen Ma",
+    "Jiashu Wang",
+    "Zheng You",
+    "Bo Wang",
+    "Rui You"
+   ],
+   "abstract": "Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-80742-y Near-infrared photodetectors often face trade-offs between sensitivity, speed, flexibility, and stability. Here, the authors show that atomically-thin PtSe2 photodetectors achieve 132 A/W responsivity, 37.5 ps response, flexible array imaging, and operation from −150 °C to 400 °C.",
+   "url": "https://www.nature.com/articles/s41467-026-80742-y",
+   "published": "2026-12-22",
+   "id": "ff4e3cb70e85",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-22"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-22T02:14:35+00:00",
+   "checked": "2026-12-22T11:50:36+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-22T02:14:45+00:00",
+   "checked": "2026-12-22T11:51:11+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-22T02:15:16+00:00",
-   "new": 1,
+   "checked": "2026-12-22T11:51:49+00:00",
+   "new": 0,
    "seen": 1
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-22T02:15:33+00:00",
+   "checked": "2026-12-22T11:51:59+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-22T02:15:44+00:00",
+   "checked": "2026-12-22T11:52:23+00:00",
    "new": 0,
    "seen": 0
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-22T02:16:02+00:00",
+   "checked": "2026-12-22T11:52:46+00:00",
    "new": 0,
    "seen": 10
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-22T02:16:15+00:00",
-   "new": 1,
-   "seen": 2
+   "checked": "2026-12-22T11:53:05+00:00",
+   "new": 0,
+   "seen": 1
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-22T02:16:34+00:00",
+   "checked": "2026-12-22T11:53:17+00:00",
    "new": 0,
    "seen": 0
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-22T02:16:48+00:00",
+   "checked": "2026-12-22T11:53:30+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-22T02:17:02+00:00",
+   "checked": "2026-12-22T11:53:44+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-22T02:17:38+00:00",
+   "checked": "2026-12-22T11:53:58+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-22T02:17:53+00:00",
+   "checked": "2026-12-22T11:54:27+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-22T02:18:04+00:00",
+   "checked": "2026-12-22T11:54:45+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-22T02:18:18+00:00",
+   "checked": "2026-12-22T11:55:17+00:00",
    "new": 0,
-   "seen": 28
+   "seen": 29
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-22T02:18:33+00:00",
-   "new": 0,
+   "checked": "2026-12-22T11:55:32+00:00",
+   "new": 1,
    "seen": 92
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-22T02:18:54+00:00",
+   "checked": "2026-12-22T11:55:50+00:00",
    "new": 0,
    "seen": 0
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-22T02:19:14+00:00",
+   "checked": "2026-12-22T11:56:03+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-22T02:19:28+00:00",
+   "checked": "2026-12-22T11:56:25+00:00",
    "new": 0,
    "seen": 4
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-22T02:19:49+00:00",
+   "checked": "2026-12-22T11:56:36+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-22T02:19:51+00:00",
+   "checked": "2026-12-22T11:56:37+00:00",
    "new": 0,
    "seen": 20
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-22T02:19:52+00:00",
-   "new": 2,
+   "checked": "2026-12-22T11:56:38+00:00",
+   "new": 3,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-22T02:20:04+00:00",
-   "new": 2,
-   "seen": 9
+   "checked": "2026-12-22T11:56:55+00:00",
+   "new": 0,
+   "seen": 8
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-22T02:20:05+00:00",
-   "new": 1,
-   "seen": 6
+   "checked": "2026-12-22T11:56:56+00:00",
+   "new": 0,
+   "seen": 4
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-22T02:20:06+00:00",
-   "new": 2,
+   "checked": "2026-12-22T11:56:57+00:00",
+   "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-22T02:20:07+00:00",
+   "checked": "2026-12-22T11:56:57+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-22T02:20:07+00:00",
+   "checked": "2026-12-22T11:56:58+00:00",
    "new": 0,
-   "seen": 20
+   "seen": 16
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-22T02:20:08+00:00",
+   "checked": "2026-12-22T11:56:58+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-22T02:20:29+00:00",
-   "new": 22,
-   "seen": 45
+   "checked": "2026-12-22T11:57:40+00:00",
+   "new": 0,
+   "seen": 34
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-22T02:20:32+00:00",
-   "new": 2,
+   "checked": "2026-12-22T11:57:43+00:00",
+   "new": 8,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-22T02:20:47+00:00",
+   "checked": "2026-12-22T11:58:16+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-22T02:21:09+00:00",
+   "checked": "2026-12-22T11:58:43+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-22T02:21:29+00:00",
+   "checked": "2026-12-22T11:58:55+00:00",
    "new": 0,
-   "seen": 1
+   "seen": 0
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-22T02:21:42+00:00",
+   "checked": "2026-12-22T11:59:31+00:00",
    "new": 0,
-   "seen": 5
+   "seen": 3
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-22T02:22:02+00:00",
+   "checked": "2026-12-22T11:59:58+00:00",
    "new": 0,
    "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-22T02:22:03+00:00",
+   "checked": "2026-12-22T11:59:59+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-22T02:22:04+00:00"
+ "updated": "2026-12-22T11:59:59+00:00"
 }
