@@ -36987,219 +36987,974 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-23"
+  },
+  "e04a3aa47706": {
+   "doi": "10.1093/restud/rdag140",
+   "title": "Inflation and Real Activity over the Business Cycle",
+   "authors": [
+    "Francesco Bianchi",
+    "Giovanni Nicoló",
+    "Dongho Song"
+   ],
+   "abstract": "We study the relation between inflation and real activity over the business cycle. We employ a Trend-Cycle VAR to control for low-frequency movements in inflation, unemployment, and growth that are pervasive in the post-WWII period. We show that cyclical fluctuations of inflation are related to cyclical movements in real activity and unemployment, in line with what is implied by the New Keynesian framework. We then discuss the reasons for which our results relying on a Trend-Cycle VAR differ from the findings of previous studies based on VAR analysis. We explain empirically and theoretically how to reconcile these differences.",
+   "url": "https://doi.org/10.1093/restud/rdag140",
+   "published": "2026-12-23",
+   "id": "e04a3aa47706",
+   "source": "restud",
+   "group": "econ",
+   "first_seen": "2026-12-23"
+  },
+  "9af996ac8465": {
+   "doi": "10.1093/jeea/jvag086",
+   "title": "Microfinance can Raise Incomes: Evidence from a Randomized Controlled Trial in China",
+   "authors": [
+    "Shu Cai",
+    "Albert Park",
+    "Sangui Wang"
+   ],
+   "abstract": "This study investigates the impact of a large-scale government-led microcredit program in China using a randomized controlled trial. We find that access to microcredit significantly raises incomes and reduces poverty by enabling investment in self-employment and facilitating wage employment through migration. Cross-country and within-China analyses show that labor and financial market conditions play a critical role in shaping the effects of microcredit. These results underscore the importance of context-sensitive program design over a one-size-fits-all microfinance model.",
+   "url": "https://doi.org/10.1093/jeea/jvag086",
+   "published": "2026-12-23",
+   "id": "9af996ac8465",
+   "source": "jeea",
+   "group": "econ",
+   "first_seen": "2026-12-23"
+  },
+  "a5c435ca37a2": {
+   "doi": "10.1016/j.jdeveco.2026.103992",
+   "title": "Pacifying the public: Local politicians and social unrest in South Africa",
+   "authors": [
+    "Sebastian Jävervall"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.103992",
+   "published": "2026-12-01",
+   "id": "a5c435ca37a2",
+   "source": "jde",
+   "group": "econ",
+   "first_seen": "2026-12-23"
+  },
+  "9d5cedcc87aa": {
+   "doi": "10.1093/wber/lhag043",
+   "title": "Critical Minerals: Estimating Price Elasticity of Supply Using Mine-Level Data",
+   "authors": [
+    "Paul Vertier",
+    "Luc Jacolin",
+    "Edouard Mien",
+    "Florian Léon"
+   ],
+   "abstract": "As the demand for critical minerals to the energy transition strongly grows, it is crucial to understand whether their supply is able to match it. This question is addressed by estimating the price elasticity of supply for eight minerals between 2000 and 2019, using mine-level production data with global coverage. We isolate global price variations related to mineral-specific demand shocks using a structural vector autoregession with sign restrictions and study the reaction of mineral production to these price variations in a local projection framework. We find robust evidence of a significantly positive price elasticity of supply, reaching 50 percent on average in the five years following the shock, and heterogeneous between minerals. We find strong reactions for primary minerals and more muted reactions for by-products. We also explore how the location of mines, mine-level characteristics, and market-level characteristics shape these elasticities. Among location factors, we find smaller elasticities for mines located close to conflicts. Such effects partly explain a smaller price elasticity of supply in Africa. Mines in richer regions are also less sensitive to price changes. Turning to mine-level characteristics, we find higher elasticities for smaller and younger mines, producing fewer minerals. Finally, regarding market-level characteristics, we find smaller elasticities when global production is more concentrated across mines. The magnitude and significance of estimated heterogeneity are stronger for longer horizons.",
+   "url": "https://doi.org/10.1093/wber/lhag043",
+   "published": "2026-12-23",
+   "id": "9d5cedcc87aa",
+   "source": "wber",
+   "group": "econ",
+   "first_seen": "2026-12-23"
+  },
+  "1c33fe467214": {
+   "doi": "",
+   "title": "DP22349 War Accounting",
+   "authors": [
+    "Gernot Müller",
+    "Willi Mutschler"
+   ],
+   "abstract": "Wars are economic disasters and their adverse effects spill over to non-belligerent countries. We perform a \"war accounting\" exercise in an international business cycle model in which war manifests itself through several wedges. We quantify their role by matching the evidence for the war site documented by Federle et al. (2026a) and validate the model against evidence on spillovers. In the war site, declining productivity drives the initial contraction, while lower labor supply, capital destruction, and trade disruptions contribute to its persistence. In non-belligerent countries, by contrast, war's economic costs largely reflect direct trade disruptions extending beyond bilateral trade with the war site.",
+   "url": "https://cepr.org/publications/dp22349",
+   "published": "2026-12-23",
+   "id": "1c33fe467214",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-23"
+  },
+  "323da09a448a": {
+   "doi": "10.1038/s41586-026-11569-2",
+   "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+   "authors": [
+    "Xin Lu",
+    "Zhen Liu",
+    "Rui Deng",
+    "Yuanyuan Wang",
+    "Xingjie Liu",
+    "Xinlu Liu",
+    "Jiadong Long",
+    "Ruiyu Tian",
+    "Zedong Xiong",
+    "Zhaoshi Yu",
+    "Yan Shen",
+    "Hongwei Han"
+   ],
+   "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11569-2 Stabilizing low work function by basic phenoxides for organic photovoltaics",
+   "url": "https://www.nature.com/articles/s41586-026-11569-2",
+   "published": "2026-12-23",
+   "id": "323da09a448a",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "54ca0a8d0b66": {
+   "doi": "10.1038/s41586-026-11564-7",
+   "title": "Defective human somitogenesis in the absence of HOX genes",
+   "authors": [
+    "Kongju Zhu",
+    "Alejandra Rodríguez-delaRosa",
+    "Wenhui Tang",
+    "Shuyao Kong",
+    "Yuchuan Miao",
+    "Margarete Diaz-Cuadros",
+    "Olivier Pourquié"
+   ],
+   "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11564-7 Defective human somitogenesis in the absence of HOX genes",
+   "url": "https://www.nature.com/articles/s41586-026-11564-7",
+   "published": "2026-12-23",
+   "id": "54ca0a8d0b66",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "affcdad985ca": {
+   "doi": "10.1038/s41586-026-11573-6",
+   "title": "Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
+   "authors": [
+    "Zhoucheng Xu",
+    "Xiang Liu",
+    "Zhewei Zhang",
+    "Kaitao Liang",
+    "Yao Li",
+    "Yinheng Ren",
+    "Zheyu Li",
+    "Jie Xu",
+    "Shanyue Hou",
+    "Hao Tian",
+    "Xinru Xu",
+    "Han Yang"
+   ],
+   "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11573-6 Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
+   "url": "https://www.nature.com/articles/s41586-026-11573-6",
+   "published": "2026-12-23",
+   "id": "affcdad985ca",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "918685dd8aef": {
+   "doi": "10.1038/s41586-026-11435-1",
+   "title": "Rapid neocortical network changes via dendritic plateau-induced plasticity",
+   "authors": [
+    "Kuo Xiao",
+    "Yiding Li",
+    "Brennan J. Sullivan",
+    "Guanchun Li",
+    "Jeffrey C. Magee"
+   ],
+   "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11435-1 Dendritic plateau potentials rapidly reshape neuronal responses in the higher visual cortex of mice, suggesting a synaptic plasticity mechanism that supports rapid learning during behaviour.",
+   "url": "https://www.nature.com/articles/s41586-026-11435-1",
+   "published": "2026-12-23",
+   "id": "918685dd8aef",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "7193a0a554dd": {
+   "doi": "10.1038/s41586-026-11487-3",
+   "title": "Versatile photonic integration of modulation-free stabilized lasers",
+   "authors": [
+    "David A. S. Heim",
+    "Kaikai Liu",
+    "Kwangwoong Kim",
+    "Tzu-Yung Huang",
+    "Mohamad Hossein Idjadi",
+    "Rahul Chawlani",
+    "Karl D. Nelson",
+    "Nicolas K. Fontaine",
+    "Daniel J. Blumenthal"
+   ],
+   "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11487-3 A tunable ultra-stable laser and its reference cavity have been integrated with a modulation-free stabilization architecture onto a single chip, thus making possible the practical application of compact, portable precision lasers.",
+   "url": "https://www.nature.com/articles/s41586-026-11487-3",
+   "published": "2026-12-23",
+   "id": "7193a0a554dd",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "318674ccee01": {
+   "doi": "10.1038/s41586-026-11442-2",
+   "title": "Structure of active methyl-CoM reductase, Earth’s main methane producer",
+   "authors": [
+    "Christopher J. Ohmer",
+    "Macon J. Abernathy",
+    "Darya Marchany-Rivera",
+    "David G. Villarreal",
+    "Philipp S. Simon",
+    "Artem Lyubimov",
+    "Asmit Bhowmick",
+    "Anjali Patwardhan",
+    "Kuntal Chatterjee",
+    "Hiroki Makita",
+    "Vandana Tiwari",
+    "Medhanjali Dasgupta"
+   ],
+   "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11442-2 Structural studies of Ni(I)-methyl-coenzyme M reductase reveal water-mediated cofactor rearrangements that trigger protein-wide conformational changes and C-H bond formation and cleavage, providing insight into molecular mechanisms of methanogenesis.",
+   "url": "https://www.nature.com/articles/s41586-026-11442-2",
+   "published": "2026-12-23",
+   "id": "318674ccee01",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "0d718b796caf": {
+   "doi": "10.1038/s41586-026-11327-4",
+   "title": "Dendritic plateau potentials drive rapid plasticity and learning in the neocortex",
+   "authors": [
+    "Courtney E. Yaeger",
+    "Raúl Mojica Soto-Albors",
+    "Weizhuo Liu",
+    "Anna Beltramini",
+    "Mark T. Harnett"
+   ],
+   "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11327-4 Dendritic plateau potentials in V1 L5 pyramidal neurons drive single-shot changes in sensory representations and contribute to learning stimulus−reward associations, revealing behavioural-timescale synaptic plasticity as a mechanism for rapid learning in the neocortex.",
+   "url": "https://www.nature.com/articles/s41586-026-11327-4",
+   "published": "2026-12-23",
+   "id": "0d718b796caf",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "744022eaacf4": {
+   "doi": "10.1038/s41586-026-11469-5",
+   "title": "A neural clock underlying an auditory memory",
+   "authors": [
+    "Andrew H. Bahle",
+    "Ila R. Fiete",
+    "Michale S. Fee"
+   ],
+   "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11469-5 A framework is proposed and tested to provide a unified model of the role of the songbird premotor nucleus HVC in auditory template storage, recall and generation of songs.",
+   "url": "https://www.nature.com/articles/s41586-026-11469-5",
+   "published": "2026-12-23",
+   "id": "744022eaacf4",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "5f8a9d26946d": {
+   "doi": "10.1038/s41586-026-11457-9",
+   "title": "Large language model use distorts the scientific record with hallucinated citations",
+   "authors": [
+    "Zhenyue Zhao",
+    "Yihe Wang",
+    "Toby Stuart",
+    "Mathijs de Vaan",
+    "Paul Ginsparg",
+    "Yian Yin"
+   ],
+   "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11457-9 An analysis of 5.5 million scientific papers reveals a sharp rise in AI-hallucinated citations, which disproportionately come from smaller teams and less-experienced authors, favour prominent and male scholars and often persist despite publishing safeguards.",
+   "url": "https://www.nature.com/articles/s41586-026-11457-9",
+   "published": "2026-12-23",
+   "id": "5f8a9d26946d",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "e64f075b43c4": {
+   "doi": "10.1038/s41586-026-11429-z",
+   "title": "Bottromycin inhibits translation by trapping EF-Tu–Gly-tRNA on the ribosome",
+   "authors": [
+    "Dmitrii Y. Travin",
+    "Ritwika S. Basu",
+    "Madhura N. Paranjpe",
+    "Paul B. Kilgore",
+    "Blake H. Neil",
+    "Dorota Klepacki",
+    "Nana Oblie",
+    "Anna I. Zhurakovskaya",
+    "Sara M. Dann",
+    "Nora Vázquez-Laslop",
+    "Ashok K. Chopra",
+    "Alexander S. Mankin"
+   ],
+   "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11429-z Clostridioides difficile is highly susceptible to bottromycin A2, which traps elongation factor Tu (EF-Tu) on the ribosome in a complex with Gly-tRNA, leading to arrest of translation at glycine codons.",
+   "url": "https://www.nature.com/articles/s41586-026-11429-z",
+   "published": "2026-12-23",
+   "id": "e64f075b43c4",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "4aff32c13493": {
+   "doi": "10.1038/s41586-026-11460-0",
+   "title": "T cell responses distinguish oral dysplasia cases that progressed to cancer",
+   "authors": [
+    "Jingya Qiu",
+    "Zachary C. Stensland",
+    "Jane J. H. Lee",
+    "Minna K. I. Apostolova",
+    "Angeline A. Truong",
+    "Connie J. Zhou",
+    "Jing-Yi J. Chung",
+    "Alexandra T. Bourdillon",
+    "Rebecca G. Jaszczak",
+    "Camilla Valente",
+    "Kimberly Hu",
+    "Eliah R. Shamir"
+   ],
+   "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11460-0 T-cell-mediated immune responses arise in oral premalignant dysplasia years before invasive cancer develops and distinguishes lesions that progress from those that do not, providing evidence that interferon-γ-driven immune signatures are detectable early.",
+   "url": "https://www.nature.com/articles/s41586-026-11460-0",
+   "published": "2026-12-23",
+   "id": "4aff32c13493",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "99c3ad330a81": {
+   "doi": "10.1038/s41586-026-11481-9",
+   "title": "Creating spin-squeezed states of molecules trapped in optical tweezers",
+   "authors": [
+    "Connor M. Holland",
+    "Callum L. Welsh",
+    "Yukai Lu",
+    "David Wellnitz",
+    "Xing-Yan Chen",
+    "Ana Maria Rey",
+    "Lawrence W. Cheuk"
+   ],
+   "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11481-9 Spin-squeezed states are realized in polar CaF molecules trapped in an optical tweezer array, which are useful for metrological tasks and demonstrate good coherent control of tweezer-trapped molecules.",
+   "url": "https://www.nature.com/articles/s41586-026-11481-9",
+   "published": "2026-12-23",
+   "id": "99c3ad330a81",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "d3bffce8121a": {
+   "doi": "10.1038/s41586-026-11451-1",
+   "title": "ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis",
+   "authors": [
+    "Avijit Mallick",
+    "Theresa Ramalho",
+    "Levi Ali",
+    "Yunguang Du",
+    "Takao Ishidate",
+    "Sookyung Kim",
+    "Xianpeng Ge",
+    "Kai Hu",
+    "Yaroslav Markov",
+    "Lihua Julie Zhu",
+    "Craig C. Mello",
+    "Cole M. Haynes"
+   ],
+   "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11451-1 Endosomal trafficking defects caused by extracellular protein aggregation activate a conserved mitochondrial stress-response pathway that enhances endosomal recycling and extracellular proteostasis, promoting degradation of toxic aggregates and organismal resilience.",
+   "url": "https://www.nature.com/articles/s41586-026-11451-1",
+   "published": "2026-12-23",
+   "id": "d3bffce8121a",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "5c7f66415d18": {
+   "doi": "10.1038/s41586-026-11420-8",
+   "title": "SARS-CoV-2 maturation driven by a mechano-active nucleocapsid–RNA condensate",
+   "authors": [
+    "Rini Ravindran",
+    "Benjamin Guérin",
+    "Ahmad Mahmood",
+    "Sherry See Wai Leung",
+    "Haytham M. Wahba",
+    "Pierre Dagenais",
+    "Kaushal Baid",
+    "Sauhard Shrivastava",
+    "Arkadeb Bhuinya",
+    "Sydney Williams",
+    "Alisa Sandolache",
+    "Pascale Legault"
+   ],
+   "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11420-8 SARS-CoV-2 virion maturation driven by a nucleocapsid–RNA condensate shape the virus's internal protein core, allowing it to efficiently deform membranes and be packaged into new virus particles.",
+   "url": "https://www.nature.com/articles/s41586-026-11420-8",
+   "published": "2026-12-23",
+   "id": "5c7f66415d18",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "6b8788126013": {
+   "doi": "10.1038/s41586-026-11456-w",
+   "title": "On-chip training and planning with cognitive maps on a memristive chip",
+   "authors": [
+    "Tong Wang",
+    "Wenhao Song",
+    "Yukun Yang",
+    "Yichun Xu",
+    "Zihan Wang",
+    "Zixu Wang",
+    "Newton Niu",
+    "Qing Wu",
+    "Joseph Chen",
+    "Chun-Yang Tsai",
+    "Kuo-Ching Huang",
+    "Wen-Ting Chu"
+   ],
+   "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11456-w A cognitive-map learning system on a memristive chip demonstrates fully on-chip training and planning, providing a hardware-efficient framework for use in edge devices such as wearables, drones and robots.",
+   "url": "https://www.nature.com/articles/s41586-026-11456-w",
+   "published": "2026-12-23",
+   "id": "6b8788126013",
+   "source": "nature",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "94a3e7dad27d": {
+   "doi": "10.1073/pnas.2612026123",
+   "title": "A continuous cost–efficiency trade-off spectrum governs brain-wide communication and cognitive reconfiguration",
+   "authors": [
+    "Kaining Peng",
+    "Zixiang Luo",
+    "Zhu Zhuo",
+    "Shengyuan Cai",
+    "Yinuo Zhang",
+    "Quanying Liu"
+   ],
+   "abstract": "Flexible cognition requires the brain to balance efficient information transfer across distributed regions against communication cost, but how this balance is dynamically reconfigured as cognitive demand changes remains unclear. Here, we inferred whole-brain effective connectivity from fMRI within a framework that generates a family of data-consistent network solutions. This revealed a continuous cost–efficiency spectrum spanning distributed, high-efficiency regimes and localized, low-cost regimes. Resting-state effective connectivity lay near a knee of this spectrum and close to the best attainable cost–efficiency boundary, indicating an operating point with low cost and high efficiency while preserving additional communication properties that may be advantageous under complex functional demands. During cognitive tasks, brain networks shifted along the same spectrum toward higher-cost, higher-efficiency regimes, driven mainly by stronger between-network communication. In major depressive disorder, this task-evoked shift was attenuated, suggesting reduced access to efficient communication regimes under cognitive demand. Together, these findings identify a continuous cost–efficiency spectrum underlying large-scale brain communication and advance the study of brain cost–efficiency trade-offs from static descriptions of single networks to dynamic positioning and reconfiguration along a common spectrum.",
+   "url": "https://doi.org/10.1073/pnas.2612026123",
+   "published": "2026-12-23",
+   "id": "94a3e7dad27d",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "16fcbb8c2551": {
+   "doi": "10.1073/pnas.2614181123",
+   "title": "Structural mechanism of prestin–membrane mechanotransduction",
+   "authors": [
+    "Navid Bavi",
+    "Patrick R. Haller",
+    "Kazuaki Homma",
+    "Xiaoxuan Lin",
+    "Wieslawa Milewski",
+    "Minglei Zhao",
+    "Tobin R. Sosnick",
+    "Eduardo Perozo"
+   ],
+   "abstract": "Mammalian prestin (SLC26A5) is a solute transporter that uniquely evolved into a high-frequency piezoelectric motor that exerts forces in the plane of the bilayer, a process thought to drive cochlear amplification. The mechanism that enables prestin’s electrically driven interconversion and its dependence on membrane mechanics remains unresolved. Using single-particle cryoelectron microscopy of dolphin prestin reconstituted in lipid nanodiscs of defined hydrophobic thickness, we find that membrane thinning, mimicking outer hair cell elongation during electromotility, induces a transition from a compact “Sensor Up” to a fully expanded “Sensor Down” conformation in the presence of Cl – . This captures structural endpoints of the electromotility cycle. In contrast, nanodisc structures of nonmotor prestin from zebrafish show lipid-independent elevator motions characteristic of transporters. The transporter dimer operates in an uncoupled alternating-access mode: Protomers switch between inward- and outward-facing states independently of each other and regardless of bilayer thickness. These movements redistribute charges and cross-sectional area asymmetrically across membrane leaflets, whereas prestin undergoes cooperative, symmetric expansion and contraction across the bilayer upon thinning, consistent with a force-from-lipids mechanism. Integration of mutant structures, hydrogen–deuterium exchange mass spectrometry, and electrophysiology points to a bilayer-coupled gate-core coupling network linking anion binding to voltage-dependent membrane deformation and mechanical output. Together, these results offer a high-resolution understanding of how prestin translates membrane tension into charge and motor movement during sound-evoked vibrations. They also establish how a transporter scaffold was evolutionarily converted into a membrane motor, defining membrane mechanics as a governing energetic variable underlying cochlear frequency tuning and sound amplification in mammals.",
+   "url": "https://doi.org/10.1073/pnas.2614181123",
+   "published": "2026-12-23",
+   "id": "16fcbb8c2551",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "b868308ec241": {
+   "doi": "10.1073/pnas.2616432123",
+   "title": "SHFL orchestrates antiviral immunity by targeting PTPA for degradation to sustain IRF3 phosphorylation",
+   "authors": [
+    "Zhenyu Jin",
+    "Xiaofeng Qiu",
+    "Ruibo Zhao",
+    "Jing Luo",
+    "Xiaoxiao Gao",
+    "Chao Shan",
+    "Sisi Tang",
+    "Cuiping Ye",
+    "Liuping Song",
+    "Ji She",
+    "Qi Yang",
+    "Hui Yang"
+   ],
+   "abstract": "Innate immune sensing is pivotal in defending against viral infections. Protein phosphorylation, a key posttranslational modification, plays a central role in regulating innate immune signaling pathways. However, the mechanisms governing this regulation remain incompletely understood. Here, we identify SHFL as a critical regulator of phosphorylation dynamics. SHFL is essential for host defense against diverse viruses and controls global phosphatase activity, particularly modulating the phosphorylation of interferon regulatory factor 3 (IRF3). Mechanistically, SHFL directly interacts with TANK-binding kinase 1 and undergoes phosphorylation by it. SHFL further promotes the degradation of PTPA protein, a factor essential for protein phosphatase 2A (PP2A) to dephosphorylate IRF3. Innate immune agonists stimulation downregulates PP2A activity in an SHFL-dependent manner. Moreover, Shfl −/− mice exhibit heightened susceptibility to multiple viral infections and display compromised innate immune activation. Collectively, our findings establish SHFL as a central regulator of phosphorylation-dependent innate immune sensing.",
+   "url": "https://doi.org/10.1073/pnas.2616432123",
+   "published": "2026-12-23",
+   "id": "b868308ec241",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "23d3ace1f8b8": {
+   "doi": "10.1073/pnas.2617280123",
+   "title": "SlERF.F4 acts as a repressor and activator to decouple fruit softening and phenylalanine-derived volatile formation in tomato",
+   "authors": [
+    "Senlin Zheng",
+    "Yanpeng Yin",
+    "Zhifeng Zeng",
+    "Yu Ma",
+    "Mengbo Wu",
+    "Xinyan Zhang",
+    "Zhaoqiao Liu",
+    "Caiyu Wu",
+    "Mondher Bouzayen",
+    "Yiguo Hong",
+    "Zhaobo Lang",
+    "Mingchun Liu"
+   ],
+   "abstract": "Fruit softening and flavor quality are two critical traits in tomato while firmness often impacts fruit flavor. However, the genetic basis for delaying fruit softening without compromising flavor remains largely unknown. Here, we show that a bifunctional transcription factor (TF) SlERF.F4 decouples fruit softening and phenylalanine-derived volatile formation in tomato. Integrated transcriptomic and chromatin immunoprecipitation followed by high-throughput sequencing (ChIP-seq) analyses revealed that SlERF.F4 directly represses the expression of cell wall degradation genes while stimulates the expression of genes involved in phenylalanine-derived volatile biosynthesis. SlERF.F4 recruits TPL4-HDT1 repressive complex dependent on its second ethylene response factors-associated amphiphilic repression motif and represses fruit softening by modulating H3K9Ac and H3K27Ac associated with cell wall degradation genes. On the other hand, SlERF.F4 activates transcription of genes linked with increase in biosynthesis of phenylalanine-derived flavor volatiles via a SDSS motif. Such transcriptional activator activity of SlERF.F4 is modulated via the SlMPK8-mediated phosphorylation. Moreover, the dual transcription-repressing and activating functions are conserved among ERF.F4 homologs in fleshy fruits. Collectively, our study uncovers the role and mode of action of a bifunctional TF in regulation of two distinct quality traits and opens up avenues for genetically improving fruit firmness without compromising flavor of fruit crops.",
+   "url": "https://doi.org/10.1073/pnas.2617280123",
+   "published": "2026-12-23",
+   "id": "23d3ace1f8b8",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "65cebf0b35a6": {
+   "doi": "10.1073/pnas.2619915123",
+   "title": "Time-resolved metagenomics reveals microbiome–resistome crosstalk and population-genomic turnover in a One Health ecosystem",
+   "authors": [
+    "Jiabao Xing",
+    "Zhiying Xu",
+    "Yichao Zhang",
+    "Hang Zhang",
+    "Yuying Zhang",
+    "Leyin Zheng",
+    "Meng Zhang",
+    "Wei Guo",
+    "Jianhua Liu",
+    "Yushan Pan",
+    "Junkai Zhang",
+    "Zhijun Jie"
+   ],
+   "abstract": "How microbiomes and antibiotic resistance genes (ARGs) are distributed and shared across human–animal–environment interfaces remain a central One Health challenge, largely because of complex ecological interactions and multiple confounding factors. Though occupational exposure has been associated with differences in the microbiomes and resistomes of farmers, the contribution of environmental compartments to these sharing networks remains unclear. We conducted a 1-y longitudinal study combining strain-resolved metagenomics of 500 samples with isolate-based whole-genome sequencing of 28 isolates in an ecologically managed, antibiotic-free farming ecosystem spanning animals, farmers, environmental compartments, and nonexposed individuals. Assembling 6,075 species-level genomes, we show that animal-associated environments formed a prominent interface for strain sharing and ARG-associated horizontal gene transfer, while occupationally exposed farmers were more closely connected to this network than nonfarming residents. Tracking a frequently shared lineage further revealed changes in strain composition and genome-wide diversity consistent with population-genomic turnover, together with nonrandomly distributed gene-level evolutionary signals. Finally, Klebsiella pneumoniae was the most broadly distributed ESKAPE ( Enterococcus faecium , Staphylococcus aureus , Klebsiella pneumoniae , Acinetobacter baumannii , Pseudomonas aeruginosa , and Entobacter species) pathogen detected, occurring repeatedly across human, animal, and environmental compartments. Together, these findings provide a longitudinal One Health perspective on the ecological connectivity of microbiomes, resistance determinants, and opportunistic pathogens within a farming ecosystem, even in the absence of routine antibiotic use.",
+   "url": "https://doi.org/10.1073/pnas.2619915123",
+   "published": "2026-12-23",
+   "id": "65cebf0b35a6",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "534967a28032": {
+   "doi": "10.1073/pnas.2625584123",
+   "title": "Histotripsy generates dynamic changes in plasma DNA concentrations, tissue compositions, and fragmentomic features",
+   "authors": [
+    "Yasine Malki",
+    "Kenneth S. H. Chok",
+    "Wenlei Peng",
+    "W. K. Jacky Lam",
+    "Laura S. E. Schulz",
+    "Qing Zhou",
+    "Yuwei Shi",
+    "Stephanie C. Y. Yu",
+    "H. Y. Chris Kum",
+    "Zihan Yi",
+    "Irene O. L. Tse",
+    "Guannan Kang"
+   ],
+   "abstract": "Circulating cell-free DNA (cfDNA) has emerged as a promising biomarker with a wide range of applications in cancer detection and monitoring. Temporal profiles of cfDNA provide a real-time assessment of tumor burden and cellular turnover following therapeutic interventions. Here, we analyzed plasma cfDNA profiles in liver cancer patients undergoing histotripsy treatment, an emerging and minimally invasive method that ablates tumors via acoustic cavitation. Serial sampling revealed a marked increase in total plasma cfDNA concentrations (median, 20-fold) immediately after treatment, followed by rapid clearance and a commonly observed secondary peak at days 1 to 3 posttreatment. Tumor DNA fraction peaked within the first 3 d after histotripsy and was significantly higher than the pretreatment baseline (median, 20.1% vs. 1.4%). Leveraging the transiently induced surge in tumor DNA allowed enhanced characterization of tumor-associated molecular signatures for longitudinal monitoring, named “Histotripsy-Enhanced Tumor Informed Analysis.” The immediate posttreatment time points exhibited elevated contributions from hepatocytes and T- and B-lymphocytes in hepatocellular carcinoma cases and increased primary tumor-origin signals in metastatic cases. Notably, granulocyte-derived cfDNA was the major contributor to the secondary cfDNA concentration peak. Fragmentomic analysis revealed distinctive features of cfDNA immediately after histotripsy, including enrichment of subnucleosomal fragments, 5’G-end motifs, and nucleosomal patterns in mitochondrial DNA, reflecting cfDNA fragmentation patterns associated with mechanically induced cell death. This study improves the understanding of tumor destruction and physiological response and lays the foundation for future clinical applications of cfDNA in histotripsy treatment monitoring.",
+   "url": "https://doi.org/10.1073/pnas.2625584123",
+   "published": "2026-12-23",
+   "id": "534967a28032",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "132328651cf8": {
+   "doi": "10.1073/pnas.2625912123",
+   "title": "Structural plasticity and membrane-damaging activity of the Staphylococcus aureus virulence peptide PSMα1",
+   "authors": [
+    "Sambhasan Banerjee",
+    "Valeriia Skoryk",
+    "Bader Rayan",
+    "Eilon Barnea",
+    "Enrico Caragliano",
+    "Aleksandr Golubev",
+    "Nikolay Vinogradov",
+    "David Flores",
+    "Shindhuja Joel",
+    "Mariana Pigozzi Cali",
+    "Emil Gustavsson",
+    "Jens Bosse"
+   ],
+   "abstract": "Phenol-soluble modulin α1 (PSMα1) is a cytolytic peptide secreted by Staphylococcus aureus that contributes to host-cell damage and biofilm stability. How its assembly behavior relates to these activities remains incompletely understood. Here, we combine live-cell imaging, cytotoxicity assays, spectroscopy, and cryogenic electron microscopy (cryo-EM) to characterize PSMα1 membrane interactions and condition-dependent assembly. PSMα1 accumulation at human cell membranes precedes membrane permeabilization, and epigallocatechin gallate (EGCG) reduces both membrane accumulation and cytotoxicity. Cryo-EM resolves two cross-β fibril polymorphs that preserve common hydrophobic packing principles within protofilament cores and interfaces despite distinct peptide conformations. Complementary structural and spectroscopic measurements reveal heterogeneous, α-helix-rich nanotubes with features consistent with cross-α-like packing. Assembly morphology and persistence depend on pH and incubation time: Nanotubes remain detectable throughout 48 h at moderately acidic and neutral pH, whereas fibrillar assemblies predominate after 48 h under strongly acidic and alkaline conditions. Nanotube morphology is also retained following heating to 90 °C and subsequent cooling, demonstrating thermal resilience. These findings expand the structural repertoire of PSMα1 beyond cross-β amyloid and establish pH-dependent access to alternative supramolecular organizations. Together, these findings establish the environmental responsiveness of PSMα1 assembly and identify membrane recruitment as an EGCG-sensitive step preceding cellular damage, highlighting a potential strategy for limiting peptide-mediated toxicity.",
+   "url": "https://doi.org/10.1073/pnas.2625912123",
+   "published": "2026-12-23",
+   "id": "132328651cf8",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "099f1a5063b0": {
+   "doi": "10.1073/pnas.2628426123",
+   "title": "A cytosolic fungal carotenoid pathway enables stable and bioaccessible provitamin A rice",
+   "authors": [
+    "Hongyan Chen",
+    "Wenqing Sun",
+    "Shuo Chen",
+    "Yu Yang",
+    "Aparna Balakrishna",
+    "Hao Chen",
+    "Junli Ye",
+    "Lijun Chai",
+    "Xiuxin Deng",
+    "Salim Al-Babili",
+    "Xiongjie Zheng"
+   ],
+   "abstract": "The limited stability of provitamin A carotenoids (PACs) remains a major constraint on the nutritional value of biofortified crops such as Golden Rice, in which PAC biosynthesis is engineered in endosperm plastids. Here, we installed a minimal fungal carotenoid biosynthetic pathway in the cytosol of rice endosperm. Optimization of multifunctional fungal enzymes, together with enhancement of the mevalonate pathway, enabled efficient PAC production and was associated with cytosolic lipid droplet sequestration. Compared with a plastid-engineered Golden Rice 2-like control in the same background, the cytosolic lines showed greater carotenoid retention during postharvest storage and cooking and increased in vitro digestive bioaccessibility, with no detectable effects on plant growth or grain development under the conditions tested. Together, these findings identify subcellular compartmentation as an important design variable for crop biofortification, showing that where metabolites are produced and sequestered can influence their accumulation, stability, and bioaccessibility.",
+   "url": "https://doi.org/10.1073/pnas.2628426123",
+   "published": "2026-12-23",
+   "id": "099f1a5063b0",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "8c694f12fdd8": {
+   "doi": "10.1073/pnas.2636948123",
+   "title": "Profile of Henri B. Kagan and Kenso Soai: 2026 Nobel laureates in Chemistry",
+   "authors": [
+    "Donna G. Blackmond"
+   ],
+   "abstract": "The 2026 Nobel Prize in Chemistry addresses the intriguing question of how one enantiomer of a mirror image molecule could be amplified from a racemic mixture to approach enantiopurity. Theoretical work on nonlinear effects and experimental work on asymmetric autocatalysis, by Henri Kagan and Kenso Soai, respectively, come together in this prize that explores the phenomenon of asymmetric amplification. While the featured autocatalytic reaction is incompatible with chemistry leading to homochiral life on earth, the reaction serves as a compelling model system affirming the importance of nonlinear effects in any approach to understanding the evolution of biological homochirality.",
+   "url": "https://doi.org/10.1073/pnas.2636948123",
+   "published": "2026-12-23",
+   "id": "8c694f12fdd8",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "ffa5e94341cc": {
+   "doi": "10.1038/s41467-026-80248-7",
+   "title": "Dynamic hybridity in the ultrafast lattice dynamics of a Peierls-distorted solid",
+   "authors": [
+    "Tomoki Fujita",
+    "Thies Johannes Albert",
+    "Mianzhen Mo",
+    "Laurenz Kremeyer",
+    "Peter Zalden",
+    "Simon Wall",
+    "Yanwen Sun",
+    "Xiaozhe Shen",
+    "Duan Luo",
+    "Fuhao Ji",
+    "Mingfu Lin",
+    "Alexander Reid"
+   ],
+   "abstract": "Nature Communications, Published online: 23 December 2026; doi:10.1038/s41467-026-80248-7 Photoexcitation induces hybrid ultrafast lattice dynamics comprising both coherent and incoherent atomic motions. Here, the authors propose a dimensionless dynamic hybridity parameter to quantify their relative contributions and demonstrate this approach using the Peierls-distorted solid α-GeTe.",
+   "url": "https://www.nature.com/articles/s41467-026-80248-7",
+   "published": "2026-12-23",
+   "id": "ffa5e94341cc",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "45718749136c": {
+   "doi": "10.1038/s41467-026-80632-3",
+   "title": "The nail organ creates a regeneration-enriched ligand environment that orchestrates mammalian regeneration versus wound healing",
+   "authors": [
+    "Sruthi Purushothaman",
+    "Sandeep Saxena",
+    "Christine Eisner",
+    "Konstantina Karamboulas",
+    "David R. Kaplan",
+    "Fabio M. V. Rossi",
+    "Freda D. Miller"
+   ],
+   "abstract": "Nature Communications, Published online: 23 December 2026; doi:10.1038/s41467-026-80632-3 How the mouse digit tip is able to regenerate when other tissues instead form scars is unclear. Here they show that the nail organ creates a BMP-rich signaling environment that reprograms nearby cells and orchestrates regeneration.",
+   "url": "https://www.nature.com/articles/s41467-026-80632-3",
+   "published": "2026-12-23",
+   "id": "45718749136c",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "3abeecbfa782": {
+   "doi": "10.1038/s41467-026-80844-7",
+   "title": "Metamorphous adaptability in robotic systems through intelligent structural evolvement",
+   "authors": [
+    "Qi Chen",
+    "Jinghui He",
+    "Yuehao Huang",
+    "Renjie Zhu",
+    "Zhao Tang",
+    "Jiatai Huang",
+    "Youcheng Han",
+    "Xianming Feng",
+    "Tianyang Hu",
+    "Jiangning Zhang",
+    "Haoyang He",
+    "Dongliang Fan"
+   ],
+   "abstract": "Nature Communications, Published online: 23 December 2026; doi:10.1038/s41467-026-80844-7 Robots with fixed body structures can struggle to adapt to changing environments. Here, the authors show that an AI-guided robot can transform its topology and locomotion mode to navigate varied indoor and outdoor terrain.",
+   "url": "https://www.nature.com/articles/s41467-026-80844-7",
+   "published": "2026-12-23",
+   "id": "3abeecbfa782",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "ba32596acca7": {
+   "doi": "10.1038/s41467-026-79934-3",
+   "title": "Momentum structure of superconductivity and sublattice effects from quasiparticle interference in CsV 3 Sb 5",
+   "authors": [
+    "Aaron G. Greenberg",
+    "Xinze Yang",
+    "Junze Deng",
+    "Pranab Kumar Nag",
+    "Kirsty Scott",
+    "Yi Jiang",
+    "Haoyu Hu",
+    "Chandra Shekhar",
+    "Dong Chen",
+    "Claudia Felser",
+    "Santiago Blanco-Canosa",
+    "Päivi Törmä"
+   ],
+   "abstract": "Nature Communications, Published online: 23 December 2026; doi:10.1038/s41467-026-79934-3 The authors use sub-Kelvin scanning tunneling spectroscopy with high energy resolution and dense sampling to search for signatures of unconventional superconductivity in the kagome superconductor CsV3Sb5, and examine how quasiparticle interference encodes sublattice interference effects on the Fermi surface.",
+   "url": "https://www.nature.com/articles/s41467-026-79934-3",
+   "published": "2026-12-23",
+   "id": "ba32596acca7",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "07027440c15f": {
+   "doi": "10.1038/s41467-026-80717-z",
+   "title": "Real-time measurement of mean systemic filling pressure and cardiac efficiency in the intensive care unit",
+   "authors": [
+    "Benjamin Steinhorn",
+    "Raimon Padrós-Valls",
+    "Thoralf M. Sundt",
+    "Aaron D. Aguirre"
+   ],
+   "abstract": "Nature Communications, Published online: 23 December 2026; doi:10.1038/s41467-026-80717-z Here, the authors show a method for estimating mean systemic filling pressure from routinely-collected pressure waveforms in critically ill patients. They demonstrate the metric’s ability to risk stratify patients and identify distinct physiologic phenotypes in a population of post-cardiac surgical patients.",
+   "url": "https://www.nature.com/articles/s41467-026-80717-z",
+   "published": "2026-12-23",
+   "id": "07027440c15f",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "7a0b9212b129": {
+   "doi": "10.1287/mnsc.2023.03419",
+   "title": "Mistaking Progress for Understanding: Exogenous Trends and the Illusion of Learning",
+   "authors": [
+    "Quentin André",
+    "Bart De Langhe"
+   ],
+   "abstract": "To make effective choices, decision makers must learn from experience which cues predict desirable outcomes. This task becomes especially difficult when outcomes change over time for reasons unrelated to their choices. We show that positive exogenous trends can do more than impede learning: they can create an illusion of learning—unwarranted confidence that one understands which cues predict better outcomes. This illusion can arise when decision makers preferentially select options they expect to perform well—a positive test strategy—and observe outcomes only for the options they select. A spurious association between cues and outcomes will then emerge: participants will test cue configurations they expect to produce better outcomes, observe better outcomes, and conclude that they have identified predictive cues, even when the cues have no predictive value in the environment. We formalize this account in a model and test its predictions in a simulation, six experiments, and two conceptual replications. Across experiments, positive trends increased participants’ sense that they had learned, their confidence in specific cue-outcome relationships, and their belief that some objectively equivalent cue configurations would outperform others. These effects persisted when accurate learning was incentivized and exploration was costless, and when participants were warned that cues might not matter and that outcomes might improve independently of their choices. Encouraging positive testing strengthened the illusion, whereas encouraging negative testing attenuated it. These findings identify a structural source of overconfidence in understanding: the same trends that obscure what predicts success can make decision makers more certain that they have discovered it. This paper was accepted by Jack Soll, behavioral economics and decision analysis. Supplemental Material: The web appendix and data files are available at https://doi.org/10.1287/mnsc.2023.03419 .",
+   "url": "https://doi.org/10.1287/mnsc.2023.03419",
+   "published": "2026-12-23",
+   "id": "7a0b9212b129",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-23"
+  },
+  "967a12bf8fe1": {
+   "doi": "",
+   "title": "The Year Mathematics Changed Forever",
+   "authors": [
+    "Emily Buder"
+   ],
+   "abstract": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs. The post The Year Mathematics Changed Forever first appeared on Quanta Magazine",
+   "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+   "published": "2026-12-23",
+   "id": "967a12bf8fe1",
+   "source": "quanta",
+   "group": "comm",
+   "first_seen": "2026-12-23"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-23T11:39:49+00:00",
+   "checked": "2026-12-23T19:10:36+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-23T11:40:12+00:00",
+   "checked": "2026-12-23T19:10:46+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-23T11:40:44+00:00",
+   "checked": "2026-12-23T19:11:00+00:00",
    "new": 0,
    "seen": 1
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-23T11:41:07+00:00",
+   "checked": "2026-12-23T19:11:09+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-23T11:41:31+00:00",
-   "new": 0,
-   "seen": 1
+   "checked": "2026-12-23T19:11:31+00:00",
+   "new": 1,
+   "seen": 2
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-23T11:41:52+00:00",
+   "checked": "2026-12-23T19:11:50+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-23T11:42:12+00:00",
-   "new": 0,
-   "seen": 1
+   "checked": "2026-12-23T19:12:16+00:00",
+   "new": 1,
+   "seen": 2
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-23T11:42:31+00:00",
+   "checked": "2026-12-23T19:12:31+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-23T11:43:41+00:00",
+   "checked": "2026-12-23T19:12:44+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-23T11:43:56+00:00",
+   "checked": "2026-12-23T19:13:00+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-23T11:44:12+00:00",
+   "checked": "2026-12-23T19:13:10+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-23T11:44:52+00:00",
+   "checked": "2026-12-23T19:13:29+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-23T11:45:20+00:00",
+   "checked": "2026-12-23T19:13:39+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-23T11:45:41+00:00",
+   "checked": "2026-12-23T19:14:01+00:00",
    "new": 0,
    "seen": 30
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-23T11:46:18+00:00",
+   "checked": "2026-12-23T19:14:18+00:00",
    "new": 1,
-   "seen": 93
+   "seen": 95
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-23T11:46:40+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-23T19:14:33+00:00",
+   "new": 1,
+   "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-23T11:47:15+00:00",
+   "checked": "2026-12-23T19:14:46+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-23T11:47:31+00:00",
-   "new": 1,
+   "checked": "2026-12-23T19:15:00+00:00",
+   "new": 0,
    "seen": 6
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-23T11:47:44+00:00",
+   "checked": "2026-12-23T19:15:19+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-23T11:47:45+00:00",
+   "checked": "2026-12-23T19:15:21+00:00",
    "new": 0,
    "seen": 20
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-23T11:47:45+00:00",
-   "new": 2,
+   "checked": "2026-12-23T19:15:21+00:00",
+   "new": 1,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-23T11:47:59+00:00",
+   "checked": "2026-12-23T19:15:40+00:00",
    "new": 0,
    "seen": 2
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-23T11:48:01+00:00",
+   "checked": "2026-12-23T19:15:42+00:00",
    "new": 0,
    "seen": 1
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-23T11:48:01+00:00",
+   "checked": "2026-12-23T19:15:42+00:00",
    "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-23T11:48:02+00:00",
+   "checked": "2026-12-23T19:15:42+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-23T11:48:02+00:00",
-   "new": 0,
-   "seen": 11
+   "checked": "2026-12-23T19:15:43+00:00",
+   "new": 15,
+   "seen": 21
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-23T11:48:03+00:00",
+   "checked": "2026-12-23T19:15:43+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-23T11:48:42+00:00",
-   "new": 0,
-   "seen": 32
+   "checked": "2026-12-23T19:16:04+00:00",
+   "new": 9,
+   "seen": 41
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-23T11:48:44+00:00",
-   "new": 7,
+   "checked": "2026-12-23T19:16:07+00:00",
+   "new": 5,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-23T11:49:12+00:00",
+   "checked": "2026-12-23T19:16:24+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-23T11:49:27+00:00",
+   "checked": "2026-12-23T19:16:42+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-23T11:49:41+00:00",
+   "checked": "2026-12-23T19:16:54+00:00",
    "new": 0,
    "seen": 0
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-23T11:49:55+00:00",
-   "new": 0,
-   "seen": 3
+   "checked": "2026-12-23T19:17:09+00:00",
+   "new": 1,
+   "seen": 4
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-23T11:51:59+00:00",
+   "checked": "2026-12-23T19:17:28+00:00",
    "new": 0,
    "seen": 1
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-23T11:52:01+00:00",
-   "new": 0,
+   "checked": "2026-12-23T19:17:29+00:00",
+   "new": 1,
    "seen": 5
   }
  },
- "updated": "2026-12-23T11:52:01+00:00"
+ "updated": "2026-12-23T19:17:30+00:00"
 }
