@@ -36772,219 +36772,434 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-22"
+  },
+  "0c058054f644": {
+   "doi": "10.1016/j.jdeveco.2026.103985",
+   "title": "Religious competition and educational inequality in post-colonial D.R. Congo",
+   "authors": [
+    "Pablo Álvarez-Aragón",
+    "Catherine Guirkinger",
+    "Paola Villar"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.103985",
+   "published": "2026-12-01",
+   "id": "0c058054f644",
+   "source": "jde",
+   "group": "econ",
+   "first_seen": "2026-12-23"
+  },
+  "90d831e11dca": {
+   "doi": "10.1016/j.jinteco.2026.104364",
+   "title": "Global offshore wealth, 2001–2023",
+   "authors": [
+    "Souleymane Faye",
+    "Sarah Godar",
+    "Carolina Moura",
+    "Gabriel Zucman"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jinteco.2026.104364",
+   "published": "2026-12-01",
+   "id": "90d831e11dca",
+   "source": "jie",
+   "group": "econ",
+   "first_seen": "2026-12-23"
+  },
+  "904cd7913a7d": {
+   "doi": "",
+   "title": "DP22348 Scoring Auctions with Price Exposure",
+   "authors": [
+    "Natalia Fabra",
+    "Gerard Llobet"
+   ],
+   "abstract": "We study the design of procurement auctions when firms differ both in their cost and in the value they can generate, and this value is realized through market prices only after the contract is signed. The principal can offer a menu of contracts, each specifying a technology, a score and a degree of price exposure, i.e., the share of realized market revenue passed on to the winning firm. Exposure improves selection, because it allows high-value firms to bid more aggressively, but it is costly when price risk cannot be hedged. Without exposure, a scoring auction implements the efficient technology but selects firms on cost alone. With exposure, only the high-value type is exposed to market prices, and only partially, while technologies remain efficient; still, too many low-value and too few high-value firms participate. The score and exposure are complements as selection devices: the score determines how much high-value projects are favored, and exposure ensures that only high-value firms take advantage of it. When only one instrument is available, a score without exposure is preferable if and only if risk is sufficiently costly.",
+   "url": "https://cepr.org/publications/dp22348",
+   "published": "2026-12-23",
+   "id": "904cd7913a7d",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-23"
+  },
+  "dd4128824330": {
+   "doi": "",
+   "title": "DP22347 The Anatomy of Anticompetitive Agreements",
+   "authors": [
+    "Guillem Gordo i Bach",
+    "Flavio Toxvaerd",
+    "Haokai Zhang"
+   ],
+   "abstract": "How are anticompetitive agreements actually organised?Authorities and courts describe how cartels worked, yet little of this evidence exists as structured data. We use large language models to extract 26,799 statements about 205 arrangements from 135 European Commission cartel decisions adopted between 1996 and 2025. We release the dataset and passage references for other researchers. Separating what firms agreed from what they did lets us redefine measures without rereading documents. Some interesting findings emerge from the exercise and the data. Where firms coordinated prices and divided customers, territories or bids, the decisions describe procedures for reporting on allocations far more often with a quota or share (19 of 57 against none of 34). On fixed questions, asking a model directly recovers more of what separate model readers find than the record does. When neither approach answers yes, those readers find evidence in 62 per cent of questions both leave unresolved and 18 per cent of disagreements. Settlement decisions are published sooner but rarely document standing monitoring procedures. Requiring publication within a year of adoption misses most such procedures.",
+   "url": "https://cepr.org/publications/dp22347",
+   "published": "2026-12-23",
+   "id": "dd4128824330",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-23"
+  },
+  "8144ca648d4c": {
+   "doi": "10.1038/s41467-026-80613-6",
+   "title": "Structure-free generation of transition state conformations with Bayesian flow networks",
+   "authors": [
+    "Chuanlong Zeng",
+    "Zhilong Zhang",
+    "Yuqi Shi",
+    "Yufan Tang",
+    "Wei Zhang",
+    "Mingan Chen",
+    "Zhehuan Fan",
+    "Zunyun Fu",
+    "Zijian Han",
+    "Ruitong Luo",
+    "Jie Yu",
+    "Xinyu Jiang"
+   ],
+   "abstract": "Nature Communications, Published online: 23 December 2026; doi:10.1038/s41467-026-80613-6 Zeng, Zhang, Shi and colleagues present TSBFN, a Bayesian flow network that generates accurate transition-state conformations directly from reaction graphs without 3D inputs, with predictions clustering around a few high-quality structures.",
+   "url": "https://www.nature.com/articles/s41467-026-80613-6",
+   "published": "2026-12-23",
+   "id": "8144ca648d4c",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "8132a4ee1f00": {
+   "doi": "10.1038/s41467-026-80708-0",
+   "title": "Reassessing the energy performance of ventilation air filters with ultrafine aerosol aging",
+   "authors": [
+    "Vincenzo Gentile",
+    "Jeffrey Siegel",
+    "Paolo Tronville"
+   ],
+   "abstract": "Nature Communications, Published online: 23 December 2026; doi:10.1038/s41467-026-80708-0 In this study, authors age 24 ventilation filters with a submicrometer potassium chloride aerosol and compares with standard coarse test dust. They observe that submicrometer loading drives much faster pressure drop growth, changes energy label rankings, and shows coarse dust tests underestimate fan energy use.",
+   "url": "https://www.nature.com/articles/s41467-026-80708-0",
+   "published": "2026-12-23",
+   "id": "8132a4ee1f00",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "f590fd97890c": {
+   "doi": "10.1038/s41467-026-79977-6",
+   "title": "Learning unresolved coastal dynamics in hydrodynamic models",
+   "authors": [
+    "Thomas C. Monahan",
+    "Jeff A. Polton",
+    "Silvia Innocenti",
+    "Pascal Matte",
+    "Mahmoud Ayyad",
+    "Krijn Saman",
+    "Thomas A. A. Adcock"
+   ],
+   "abstract": "Nature Communications, Published online: 23 December 2026; doi:10.1038/s41467-026-79977-6 Coastal hydrodynamic models often contain systematic errors arising from unresolved local dynamics. The authors show that these recurring, site-specific error patterns can be used to improve estimates of both water levels and coastal extremes.",
+   "url": "https://www.nature.com/articles/s41467-026-79977-6",
+   "published": "2026-12-23",
+   "id": "f590fd97890c",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "b8a566a84c0d": {
+   "doi": "10.1038/s41467-026-79904-9",
+   "title": "Nitrogen inputs and land use shape spatial patterns of grassland plant diversity across Europe",
+   "authors": [
+    "Matteo Marcantonio",
+    "Renate Koeble",
+    "Svetlana Aćić",
+    "Idoia Biurrun",
+    "Gianmaria Bonari",
+    "Maxime Burst",
+    "Milan Chytrý",
+    "Renata Ćušterevska",
+    "Michele De Sanctis",
+    "Jürgen Dengler",
+    "Tetiana Dziuba",
+    "Emmanuel Garbolino"
+   ],
+   "abstract": "Nature Communications, Published online: 23 December 2026; doi:10.1038/s41467-026-79904-9 European grasslands are biodiversity-rich ecosystems increasingly shaped by nitrogen inputs and land-use change. This study finds lower plant diversity with higher nitrogen inputs, but higher diversity in grasslands surroundend by heterogeneous, semi-natural and low-intensity agricultural landscapes.",
+   "url": "https://www.nature.com/articles/s41467-026-79904-9",
+   "published": "2026-12-23",
+   "id": "b8a566a84c0d",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "a687e00ae48b": {
+   "doi": "10.1038/s41467-026-80753-9",
+   "title": "Time-resolved imaging of terahertz vector-field topology",
+   "authors": [
+    "J. Lafrenière-Greig",
+    "J. E. Nkeck",
+    "X. Ropagnol",
+    "G. Gandubert",
+    "O. Brincoveanu",
+    "O.-G. Simionescu",
+    "E. Abraham",
+    "R. Tudor",
+    "F. Blanchard"
+   ],
+   "abstract": "Nature Communications, Published online: 23 December 2026; doi:10.1038/s41467-026-80753-9 The researchers developed a method to map terahertz electric fields as they evolve in space and time, revealing complex behaviors hidden within familiar polarization states.",
+   "url": "https://www.nature.com/articles/s41467-026-80753-9",
+   "published": "2026-12-23",
+   "id": "a687e00ae48b",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "68616e38099d": {
+   "doi": "10.1038/s41467-026-80627-0",
+   "title": "Rapid induction of blastoid-competent naive human pluripotent stem cells",
+   "authors": [
+    "Kyoung-mi Park",
+    "Rowan M. Karvas",
+    "Ward Alafef",
+    "Sabine Dietmann",
+    "Thorold W. Theunissen"
+   ],
+   "abstract": "Nature Communications, Published online: 23 December 2026; doi:10.1038/s41467-026-80627-0 Park et al. describe rapid induction of blastoid-competent naive human pluripotent stem cells, enabling embryo models from early-passage cells with reduced culture-associated genetic and epigenetic abnormalities.",
+   "url": "https://www.nature.com/articles/s41467-026-80627-0",
+   "published": "2026-12-23",
+   "id": "68616e38099d",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "84444e560455": {
+   "doi": "10.1038/s41467-026-80448-1",
+   "title": "Gap-free Lotus japonicus genomes refine symbiosis gene space and reveal regulators of nodulation",
+   "authors": [
+    "Chao Zhang",
+    "Xu Han",
+    "Hailong Kang",
+    "Yan Shi",
+    "Huixia Li",
+    "Li Huang",
+    "Junzhang Li",
+    "Ge Wang",
+    "Deli Wang",
+    "Weicai Yang",
+    "Huiru Liu",
+    "Haifeng Wang"
+   ],
+   "abstract": "Nature Communications, Published online: 23 December 2026; doi:10.1038/s41467-026-80448-1 Lotus japonicus is a premier genetic model for studying legume-rhizobium symbiosis. Here, the authors report T2T genome assemblies of two major accessions of L. japonicus and integrate bulk and single-nucleus transcriptomic data to prioritize candidate regulators of nodulation.",
+   "url": "https://www.nature.com/articles/s41467-026-80448-1",
+   "published": "2026-12-23",
+   "id": "84444e560455",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-23"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-23T00:34:56+00:00",
+   "checked": "2026-12-23T11:39:49+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-23T00:35:09+00:00",
+   "checked": "2026-12-23T11:40:12+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-23T00:35:22+00:00",
+   "checked": "2026-12-23T11:40:44+00:00",
    "new": 0,
    "seen": 1
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-23T00:35:32+00:00",
+   "checked": "2026-12-23T11:41:07+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-23T00:35:43+00:00",
+   "checked": "2026-12-23T11:41:31+00:00",
    "new": 0,
    "seen": 1
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-23T00:35:55+00:00",
+   "checked": "2026-12-23T11:41:52+00:00",
    "new": 0,
-   "seen": 10
+   "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-23T00:36:08+00:00",
+   "checked": "2026-12-23T11:42:12+00:00",
    "new": 0,
    "seen": 1
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-23T00:36:22+00:00",
+   "checked": "2026-12-23T11:42:31+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-23T00:36:38+00:00",
+   "checked": "2026-12-23T11:43:41+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-23T00:36:49+00:00",
+   "checked": "2026-12-23T11:43:56+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-23T00:37:18+00:00",
+   "checked": "2026-12-23T11:44:12+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-23T00:37:28+00:00",
+   "checked": "2026-12-23T11:44:52+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-23T00:37:37+00:00",
+   "checked": "2026-12-23T11:45:20+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-23T00:37:52+00:00",
+   "checked": "2026-12-23T11:45:41+00:00",
    "new": 0,
-   "seen": 29
+   "seen": 30
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-23T00:38:11+00:00",
-   "new": 0,
-   "seen": 92
+   "checked": "2026-12-23T11:46:18+00:00",
+   "new": 1,
+   "seen": 93
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-23T00:38:22+00:00",
+   "checked": "2026-12-23T11:46:40+00:00",
    "new": 0,
    "seen": 0
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-23T00:38:38+00:00",
+   "checked": "2026-12-23T11:47:15+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-23T00:38:50+00:00",
-   "new": 0,
-   "seen": 5
+   "checked": "2026-12-23T11:47:31+00:00",
+   "new": 1,
+   "seen": 6
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-23T00:39:14+00:00",
+   "checked": "2026-12-23T11:47:44+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-23T00:39:16+00:00",
+   "checked": "2026-12-23T11:47:45+00:00",
    "new": 0,
    "seen": 20
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-23T00:39:16+00:00",
-   "new": 0,
+   "checked": "2026-12-23T11:47:45+00:00",
+   "new": 2,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-23T00:39:26+00:00",
+   "checked": "2026-12-23T11:47:59+00:00",
    "new": 0,
-   "seen": 8
+   "seen": 2
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-23T00:39:27+00:00",
+   "checked": "2026-12-23T11:48:01+00:00",
    "new": 0,
-   "seen": 4
+   "seen": 1
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-23T00:39:27+00:00",
-   "new": 2,
+   "checked": "2026-12-23T11:48:01+00:00",
+   "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-23T00:39:28+00:00",
+   "checked": "2026-12-23T11:48:02+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-23T00:39:28+00:00",
+   "checked": "2026-12-23T11:48:02+00:00",
    "new": 0,
-   "seen": 13
+   "seen": 11
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-23T00:39:29+00:00",
+   "checked": "2026-12-23T11:48:03+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-23T00:39:47+00:00",
+   "checked": "2026-12-23T11:48:42+00:00",
    "new": 0,
-   "seen": 44
+   "seen": 32
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-23T00:39:48+00:00",
-   "new": 1,
+   "checked": "2026-12-23T11:48:44+00:00",
+   "new": 7,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-23T00:40:00+00:00",
+   "checked": "2026-12-23T11:49:12+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-23T00:40:15+00:00",
+   "checked": "2026-12-23T11:49:27+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-23T00:40:23+00:00",
+   "checked": "2026-12-23T11:49:41+00:00",
    "new": 0,
    "seen": 0
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-23T00:40:39+00:00",
+   "checked": "2026-12-23T11:49:55+00:00",
    "new": 0,
    "seen": 3
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-23T00:40:49+00:00",
+   "checked": "2026-12-23T11:51:59+00:00",
    "new": 0,
    "seen": 1
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-23T00:40:51+00:00",
+   "checked": "2026-12-23T11:52:01+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-23T00:40:51+00:00"
+ "updated": "2026-12-23T11:52:01+00:00"
 }

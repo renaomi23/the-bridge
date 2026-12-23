@@ -1,0 +1,26 @@
+{
+ "id": "a7e5ee7f7642",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1086/743915",
+  "title": "The Macroeconomic Dynamics of Labor Market Policies",
+  "authors": [
+   "Erik Hurst",
+   "Patrick J. Kehoe",
+   "Elena Pastorino",
+   "Thomas Winberry"
+  ],
+  "abstract": "We develop a dynamic macroeconomic framework with worker heterogeneity, putty-clay adjustment frictions, and firm monopsony power to study the distributional impact of labor market policies over time. Our framework reconciles the well-known tension between low short-run and high long-run elasticities of substitution across inputs of production, especially among workers with different skills within a same education group. We use this framework to evaluate the effects of redistributive policies such as the minimum wage and the Earned Income Tax Credit. We argue that since these policies generate slow transition dynamics that can differ greatly in the short and long run, a serious assessment of their overall impact must take account of the entire time path of the responses they induce. Institutional subscribers to the NBER working paper series, and residents of developing countries may download this paper without additional charge at www.nber.org.",
+  "url": "https://doi.org/10.1086/743915",
+  "published": "2026-12-21",
+  "id": "a7e5ee7f7642",
+  "source": "jpe",
+  "group": "econ",
+  "first_seen": "2026-12-21"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-23",
+ "written_at": "2026-12-23T11:52:02+00:00"
+}

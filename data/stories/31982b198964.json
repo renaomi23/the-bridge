@@ -1,0 +1,25 @@
+{
+ "id": "31982b198964",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "",
+  "title": "DP22344 The Innovation Engel Curve",
+  "authors": [
+   "Vasco Carvalho",
+   "Nir Jaimovich",
+   "Sergio Rebelo"
+  ],
+  "abstract": "Linking U.S. household purchases to firms’ sales and patent records, we find that firms deriving a disproportionate share of their revenue from affluent households are less innovation-intensive than firms serving broader markets. We incorporate this pattern into a general equilibrium model to quantify how income concentration affects growth and welfare. When artificial intelligence raises research productivity but concentrates income gains at the top, weaker demand for mass-market products can offset or reverse the growth gains from higher research productivity. Even when g",
+  "url": "https://cepr.org/publications/dp22344",
+  "published": "2026-12-22",
+  "id": "31982b198964",
+  "source": "cepr",
+  "group": "wp",
+  "first_seen": "2026-12-22"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-23",
+ "written_at": "2026-12-23T11:52:02+00:00"
+}
