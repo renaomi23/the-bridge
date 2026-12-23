@@ -36722,219 +36722,269 @@
    "source": "trsc",
    "group": "math",
    "first_seen": "2026-12-22"
+  },
+  "ca2b9590ef16": {
+   "doi": "",
+   "title": "Labour market tightness and wage inequality: Lessons from Germany’s remarkable reversal",
+   "authors": [
+    "Christian Dustmann",
+    "Martin Friedrich",
+    "Carl Gergs",
+    "Uta Schönberg"
+   ],
+   "abstract": "Germany experienced a sharp rise in wage inequality in the decades preceding the global financial crisis. Around 2010, this trend reversed, well before the introduction of the statutory minimum wage. This column argues that the reversal was largely driven by increasing labour market tightness, itself supported by strong domestic demand. Greater job-to-job mobility, improved access to higher-paying firms, a declining skill premium, and weaker employer monopsony power all contributed to wage compression. Germany’s experience illustrates how changes in the macroeconomic environment can have profound effects on the distribution of wages.",
+   "url": "https://cepr.org/voxeu/columns/labour-market-tightness-and-wage-inequality-lessons-germanys-remarkable-reversal",
+   "published": "2026-12-23",
+   "id": "ca2b9590ef16",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-22"
+  },
+  "0b2f54fe1dd0": {
+   "doi": "",
+   "title": "Unravelling the cobweb of global imbalances: Drivers and vulnerabilities",
+   "authors": [
+    "Stefan Avdjiev",
+    "Kristin Forbes",
+    "Tsvetelina Nenova",
+    "Marjorie Santos"
+   ],
+   "abstract": "Global imbalances have grown in recent years, with increasing attention paid to trade and current account balances. This column argues that policymakers should also monitor stock-based net international investment positions. On this measure, imbalances have nearly quadrupled since 1980, with the US now accounting for almost half. Financial factors matter more than trade for the recent widening, making imbalances more sensitive to swings in risky asset prices and exchange rates. To maintain financial stability and prevent contagion, policymakers need to identify how shocks can propagate through the cobweb of international exposures.",
+   "url": "https://cepr.org/voxeu/columns/unravelling-cobweb-global-imbalances-drivers-and-vulnerabilities",
+   "published": "2026-12-23",
+   "id": "0b2f54fe1dd0",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-22"
+  },
+  "0f0243112d6c": {
+   "doi": "10.1038/s41467-026-79771-4",
+   "title": "Realization of the ruby lattice antiferromagnet in layered transition-metal fluorides",
+   "authors": [
+    "Harald O. Jeschke",
+    "Daniel Guterding",
+    "Pratyay Ghosh"
+   ],
+   "abstract": "Nature Communications, Published online: 23 December 2026; doi:10.1038/s41467-026-79771-4 Frustrated magnets provide fertile ground for unconventional magnetic and topological orders, but discovering materials that realize such physics remains challenging. Here, the authors identify the layered fluorides CsBaFe3F12 and CsBaCr3F12 as realizations of the frustrated ruby-lattice antiferromagnet, establishing a new materials platform for exploring competing magnetic interactions and complex magnetic orders.",
+   "url": "https://www.nature.com/articles/s41467-026-79771-4",
+   "published": "2026-12-23",
+   "id": "0f0243112d6c",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-22"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-22T19:28:51+00:00",
+   "checked": "2026-12-23T00:34:56+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-22T19:29:09+00:00",
+   "checked": "2026-12-23T00:35:09+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-22T19:29:22+00:00",
+   "checked": "2026-12-23T00:35:22+00:00",
    "new": 0,
    "seen": 1
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-22T19:29:35+00:00",
+   "checked": "2026-12-23T00:35:32+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-22T19:29:54+00:00",
-   "new": 1,
+   "checked": "2026-12-23T00:35:43+00:00",
+   "new": 0,
    "seen": 1
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-22T19:30:10+00:00",
+   "checked": "2026-12-23T00:35:55+00:00",
    "new": 0,
    "seen": 10
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-22T19:30:26+00:00",
+   "checked": "2026-12-23T00:36:08+00:00",
    "new": 0,
    "seen": 1
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-22T19:30:37+00:00",
-   "new": 1,
+   "checked": "2026-12-23T00:36:22+00:00",
+   "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-22T19:30:54+00:00",
+   "checked": "2026-12-23T00:36:38+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-22T19:31:06+00:00",
+   "checked": "2026-12-23T00:36:49+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-22T19:31:23+00:00",
+   "checked": "2026-12-23T00:37:18+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-22T19:31:42+00:00",
+   "checked": "2026-12-23T00:37:28+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-22T19:32:03+00:00",
+   "checked": "2026-12-23T00:37:37+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-22T19:32:19+00:00",
+   "checked": "2026-12-23T00:37:52+00:00",
    "new": 0,
    "seen": 29
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-22T19:32:40+00:00",
+   "checked": "2026-12-23T00:38:11+00:00",
    "new": 0,
    "seen": 92
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-22T19:32:51+00:00",
+   "checked": "2026-12-23T00:38:22+00:00",
    "new": 0,
    "seen": 0
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-22T19:33:02+00:00",
+   "checked": "2026-12-23T00:38:38+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-22T19:33:28+00:00",
-   "new": 1,
+   "checked": "2026-12-23T00:38:50+00:00",
+   "new": 0,
    "seen": 5
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-22T19:33:45+00:00",
+   "checked": "2026-12-23T00:39:14+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-22T19:33:47+00:00",
+   "checked": "2026-12-23T00:39:16+00:00",
    "new": 0,
    "seen": 20
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-22T19:33:47+00:00",
-   "new": 2,
+   "checked": "2026-12-23T00:39:16+00:00",
+   "new": 0,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-22T19:34:05+00:00",
+   "checked": "2026-12-23T00:39:26+00:00",
    "new": 0,
    "seen": 8
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-22T19:34:07+00:00",
+   "checked": "2026-12-23T00:39:27+00:00",
    "new": 0,
    "seen": 4
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-22T19:34:07+00:00",
-   "new": 0,
+   "checked": "2026-12-23T00:39:27+00:00",
+   "new": 2,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-22T19:34:08+00:00",
+   "checked": "2026-12-23T00:39:28+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-22T19:34:08+00:00",
+   "checked": "2026-12-23T00:39:28+00:00",
    "new": 0,
    "seen": 13
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-22T19:34:09+00:00",
+   "checked": "2026-12-23T00:39:29+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-22T19:34:25+00:00",
-   "new": 10,
+   "checked": "2026-12-23T00:39:47+00:00",
+   "new": 0,
    "seen": 44
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-22T19:34:26+00:00",
-   "new": 6,
+   "checked": "2026-12-23T00:39:48+00:00",
+   "new": 1,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-22T19:34:35+00:00",
+   "checked": "2026-12-23T00:40:00+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-22T19:35:00+00:00",
+   "checked": "2026-12-23T00:40:15+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-22T19:35:15+00:00",
+   "checked": "2026-12-23T00:40:23+00:00",
    "new": 0,
    "seen": 0
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-22T19:35:32+00:00",
+   "checked": "2026-12-23T00:40:39+00:00",
    "new": 0,
    "seen": 3
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-22T19:35:48+00:00",
-   "new": 1,
+   "checked": "2026-12-23T00:40:49+00:00",
+   "new": 0,
    "seen": 1
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-22T19:35:49+00:00",
+   "checked": "2026-12-23T00:40:51+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-22T19:35:49+00:00"
+ "updated": "2026-12-23T00:40:51+00:00"
 }
