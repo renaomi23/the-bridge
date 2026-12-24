@@ -36333,7 +36333,7 @@
     "Federico Rodari",
     "Edoardo Tolva"
    ],
-   "abstract": "",
+   "abstract": "We study how the interplay between oligopoly in the transportation industry and oligopsony power retained by non-atomistic importers affects the transmission of trade policy. Using Chilean customs data, we document strong concentration among carriers and importers and show that freight prices are determined through bilateral bargaining under two-sided market power. We estimate a trade model that endogenizes transportation costs by embedding oligopoly and oligopsony in the transport sector, along with bilateral bargaining. We find sizable carrier markups, partially offset by importer bargaining power. Embedding this mechanism into a general equilibrium trade model, we find that the endogenous response of transportation costs reduces the welfare cost of a 10% tariff by 50% compared to the standard case of iceberg trade costs. This effect is primarily driven by decreasing returns to scale in carriers’ supply. Bargaining, in turn, plays a central role in shaping price levels and market allocations in the transportation sector.",
    "url": "https://doi.org/10.1016/j.jinteco.2026.104365",
    "published": "2026-12-01",
    "id": "ca3b9924fdb6",
@@ -38113,219 +38113,359 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2026-12-23"
+  },
+  "3eeaf0731c4f": {
+   "doi": "",
+   "title": "An Evaluation of Urban Targeting for Social Safety Nets : Innovations and Practice in Togo",
+   "authors": [],
+   "abstract": "This paper evaluates the multi-stage targeting process implemented under the Social Safety Nets and Basic Services project in Greater Lomé, Togo. The process combined spatial prioritization using a composite deprivation index (the Project Targeting Index), household self-registration, socioeconomic data collection via a Survey of Wellbeing via Instant and Frequent Tracking-Proxy Means Test questionnaire, and community validation. Using a representative follow-up consumption survey as ground truth, the paper assesses performance at each stage. The end-to-end process selected 4.9 percent of Lomé households at a cost of 6.7 percent of the benefits delivered. The Project Targeting Index effectively concentrated resources in the most deprived neighborhoods. Self-registration filtered out wealthier households, although some poor households were excluded. In-person data collection outperformed phone-based collection on response rates and unit costs. The Survey of Wellbeing via Instant and Frequent Tracking-Proxy Means Test outperformed a traditional Proxy Means Test in accuracy and exhibited slower performance decay over time. Community validation had a minimal effect on the final beneficiary list in this urban context. The findings contribute to the literature on multi-stage targeting and offer operational lessons for dynamic social registries in data-scarce urban settings, including on the use of more rapid and cost-effective data collection methods like Unstructured Supplementary Service Data codes and phone-based interviews.",
+   "url": "http://documents.worldbank.org/curated/en/099842012232636755",
+   "published": "2026-12-23",
+   "id": "3eeaf0731c4f",
+   "source": "wbprwp",
+   "group": "wp",
+   "first_seen": "2026-12-24"
+  },
+  "9e1a9c567329": {
+   "doi": "10.1038/s41467-026-80922-w",
+   "title": "Prioritizing healthcare workers for Lassa fever vaccination in Nigeria",
+   "authors": [
+    "David R. M. Smith",
+    "T. Déirdre Hollingsworth",
+    "Katherine M. Holohan",
+    "Oladele Oluwafemi Ayodeji",
+    "Koen B. Pouwels",
+    "Sylvanus A. Okogbenin"
+   ],
+   "abstract": "Nature Communications, Published online: 24 December 2026; doi:10.1038/s41467-026-80922-w This work estimates the burden of Lassa fever in Nigerian healthcare workers. Per-dose benefits of a hypothetical vaccine are predicted to be three times greater when targeting healthcare workers relative to other population groups in the community.",
+   "url": "https://www.nature.com/articles/s41467-026-80922-w",
+   "published": "2026-12-24",
+   "id": "9e1a9c567329",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "a50dc3833752": {
+   "doi": "10.1038/s41467-026-80927-5",
+   "title": "Cross-sectional study of highly pathogenic avian influenza H5 virus exposure among goats and sheep in Pakistan",
+   "authors": [
+    "Foong Ying Wong",
+    "Tahir Yaqub",
+    "Rong Zhang",
+    "Peter Cronin",
+    "Nadia Mukhtar",
+    "Jiayi Li",
+    "Mollie Black",
+    "Hamda Pervaiz",
+    "Hafiz Usama Hussain Yawar",
+    "Mubashir Iqbal",
+    "Hassaan bin Aslam",
+    "Muhammad Waqar Aziz"
+   ],
+   "abstract": "Nature Communications, Published online: 24 December 2026; doi:10.1038/s41467-026-80927-5 Authors show serological evidence of exposure in goats and sheep to highly pathogenic avian influenza H5N1 in Pakistan. This highlights that small ruminants are overlooked hosts and broader influenza surveillance is needed for pandemic preparedness.",
+   "url": "https://www.nature.com/articles/s41467-026-80927-5",
+   "published": "2026-12-24",
+   "id": "a50dc3833752",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "ec533181d67a": {
+   "doi": "10.1038/s41467-026-80857-2",
+   "title": "Feeding-mode-defined microbial communities modulate prebiotic responses and alter colonic motility in early life",
+   "authors": [
+    "Markus Schwalbe",
+    "Arjen Nauta",
+    "Ellen Looijesteijn",
+    "Fátima C. Pereira",
+    "Sahar El Aidy"
+   ],
+   "abstract": "Nature Communications, Published online: 24 December 2026; doi:10.1038/s41467-026-80857-2 Here, using donor-derived infant faecal fermentations, the authors show that prebiotics modulate microbial communities differently depending on whether infants are breastfed or formula-fed, and in an experimental gut model, identify substances produced by gut bacteria that influence intestinal movement.",
+   "url": "https://www.nature.com/articles/s41467-026-80857-2",
+   "published": "2026-12-24",
+   "id": "ec533181d67a",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "1973a46327ca": {
+   "doi": "10.1038/s41467-026-80704-4",
+   "title": "Activation-free gas sensing via physisorption-engineered van der Waals nanoarchitectures",
+   "authors": [
+    "Hwanseok Chang",
+    "Sunwoo Lee",
+    "Youngkwon Kim",
+    "Yea-Lee Lee",
+    "Yun-Gyu Lee",
+    "Jae Hun Hwang",
+    "Gyu-Li Kim",
+    "Gye Hyeon Lee",
+    "Dong Gyun Hong",
+    "Seung Yol Jeong",
+    "Yongseong Kim",
+    "Hak-Young Ahn"
+   ],
+   "abstract": "Nature Communications, Published online: 24 December 2026; doi:10.1038/s41467-026-80704-4 The authors demonstrate activation-free room temperature NO2 sensing using a 3D van der Waals nanoarchitecture that increases accessible surface area and strengthens physisorption-driven gas response.",
+   "url": "https://www.nature.com/articles/s41467-026-80704-4",
+   "published": "2026-12-24",
+   "id": "1973a46327ca",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "e8fad524a4ad": {
+   "doi": "10.1038/s41467-026-80809-w",
+   "title": "Cell-autonomous immunity targets mitochondria in moyamoya disease",
+   "authors": [
+    "Minami Orii",
+    "Shiori Ainuki",
+    "Daisuke Oikawa",
+    "Ei-ichiro Saita",
+    "Akinori Endo",
+    "Yuna Kumoyama",
+    "Akiko Kuma",
+    "Ryu Endo",
+    "Hiroki Kinefuchi",
+    "Sumie Eto",
+    "Takuro Miyazaki",
+    "Gaku Inoue"
+   ],
+   "abstract": "Nature Communications, Published online: 24 December 2026; doi:10.1038/s41467-026-80809-w The authors propose that the long-sought cause of cerebrovascular moyamoya disease lies in the misdirection of a cellular defense mechanism from invading pathogens towards intact mitochondria.",
+   "url": "https://www.nature.com/articles/s41467-026-80809-w",
+   "published": "2026-12-24",
+   "id": "e8fad524a4ad",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "e3b941d6a81e": {
+   "doi": "10.1287/trsc.2025.0581",
+   "title": "A Fair OR–ML Framework for Resource Substitution in Large-Scale Networks",
+   "authors": [
+    "Ved Mohan",
+    "El Mehdi Er Raqabi",
+    "Pascal Van Hentenryck"
+   ],
+   "abstract": "Ensuring that the right resource is available at the right location and time remains a major challenge for organizations operating large-scale logistics networks. The challenge comes from uneven demand patterns and the resulting asymmetric flow of resources across the arcs, which create persistent imbalances at the network nodes. Resource substitution among multiple, potentially composite and interchangeable, resource types is a cost-effective way to mitigate these imbalances. This leads to the resource substitution problem, a complex optimization problem both in theory and practice, which aims at determining the minimum number of resource substitutions from an initial assignment to minimize the overall network imbalance. In decentralized settings, where distributed schedulers pursue local objectives, achieving globally coordinated solutions becomes increasingly challenging. When substitution entails costs, effective prescriptions must also incorporate fairness and account for the individual preferences of schedulers. This paper presents a generic framework that combines operations research (OR) and machine learning (ML) to enable fair resource substitution in large networks. The OR component models and solves the resource substitution problem under a fairness lens. The ML component leverages historical data to learn historical substitution patterns and operational preferences, guide intelligent exploration of the decision space, and enhance computational efficiency by dynamically selecting the top-κ resources for each arc in the network. The framework produces a portfolio of high-quality solutions that provide decision-makers with satisfactory trade-offs. The proposed framework is applied to the network of one of the world’s largest package delivery companies, which serves as the primary motivation for this research. Computational results demonstrate substantial improvements over state-of-the-art methods, including an 80% reduction in model size and a 90% decrease in execution time while preserving solution quality. Computational experiments further demonstrate that the framework can be repeatedly deployed in a rolling-horizon setting, maintaining high-quality, fair recommendations over successive planning periods.",
+   "url": "https://doi.org/10.1287/trsc.2025.0581",
+   "published": "2026-12-24",
+   "id": "e3b941d6a81e",
+   "source": "trsc",
+   "group": "math",
+   "first_seen": "2026-12-24"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-24T00:31:43+00:00",
+   "checked": "2026-12-24T11:44:09+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-24T00:31:58+00:00",
+   "checked": "2026-12-24T11:44:30+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-24T00:32:16+00:00",
+   "checked": "2026-12-24T11:44:47+00:00",
    "new": 0,
    "seen": 1
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-24T00:32:36+00:00",
-   "new": 2,
+   "checked": "2026-12-24T11:45:12+00:00",
+   "new": 0,
    "seen": 2
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-24T00:32:52+00:00",
+   "checked": "2026-12-24T11:45:49+00:00",
    "new": 0,
    "seen": 2
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-24T00:33:03+00:00",
+   "checked": "2026-12-24T11:46:06+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-24T00:33:22+00:00",
+   "checked": "2026-12-24T11:46:57+00:00",
    "new": 0,
    "seen": 2
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-24T00:33:29+00:00",
+   "checked": "2026-12-24T11:47:24+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-24T00:33:50+00:00",
+   "checked": "2026-12-24T11:47:49+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-24T00:34:01+00:00",
-   "new": 13,
+   "checked": "2026-12-24T11:48:37+00:00",
+   "new": 0,
    "seen": 13
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-24T00:34:23+00:00",
+   "checked": "2026-12-24T11:48:58+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-24T00:34:37+00:00",
+   "checked": "2026-12-24T11:49:25+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-24T00:34:59+00:00",
+   "checked": "2026-12-24T11:49:48+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-24T00:35:22+00:00",
+   "checked": "2026-12-24T11:50:16+00:00",
    "new": 0,
    "seen": 30
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-24T00:35:38+00:00",
+   "checked": "2026-12-24T11:50:47+00:00",
    "new": 0,
-   "seen": 95
+   "seen": 93
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-24T00:36:03+00:00",
+   "checked": "2026-12-24T11:51:13+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-24T00:36:11+00:00",
+   "checked": "2026-12-24T11:51:32+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-24T00:36:26+00:00",
+   "checked": "2026-12-24T11:51:45+00:00",
    "new": 0,
    "seen": 6
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-24T00:36:38+00:00",
+   "checked": "2026-12-24T11:52:03+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-24T00:36:40+00:00",
+   "checked": "2026-12-24T11:52:05+00:00",
    "new": 0,
    "seen": 20
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-24T00:36:41+00:00",
-   "new": 1,
+   "checked": "2026-12-24T11:52:06+00:00",
+   "new": 0,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-24T00:36:58+00:00",
+   "checked": "2026-12-24T11:52:31+00:00",
    "new": 0,
    "seen": 2
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-24T00:37:01+00:00",
-   "new": 0,
-   "seen": 1
+   "checked": "2026-12-24T11:52:32+00:00",
+   "new": 1,
+   "seen": 2
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-24T00:37:02+00:00",
-   "new": 2,
+   "checked": "2026-12-24T11:52:33+00:00",
+   "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-24T00:37:03+00:00",
+   "checked": "2026-12-24T11:52:33+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-24T00:37:03+00:00",
+   "checked": "2026-12-24T11:52:34+00:00",
    "new": 0,
    "seen": 21
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-24T00:37:03+00:00",
+   "checked": "2026-12-24T11:52:34+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-24T00:37:16+00:00",
+   "checked": "2026-12-24T11:52:56+00:00",
    "new": 0,
    "seen": 41
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-24T00:37:17+00:00",
-   "new": 4,
+   "checked": "2026-12-24T11:52:57+00:00",
+   "new": 5,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-24T00:37:33+00:00",
+   "checked": "2026-12-24T11:53:12+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-24T00:37:46+00:00",
+   "checked": "2026-12-24T11:53:35+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-24T00:37:56+00:00",
+   "checked": "2026-12-24T11:53:54+00:00",
    "new": 0,
    "seen": 0
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-24T00:38:22+00:00",
+   "checked": "2026-12-24T11:54:11+00:00",
    "new": 0,
    "seen": 4
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-24T00:38:36+00:00",
-   "new": 0,
-   "seen": 1
+   "checked": "2026-12-24T11:54:32+00:00",
+   "new": 1,
+   "seen": 2
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-24T00:38:38+00:00",
+   "checked": "2026-12-24T11:54:33+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-24T00:38:38+00:00"
+ "updated": "2026-12-24T11:54:33+00:00"
 }

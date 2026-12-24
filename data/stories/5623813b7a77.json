@@ -1,0 +1,25 @@
+{
+ "id": "5623813b7a77",
+ "role": "flagship",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1257/app.20230048",
+  "title": "Development Effects of Electrification: Evidence from the Topographic Placement of Hydropower Plants in Brazil: Comment",
+  "authors": [
+   "Jörg Ankel-Peters",
+   "Gunther Bensch",
+   "Colin Vance"
+  ],
+  "abstract": "Lipscomb, Mobarak, and Barham (2013) document large positive effects of electrification in Brazil due to broad-based improvements in labor productivity. They instrument electrification by simulating a hypothetical power grid rollout driven solely by geographic factors. Their estimates are not robust to repeated runs of the simulation, which in most cases lead to weak instruments. Furthermore, removing coding errors turns the main outcomes and most originally identified mechanisms statistically insignificant in most of the repeated runs, even when using a specification proposed in a corrigendum published by the original authors. (JEL H54, L94, O11, O13, Q41, Q43)",
+  "url": "https://doi.org/10.1257/app.20230048",
+  "published": "2027-01-01",
+  "id": "5623813b7a77",
+  "source": "aej-app",
+  "group": "econ",
+  "first_seen": "2026-12-23"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-24",
+ "written_at": "2026-12-24T11:54:34+00:00"
+}
