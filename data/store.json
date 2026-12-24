@@ -37742,219 +37742,590 @@
    "source": "quanta",
    "group": "comm",
    "first_seen": "2026-12-23"
+  },
+  "bc24417977f9": {
+   "doi": "10.1093/qje/qjag065",
+   "title": "How Tariffs Affect Trade Deficits",
+   "authors": [
+    "Iván Werning",
+    "Arnaud Costinot"
+   ],
+   "abstract": "We study the positive (not normative) effect of a permanent import tariff on trade deficits. We consider a two-period trade model with general preferences and technology. We first develop an aggregation result showing one can work with induced preferences over aggregate imports and exports. Our main results provide conditions under which tariffs are neutral as well as conditions under which they reduce deficits. A central theme is that the slope of the static Engel path for aggregate imports and exports is a key determinant of this dynamic question.",
+   "url": "https://doi.org/10.1093/qje/qjag065",
+   "published": "2026-12-23",
+   "id": "bc24417977f9",
+   "source": "qje",
+   "group": "econ",
+   "first_seen": "2026-12-23"
+  },
+  "43decf3ad3f4": {
+   "doi": "10.1093/qje/qjag066",
+   "title": "Why Are We Conscious? A Social Scientific Explanation",
+   "authors": [
+    "Chris Bidner",
+    "Patrick Francois"
+   ],
+   "abstract": "Despite much scholarly attention, we still have no satisfactory account of the function of consciousness, let alone an account of the specific conditions under which it will emerge via natural selection. Our theory provides such an account by turning away from the study of the neuroanatomy of individuals and toward the study of equilibrium incentives governing the interaction of individuals. We formalize the notion of consciousness and show how it can emerge under specific conditions, despite having no effect on production, because of its social role in the process of securing desirable partners. The theory has novel empirical predictions that we examine, implications for animal consciousness, and implications for the emergence of conscious AIs.",
+   "url": "https://doi.org/10.1093/qje/qjag066",
+   "published": "2026-12-23",
+   "id": "43decf3ad3f4",
+   "source": "qje",
+   "group": "econ",
+   "first_seen": "2026-12-23"
+  },
+  "5623813b7a77": {
+   "doi": "10.1257/app.20230048",
+   "title": "Development Effects of Electrification: Evidence from the Topographic Placement of Hydropower Plants in Brazil: Comment",
+   "authors": [
+    "Jörg Ankel-Peters",
+    "Gunther Bensch",
+    "Colin Vance"
+   ],
+   "abstract": "Lipscomb, Mobarak, and Barham (2013) document large positive effects of electrification in Brazil due to broad-based improvements in labor productivity. They instrument electrification by simulating a hypothetical power grid rollout driven solely by geographic factors. Their estimates are not robust to repeated runs of the simulation, which in most cases lead to weak instruments. Furthermore, removing coding errors turns the main outcomes and most originally identified mechanisms statistically insignificant in most of the repeated runs, even when using a specification proposed in a corrigendum published by the original authors. (JEL H54, L94, O11, O13, Q41, Q43)",
+   "url": "https://doi.org/10.1257/app.20230048",
+   "published": "2027-01-01",
+   "id": "5623813b7a77",
+   "source": "aej-app",
+   "group": "econ",
+   "first_seen": "2026-12-23"
+  },
+  "e91913e97c8f": {
+   "doi": "10.1257/app.20230126",
+   "title": "Who Knows? Information Access and Endogenous Network Formation",
+   "authors": [
+    "Laura Derksen",
+    "Pedro C. L. Souza"
+   ],
+   "abstract": "Networks play a key role in information diffusion, yet the impact of information on network formation is not well understood. We conducted a randomized experiment in Malawian boarding secondary schools, providing one-fifth of students with exclusive access to an online information source. Using a complete panel of detailed network data, we show that changes in information access affect network structure, as students form and maintain strategic links. At the endline, treated students are more well-connected than control students. We calibrate and simulate a model of strategic network formation to demonstrate implications for network-based targeting, information diffusion, academic welfare, and inequality. (JEL D63, D83, D85, I21, I24, O15, Z13)",
+   "url": "https://doi.org/10.1257/app.20230126",
+   "published": "2027-01-01",
+   "id": "e91913e97c8f",
+   "source": "aej-app",
+   "group": "econ",
+   "first_seen": "2026-12-23"
+  },
+  "a856d5061182": {
+   "doi": "10.1257/app.20240026",
+   "title": "The Geography of Child Penalties and Gender Norms: A Pseudo-Event Study Approach",
+   "authors": [
+    "Henrik Kleven"
+   ],
+   "abstract": "This paper develops a pseudo-event study approach for estimating child penalties using cross-sectional data. The approach produces estimates that align closely with those obtained from true event studies using panel data and is statistically more precise. This allows for providing more granular evidence and for studying mechanisms. The paper presents a detailed investigation of the variation in child penalties across time, geography, and demographic/cultural groups in the United States. There is large variation in these dimensions. Using a variety of approaches—including epidemiological studies of movers and immigrants—the paper finds that gender norms have sizable effects on child penalties. (JEL D63, J13, J15, J16, J71, Z13)",
+   "url": "https://doi.org/10.1257/app.20240026",
+   "published": "2027-01-01",
+   "id": "a856d5061182",
+   "source": "aej-app",
+   "group": "econ",
+   "first_seen": "2026-12-23"
+  },
+  "db4b41a94af9": {
+   "doi": "10.1257/app.20240041",
+   "title": "Time Is Not Money: An Experiment with Community Contribution Requirements in Cash and Labor",
+   "authors": [
+    "Serena Cocciolo",
+    "Selene Ghisolfi",
+    "Md. Ahasan Habib",
+    "Anna Tompsett"
+   ],
+   "abstract": "Community contribution requirements are a ubiquitous but understudied feature of projects to provide local public goods in developing countries. A randomized experiment in rural Bangladesh shows that cash contribution requirements strongly reduce the take-up and impact of safe drinking water infrastructure projects, compared to a contribution waiver. Labor contribution requirements do not, despite having similar value when priced at the market wage, because most households value their time below the market wage and labor contributions appear less costly to coordinate. Neither contribution requirement increases cost-effectiveness once we account for coordination and monitoring costs, undermining a central rationale for their imposition. (JEL H41, H76, L31, L95, O12, O18)",
+   "url": "https://doi.org/10.1257/app.20240041",
+   "published": "2027-01-01",
+   "id": "db4b41a94af9",
+   "source": "aej-app",
+   "group": "econ",
+   "first_seen": "2026-12-23"
+  },
+  "ab9d4cc3e1b0": {
+   "doi": "10.1257/app.20240092",
+   "title": "Luck of the Draw: The Causal Effect of Physicians on Birth Outcomes",
+   "authors": [
+    "Christian Posso",
+    "Jorge Tamayo",
+    "Arlen Guarin",
+    "Estefanía Saravia"
+   ],
+   "abstract": "This paper studies whether more-skilled physicians improve birth outcomes. We exploit a natural experiment in Colombia where newly graduated physicians were randomly assigned to Local Health Centers (LHCs), to estimate the causal effect of being treated by a more-skilled physician — measured using medical graduation exam scores—on newborn health. We find that mothers treated at LHCs assigned physicians with exam scores one standard deviation higher were 9.14 percent less likely to give birth to an unhealthy newborn. Suggestive evidence indicates that more-skilled physicians achieve these results by better targeting prenatal care toward high-risk mothers without reducing care for others. (JEL I11, I12, J13, J16, J24, J44, O15)",
+   "url": "https://doi.org/10.1257/app.20240092",
+   "published": "2027-01-01",
+   "id": "ab9d4cc3e1b0",
+   "source": "aej-app",
+   "group": "econ",
+   "first_seen": "2026-12-23"
+  },
+  "338dce257664": {
+   "doi": "10.1257/app.20240450",
+   "title": "Quantifying the Role of Firms in Intergenerational Mobility",
+   "authors": [
+    "Caue Dobbin",
+    "Tom Zohar"
+   ],
+   "abstract": "We quantify the role of firms in intergenerational mobility using administrative data from Israel. We decompose the IGE into an individual IGE and a firm IGE using an AKM framework. The firm IGE — reflecting the sorting of children from higher-income families into better-paying firms — accounts for 23 percent of the IGE. We then explore underlying mechanisms. While skill transmission explains part of the firm IGE, roughly half cannot be accounted for by skill differences. Moreover, sector-level sorting explains a large share of the firm IGE, indicating that structural barriers across sectors — rather than firm-level discrimination — are a key driver of intergenerational sorting. (JEL D22, G51, J24, J31, J62, Z13)",
+   "url": "https://doi.org/10.1257/app.20240450",
+   "published": "2027-01-01",
+   "id": "338dce257664",
+   "source": "aej-app",
+   "group": "econ",
+   "first_seen": "2026-12-23"
+  },
+  "4f4abaf9fbb9": {
+   "doi": "10.1257/app.20240737",
+   "title": "Landing on Water: Air Interdiction, Drug-Trafficking Displacement, and Violence in the Brazilian Amazon",
+   "authors": [
+    "Leila Pereira",
+    "Rafael Pucci",
+    "Rodrigo R. Soares"
+   ],
+   "abstract": "We study a force-down/shoot-down intervention in Brazil that led cocaine traffickers to shift from air to river routes. Using data on cocaine production, homicides, and the network of rivers in the Amazon, we provide evidence that violence increased in municipalities along river routes originating from Andean producing countries after the policy. We also show that, during the same period, violence in these municipalities became more responsive to cocaine production in origin countries. We document an instance of crime displacement over the three-dimensional space, involving sophisticated adaptations from criminals regarding transportation technologies, with dramatic side effects for local populations. (JEL K42, O17, O18)",
+   "url": "https://doi.org/10.1257/app.20240737",
+   "published": "2027-01-01",
+   "id": "4f4abaf9fbb9",
+   "source": "aej-app",
+   "group": "econ",
+   "first_seen": "2026-12-23"
+  },
+  "117fc34e47c6": {
+   "doi": "10.1257/app.20240791",
+   "title": "Development Effects of Electrification: Evidence from the Topographic Placement of Hydropower Plants in Brazil: Reply",
+   "authors": [
+    "Molly Lipscomb",
+    "Ahmed Mushfiq Mobarak",
+    "Tania Barham",
+    "Dimitri Szerman"
+   ],
+   "abstract": "We update the results of Lipscomb, Mobarak, and Barham (2013) to improve the stability of the instrument, to reconcile differences in definitions of the Amazon used in controls, and to update the standard errors based on the Lee, McCrary, Moreira, and Porter (2022) procedure. We show that the instrument remains strong in the revised specification. The impact of electricity access is positive and important in magnitude though smaller and less precisely estimated than originally estimated in Lipscomb, Mobarak, and Barham (2013). (JEL H54, L94, O11, O13, Q41, Q43).",
+   "url": "https://doi.org/10.1257/app.20240791",
+   "published": "2027-01-01",
+   "id": "117fc34e47c6",
+   "source": "aej-app",
+   "group": "econ",
+   "first_seen": "2026-12-23"
+  },
+  "243c0e943254": {
+   "doi": "10.1257/app.20240822",
+   "title": "Forward-Looking Labor Supply Responses to Changes in Pension Wealth: Evidence from Germany",
+   "authors": [
+    "Elisabeth Artmann",
+    "Nicola Fuchs-Schündeln",
+    "Giulia Giupponi"
+   ],
+   "abstract": "We provide new evidence of forward-looking labor supply responses to changes in pension wealth. We exploit a 2014 German reform that increased pension wealth for mothers by an average of 4.4 percent per child born before January 1, 1992. Using administrative data on the universe of working histories, we implement a difference-in-differences design comparing women who had their first child before versus after January 1, 1992. We document significant reductions in labor earnings, driven by intensive margin responses. Our estimates imply that, on average, an extra euro of pension wealth reduces unconditional labor earnings by 54 cents. (JEL G51, H55, J22, J26, J32)",
+   "url": "https://doi.org/10.1257/app.20240822",
+   "published": "2027-01-01",
+   "id": "243c0e943254",
+   "source": "aej-app",
+   "group": "econ",
+   "first_seen": "2026-12-23"
+  },
+  "2c97927ee41e": {
+   "doi": "10.1257/app.20250044",
+   "title": "There Goes the Neighborhood? The Local Impacts of State Policies That Override Municipal Zoning",
+   "authors": [
+    "Hector Blanco",
+    "Noémie Sportiche"
+   ],
+   "abstract": "Zoning regulations drive rising regional housing costs and residential segregation in the United States. In response, governments are passing laws to override local regulations that limit housing density, despite entrenched opposition from incumbent residents. We study how residents living near housing permitted under one such law, Massachusetts’s Chapter 40B, are affected by and respond to this new, denser housing. Exploiting hyperlocal variation in proximity to 40B developments, we find that the average development does not affect these residents’ property values (95 percent CI: [−0.4%, 2.4%]). For larger developments that do decrease values, out-migration and political responses are small or nonexistent. (JEL R23, R31, R38, R52)",
+   "url": "https://doi.org/10.1257/app.20250044",
+   "published": "2027-01-01",
+   "id": "2c97927ee41e",
+   "source": "aej-app",
+   "group": "econ",
+   "first_seen": "2026-12-23"
+  },
+  "b5a80e61f6a5": {
+   "doi": "10.1257/app.20250070",
+   "title": "Scars of War: The Legacy of WWI Deaths on Civic Capital and Combat Motivation",
+   "authors": [
+    "Felipe Carozzi",
+    "Edward Pinchbeck",
+    "Luca Repetto"
+   ],
+   "abstract": "We study how the legacy of WWI deaths affected British communities and the next generation of soldiers. Our IV estimates show that servicemen from localities that suffered heavier losses in WWI were considerably more likely to die or win gallantry medals in WW II. To contextualize these findings, we show that the mortality shock increased communities’ interwar civic capital, as demonstrated by the creation of war memorials, veterans’ associations, and charities, and by increases in prosocial participation. Our results highlight the importance of past conflicts in fostering prosocial behaviors that in turn can shape the motivation of soldiers in future wars. (JEL D74, D91, I12, N34, N44, Z13)",
+   "url": "https://doi.org/10.1257/app.20250070",
+   "published": "2027-01-01",
+   "id": "b5a80e61f6a5",
+   "source": "aej-app",
+   "group": "econ",
+   "first_seen": "2026-12-23"
+  },
+  "2c4eaee69b40": {
+   "doi": "10.1257/app.20250146",
+   "title": "Willingness to Pay for Workplace Amenities",
+   "authors": [
+    "Massimo Anelli",
+    "Felix Koenig"
+   ],
+   "abstract": "We develop a revealed preference approach to measure the value of workplace amenities by analyzing how variation in nonwage job attributes affects excess mass in the earnings distribution at budget discontinuities. The approach formalizes the idea that workers respond less to monetary incentives when amenities constitute a larger share of total compensation. Applying this method to workplace safety during COVID-19 waves, we find that workers are willing to sacrifice 9 percent of their earnings to reduce weekly fatality risks by 1 in 100,000. The findings suggest that conventional hedonic regressions substantially underestimate the value of workplace safety. (JEL I12, J17, J28, J31, J32, J65, J81)",
+   "url": "https://doi.org/10.1257/app.20250146",
+   "published": "2027-01-01",
+   "id": "2c4eaee69b40",
+   "source": "aej-app",
+   "group": "econ",
+   "first_seen": "2026-12-23"
+  },
+  "c59798551a8d": {
+   "doi": "10.1257/app.20250397",
+   "title": "Class Disparities and Discrimination in Traffic Stops and Searches",
+   "authors": [
+    "Benjamin Feigenberg",
+    "Conrad Miller"
+   ],
+   "abstract": "We examine class disparities in Texas Highway Patrol traffic stops and searches. Low-income motorists are searched more often, found with contraband less often when searched, and stopped more often for infractions associated with pretext stops. We measure class discrimination in searches per potential stop, using motorists stopped in multiple vehicles conveying different class signals. In low-status vehicles, the same motorists are searched more often, and evidence suggests they are also stopped more often. Contraband yield from marginal searches induced by low-status vehicles is higher for high-income motorists. Lower hassle costs of arresting low-income motorists may help explain trooper behavior. (JEL D31, D91, K42)",
+   "url": "https://doi.org/10.1257/app.20250397",
+   "published": "2027-01-01",
+   "id": "c59798551a8d",
+   "source": "aej-app",
+   "group": "econ",
+   "first_seen": "2026-12-23"
+  },
+  "535f33e69346": {
+   "doi": "",
+   "title": "DP22350 Overlapping Geopolitical Shocks: Monetary Policy in the Fog of War",
+   "authors": [
+    "Simone Ferretti",
+    "Vivien Lewis",
+    "Yves Schüler"
+   ],
+   "abstract": "Geopolitical shocks are disinflationary when they act as demand shocks and inflationary when they act as supply shocks. Using a large language model, we construct news-based demand and supply geopolitical risk (GPR) indices for the euro area. We show that geopolitical events often generate overlapping demand- and supply-side pressures with offsetting effects on inflation, so even large GPR shocks may generate only moderate interest rate responses. We also find an asymmetry: supply shocks are consistently followed by rising demand-side pressures, but not vice versa. Overall, this complicates the assessment of the inflation outlook and, consequently, the conduct of monetary policy.",
+   "url": "https://cepr.org/publications/dp22350",
+   "published": "2026-12-23",
+   "id": "535f33e69346",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-23"
+  },
+  "3b53e3694158": {
+   "doi": "",
+   "title": "How central bank communication can affect bond yields amid geopolitical uncertainty",
+   "authors": [
+    "Jagjit S Chadha",
+    "Corrado Macchiarelli",
+    "Satyam Goel",
+    "Arno Hantzsche",
+    "Sathya Mellina"
+   ],
+   "abstract": "Geopolitical shocks can spread to financial markets by making the outlook for the economy and monetary policy uncertain, and by raising the compensation investors require for bearing risk. In an environment of geopolitical uncertainty, the question of central bank communication has yet again come to the fore. Drawing on evidence from the Brexit episode, this column argues that central banks can influence how geopolitical uncertainty transmits through financial markets to the macroeconomy.",
+   "url": "https://cepr.org/voxeu/columns/how-central-bank-communication-can-affect-bond-yields-amid-geopolitical-uncertainty",
+   "published": "2026-12-24",
+   "id": "3b53e3694158",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-23"
+  },
+  "19c4c3d68321": {
+   "doi": "",
+   "title": "Lower minimum capital requirements can encourage business creation",
+   "authors": [
+    "Theresa Burget",
+    "Ozan Öcal",
+    "Sébastien Turban"
+   ],
+   "abstract": "Firm entry has declined across many OECD economies. This column uses a new dataset covering 43 OECD and EU countries from 1991 to 2025 to examine whether reforms to one barrier to entry, the minimum capital founders must contribute at incorporation, helped soften that decline. Four years after countries abolished the requirement or reduced it to a token amount, new company registrations were around 18% higher than they would have been without reform.",
+   "url": "https://cepr.org/voxeu/columns/lower-minimum-capital-requirements-can-encourage-business-creation",
+   "published": "2026-12-24",
+   "id": "19c4c3d68321",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-23"
+  },
+  "219b768f5c24": {
+   "doi": "10.1038/s41467-026-80804-1",
+   "title": "Mcm10 and RecQL4 activate the eukaryotic replicative helicase CMG in metazoa",
+   "authors": [
+    "Riki Terui",
+    "Larissa A. Sambel",
+    "Jinho Park",
+    "Elyse Hsin-Lien Hwang",
+    "Benjamin Rhys Duewell",
+    "Dan Song",
+    "Gheorghe Chistol"
+   ],
+   "abstract": "Nature Communications, Published online: 24 December 2026; doi:10.1038/s41467-026-80804-1 How the CMG helicase is activated during replication initiation is poorly understood. Here, the authors use single-molecule imaging and ensemble biochemistry to show that RecQL4 and Mcm10 have overlapping roles in CMG activation. Mcm10 masks initiation defects caused by pathologic RecQL4 mutations.",
+   "url": "https://www.nature.com/articles/s41467-026-80804-1",
+   "published": "2026-12-24",
+   "id": "219b768f5c24",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "733ac9b7fa4d": {
+   "doi": "10.1038/s41467-026-80595-5",
+   "title": "Hydrogen-spillover-mediated electrochemical reductive extraction of uranium from seawater at low voltage",
+   "authors": [
+    "Hongliang Guo",
+    "Hairui Cai",
+    "Kewei Gao",
+    "Fumin Li",
+    "Chao Liang",
+    "Yingwei Wu",
+    "Shengchun Yang"
+   ],
+   "abstract": "Nature Communications, Published online: 24 December 2026; doi:10.1038/s41467-026-80595-5 A system utilizing a hydrogen spillover-mediated strategy achieves 96.6% uranium extraction from 10 L of natural seawater within 24 h at a low cell voltage of 0.7 V, with an energy consumption of 336.36 kWh kg−1 U.",
+   "url": "https://www.nature.com/articles/s41467-026-80595-5",
+   "published": "2026-12-24",
+   "id": "733ac9b7fa4d",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "02d4c20bee57": {
+   "doi": "10.1038/s41467-026-80812-1",
+   "title": "Thresholds modulate the global-scale coupling between spring phenology and drought",
+   "authors": [
+    "Dong Tang",
+    "Shubin Xie",
+    "Jie Peng",
+    "Zifan Li",
+    "Abraham Allan Degen",
+    "Ying Sun",
+    "Jiali Luo",
+    "Jinlong Li",
+    "Yaning Kuang",
+    "Lixue Wei",
+    "Longwei Dong",
+    "Qingqing Hou"
+   ],
+   "abstract": "Nature Communications, Published online: 24 December 2026; doi:10.1038/s41467-026-80812-1 Drought effects on spring vegetation phenology remain unclear globally. This study suggests that drought-phenology coupling and its optimal drought timescale exhibit dual-threshold aridity patterns, are nonlinearly linked to productivity, and have strengthened globally.",
+   "url": "https://www.nature.com/articles/s41467-026-80812-1",
+   "published": "2026-12-24",
+   "id": "02d4c20bee57",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-23"
+  },
+  "1eaeed494301": {
+   "doi": "10.1038/s41467-026-80076-9",
+   "title": "Structural insights into molecular mechanisms underlying the functional activity of protease-activated receptor 4",
+   "authors": [
+    "Makoto Adachi",
+    "Dohyun Im",
+    "Satoshi Yasuda",
+    "Jun-ichi Kishikawa",
+    "Yukihiko Sugita",
+    "Takeshi Murata",
+    "Takayuki Kato",
+    "So Iwata",
+    "Hidetsugu Asada"
+   ],
+   "abstract": "Nature Communications, Published online: 24 December 2026; doi:10.1038/s41467-026-80076-9 PAR4 is a platelet receptor involved in blood clotting, but its activation mechanism remains unclear. Here, authors use cryo-EM and functional studies to reveal PAR4 activation and G protein-coupling and how they are modulated in a PAR4 A120T variant.",
+   "url": "https://www.nature.com/articles/s41467-026-80076-9",
+   "published": "2026-12-24",
+   "id": "1eaeed494301",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2026-12-23"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-23T19:10:36+00:00",
+   "checked": "2026-12-24T00:31:43+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-23T19:10:46+00:00",
+   "checked": "2026-12-24T00:31:58+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-23T19:11:00+00:00",
+   "checked": "2026-12-24T00:32:16+00:00",
    "new": 0,
    "seen": 1
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-23T19:11:09+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-24T00:32:36+00:00",
+   "new": 2,
+   "seen": 2
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-23T19:11:31+00:00",
-   "new": 1,
+   "checked": "2026-12-24T00:32:52+00:00",
+   "new": 0,
    "seen": 2
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-23T19:11:50+00:00",
+   "checked": "2026-12-24T00:33:03+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-23T19:12:16+00:00",
-   "new": 1,
+   "checked": "2026-12-24T00:33:22+00:00",
+   "new": 0,
    "seen": 2
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-23T19:12:31+00:00",
+   "checked": "2026-12-24T00:33:29+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-23T19:12:44+00:00",
+   "checked": "2026-12-24T00:33:50+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-23T19:13:00+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-24T00:34:01+00:00",
+   "new": 13,
+   "seen": 13
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-23T19:13:10+00:00",
+   "checked": "2026-12-24T00:34:23+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-23T19:13:29+00:00",
+   "checked": "2026-12-24T00:34:37+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-23T19:13:39+00:00",
+   "checked": "2026-12-24T00:34:59+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-23T19:14:01+00:00",
+   "checked": "2026-12-24T00:35:22+00:00",
    "new": 0,
    "seen": 30
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-23T19:14:18+00:00",
-   "new": 1,
+   "checked": "2026-12-24T00:35:38+00:00",
+   "new": 0,
    "seen": 95
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-23T19:14:33+00:00",
-   "new": 1,
+   "checked": "2026-12-24T00:36:03+00:00",
+   "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-23T19:14:46+00:00",
+   "checked": "2026-12-24T00:36:11+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-23T19:15:00+00:00",
+   "checked": "2026-12-24T00:36:26+00:00",
    "new": 0,
    "seen": 6
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-23T19:15:19+00:00",
+   "checked": "2026-12-24T00:36:38+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-23T19:15:21+00:00",
+   "checked": "2026-12-24T00:36:40+00:00",
    "new": 0,
    "seen": 20
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-23T19:15:21+00:00",
+   "checked": "2026-12-24T00:36:41+00:00",
    "new": 1,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-23T19:15:40+00:00",
+   "checked": "2026-12-24T00:36:58+00:00",
    "new": 0,
    "seen": 2
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-23T19:15:42+00:00",
+   "checked": "2026-12-24T00:37:01+00:00",
    "new": 0,
    "seen": 1
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-23T19:15:42+00:00",
-   "new": 0,
+   "checked": "2026-12-24T00:37:02+00:00",
+   "new": 2,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-23T19:15:42+00:00",
+   "checked": "2026-12-24T00:37:03+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-23T19:15:43+00:00",
-   "new": 15,
+   "checked": "2026-12-24T00:37:03+00:00",
+   "new": 0,
    "seen": 21
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-23T19:15:43+00:00",
+   "checked": "2026-12-24T00:37:03+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-23T19:16:04+00:00",
-   "new": 9,
+   "checked": "2026-12-24T00:37:16+00:00",
+   "new": 0,
    "seen": 41
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-23T19:16:07+00:00",
-   "new": 5,
+   "checked": "2026-12-24T00:37:17+00:00",
+   "new": 4,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-23T19:16:24+00:00",
+   "checked": "2026-12-24T00:37:33+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-23T19:16:42+00:00",
+   "checked": "2026-12-24T00:37:46+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-23T19:16:54+00:00",
+   "checked": "2026-12-24T00:37:56+00:00",
    "new": 0,
    "seen": 0
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-23T19:17:09+00:00",
-   "new": 1,
+   "checked": "2026-12-24T00:38:22+00:00",
+   "new": 0,
    "seen": 4
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-23T19:17:28+00:00",
+   "checked": "2026-12-24T00:38:36+00:00",
    "new": 0,
    "seen": 1
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-23T19:17:29+00:00",
-   "new": 1,
+   "checked": "2026-12-24T00:38:38+00:00",
+   "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-23T19:17:30+00:00"
+ "updated": "2026-12-24T00:38:38+00:00"
 }
