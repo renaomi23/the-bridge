@@ -38253,219 +38253,504 @@
    "source": "trsc",
    "group": "math",
    "first_seen": "2026-12-24"
+  },
+  "291cf2e04c52": {
+   "doi": "10.1073/pnas.2611568123",
+   "title": "Bacteriophage tailspike depolymerases function as exogenously derived opsonins",
+   "authors": [
+    "Lieselotte S. M. Kreuk",
+    "Maureen K. Thomason",
+    "Albina Kozlova",
+    "Quentin Lowe",
+    "Qinqin Zhao",
+    "Leonard C. D’Souza",
+    "Madison E. Sanchez",
+    "Susan M. Brewer",
+    "Marcus Sebastian",
+    "Joseph D. Mougous",
+    "Ram Savan",
+    "Joshua J. Woodward"
+   ],
+   "abstract": "Many bacterial pathogens evade immune detection using antiphagocytic capsular polysaccharides (CPS) and O-antigen. These oligosaccharides are frequent targets of bacteriophages, which utilize their tailspike proteins (TSPs) to bind and degrade these barriers to facilitate viral infection. In this study, we demonstrate that following a bacteriophage infection, bacteria lyse and release a soluble factor which increases phagocytosis of bacteria sensitive to the bacteriophage by murine and human macrophages and the environmental protist Acanthamoeba castellanii , suggesting an ancient and generalizable mechanism of phage-facilitated phagocytosis. Using multidrug-resistant Acinetobacter baumannii, Klebsiella pneumoniae , and Pseudomonas aeruginosa , we show that soluble TSP, generated during bacteriophage infection, is sufficient for this opsonic activity. In murine infection models, soluble TSPs confer significant protection against bacterial dissemination. Remarkably, TSP variants with retained ability to adsorb to but incapable of degrading the CPS, maintained opsonic activity, indicating that surface binding alone can promote host clearance of immune-evasive pathogens. These findings reveal an evolutionarily conserved host–virus–bacteria interaction in which the innate immune system exploits bacteriophage molecular recognition to sustain detection and clearance of bacteria amid the rapid evolution of immune-evasive surface oligosaccharides.",
+   "url": "https://doi.org/10.1073/pnas.2611568123",
+   "published": "2026-12-24",
+   "id": "291cf2e04c52",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "8815a54d90f3": {
+   "doi": "10.1073/pnas.2613533123",
+   "title": "Early Fc-effector antibody signatures impact COVID-19 disease trajectory",
+   "authors": [
+    "Alba Escalera",
+    "Ana S. Gonzalez-Reiche",
+    "Sadaf Aslam",
+    "Enrique Bernal",
+    "Galit Alter",
+    "Amaya Rojo-Fernandez",
+    "Alexander Rombauts",
+    "Gabriela Abelenda-Alonso",
+    "Mary Anne Amper",
+    "Venugopalan D. Nair",
+    "Lars Pache",
+    "Harm van Bakel"
+   ],
+   "abstract": "Why do some individuals develop mild COVID-19 while others progress to severe disease remains a central challenge in SARS-CoV-2 immunology. In this study, we leveraged the BACO Cohort—a unique historical cohort of immunologically naïve, hospitalized COVID-19 patients from the first pandemic wave—to investigate early immune determinants of clinical disease trajectories. Integrating bulk RNA-seq, Olink proteomics, and systems serology, we identified two fundamentally distinct immune trajectories according to disease phenotypes. Severe patients exhibited upregulation of proinflammatory genes and monocyte-associated transcripts, alongside downregulation of genes related to T cell responses and immune signaling. Notably, an upregulation of inhibitory Fc-receptor–associated gene was also found in severe cases. In contrast, mild cases showed coordinated lymphoid activation and limited inflammation. Building on these findings, we performed a functional profiling of Fc-effector activity in the polyclonal serum of the patients and found that monocyte-mediated phagocytosis was a common feature of mild disease. Interestingly, this response was mainly driven by rapid induction of S1-specific antibodies. Conversely, severe patients tended to generate higher levels of S2-biased antibodies early after infection with poor Fc-effector functionality. Together, these findings demonstrate that early S1-directed, Fc-competent humoral immunity is a key determinant of favorable COVID-19 outcomes, while delayed functional maturation and early S2 bias characterized severe disease in the BACO cohort.",
+   "url": "https://doi.org/10.1073/pnas.2613533123",
+   "published": "2026-12-24",
+   "id": "8815a54d90f3",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "532eb80fa70e": {
+   "doi": "10.1073/pnas.2617605123",
+   "title": "An underlying bistability sets amplitude and explains temperature compensation in the cyanobacterial circadian clock",
+   "authors": [
+    "Yujia Liu",
+    "Gopal K. Pattanayak",
+    "Chris Chi",
+    "Helen Yoo",
+    "Aaron R. Dinner",
+    "Michael J. Rust"
+   ],
+   "abstract": "Circadian clocks create free-running biological rhythms with a period close to 24 h. A universal property of these systems is temperature compensation, where the period of oscillation remains nearly invariant even as the amplitude changes with temperature. While a minimal requirement for oscillation is a negative feedback loop, in the cyanobacterial system, where the core oscillator is formed from KaiABC proteins, we identify a key temperature-dependent positive feedback process. Antagonism between KaiA and KaiB creates a bistable switch in protein–protein interaction which we reconstitute in vitro. The reactions supporting bistability are strongly temperature dependent and correlated with oscillator amplitude. Combining this bistable mechanism with the temperature scaling of phosphorylation and dephosphorylation rates in a mathematical model recapitulates the overall temperature compensation of the oscillator. The capacity for history-dependent switching provided by bistable dynamics suggests that a positive feedback loop underpins the generation of circadian rhythms.",
+   "url": "https://doi.org/10.1073/pnas.2617605123",
+   "published": "2026-12-24",
+   "id": "532eb80fa70e",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "29bc4be3b91d": {
+   "doi": "10.1073/pnas.2622301123",
+   "title": "Fine-tuning of tetrapyrrole biosynthesis through the FRS5–FRS9– HEMC axis coordinates light-dependent growth and defense in plants",
+   "authors": [
+    "Chao Xu",
+    "Le Chang",
+    "Zejia Wang",
+    "Yanning Su",
+    "Mei Yang",
+    "Yueyao Wang",
+    "Chunqiu Liu",
+    "Jing Liu",
+    "Xing Wang Deng",
+    "Guangming He"
+   ],
+   "abstract": "Chlorophyll (Chl) plays an essential role in photosynthesis by absorbing light energy to drive electron transport. Chl, together with other tetrapyrroles, is synthesized in the plastid via multiple enzymatic steps. The expression of the tetrapyrrole biosynthesis (TBS) genes is differentially regulated by light signaling and circadian rhythms, yet the specific transcriptional regulators of most TBS genes remain poorly understood. In this study, we found that the transcription factors FRS5 and FRS9 are vital regulators of TBS by sustaining the basal expression of hydroxymethylbilane synthase gene ( HEMC ). FRS5 functions as a transcriptional activator of HEMC through binding to its promoter and plays a major role. Meanwhile, FRS9 lacks a FAR1 DNA-binding domain and acts as an auxiliary factor by stabilizing FRS5 through protein interaction. Furthermore, FRS5/9 defects or HEMC knockdown activates defense responses and causes growth retardation with spontaneous cell death in a diurnal-dependent manner, which is consistent with the expression level of HEMC and the accumulation of the photosensitizer Pchlide. Notably, the frs5 mutant accumulates more Pchlide than the wild-type but significantly less than the fluorescent ( flu ) mutant. As a result, a lower level of 1 O 2 is generated in frs5 , but it is sufficient to initiate a flu -like 1 O 2 -mediated stress response. Specifically, the 1 O 2 -dependent stress response in frs5 is independent of the canonical 1 O 2 -EX1-WRKY18/40 signaling module. Collectively, these results indicate that the FRS5/9– HEMC axis fine-tunes TBS for plant photoperiodic growth and defense.",
+   "url": "https://doi.org/10.1073/pnas.2622301123",
+   "published": "2026-12-24",
+   "id": "29bc4be3b91d",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "49e0564b67de": {
+   "doi": "10.1073/pnas.2635030123",
+   "title": "Bioengineered algal lipids enriched in medium- and long-chain triglycerides, linoleate and sn -2 palmitate for human milk fat substitutes",
+   "authors": [
+    "Jon Y.-T. Lin",
+    "Marco A. Dueñas",
+    "Suzanne M. Kosina",
+    "Anthony T. Iavarone",
+    "Kenzo Khoo",
+    "Carrie D. Nicora",
+    "Samuel O. Purvine",
+    "Trent R. Northen",
+    "Jeffrey L. Moseley",
+    "Sabeeha S. Merchant"
+   ],
+   "abstract": "Triacylglycerols (TAGs) in human milk fat (HMF) provide over 50% of the calories for infant nutrition. Their unique architecture, featuring palmitic acid predominantly esterified at the sn -2 position, facilitates absorption as 2-palmitoyl monoacylglycerol after hydrolysis of the sn -1 and sn -3 fatty acids by gut lipases. Conventional vegetable oil-based infant formulas mimic the HMF fatty acid profile but lack its distinct regioisomeric structure, abundant medium- and long-chain triglycerides (MLCTs), and oleic-to-linoleic acid ratios that vary with maternal diet and geography. We have engineered the oleaginous green alga Auxenochlorella for heterotrophic biosynthesis of TAGs replicating both the major fatty acid proportions and regioisomeric composition of authentic HMF. Increased production of medium-chain fatty acids and palmitic acid was achieved via expression of heterologous plastid-targeted acyl-acyl carrier protein thioesterases. Introduced Chlamydomonas and human palmitate-specific lysophosphatidic acid acyltransferases were localized to the endoplasmic reticulum, the site of TAG synthesis, and resulted in incorporation of up to 70% of palmitate at sn -2. Coexpression of lysophosphatidylcholine acyltransferase elevated linoleic acid levels. Regiospecific and shotgun lipidomic analyses confirmed that the introduced enzymes collectively increased the abundance of the major HMF structured lipids, including 1-oleoyl-2-palmitoyl-3-oleoylglycerol, 1-oleoyl-2-palmitoyl-3-linoleoylglycerol, and 1-oleoyl-2-palmitoyl-3-lauroylglycerol. This study demonstrates that engineered algal lipids can provide single-source, customizable alternatives to plant-derived HMF substitutes for infant formula.",
+   "url": "https://doi.org/10.1073/pnas.2635030123",
+   "published": "2026-12-24",
+   "id": "49e0564b67de",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "0142305eee4f": {
+   "doi": "10.1073/pnas.2635738123",
+   "title": "A pair of ARFs modulate soil microbiome assembly and disease susceptibility by regulating tomato root acylsugar synthesis and exudation",
+   "authors": [
+    "Dong-Qi Li",
+    "Jelena Cveticanin",
+    "Daniella Gat",
+    "Avinash Kamble",
+    "Lu Qian",
+    "Andrii Vainer",
+    "Uwe Heinig",
+    "Reem Smoum Jaouni",
+    "Efrat Almekias Siegl",
+    "Nir Shachaf",
+    "Guy Assa",
+    "Zohar Yakhini"
+   ],
+   "abstract": "Root exudates shape rhizosphere microbiome assembly and plant health, yet the transcriptional mechanisms linking hormonal signaling to root specialized metabolism and metabolite exudation remain poorly understood. We previously showed that defensive acylsugars, known to accumulate in tomato leaf glandular trichomes, are also extensively secreted from roots. Here, we identify two AUXIN RESPONSE FACTORS (i.e., ARF10A and ARF16A) as central regulators of tomato root acylsugar biosynthesis and exudation. These ARFs were identified through a CRISPR/Cas9-based genome-editing coupled to metabolomics screen targeting 95 candidate transcription factors in tomato hairy roots. SlARF10A and SlARF16A act redundantly to activate ACYLSUGAR ACYLTRANSFERASE ( ASAT ) genes in the acylsugar biosynthetic pathway, promoting higher acylation states of glucosylinositol-based acylsugars in roots and exudates. Loss of SlARF10A and SlARF16A alters the root exudate metabolome and increases plant susceptibility to bacterial and fungal pathogens Pectobacterium brasiliense and Fusarium oxysporum f. sp. lycopersici , respectively. Rhizosphere microbiome analysis further revealed depletion of Comamonadaceae and enrichment of Lysobacteraceae and Chitinophagaceae in arf mutants. Exogenous auxin and inoculation with auxin-producing bacteria induced the expression of both ARF s and downstream ASAT genes and increased acylsugar accumulation in roots and root exudates. Our findings uncover an auxin-ARF-acylsugar regulatory module that links rhizosphere auxin signaling to root chemical outputs, microbiome assembly, and disease resistance. Thus, acylsugars serve as auxin-tunable determinants of belowground plant–microbe interactions.",
+   "url": "https://doi.org/10.1073/pnas.2635738123",
+   "published": "2026-12-24",
+   "id": "0142305eee4f",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "63068a812f37": {
+   "doi": "10.1073/pnas.2636004123",
+   "title": "Informal connections do not outweigh coauthorship ties in academic impact once the number of articles is held constant",
+   "authors": [
+    "Paul Bertin"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2636004123",
+   "published": "2026-12-24",
+   "id": "63068a812f37",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "4eea8f7bb0a2": {
+   "doi": "10.1073/pnas.2637743123",
+   "title": "Reply to Paul Bertin: The problem with overmatching and sample selection bias",
+   "authors": [
+    "Lluís Danús",
+    "William Dinneen",
+    "Carolina Torreblanca",
+    "Guy Grossman",
+    "Sandra González-Bailón"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2637743123",
+   "published": "2026-12-24",
+   "id": "4eea8f7bb0a2",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "deaccb3c9892": {
+   "doi": "10.1287/opre.2024.0984",
+   "title": "Online Decision Making with Local Differential Privacy",
+   "authors": [
+    "Yuxuan Han",
+    "Zhipeng Liang",
+    "Yang Wang",
+    "Jiheng Zhang"
+   ],
+   "abstract": "Better Decisions While Protecting Privacy Personalized services use information about users to make better decisions, but sharing that information can put privacy at risk. “Online Decision Making with Local Differential Privacy” develops methods that learn from information with noise added before it is shared. This protects users even when they do not trust the service provider with their raw data. The challenge is to keep improving decisions despite the extra noise, without making computation too costly. The methods use simple updates as users arrive, balancing the need to try new options with choosing those that appear best. The study gives guarantees for privacy and learning performance, and tests the methods using simulated data and online lending data. It shows how privacy protection can be built into the learning process. The results can help guide the design of recommendation systems, online advertising, and other services that learn from personal information.",
+   "url": "https://doi.org/10.1287/opre.2024.0984",
+   "published": "2026-12-24",
+   "id": "deaccb3c9892",
+   "source": "opre",
+   "group": "math",
+   "first_seen": "2026-12-24"
+  },
+  "1b18ccb5da6b": {
+   "doi": "10.1287/mnsc.2025.01613",
+   "title": "The Aggregated Equity Risk Premium",
+   "authors": [
+    "Vitor Azevedo",
+    "Christoph Riedersberger",
+    "Mihail Velikov"
+   ],
+   "abstract": "This paper introduces a bottom-up approach to predicting the equity risk premium that first estimates expected returns on individual stocks before aggregating them to the market level. Traditional approaches aggregate firm-level predictors before forecasting, discarding the conditional variation that makes firm-level prediction powerful. Our deep-learning combination forecast (DLCF) avoids this information loss by averaging stock-level return predictions from neural networks of varying complexity, trained on a comprehensive two-dimensional feature set of postpublication firm-level characteristics and macroeconomic variables. The DLCF achieves an out-of-sample [Formula: see text] of 2.74% from 2000 to 2021, a period over which standard aggregate predictors and their combinations largely fail to beat the historical average. A simple DLCF-based market-timing strategy yields a net cumulative return more than double that of buy-and-hold, with gains concentrated during economic downturns and high-friction regimes. This paper was accepted by Kay Giesecke, finance. Supplemental Material: The data files are available at https://doi.org/10.1287/mnsc.2025.01613 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.01613",
+   "published": "2026-12-24",
+   "id": "1b18ccb5da6b",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-24"
+  },
+  "c789ddbde486": {
+   "doi": "10.1287/mnsc.2022.04076",
+   "title": "Taking It Easy: Choosing Practice of Suboptimal Difficulty",
+   "authors": [
+    "Samantha Horn",
+    "Angela L. Duckworth",
+    "Zhaoying Victoria Liu",
+    "George Loewenstein"
+   ],
+   "abstract": "New technologies increase opportunities and pressures to learn new skills. Research on “desirable difficulties” has shown, however, that learners are often poor judges of the efficacy of alternative strategies for learning—for example, they fail to appreciate that spacing experiences with a task out over time will enhance learning. Focusing specifically on task difficulty, we examine whether learners choose tasks of appropriate difficulty to maximize learning, and if not—as we find—why they fail to do so. Study 1 (n = 1,810) shows that easy practice is the most common choice in a mirror-tracing task, even though hard practice produces better postpractice performance. Study 2 (n = 1,916), which varies the financial returns to task performance, finds little evidence that effort aversion is the main driver of suboptimal choice of practice tasks. Studies 3 (n = 1,164) and 4 (n = 1,449) show that, on average, participants believe easier practice will produce better performance, contrary to the actual returns to difficulty. When judging others’ practice rather than their own, most participants also fail to identify hard practice as most effective, and their explanations are consistent with mistaking subjective fluency for learning (Study 5; n = 278). Experimentally shifting beliefs about the returns to hard practice increases hard-practice choice, providing causal evidence that beliefs shape practice decisions (Study 6; n = 723). Finally, allowing learners to adjust difficulty over time does not lead to greater performance improvements than practicing with hard tasks from the start (Study 7; n = 760). This paper was accepted by Yan Chen, behavioral economics and decision analysis. Funding: A. L. Duckworth acknowledges support from the Walton Family Foundation. The authors thank the Wharton Behavioral Lab for financial support for this research. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2022.04076 .",
+   "url": "https://doi.org/10.1287/mnsc.2022.04076",
+   "published": "2026-12-24",
+   "id": "c789ddbde486",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-24"
+  },
+  "a812433ca632": {
+   "doi": "10.1287/mnsc.2024.07802",
+   "title": "Dancing to the Same Tune: Commonality in Securities Lending Fees",
+   "authors": [
+    "Spencer Andrews",
+    "Christian Lundblad",
+    "Adam Reed"
+   ],
+   "abstract": "We document the existence of commonality in equity lending fees and show that it represents an important limit to arbitrage. The common component of loan fees explains a large share of variation in borrowing costs, and high loan fees are especially sensitive to this common component. Loan fee commonality is associated with several asset pricing and macroeconomic variables, suggesting that it reflects economically meaningful states of the world. We further document a strong relationship between systematic loan fee volatility and both low future returns and reduced price efficiency. Decomposing loan fee commonality into demand and supply components reveals that both forces contribute materially to systematic movements in borrowing costs, validating a fee-based measurement approach that naturally aggregates information from both sides of the lending market. This paper was accepted by Tomasz Piskorski, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07802 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.07802",
+   "published": "2026-12-24",
+   "id": "a812433ca632",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-24"
+  },
+  "6d4c0964953b": {
+   "doi": "10.1287/mnsc.2025.05405",
+   "title": "Designing Consent: Choice Architecture and Consumer Welfare in Data Sharing",
+   "authors": [
+    "Chiara Farronato",
+    "Andrey Fradkin",
+    "Tesary Lin"
+   ],
+   "abstract": "We study how cookie-consent design affects consumer welfare using a framed field experiment that randomizes consent banners. We examine three margins: visual nudges, defaults when users dismiss banners, and whether consent is set at the website or browser level. Visual changes have little effect, but deliberate obstruction such as hiding “reject all” substantially shifts choices. Because many users close banners, welfare depends on both the website default and users’ beliefs about defaults. We estimate a model of consumer choice. The model estimates show that, when consent is requested on a site-by-site basis, the optimal design eliminates obstructions and aligns defaults with the majority preference. Relative to this optimum, typical U.S. consent practices cost 20% of surplus through obstruction, and typical European Union consent practices decrease surplus by 6%. Correcting users’ beliefs about website default raises surplus by 15% compared with the optimal site-by-site consent. The largest welfare gains, however, come from replacing site-by-site consent with browser-level consent as this helps consumers avoid the time costs of making repeated consent decisions. This paper was accepted by Duncan Simester, marketing. Funding: This work was supported by the Internet Society Foundation [Grant G-202110-05094] and Boston University’s Digital Business Institute. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.05405 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.05405",
+   "published": "2026-12-24",
+   "id": "6d4c0964953b",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-24"
+  },
+  "95b330e22cc1": {
+   "doi": "10.1287/trsc.2025.0440",
+   "title": "Roads Before Routes: Algorithmic Design of Networks with Target Travel Impedance",
+   "authors": [
+    "Steven Parks",
+    "Selene Silvestri",
+    "Matthias Winkenbach"
+   ],
+   "abstract": "Road network design affects transportation efficiency, accessibility, and individual travel choice. However, isolating the influence of network structure through systematic, reproducible experiments remains elusive due to the complexity and limited variation of real-world networks. This work introduces a novel methodology for the rapid generation of stylized road networks with specified travel impedances, ensuring that travel distances and times realistically reflect those of actual cities. Our framework integrates two complementary graph generation algorithms that quickly produce networks with scale of mid-sized cities. We further propose extensions that allow users to fine-tune additional aspects of network structure. To demonstrate the utility of these networks, we validate their performance by comparing vehicle routing problem solutions on our generated graphs to those optimized on the real networks of Manhattan, NY; Cambridge, MA; and Evanston, IL. We find that the synthetic networks provide highly accurate estimates of real solution costs. This flexible methodology enables the creation of standardized testbeds for algorithm development, scenario analysis, and the training of transportation-focused machine learning models reliant on network topology.",
+   "url": "https://doi.org/10.1287/trsc.2025.0440",
+   "published": "2026-12-24",
+   "id": "95b330e22cc1",
+   "source": "trsc",
+   "group": "math",
+   "first_seen": "2026-12-24"
+  },
+  "9291021225c4": {
+   "doi": "10.1287/trsc.2025.0501",
+   "title": "Transportation and Production Planning for Open-Pit Coal Mines",
+   "authors": [
+    "Lu Zhen",
+    "Zheyi Tan",
+    "Linying Yang"
+   ],
+   "abstract": "This paper presents an integrated decision problem involving transportation and production planning for an autonomous open-pit coal mine equipped with a road network, autonomous dump trucks, electric shovels, and crushing stations for raw coal and waste. The objective of this decision problem is to minimize the total number of deployed trucks by deciding the travel loops for the trucks, the transportation schedules for raw coal and waste along the loops, and the production plans for commercial coals with different calorific values. Based on mixed-integer linear programming, a novel route-based model is proposed for the problem, which differs from the widely used vertex-based modeling technique. Moreover, to solve the proposed model efficiently in large-scale instances, a branch-and-price methodology-based exact algorithm is devised, along with a column selection method based on machine learning over Riemannian manifolds and a novel multiway tree-based branching strategy. Considering a real coal mine in Inner Mongolia, China, computational experiments are conducted to confirm the efficiency of the proposed novel exact algorithm and route-based model. Additionally, managerial insights are gained by performing sensitivity analyses on the proposed model and algorithm based on real data from the coal mine. Supplemental Material: The online appendix is available at https://doi.org/10.1287/trsc.2025.0501 .",
+   "url": "https://doi.org/10.1287/trsc.2025.0501",
+   "published": "2026-12-24",
+   "id": "9291021225c4",
+   "source": "trsc",
+   "group": "math",
+   "first_seen": "2026-12-24"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-24T11:44:09+00:00",
+   "checked": "2026-12-24T18:58:52+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-24T11:44:30+00:00",
+   "checked": "2026-12-24T18:59:07+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-24T11:44:47+00:00",
+   "checked": "2026-12-24T18:59:25+00:00",
    "new": 0,
    "seen": 1
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-24T11:45:12+00:00",
+   "checked": "2026-12-24T18:59:44+00:00",
    "new": 0,
    "seen": 2
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-24T11:45:49+00:00",
+   "checked": "2026-12-24T18:59:57+00:00",
    "new": 0,
    "seen": 2
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-24T11:46:06+00:00",
+   "checked": "2026-12-24T19:00:11+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-24T11:46:57+00:00",
+   "checked": "2026-12-24T19:00:27+00:00",
    "new": 0,
    "seen": 2
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-24T11:47:24+00:00",
+   "checked": "2026-12-24T19:00:42+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-24T11:47:49+00:00",
+   "checked": "2026-12-24T19:01:00+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-24T11:48:37+00:00",
+   "checked": "2026-12-24T19:01:15+00:00",
    "new": 0,
    "seen": 13
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-24T11:48:58+00:00",
+   "checked": "2026-12-24T19:01:35+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-24T11:49:25+00:00",
+   "checked": "2026-12-24T19:01:53+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-24T11:49:48+00:00",
+   "checked": "2026-12-24T19:02:09+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-24T11:50:16+00:00",
+   "checked": "2026-12-24T19:02:23+00:00",
    "new": 0,
    "seen": 30
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-24T11:50:47+00:00",
+   "checked": "2026-12-24T19:02:54+00:00",
    "new": 0,
    "seen": 93
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-24T11:51:13+00:00",
+   "checked": "2026-12-24T19:03:10+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-24T11:51:32+00:00",
+   "checked": "2026-12-24T19:03:27+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-24T11:51:45+00:00",
+   "checked": "2026-12-24T19:03:42+00:00",
    "new": 0,
    "seen": 6
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-24T11:52:03+00:00",
+   "checked": "2026-12-24T19:04:16+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-24T11:52:05+00:00",
+   "checked": "2026-12-24T19:04:18+00:00",
    "new": 0,
    "seen": 20
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-24T11:52:06+00:00",
+   "checked": "2026-12-24T19:04:19+00:00",
    "new": 0,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-24T11:52:31+00:00",
+   "checked": "2026-12-24T19:04:30+00:00",
    "new": 0,
    "seen": 2
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-24T11:52:32+00:00",
-   "new": 1,
+   "checked": "2026-12-24T19:04:32+00:00",
+   "new": 0,
    "seen": 2
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-24T11:52:33+00:00",
+   "checked": "2026-12-24T19:04:32+00:00",
    "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-24T11:52:33+00:00",
+   "checked": "2026-12-24T19:04:33+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-24T11:52:34+00:00",
+   "checked": "2026-12-24T19:04:33+00:00",
    "new": 0,
    "seen": 21
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-24T11:52:34+00:00",
+   "checked": "2026-12-24T19:04:33+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-24T11:52:56+00:00",
-   "new": 0,
-   "seen": 41
+   "checked": "2026-12-24T19:04:50+00:00",
+   "new": 8,
+   "seen": 49
   },
   "ncomms": {
-   "ok": true,
-   "checked": "2026-12-24T11:52:57+00:00",
-   "new": 5,
-   "seen": 8
+   "ok": false,
+   "checked": "2026-12-24T19:05:41+00:00",
+   "error": "HTTP Error 503: Backend is unhealthy"
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-24T11:53:12+00:00",
+   "checked": "2026-12-24T19:05:52+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-24T11:53:35+00:00",
+   "checked": "2026-12-24T19:06:03+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-24T11:53:54+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-24T19:06:12+00:00",
+   "new": 1,
+   "seen": 1
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-24T11:54:11+00:00",
-   "new": 0,
-   "seen": 4
+   "checked": "2026-12-24T19:06:30+00:00",
+   "new": 4,
+   "seen": 8
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-24T11:54:32+00:00",
-   "new": 1,
-   "seen": 2
+   "checked": "2026-12-24T19:06:45+00:00",
+   "new": 2,
+   "seen": 4
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-24T11:54:33+00:00",
+   "checked": "2026-12-24T19:06:46+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-24T11:54:33+00:00"
+ "updated": "2026-12-24T19:06:46+00:00"
 }
