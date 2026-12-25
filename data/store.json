@@ -38539,218 +38539,996 @@
    "source": "trsc",
    "group": "math",
    "first_seen": "2026-12-24"
+  },
+  "e82140780f1f": {
+   "doi": "10.1093/jeea/jvag088",
+   "title": "On the Decision-Relevance of Subjective Beliefs,",
+   "authors": [
+    "Jeffrey Yang"
+   ],
+   "abstract": "While a large literature documents that subjective expectations predict many economic decisions, the quantitative magnitude of these relationships is often attenuated relative to theoretical predictions. This paper evaluates one explanation for these patterns: that individuals may be uncertain over how to translate expectations into decisions. In an investment experiment, higher uncertainty over the belief-action map produces a more attenuated relationship between beliefs and decisions, weakens behavioral responses to information, and reduces information acquisition. I further show that reducing this uncertainty using an easy-to-deploy intervention increases subjects’ responsiveness to their beliefs.",
+   "url": "https://doi.org/10.1093/jeea/jvag088",
+   "published": "2026-12-24",
+   "id": "e82140780f1f",
+   "source": "jeea",
+   "group": "econ",
+   "first_seen": "2026-12-24"
+  },
+  "120f153a54f0": {
+   "doi": "10.1016/j.jdeveco.2026.103995",
+   "title": "Women leaders in community-driven development: Experimental evidence from Pakistan",
+   "authors": [
+    "Andreas Landmann",
+    "Muhammad Karim",
+    "Waqar Wadho",
+    "Fazal Ali Khan"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.103995",
+   "published": "2026-12-01",
+   "id": "120f153a54f0",
+   "source": "jde",
+   "group": "econ",
+   "first_seen": "2026-12-24"
+  },
+  "d8ac1debd54e": {
+   "doi": "",
+   "title": "DP22351 Higher-Order Perturbation in Sequence Space: the Certainty Correspondence",
+   "authors": [
+    "Adrien Auclert",
+    "Rodolfo Rigato",
+    "Matthew Rognlie",
+    "Ludwig Straub"
+   ],
+   "abstract": "We show that higher-order perturbation solutions to rational expectations models can be obtained from the derivatives of the model's perfect foresight solution. This certainty correspondence result extends certainty equivalence beyond the first order. Our method delivers the same solution as pruned state-space perturbation, but for models with large idiosyncratic state spaces it is significantly faster and more practical. We apply it to solve a HANK model and a menu cost model to third order in aggregate risk, finding significant time variation in the fiscal multiplier and the responsiveness of inflation to costs. For the plausible shocks we consider, third-order perturbation performs well against nonlinear methods.",
+   "url": "https://cepr.org/publications/dp22351",
+   "published": "2026-12-24",
+   "id": "d8ac1debd54e",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-24"
+  },
+  "f126348ec6a4": {
+   "doi": "",
+   "title": "Vox's holiday break",
+   "authors": [
+    "The Editors"
+   ],
+   "abstract": "The Editors wish to thank all our readers and wish them a healthful and restful holiday break. Vox will start posting again on 2 January 2027.",
+   "url": "https://cepr.org/voxeu/columns/voxs-holiday-break-4",
+   "published": "2026-12-25",
+   "id": "f126348ec6a4",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-24"
+  },
+  "dcfda128fe44": {
+   "doi": "10.1126/science.aek9760",
+   "title": "A bestiary of our new familiars",
+   "authors": [
+    "Diane Ackerman"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aek9760?af=R",
+   "published": "2026-12-24",
+   "id": "dcfda128fe44",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "56d325bb7944": {
+   "doi": "10.1126/science.ael5829",
+   "title": "The rise of Latin American development theory",
+   "authors": [
+    "Roger Atwood"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.ael5829?af=R",
+   "published": "2026-12-24",
+   "id": "56d325bb7944",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "f2f3b621a3a9": {
+   "doi": "10.1126/science.adv9181",
+   "title": "Emergence of Chern metal in a moiré Kondo lattice",
+   "authors": [
+    "Wenjin Zhao",
+    "Zui Tao",
+    "Yichi Zhang",
+    "Bowen Shen",
+    "Zhongdong Han",
+    "Patrick Knüppel",
+    "Yihang Zeng",
+    "Zhengchao Xia",
+    "Kenji Watanabe",
+    "Takashi Taniguchi",
+    "Jie Shan",
+    "Kin Fai Mak"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.adv9181?af=R",
+   "published": "2026-10-29",
+   "id": "f2f3b621a3a9",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "20e102215195": {
+   "doi": "10.1126/science.aee0655",
+   "title": "High-resolution nerve bioelectronics for monitoring and control of pelvic organ function",
+   "authors": [
+    "Alejandro Carnicer-Lombarte",
+    "Salim El Hadwe",
+    "Alexander J. Boys",
+    "Amparo Güemes",
+    "Anton Banta",
+    "Alice Giannotti",
+    "Tobias E. Naegele",
+    "Jiyoon Kim",
+    "Kesi Liang",
+    "Matthew K. Hogan",
+    "Jay Lesny Drake",
+    "Zixuan Lu"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aee0655?af=R",
+   "published": "2026-12-24",
+   "id": "20e102215195",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "e2689da87b40": {
+   "doi": "10.1126/science.aef2946",
+   "title": "Templating and confining calcium phosphate mineralization within designed protein assemblies",
+   "authors": [
+    "Le Tracy Yu",
+    "Xinqi Li",
+    "Harley Pyles",
+    "Anjali P. Patni",
+    "Andrew J. Borst",
+    "Neville P. Bethel",
+    "Paul S. Kwon",
+    "Connor Weidle",
+    "Ryan D. Kibler",
+    "Kenneth D. Carr",
+    "Yulai Liu",
+    "Dongsheng Li"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aef2946?af=R",
+   "published": "2026-12-24",
+   "id": "e2689da87b40",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "3e5443ec559e": {
+   "doi": "10.1126/science.aef4193",
+   "title": "Programmed mineralization of metal oxides by de novo–designed protein templates",
+   "authors": [
+    "Amijai Saragovi",
+    "Harley Pyles",
+    "Evelyn B. Huddy",
+    "Andrew J. Borst",
+    "Nikita Hanikel",
+    "Paul S. Kwon",
+    "Fátima A. Dávila-Hernández",
+    "Xinqi Li",
+    "Alexis Courbet",
+    "Ryan D. Kibler",
+    "Wenzhao Dai",
+    "Lukasz Goldschmidt"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aef4193?af=R",
+   "published": "2026-12-24",
+   "id": "3e5443ec559e",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "16ea13643006": {
+   "doi": "10.1126/science.aeh5191",
+   "title": "Whispers of aftershocks in the seismically prolific San Jacinto Fault Zone, California",
+   "authors": [
+    "Valeria Villa",
+    "Zachary E. Ross",
+    "Nadia Lapusta"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeh5191?af=R",
+   "published": "2026-12-24",
+   "id": "16ea13643006",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "b2c384b85a73": {
+   "doi": "10.1126/science.aej1679",
+   "title": "Long-term local circulation of an Andes virus lineage in northern Patagonia is linked to the M/V Hondius outbreak",
+   "authors": [
+    "Carla M. Bellomo",
+    "Sebastian D. Kehl",
+    "Daniel O. Alonso",
+    "Natalia Periolo",
+    "Andrea Gaweda",
+    "Santiago Vidal-Freire",
+    "Hade Ramos",
+    "Martín Lammel",
+    "Ailin Rollie",
+    "Maria Kaczmarek",
+    "Ana Hoxha",
+    "Paula Castro"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aej1679?af=R",
+   "published": "2026-11-12",
+   "id": "b2c384b85a73",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "cb237a9898df": {
+   "doi": "10.1126/science.aej3009",
+   "title": "Zero-shot de novo design of a metalloenzyme",
+   "authors": [
+    "Gina El Nesr",
+    "Simon L. Dürr",
+    "Irimpan I. Mathews",
+    "Qi Wen",
+    "Kewei Zhao",
+    "Ritimukta Sarangi",
+    "Ursula Rothlisberger",
+    "Fanny Sunden",
+    "Po-Ssu Huang"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aej3009?af=R",
+   "published": "2026-12-24",
+   "id": "cb237a9898df",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "9df94f21a81b": {
+   "doi": "10.1126/science.aef5636",
+   "title": "The cryosphere beyond a planetary safe operating space",
+   "authors": [
+    "Bo Su",
+    "Johan Rockström",
+    "Deliang Chen",
+    "Ingo Fetzer",
+    "Haipeng Feng",
+    "Gustaf Hugelius",
+    "Ricarda Winkelmann",
+    "Albert V. Norström",
+    "Cunde Xiao",
+    "Edward Hanna",
+    "Keith Alverson",
+    "Jason E. Box"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aef5636?af=R",
+   "published": "2026-11-12",
+   "id": "9df94f21a81b",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "47c10a21a634": {
+   "doi": "10.1126/science.aej9605",
+   "title": "Remote entanglement of solid-state spin qubits integrated in broadband waveguides",
+   "authors": [
+    "Christopher Waas",
+    "Timo Dolné",
+    "Hans K. C. Beukers",
+    "Alexander M. Stramma",
+    "Nina Codreanu",
+    "Noé Mathieu",
+    "Ronald Hanson"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aej9605?af=R",
+   "published": "2026-12-24",
+   "id": "47c10a21a634",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "edb8b3ab3c95": {
+   "doi": "10.1126/science.aeg3532",
+   "title": "Methylome-derived m6-dAMP triggers nucleotide-depleting PUA-Cal+HAD filaments for phage defense",
+   "authors": [
+    "Zhiying Zhang",
+    "Yi Wu",
+    "Yan-Jiun Lee",
+    "Gianlucca G. Nicastro",
+    "Arpita Chakravarti",
+    "Hui Fang",
+    "Daniela Taverner",
+    "Chengliang Liu",
+    "James A. Milton",
+    "Matthew J. Cooper",
+    "Peter R. Weigele",
+    "L. Aravind"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeg3532?af=R",
+   "published": "2026-12-24",
+   "id": "edb8b3ab3c95",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "95eb828f3386": {
+   "doi": "10.1126/science.aeh3926",
+   "title": "Bayer process redistribution of rare earths in red mud unlocks selective mineral extraction",
+   "authors": [
+    "Xiaoxu Li",
+    "Ping Chen",
+    "Yuan Jiang",
+    "Yifu Feng",
+    "Xiaodong Zhao",
+    "Juejing Liu",
+    "Ravi Kukkadapu",
+    "Nikita Basilyan",
+    "Dawn Raja Somu",
+    "Liming Huang",
+    "Daniel E. Perea",
+    "Mark G. Wirth"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeh3926?af=R",
+   "published": "2026-12-24",
+   "id": "95eb828f3386",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "a8a82775630b": {
+   "doi": "10.1126/science.ael6556",
+   "title": "Abandonment of safe medical advice by large language models under patient resistance",
+   "authors": [
+    "Aakash Reddy",
+    "Taeil Matthew Kim",
+    "Liam G. McCoy",
+    "Ashwin Ramaswamy",
+    "Xucheng Wang",
+    "Brian Eiss",
+    "Anita Ganti",
+    "Nonyerem Acholonu-Fomin",
+    "Alexander Fortenko",
+    "Sowmya Sanapala",
+    "Sung Eun Kim",
+    "Shruti Gupta"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.ael6556?af=R",
+   "published": "2026-12-24",
+   "id": "a8a82775630b",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "d41e6c2f0875": {
+   "doi": "10.1126/science.aei7982",
+   "title": "Electric-field homogenized self-assembled molecules for efficient, durable perovskite modules",
+   "authors": [
+    "Yangyang Liu",
+    "Zhen-Yang Suo",
+    "Jian-An Li",
+    "Yaoyao Zhang",
+    "Xiaowei Li",
+    "Lingyuan Wang",
+    "Tianxiao Liu",
+    "Jing Cao",
+    "Zijia Li",
+    "Wei Wang",
+    "Feng Gao",
+    "Shangshang Chen"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aei7982?af=R",
+   "published": "2026-12-24",
+   "id": "d41e6c2f0875",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "8f472878dcfe": {
+   "doi": "10.1126/science.aej4586",
+   "title": "Early epidemiological and spatial assessment of the Bundibugyo virus outbreak 2026",
+   "authors": [
+    "Dav M. Ebengo",
+    "Pierre Akilimali",
+    "Tania Bishola Tshitenge",
+    "Ciara Judge",
+    "Bernardo Gutierrez",
+    "Ellie Bourgikos",
+    "Olivier le Polain de Waroux",
+    "Eddy Kinganda-Lusamaki",
+    "Tony Wawina-Bokalanga",
+    "Adrienne Aziza-Amuri",
+    "Jean Claude Makangara",
+    "Joel Kosianza"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aej4586?af=R",
+   "published": "2026-11-12",
+   "id": "8f472878dcfe",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "afd2e199c046": {
+   "doi": "10.1126/science.aej1376",
+   "title": "Hantavirus pulmonary syndrome outbreak linked to cruise ship travel in April–May 2026",
+   "authors": [
+    "Bas B. Oude Munnink",
+    "Samuel Cordey",
+    "Moussa Moïse Diagne",
+    "Jonathan Featherstone",
+    "Anabel Negredo",
+    "Sarah Temmam",
+    "Jenniffer Angulo",
+    "Carla M. Bellomo",
+    "Ana Hoxha",
+    "Santiago Vidal-Freire",
+    "Lorenzo Subissi",
+    "Margreet te Wierik"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aej1376?af=R",
+   "published": "2026-11-12",
+   "id": "afd2e199c046",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "641519684eb4": {
+   "doi": "10.1126/science.aej0882",
+   "title": "The vigilant ribosome: A molecular rheostat for cell fate decisions",
+   "authors": [
+    "Niladri K. Sinha",
+    "Rachel Green"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aej0882?af=R",
+   "published": "2026-12-24",
+   "id": "641519684eb4",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "bba42bf4ebac": {
+   "doi": "10.1126/science.aep1975",
+   "title": "The joy of teaching",
+   "authors": [
+    "Motunrayo Oladele"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aep1975?af=R",
+   "published": "2026-12-24",
+   "id": "bba42bf4ebac",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "5992a07fb21b": {
+   "doi": "10.1126/science.aem8745",
+   "title": "Chetverikov’s century of genetics",
+   "authors": [
+    "Ilya Ruvinsky",
+    "Joshua M. Akey",
+    "Stanislav Y. Shvartsman"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aem8745?af=R",
+   "published": "2026-12-24",
+   "id": "5992a07fb21b",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "99726a3d310b": {
+   "doi": "10.1126/science.aen8485",
+   "title": "Engineered proteins grow minerals",
+   "authors": [
+    "Aitziber L. Cortajarena",
+    "Mantas Liutkus"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aen8485?af=R",
+   "published": "2026-12-24",
+   "id": "99726a3d310b",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "906582eb665c": {
+   "doi": "10.1126/science.aen8494",
+   "title": "Implantable bioelectronic medicine for spinal cord injury",
+   "authors": [
+    "Aaron A. Phillips",
+    "Gregoire Courtine"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aen8494?af=R",
+   "published": "2026-12-24",
+   "id": "906582eb665c",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "de5dd470b003": {
+   "doi": "10.1126/science.aen7008",
+   "title": "Why some infections spark outbreaks",
+   "authors": [
+    "Ana I. Bento",
+    "Raina K. Plowright"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aen7008?af=R",
+   "published": "2026-12-24",
+   "id": "de5dd470b003",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "78950f5767db": {
+   "doi": "10.1126/science.aen4668",
+   "title": "A restorative walk through nature",
+   "authors": [
+    "Zishan Ahmad Wani"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aen4668?af=R",
+   "published": "2026-12-24",
+   "id": "78950f5767db",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "38ad4f0c1679": {
+   "doi": "10.1126/science.aen2439",
+   "title": "Climate change imperils noncharismatic species",
+   "authors": [
+    "Jiangwei Zhu",
+    "Li Fu",
+    "Min Wang",
+    "Meixia Guo"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aen2439?af=R",
+   "published": "2026-12-24",
+   "id": "38ad4f0c1679",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "a6c2c7f5b4d2": {
+   "doi": "10.1126/science.aen4515",
+   "title": "Emerging pollutant risks in urban floods",
+   "authors": [
+    "Licheng Peng",
+    "Yanping Fan",
+    "Hanxu Bu",
+    "Yifei Sun"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aen4515?af=R",
+   "published": "2026-12-24",
+   "id": "a6c2c7f5b4d2",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "5c8dcff76b08": {
+   "doi": "10.1126/science.aep2560",
+   "title": "U.S. firm aims to fix sickle cell gene inside patients",
+   "authors": [
+    "Jocelyn Kaiser"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aep2560?af=R",
+   "published": "2026-12-24",
+   "id": "5c8dcff76b08",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "6aab09bc951b": {
+   "doi": "10.1126/science.aep2561",
+   "title": "New approach could create richer vision for blind people",
+   "authors": [
+    "Sara Reardon"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aep2561?af=R",
+   "published": "2026-12-24",
+   "id": "6aab09bc951b",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "9d18b28c011d": {
+   "doi": "10.1126/science.aep2562",
+   "title": "Meet the scientists testing peptide health claims",
+   "authors": [
+    "Sara Talpos"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aep2562?af=R",
+   "published": "2026-12-24",
+   "id": "9d18b28c011d",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "57742982c997": {
+   "doi": "10.1126/science.aep2563",
+   "title": "After AI backlash, U.K. funder returns to human reviewers",
+   "authors": [
+    "Catherine Offord"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aep2563?af=R",
+   "published": "2026-12-24",
+   "id": "57742982c997",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "3e39628602cd": {
+   "doi": "10.1126/science.aep2564",
+   "title": "Human pathogen takes ‘violent’ approach to invading the nucleus",
+   "authors": [
+    "Catherine Offord"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aep2564?af=R",
+   "published": "2026-12-24",
+   "id": "3e39628602cd",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "6d48d851baeb": {
+   "doi": "10.1126/science.aep2565",
+   "title": "PET detects ‘zombie’ cells linked to aging and cancer",
+   "authors": [
+    "Mitch Leslie"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aep2565?af=R",
+   "published": "2026-12-24",
+   "id": "6d48d851baeb",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "42cec968187d": {
+   "doi": "10.1126/science.aep2566",
+   "title": "The shapeshifter",
+   "authors": [
+    "Joshua Sokol"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aep2566?af=R",
+   "published": "2026-12-24",
+   "id": "42cec968187d",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "125ea3353d3f": {
+   "doi": "10.1126/science.aep2559",
+   "title": "‘Giant experiment’ to let fish through century-old dike",
+   "authors": [
+    "Richard Stone"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aep2559?af=R",
+   "published": "2026-12-24",
+   "id": "125ea3353d3f",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "ef59cc599d9e": {
+   "doi": "10.1126/science.aeo0635",
+   "title": "The skills that must not be lost",
+   "authors": [
+    "Effy Vayena"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeo0635?af=R",
+   "published": "2026-12-24",
+   "id": "ef59cc599d9e",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "ed575e605b1b": {
+   "doi": "10.1126/science.aen5026",
+   "title": "More AI requires more mathematicians",
+   "authors": [
+    "Jesse Wolfson",
+    "Jeffrey Streets"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aen5026?af=R",
+   "published": "2026-12-24",
+   "id": "ed575e605b1b",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "6a7a133a6b57": {
+   "doi": "10.1126/science.aep2567",
+   "title": "2026 AAAS Kavli Science Journalism Award winners named",
+   "authors": [],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aep2567?af=R",
+   "published": "2026-12-24",
+   "id": "6a7a133a6b57",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "deb27b3a6d60": {
+   "doi": "10.1126/science.aei8981",
+   "title": "Governance constructs for space diplomacy",
+   "authors": [
+    "S. M. Pekkanen"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aei8981?af=R",
+   "published": "2026-12-24",
+   "id": "deb27b3a6d60",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
+  },
+  "691aa3d17d2f": {
+   "doi": "10.1126/science.aep1973",
+   "title": "In Science Journals",
+   "authors": [
+    "Michael Funk",
+    "Jesse Smith",
+    "Ian S. Osborne",
+    "Yevgeniya Nusinovich",
+    "Angela Hessler",
+    "Jelena Stajic",
+    "Leslie Ferrarelli",
+    "Seth Thomas Scanlon",
+    "Mattia Maroso",
+    "Michael A. Funk",
+    "L. Bryan Ray",
+    "Stella M. Hurtley"
+   ],
+   "abstract": "",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aep1973?af=R",
+   "published": "2026-12-24",
+   "id": "691aa3d17d2f",
+   "source": "science",
+   "group": "sci",
+   "first_seen": "2026-12-24"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-24T18:58:52+00:00",
+   "checked": "2026-12-25T00:23:48+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-24T18:59:07+00:00",
+   "checked": "2026-12-25T00:24:04+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-24T18:59:25+00:00",
+   "checked": "2026-12-25T00:24:23+00:00",
    "new": 0,
    "seen": 1
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-24T18:59:44+00:00",
+   "checked": "2026-12-25T00:24:34+00:00",
    "new": 0,
    "seen": 2
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-24T18:59:57+00:00",
+   "checked": "2026-12-25T00:24:46+00:00",
    "new": 0,
    "seen": 2
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-24T19:00:11+00:00",
+   "checked": "2026-12-25T00:25:23+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-24T19:00:27+00:00",
-   "new": 0,
-   "seen": 2
+   "checked": "2026-12-25T00:25:34+00:00",
+   "new": 1,
+   "seen": 3
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-24T19:00:42+00:00",
+   "checked": "2026-12-25T00:25:49+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-24T19:01:00+00:00",
+   "checked": "2026-12-25T00:26:01+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-24T19:01:15+00:00",
+   "checked": "2026-12-25T00:26:24+00:00",
    "new": 0,
    "seen": 13
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-24T19:01:35+00:00",
+   "checked": "2026-12-25T00:26:32+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-24T19:01:53+00:00",
+   "checked": "2026-12-25T00:26:52+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-24T19:02:09+00:00",
+   "checked": "2026-12-25T00:27:05+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-24T19:02:23+00:00",
+   "checked": "2026-12-25T00:27:22+00:00",
    "new": 0,
    "seen": 30
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-24T19:02:54+00:00",
-   "new": 0,
-   "seen": 93
+   "checked": "2026-12-25T00:27:37+00:00",
+   "new": 1,
+   "seen": 96
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-24T19:03:10+00:00",
+   "checked": "2026-12-25T00:27:53+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-24T19:03:27+00:00",
+   "checked": "2026-12-25T00:28:02+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-24T19:03:42+00:00",
+   "checked": "2026-12-25T00:28:22+00:00",
    "new": 0,
    "seen": 6
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-24T19:04:16+00:00",
+   "checked": "2026-12-25T00:28:36+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-24T19:04:18+00:00",
+   "checked": "2026-12-25T00:28:38+00:00",
    "new": 0,
    "seen": 20
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-24T19:04:19+00:00",
-   "new": 0,
+   "checked": "2026-12-25T00:28:39+00:00",
+   "new": 1,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-24T19:04:30+00:00",
+   "checked": "2026-12-25T00:28:51+00:00",
    "new": 0,
    "seen": 2
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-24T19:04:32+00:00",
+   "checked": "2026-12-25T00:28:53+00:00",
    "new": 0,
    "seen": 2
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-24T19:04:32+00:00",
-   "new": 0,
+   "checked": "2026-12-25T00:28:53+00:00",
+   "new": 1,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-24T19:04:33+00:00",
+   "checked": "2026-12-25T00:28:54+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
-   "ok": true,
-   "checked": "2026-12-24T19:04:33+00:00",
-   "new": 0,
-   "seen": 21
+   "ok": false,
+   "checked": "2026-12-25T00:29:44+00:00",
+   "error": "HTTP Error 503: Backend is unhealthy"
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-24T19:04:33+00:00",
-   "new": 0,
+   "checked": "2026-12-25T00:29:45+00:00",
+   "new": 39,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-24T19:04:50+00:00",
-   "new": 8,
+   "checked": "2026-12-25T00:30:16+00:00",
+   "new": 0,
    "seen": 49
   },
   "ncomms": {
-   "ok": false,
-   "checked": "2026-12-24T19:05:41+00:00",
-   "error": "HTTP Error 503: Backend is unhealthy"
+   "ok": true,
+   "checked": "2026-12-25T00:30:17+00:00",
+   "new": 0,
+   "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-24T19:05:52+00:00",
+   "checked": "2026-12-25T00:30:33+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-24T19:06:03+00:00",
+   "checked": "2026-12-25T00:30:51+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-24T19:06:12+00:00",
-   "new": 1,
+   "checked": "2026-12-25T00:31:25+00:00",
+   "new": 0,
    "seen": 1
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-24T19:06:30+00:00",
-   "new": 4,
+   "checked": "2026-12-25T00:31:48+00:00",
+   "new": 0,
    "seen": 8
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-24T19:06:45+00:00",
-   "new": 2,
+   "checked": "2026-12-25T00:32:11+00:00",
+   "new": 0,
    "seen": 4
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-24T19:06:46+00:00",
+   "checked": "2026-12-25T00:32:13+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-24T19:06:46+00:00"
+ "updated": "2026-12-25T00:32:13+00:00"
 }
