@@ -1,0 +1,24 @@
+{
+ "id": "338dce257664",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1257/app.20240450",
+  "title": "Quantifying the Role of Firms in Intergenerational Mobility",
+  "authors": [
+   "Caue Dobbin",
+   "Tom Zohar"
+  ],
+  "abstract": "We quantify the role of firms in intergenerational mobility using administrative data from Israel. We decompose the IGE into an individual IGE and a firm IGE using an AKM framework. The firm IGE — reflecting the sorting of children from higher-income families into better-paying firms — accounts for 23 percent of the IGE. We then explore underlying mechanisms. While skill transmission explains part of the firm IGE, roughly half cannot be accounted for by skill differences. Moreover, sector-level sorting explains a large share of the firm IGE, indicating that structural barriers across sectors — rather than firm-level discrimination — are a key driver of intergenerational sorting. (JEL D22, G51, J24, J31, J62, Z13)",
+  "url": "https://doi.org/10.1257/app.20240450",
+  "published": "2027-01-01",
+  "id": "338dce257664",
+  "source": "aej-app",
+  "group": "econ",
+  "first_seen": "2026-12-23"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-25",
+ "written_at": "2026-12-25T11:48:56+00:00"
+}

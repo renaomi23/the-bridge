@@ -1,0 +1,25 @@
+{
+ "id": "95b330e22cc1",
+ "role": "flagship",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1287/trsc.2025.0440",
+  "title": "Roads Before Routes: Algorithmic Design of Networks with Target Travel Impedance",
+  "authors": [
+   "Steven Parks",
+   "Selene Silvestri",
+   "Matthias Winkenbach"
+  ],
+  "abstract": "Road network design affects transportation efficiency, accessibility, and individual travel choice. However, isolating the influence of network structure through systematic, reproducible experiments remains elusive due to the complexity and limited variation of real-world networks. This work introduces a novel methodology for the rapid generation of stylized road networks with specified travel impedances, ensuring that travel distances and times realistically reflect those of actual cities. Our framework integrates two complementary graph generation algorithms that quickly produce networks with scale of mid-sized cities. We further propose extensions that allow users to fine-tune additional aspects of network structure. To demonstrate the utility of these networks, we validate their performance by comparing vehicle routing problem solutions on our generated graphs to those optimized on the real networks of Manhattan, NY; Cambridge, MA; and Evanston, IL. We find that the synthetic networks provide highly accurate estimates of real solution costs. This flexible methodology enables the creation of standardized testbeds for algorithm development, scenario analysis, and the training of transportation-focused machine learning models reliant on network topology.",
+  "url": "https://doi.org/10.1287/trsc.2025.0440",
+  "published": "2026-12-24",
+  "id": "95b330e22cc1",
+  "source": "trsc",
+  "group": "math",
+  "first_seen": "2026-12-24"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-25",
+ "written_at": "2026-12-25T11:48:56+00:00"
+}

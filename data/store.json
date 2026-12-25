@@ -38830,7 +38830,7 @@
     "Noé Mathieu",
     "Ronald Hanson"
    ],
-   "abstract": "",
+   "abstract": "Solid-state spin-photon interfaces promise to scale quantum networks through on-chip photonic integration and multiplexed entanglement generation. To date, remote entanglement between integrated emitters has been realized only in cavity-enhanced systems, where fabrication yield and spectral matching remain major obstacles. We demonstrate heralded remote entanglement between diamond tin-vacancy spin qubits embedded in separate on-chip waveguides. Combining intrinsically efficient photon emission with a broadband waveguide architecture provides high device yield and obviates the need for spectral matching to cavity modes. We realized coherent optical and spin control and achieved high-visibility two-photon interference. By combining photon-mediated entanglement generation with real-time feedforward, we produced a consistent entangled state independent of the heralding pattern. These results establish waveguide-integrated tin-vacancy centers as a compelling platform for scalable quantum network nodes.",
    "url": "https://www.science.org/doi/abs/10.1126/science.aej9605?af=R",
    "published": "2026-12-24",
    "id": "47c10a21a634",
@@ -39317,218 +39317,233 @@
    "source": "science",
    "group": "sci",
    "first_seen": "2026-12-24"
+  },
+  "f8a3da0f9c8a": {
+   "doi": "",
+   "title": "DP22352 Mind the Break-Up: When Policy Disrupts Firms’ Supply Chains",
+   "authors": [
+    "Holger Breinlich",
+    "Elsa Leromain",
+    "Martina Magli"
+   ],
+   "abstract": "As trade integration reverses, firms face barriers to foreign sourcing. Exploiting the 2021 UK-EU Trade and Cooperation Agreement (TCA), we combine uniquely rich data to trace a supply-chain disruption through to firms and workers. Firms sourcing EU goods inputs cut imports and experience declines in employment, wage bills, and sales. By contrast, firms sourcing EU services experienced similar declines in performance but did not reduce imports. Firms jointly sourcing goods and services reduce EU goods imports by less than goods-only firms, yet experience larger employment losses. Worker-level results show adjustment concentrated among workers who switch employers, while occupational responses point to weaker demand for production-related work and stronger demand for tasks associated with domestic substitution and adaptation to the trading regime. Our findings show that limited trade responses need not imply limited economic effects, and that focusing on goods alone misses part of the costs of trade disintegration",
+   "url": "https://cepr.org/publications/dp22352",
+   "published": "2026-12-25",
+   "id": "f8a3da0f9c8a",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-25"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-25T00:23:48+00:00",
+   "checked": "2026-12-25T11:40:02+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-25T00:24:04+00:00",
+   "checked": "2026-12-25T11:40:18+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-25T00:24:23+00:00",
+   "checked": "2026-12-25T11:40:34+00:00",
    "new": 0,
    "seen": 1
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-25T00:24:34+00:00",
+   "checked": "2026-12-25T11:40:57+00:00",
    "new": 0,
    "seen": 2
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-25T00:24:46+00:00",
+   "checked": "2026-12-25T11:41:19+00:00",
    "new": 0,
    "seen": 2
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-25T00:25:23+00:00",
+   "checked": "2026-12-25T11:41:34+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-25T00:25:34+00:00",
-   "new": 1,
+   "checked": "2026-12-25T11:41:58+00:00",
+   "new": 0,
    "seen": 3
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-25T00:25:49+00:00",
+   "checked": "2026-12-25T11:42:12+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-25T00:26:01+00:00",
+   "checked": "2026-12-25T11:42:33+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-25T00:26:24+00:00",
+   "checked": "2026-12-25T11:42:47+00:00",
    "new": 0,
    "seen": 13
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-25T00:26:32+00:00",
+   "checked": "2026-12-25T11:43:07+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-25T00:26:52+00:00",
+   "checked": "2026-12-25T11:43:20+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-25T00:27:05+00:00",
+   "checked": "2026-12-25T11:43:29+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-25T00:27:22+00:00",
+   "checked": "2026-12-25T11:43:42+00:00",
    "new": 0,
    "seen": 30
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-25T00:27:37+00:00",
-   "new": 1,
+   "checked": "2026-12-25T11:43:56+00:00",
+   "new": 0,
    "seen": 96
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-25T00:27:53+00:00",
+   "checked": "2026-12-25T11:44:14+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-25T00:28:02+00:00",
+   "checked": "2026-12-25T11:44:29+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-25T00:28:22+00:00",
+   "checked": "2026-12-25T11:44:43+00:00",
    "new": 0,
    "seen": 6
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-25T00:28:36+00:00",
+   "checked": "2026-12-25T11:44:59+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-25T00:28:38+00:00",
+   "checked": "2026-12-25T11:45:01+00:00",
    "new": 0,
    "seen": 20
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-25T00:28:39+00:00",
+   "checked": "2026-12-25T11:45:01+00:00",
    "new": 1,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-25T00:28:51+00:00",
+   "checked": "2026-12-25T11:45:17+00:00",
    "new": 0,
    "seen": 2
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-25T00:28:53+00:00",
+   "checked": "2026-12-25T11:45:19+00:00",
    "new": 0,
    "seen": 2
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-25T00:28:53+00:00",
-   "new": 1,
+   "checked": "2026-12-25T11:45:19+00:00",
+   "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-25T00:28:54+00:00",
+   "checked": "2026-12-25T11:45:20+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": false,
-   "checked": "2026-12-25T00:29:44+00:00",
+   "checked": "2026-12-25T11:46:10+00:00",
    "error": "HTTP Error 503: Backend is unhealthy"
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-25T00:29:45+00:00",
-   "new": 39,
+   "checked": "2026-12-25T11:46:11+00:00",
+   "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-25T00:30:16+00:00",
+   "checked": "2026-12-25T11:46:31+00:00",
    "new": 0,
    "seen": 49
   },
   "ncomms": {
-   "ok": true,
-   "checked": "2026-12-25T00:30:17+00:00",
-   "new": 0,
-   "seen": 8
+   "ok": false,
+   "checked": "2026-12-25T11:47:22+00:00",
+   "error": "HTTP Error 503: Backend is unhealthy"
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-25T00:30:33+00:00",
+   "checked": "2026-12-25T11:47:43+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-25T00:30:51+00:00",
+   "checked": "2026-12-25T11:47:56+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-25T00:31:25+00:00",
+   "checked": "2026-12-25T11:48:08+00:00",
    "new": 0,
    "seen": 1
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-25T00:31:48+00:00",
+   "checked": "2026-12-25T11:48:32+00:00",
    "new": 0,
    "seen": 8
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-25T00:32:11+00:00",
+   "checked": "2026-12-25T11:48:54+00:00",
    "new": 0,
    "seen": 4
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-25T00:32:13+00:00",
+   "checked": "2026-12-25T11:48:55+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-25T00:32:13+00:00"
+ "updated": "2026-12-25T11:48:55+00:00"
 }

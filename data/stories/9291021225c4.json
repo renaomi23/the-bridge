@@ -1,0 +1,25 @@
+{
+ "id": "9291021225c4",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1287/trsc.2025.0501",
+  "title": "Transportation and Production Planning for Open-Pit Coal Mines",
+  "authors": [
+   "Lu Zhen",
+   "Zheyi Tan",
+   "Linying Yang"
+  ],
+  "abstract": "This paper presents an integrated decision problem involving transportation and production planning for an autonomous open-pit coal mine equipped with a road network, autonomous dump trucks, electric shovels, and crushing stations for raw coal and waste. The objective of this decision problem is to minimize the total number of deployed trucks by deciding the travel loops for the trucks, the transportation schedules for raw coal and waste along the loops, and the production plans for commercial coals with different calorific values. Based on mixed-integer linear programming, a novel route-based model is proposed for the problem, which differs from the widely used vertex-based modeling technique. Moreover, to solve the proposed model efficiently in large-scale instances, a branch-and-price methodology-based exact algorithm is devised, along with a column selection method based on machine learning over Riemannian manifolds and a novel multiway tree-based branching strategy. Considering a real coal mine in Inner Mongolia, China, computational experiments are conducted to confirm the efficiency of the proposed novel exact algorithm and route-based model. Additionally, managerial insights are gained by performing sensitivity analyses on the proposed model and algorithm based on real data from the coal mine. Supplemental Material: The online appendix is available at https://doi.org/10.1287/trsc.2025.0501 .",
+  "url": "https://doi.org/10.1287/trsc.2025.0501",
+  "published": "2026-12-24",
+  "id": "9291021225c4",
+  "source": "trsc",
+  "group": "math",
+  "first_seen": "2026-12-24"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-25",
+ "written_at": "2026-12-25T11:48:56+00:00"
+}
