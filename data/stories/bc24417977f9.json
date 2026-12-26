@@ -1,0 +1,24 @@
+{
+ "id": "bc24417977f9",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1093/qje/qjag065",
+  "title": "How Tariffs Affect Trade Deficits",
+  "authors": [
+   "Iván Werning",
+   "Arnaud Costinot"
+  ],
+  "abstract": "We study the positive (not normative) effect of a permanent import tariff on trade deficits. We consider a two-period trade model with general preferences and technology. We first develop an aggregation result showing one can work with induced preferences over aggregate imports and exports. Our main results provide conditions under which tariffs are neutral as well as conditions under which they reduce deficits. A central theme is that the slope of the static Engel path for aggregate imports and exports is a key determinant of this dynamic question.",
+  "url": "https://doi.org/10.1093/qje/qjag065",
+  "published": "2026-12-23",
+  "id": "bc24417977f9",
+  "source": "qje",
+  "group": "econ",
+  "first_seen": "2026-12-23"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-26",
+ "written_at": "2026-12-26T06:29:58+00:00"
+}

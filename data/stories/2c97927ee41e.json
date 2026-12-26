@@ -1,0 +1,24 @@
+{
+ "id": "2c97927ee41e",
+ "role": "flagship",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1257/app.20250044",
+  "title": "There Goes the Neighborhood? The Local Impacts of State Policies That Override Municipal Zoning",
+  "authors": [
+   "Hector Blanco",
+   "Noémie Sportiche"
+  ],
+  "abstract": "Zoning regulations drive rising regional housing costs and residential segregation in the United States. In response, governments are passing laws to override local regulations that limit housing density, despite entrenched opposition from incumbent residents. We study how residents living near housing permitted under one such law, Massachusetts’s Chapter 40B, are affected by and respond to this new, denser housing. Exploiting hyperlocal variation in proximity to 40B developments, we find that the average development does not affect these residents’ property values (95 percent CI: [−0.4%, 2.4%]). For larger developments that do decrease values, out-migration and political responses are small or nonexistent. (JEL R23, R31, R38, R52)",
+  "url": "https://doi.org/10.1257/app.20250044",
+  "published": "2027-01-01",
+  "id": "2c97927ee41e",
+  "source": "aej-app",
+  "group": "econ",
+  "first_seen": "2026-12-23"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-26",
+ "written_at": "2026-12-26T06:29:58+00:00"
+}

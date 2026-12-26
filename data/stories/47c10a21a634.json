@@ -1,0 +1,29 @@
+{
+ "id": "47c10a21a634",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1126/science.aej9605",
+  "title": "Remote entanglement of solid-state spin qubits integrated in broadband waveguides",
+  "authors": [
+   "Christopher Waas",
+   "Timo Dolné",
+   "Hans K. C. Beukers",
+   "Alexander M. Stramma",
+   "Nina Codreanu",
+   "Noé Mathieu",
+   "Ronald Hanson"
+  ],
+  "abstract": "Solid-state spin-photon interfaces promise to scale quantum networks through on-chip photonic integration and multiplexed entanglement generation. To date, remote entanglement between integrated emitters has been realized only in cavity-enhanced systems, where fabrication yield and spectral matching remain major obstacles. We demonstrate heralded remote entanglement between diamond tin-vacancy spin qubits embedded in separate on-chip waveguides. Combining intrinsically efficient photon emission with a broadband waveguide architecture provides high device yield and obviates the need for spectral matching to cavity modes. We realized coherent optical and spin control and achieved high-visibility two-photon interference. By combining photon-mediated entanglement generation with real-time feedforward, we produced a consistent entangled state independent of the heralding pattern. These results establish waveguide-integrated tin-vacancy centers as a compelling platform for scalable quantum network nodes.",
+  "url": "https://www.science.org/doi/abs/10.1126/science.aej9605?af=R",
+  "published": "2026-12-24",
+  "id": "47c10a21a634",
+  "source": "science",
+  "group": "sci",
+  "first_seen": "2026-12-24"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-26",
+ "written_at": "2026-12-26T06:29:58+00:00"
+}

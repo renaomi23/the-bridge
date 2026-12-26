@@ -38622,7 +38622,7 @@
    "authors": [
     "Roger Atwood"
    ],
-   "abstract": "",
+   "abstract": "A historian offers a vivid account of the region’s Cold War social science scene",
    "url": "https://www.science.org/doi/abs/10.1126/science.ael5829?af=R",
    "published": "2026-12-24",
    "id": "56d325bb7944",
@@ -38955,7 +38955,7 @@
     "Jean Claude Makangara",
     "Joel Kosianza"
    ],
-   "abstract": "",
+   "abstract": "A Bundibugyo virus outbreak was first reported on May 15th, 2026 in Ituri province, Democratic Republic of the Congo, with multiple cases reported across health zones during the early phase of the outbreak and suggestions of circulation weeks prior to detection. We pair highly resolved case and testing records with human mobility data to investigate the early outbreak dynamics of Bundibugyo virus disease (BVD). We show that human movement was a principle driver of early spatial expansion between May 10th and June 1st when the number of health zones and health areas reporting positive cases increased by 12 and 49, respectively. The early doubling time was estimated at ~10 days. Our work shows the rapid spatial expansion and growth of BVD with implications for intervention strategies.",
    "url": "https://www.science.org/doi/abs/10.1126/science.aej4586?af=R",
    "published": "2026-11-12",
    "id": "8f472878dcfe",
@@ -39338,212 +39338,212 @@
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-26T00:16:52+00:00",
+   "checked": "2026-12-26T06:19:10+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-26T00:17:04+00:00",
+   "checked": "2026-12-26T06:19:40+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-26T00:17:18+00:00",
+   "checked": "2026-12-26T06:20:00+00:00",
    "new": 0,
-   "seen": 1
+   "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-26T00:17:36+00:00",
+   "checked": "2026-12-26T06:20:24+00:00",
    "new": 0,
    "seen": 2
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-26T00:17:53+00:00",
+   "checked": "2026-12-26T06:20:51+00:00",
    "new": 0,
    "seen": 2
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-26T00:18:11+00:00",
+   "checked": "2026-12-26T06:21:09+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-26T00:18:24+00:00",
+   "checked": "2026-12-26T06:21:21+00:00",
    "new": 0,
-   "seen": 3
+   "seen": 2
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-26T00:18:46+00:00",
+   "checked": "2026-12-26T06:21:37+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-26T00:18:57+00:00",
+   "checked": "2026-12-26T06:21:58+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-26T00:19:21+00:00",
+   "checked": "2026-12-26T06:22:20+00:00",
    "new": 0,
    "seen": 13
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-26T00:19:43+00:00",
+   "checked": "2026-12-26T06:22:37+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-26T00:19:54+00:00",
+   "checked": "2026-12-26T06:22:56+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-26T00:20:06+00:00",
+   "checked": "2026-12-26T06:23:24+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-26T00:20:27+00:00",
+   "checked": "2026-12-26T06:23:52+00:00",
    "new": 0,
    "seen": 30
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-26T00:20:44+00:00",
+   "checked": "2026-12-26T06:24:05+00:00",
    "new": 0,
    "seen": 96
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-26T00:21:07+00:00",
+   "checked": "2026-12-26T06:24:20+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-26T00:21:16+00:00",
+   "checked": "2026-12-26T06:24:44+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-26T00:21:28+00:00",
+   "checked": "2026-12-26T06:25:18+00:00",
    "new": 0,
    "seen": 6
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-26T00:21:42+00:00",
+   "checked": "2026-12-26T06:25:34+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-26T00:21:44+00:00",
+   "checked": "2026-12-26T06:25:36+00:00",
    "new": 0,
    "seen": 20
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-26T00:21:44+00:00",
+   "checked": "2026-12-26T06:25:36+00:00",
    "new": 0,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-26T00:21:54+00:00",
+   "checked": "2026-12-26T06:25:53+00:00",
    "new": 0,
-   "seen": 2
+   "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-26T00:21:56+00:00",
+   "checked": "2026-12-26T06:25:55+00:00",
    "new": 0,
-   "seen": 2
+   "seen": 1
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-26T00:21:56+00:00",
+   "checked": "2026-12-26T06:25:55+00:00",
    "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-26T00:21:57+00:00",
+   "checked": "2026-12-26T06:25:56+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": false,
-   "checked": "2026-12-26T00:22:47+00:00",
+   "checked": "2026-12-26T06:26:47+00:00",
    "error": "HTTP Error 503: Backend is unhealthy"
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-26T00:22:48+00:00",
+   "checked": "2026-12-26T06:26:48+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-26T00:23:04+00:00",
+   "checked": "2026-12-26T06:27:11+00:00",
    "new": 0,
-   "seen": 49
+   "seen": 27
   },
   "ncomms": {
    "ok": false,
-   "checked": "2026-12-26T00:23:55+00:00",
+   "checked": "2026-12-26T06:28:03+00:00",
    "error": "HTTP Error 503: Backend is unhealthy"
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-26T00:24:05+00:00",
+   "checked": "2026-12-26T06:28:21+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-26T00:24:15+00:00",
+   "checked": "2026-12-26T06:28:33+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-26T00:24:33+00:00",
+   "checked": "2026-12-26T06:29:03+00:00",
    "new": 0,
    "seen": 1
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-26T00:24:47+00:00",
+   "checked": "2026-12-26T06:29:34+00:00",
    "new": 0,
-   "seen": 8
+   "seen": 5
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-26T00:25:01+00:00",
+   "checked": "2026-12-26T06:29:55+00:00",
    "new": 0,
    "seen": 4
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-26T00:25:02+00:00",
+   "checked": "2026-12-26T06:29:57+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-26T00:25:02+00:00"
+ "updated": "2026-12-26T06:29:57+00:00"
 }

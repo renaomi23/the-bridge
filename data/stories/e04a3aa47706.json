@@ -1,0 +1,25 @@
+{
+ "id": "e04a3aa47706",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1093/restud/rdag140",
+  "title": "Inflation and Real Activity over the Business Cycle",
+  "authors": [
+   "Francesco Bianchi",
+   "Giovanni Nicoló",
+   "Dongho Song"
+  ],
+  "abstract": "We study the relation between inflation and real activity over the business cycle. We employ a Trend-Cycle VAR to control for low-frequency movements in inflation, unemployment, and growth that are pervasive in the post-WWII period. We show that cyclical fluctuations of inflation are related to cyclical movements in real activity and unemployment, in line with what is implied by the New Keynesian framework. We then discuss the reasons for which our results relying on a Trend-Cycle VAR differ from the findings of previous studies based on VAR analysis. We explain empirically and theoretically how to reconcile these differences.",
+  "url": "https://doi.org/10.1093/restud/rdag140",
+  "published": "2026-12-23",
+  "id": "e04a3aa47706",
+  "source": "restud",
+  "group": "econ",
+  "first_seen": "2026-12-23"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-26",
+ "written_at": "2026-12-26T06:29:58+00:00"
+}

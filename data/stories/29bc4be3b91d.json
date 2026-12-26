@@ -1,0 +1,32 @@
+{
+ "id": "29bc4be3b91d",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1073/pnas.2622301123",
+  "title": "Fine-tuning of tetrapyrrole biosynthesis through the FRS5–FRS9– HEMC axis coordinates light-dependent growth and defense in plants",
+  "authors": [
+   "Chao Xu",
+   "Le Chang",
+   "Zejia Wang",
+   "Yanning Su",
+   "Mei Yang",
+   "Yueyao Wang",
+   "Chunqiu Liu",
+   "Jing Liu",
+   "Xing Wang Deng",
+   "Guangming He"
+  ],
+  "abstract": "Chlorophyll (Chl) plays an essential role in photosynthesis by absorbing light energy to drive electron transport. Chl, together with other tetrapyrroles, is synthesized in the plastid via multiple enzymatic steps. The expression of the tetrapyrrole biosynthesis (TBS) genes is differentially regulated by light signaling and circadian rhythms, yet the specific transcriptional regulators of most TBS genes remain poorly understood. In this study, we found that the transcription factors FRS5 and FRS9 are vital regulators of TBS by sustaining the basal expression of hydroxymethylbilane synthase gene ( HEMC ). FRS5 functions as a transcriptional activator of HEMC through binding to its promoter and plays a major role. Meanwhile, FRS9 lacks a FAR1 DNA-binding domain and acts as an auxiliary factor by stabilizing FRS5 through protein interaction. Furthermore, FRS5/9 defects or HEMC knockdown activates defense responses and causes growth retardation with spontaneous cell death in a diurnal-dependent manner, which is consistent with the expression level of HEMC and the accumulation of the photosensitizer Pchlide. Notably, the frs5 mutant accumulates more Pchlide than the wild-type but significantly less than the fluorescent ( flu ) mutant. As a result, a lower level of 1 O 2 is generated in frs5 , but it is sufficient to initiate a flu -like 1 O 2 -mediated stress response. Specifically, the 1 O 2 -dependent stress response in frs5 is independent of the canonical 1 O 2 -EX1-WRKY18/40 signaling module. Collectively, these results indicate that the FRS5/9– HEMC axis fine-tunes TBS for plant photoperiodic growth and defense.",
+  "url": "https://doi.org/10.1073/pnas.2622301123",
+  "published": "2026-12-24",
+  "id": "29bc4be3b91d",
+  "source": "pnas",
+  "group": "sci",
+  "first_seen": "2026-12-24"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-26",
+ "written_at": "2026-12-26T06:29:58+00:00"
+}
