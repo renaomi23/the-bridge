@@ -39333,217 +39333,232 @@
    "source": "cepr",
    "group": "wp",
    "first_seen": "2026-12-25"
+  },
+  "6655275d7a0e": {
+   "doi": "",
+   "title": "DP22353 Which Errors to Commit? Approval Regulation with Self-Selection",
+   "authors": [
+    "Nenad Kos",
+    "Marco Ottaviani"
+   ],
+   "abstract": "A proposer privately observes a signal of project quality before deciding whether to incur the evaluation cost. Participation gives the evaluator a second signal, the assessment. Without commitment, a higher anticipated approval cutoff improves the pool and lowers the evaluator's preferred cutoff. An error is a decision the evaluator would reverse if free to choose given the assessment and the induced pool. Any rule combining approval and rejection errors is strictly suboptimal. With excessive participation, raising the cutoff suffices. With insufficient participation, promising approval after a poor assessment sometimes provides the same incentive as approving a near miss, with fewer errors. A cutoff is optimal for every prior, participation cost, and assessment technology if and only if the proposer's signal satisfies hazard subproportionality in losses. A lottery over two cutoffs suffices under monotonicity. If the best lottery beats every cutoff, a nonmonotone rule does better with the same participants.",
+   "url": "https://cepr.org/publications/dp22353",
+   "published": "2026-12-26",
+   "id": "6655275d7a0e",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-26"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-26T06:19:10+00:00",
+   "checked": "2026-12-26T15:00:13+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-26T06:19:40+00:00",
+   "checked": "2026-12-26T15:00:29+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-26T06:20:00+00:00",
+   "checked": "2026-12-26T15:00:48+00:00",
    "new": 0,
    "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-26T06:20:24+00:00",
+   "checked": "2026-12-26T15:01:07+00:00",
    "new": 0,
    "seen": 2
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-26T06:20:51+00:00",
+   "checked": "2026-12-26T15:01:20+00:00",
    "new": 0,
    "seen": 2
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-26T06:21:09+00:00",
+   "checked": "2026-12-26T15:01:54+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-26T06:21:21+00:00",
+   "checked": "2026-12-26T15:02:08+00:00",
    "new": 0,
    "seen": 2
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-26T06:21:37+00:00",
+   "checked": "2026-12-26T15:03:04+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-26T06:21:58+00:00",
+   "checked": "2026-12-26T15:03:40+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-26T06:22:20+00:00",
+   "checked": "2026-12-26T15:03:56+00:00",
    "new": 0,
    "seen": 13
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-26T06:22:37+00:00",
+   "checked": "2026-12-26T15:04:17+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-26T06:22:56+00:00",
+   "checked": "2026-12-26T15:04:25+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-26T06:23:24+00:00",
+   "checked": "2026-12-26T15:04:45+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-26T06:23:52+00:00",
+   "checked": "2026-12-26T15:05:12+00:00",
    "new": 0,
    "seen": 30
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-26T06:24:05+00:00",
+   "checked": "2026-12-26T15:05:35+00:00",
    "new": 0,
    "seen": 96
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-26T06:24:20+00:00",
+   "checked": "2026-12-26T15:05:54+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-26T06:24:44+00:00",
+   "checked": "2026-12-26T15:06:15+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-26T06:25:18+00:00",
+   "checked": "2026-12-26T15:06:34+00:00",
    "new": 0,
    "seen": 6
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-26T06:25:34+00:00",
+   "checked": "2026-12-26T15:06:50+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-26T06:25:36+00:00",
+   "checked": "2026-12-26T15:06:51+00:00",
    "new": 0,
    "seen": 20
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-26T06:25:36+00:00",
-   "new": 0,
+   "checked": "2026-12-26T15:06:52+00:00",
+   "new": 1,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-26T06:25:53+00:00",
+   "checked": "2026-12-26T15:07:14+00:00",
    "new": 0,
    "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-26T06:25:55+00:00",
+   "checked": "2026-12-26T15:07:16+00:00",
    "new": 0,
    "seen": 1
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-26T06:25:55+00:00",
+   "checked": "2026-12-26T15:07:16+00:00",
    "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-26T06:25:56+00:00",
+   "checked": "2026-12-26T15:07:16+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": false,
-   "checked": "2026-12-26T06:26:47+00:00",
+   "checked": "2026-12-26T15:08:07+00:00",
    "error": "HTTP Error 503: Backend is unhealthy"
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-26T06:26:48+00:00",
+   "checked": "2026-12-26T15:08:07+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-26T06:27:11+00:00",
+   "checked": "2026-12-26T15:08:24+00:00",
    "new": 0,
    "seen": 27
   },
   "ncomms": {
    "ok": false,
-   "checked": "2026-12-26T06:28:03+00:00",
+   "checked": "2026-12-26T15:09:16+00:00",
    "error": "HTTP Error 503: Backend is unhealthy"
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-26T06:28:21+00:00",
+   "checked": "2026-12-26T15:09:31+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-26T06:28:33+00:00",
+   "checked": "2026-12-26T15:09:41+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-26T06:29:03+00:00",
+   "checked": "2026-12-26T15:09:49+00:00",
    "new": 0,
    "seen": 1
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-26T06:29:34+00:00",
+   "checked": "2026-12-26T15:10:04+00:00",
    "new": 0,
    "seen": 5
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-26T06:29:55+00:00",
+   "checked": "2026-12-26T15:10:25+00:00",
    "new": 0,
    "seen": 4
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-26T06:29:57+00:00",
+   "checked": "2026-12-26T15:10:26+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-26T06:29:57+00:00"
+ "updated": "2026-12-26T15:10:26+00:00"
 }
