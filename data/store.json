@@ -39348,217 +39348,283 @@
    "source": "cepr",
    "group": "wp",
    "first_seen": "2026-12-26"
+  },
+  "32a6ed451ef0": {
+   "doi": "10.1016/j.jdeveco.2026.103993",
+   "title": "Short-term cash, long-term gains: Evidence from the Venezuelan migration crisis in Colombia",
+   "authors": [
+    "Pablo A. Celhay",
+    "Sebastian Martinez",
+    "Natalia Agudelo",
+    "Pedro Held"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.103993",
+   "published": "2026-12-01",
+   "id": "32a6ed451ef0",
+   "source": "jde",
+   "group": "econ",
+   "first_seen": "2026-12-26"
+  },
+  "1ff3dbc1e4cb": {
+   "doi": "",
+   "title": "DP22355 Hard Facts or Cheap Talk? Strategic Communication and Policy Change in Regulatory Rulemaking",
+   "authors": [
+    "Bradley Hackinen",
+    "Giuseppe Carenini",
+    "Jean Tirole",
+    "Francesco Trebbi"
+   ],
+   "abstract": "This paper presents a theory and an empirical investigation of strategic communication between stakeholders and policymakers in rulemaking, the process through which government agencies make regulations. It highlights the different empirical implications of hard (verifiable) and soft (cheap talk) information in shaping agency policy. Using thousands of rules and millions of pages of public comments directed at US federal regulatory agencies, we show that theories based on purely hard or purely soft information fail to match key moments in the data. Hybrid theories, based on combinations of hard and soft information, show promise.",
+   "url": "https://cepr.org/publications/dp22355",
+   "published": "2026-12-26",
+   "id": "1ff3dbc1e4cb",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-26"
+  },
+  "4378e49df271": {
+   "doi": "",
+   "title": "DP22356 AI Personalization and Belief Confirmation",
+   "authors": [
+    "Michael Thaler",
+    "Ze Wang"
+   ],
+   "abstract": "Information sources are increasingly personalized to consumers. We study the effects of personalization on beliefs in the context of AI-generated information. We run an experiment in which 1,000 US participants forecast Donald Trump's approval ratings with no AI, with an AI that has memory of a previous conversation with them, or with an AI without this memory. Memory causes the AI to provide predictions slanted toward users' priors, but it has a null effect on users' posterior beliefs. This null masks two countervailing effects: On the one hand, users who acquire information neglect the correlation between these predictions and their own prior beliefs, leading to more prior-confirming predictions conditional on acquisition. On the other hand, people are significantly more likely to use AI with memory, and usage is strongly associated with belief moderation. These effects approximately cancel out, leading to an overall null effect on beliefs. These results demonstrate the importance of considering endogenous information acquisition when measuring the impact of personalization.",
+   "url": "https://cepr.org/publications/dp22356",
+   "published": "2026-12-26",
+   "id": "4378e49df271",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-26"
+  },
+  "d80510b40358": {
+   "doi": "",
+   "title": "DP22354 Defense Dynamics: A Quantitative Model of War",
+   "authors": [
+    "Galo Nuño",
+    "Philipp Renner",
+    "Dominic Rohner",
+    "Simon Scheidegger"
+   ],
+   "abstract": "It is hard to think of shocks more consequential in the long run than major interstate wars. Yet, while past research has documented reduced-form effects of war exposure on a series of specific dimensions, we lack an overall understanding of how all bits and pieces fit together. For gaining this big-picture understanding of the short- and long-run macroeconomic effects of interstate war, we build the first computational general-equilibrium framework of defensive war, allowing us to track and quantify the joint evolution of key macroeconomic and military variables during and after conflict. We identify an inter-temporal ``guns versus butter'' trade-off, which forces the government to sacrifice consumption by producing weapons in order to reduce wartime damage. Our model replicates the empirical evidence regarding aggregate dynamics during conflicts.",
+   "url": "https://cepr.org/publications/dp22354",
+   "published": "2026-12-26",
+   "id": "d80510b40358",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-26"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-26T15:00:13+00:00",
+   "checked": "2026-12-26T20:13:08+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-26T15:00:29+00:00",
+   "checked": "2026-12-26T20:13:17+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-26T15:00:48+00:00",
+   "checked": "2026-12-26T20:13:22+00:00",
    "new": 0,
    "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-26T15:01:07+00:00",
+   "checked": "2026-12-26T20:13:30+00:00",
    "new": 0,
    "seen": 2
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-26T15:01:20+00:00",
+   "checked": "2026-12-26T20:13:36+00:00",
    "new": 0,
    "seen": 2
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-26T15:01:54+00:00",
+   "checked": "2026-12-26T20:13:42+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-26T15:02:08+00:00",
+   "checked": "2026-12-26T20:13:47+00:00",
    "new": 0,
    "seen": 2
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-26T15:03:04+00:00",
+   "checked": "2026-12-26T20:13:55+00:00",
    "new": 0,
    "seen": 1
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-26T15:03:40+00:00",
+   "checked": "2026-12-26T20:14:01+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-26T15:03:56+00:00",
+   "checked": "2026-12-26T20:14:10+00:00",
    "new": 0,
    "seen": 13
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-26T15:04:17+00:00",
+   "checked": "2026-12-26T20:14:16+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-26T15:04:25+00:00",
+   "checked": "2026-12-26T20:14:24+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-26T15:04:45+00:00",
+   "checked": "2026-12-26T20:14:31+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-26T15:05:12+00:00",
+   "checked": "2026-12-26T20:14:38+00:00",
    "new": 0,
    "seen": 30
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-26T15:05:35+00:00",
-   "new": 0,
-   "seen": 96
+   "checked": "2026-12-26T20:14:44+00:00",
+   "new": 1,
+   "seen": 97
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-26T15:05:54+00:00",
+   "checked": "2026-12-26T20:14:51+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-26T15:06:15+00:00",
+   "checked": "2026-12-26T20:14:58+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-26T15:06:34+00:00",
+   "checked": "2026-12-26T20:15:08+00:00",
    "new": 0,
    "seen": 6
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-26T15:06:50+00:00",
+   "checked": "2026-12-26T20:15:15+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-26T15:06:51+00:00",
+   "checked": "2026-12-26T20:15:17+00:00",
    "new": 0,
    "seen": 20
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-26T15:06:52+00:00",
-   "new": 1,
+   "checked": "2026-12-26T20:15:17+00:00",
+   "new": 3,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-26T15:07:14+00:00",
+   "checked": "2026-12-26T20:15:24+00:00",
    "new": 0,
    "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-26T15:07:16+00:00",
+   "checked": "2026-12-26T20:15:25+00:00",
    "new": 0,
    "seen": 1
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-26T15:07:16+00:00",
+   "checked": "2026-12-26T20:15:25+00:00",
    "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-26T15:07:16+00:00",
+   "checked": "2026-12-26T20:15:26+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": false,
-   "checked": "2026-12-26T15:08:07+00:00",
+   "checked": "2026-12-26T20:16:17+00:00",
    "error": "HTTP Error 503: Backend is unhealthy"
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-26T15:08:07+00:00",
+   "checked": "2026-12-26T20:16:17+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-26T15:08:24+00:00",
+   "checked": "2026-12-26T20:16:25+00:00",
    "new": 0,
    "seen": 27
   },
   "ncomms": {
    "ok": false,
-   "checked": "2026-12-26T15:09:16+00:00",
+   "checked": "2026-12-26T20:17:16+00:00",
    "error": "HTTP Error 503: Backend is unhealthy"
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-26T15:09:31+00:00",
+   "checked": "2026-12-26T20:17:22+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-26T15:09:41+00:00",
+   "checked": "2026-12-26T20:17:28+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-26T15:09:49+00:00",
+   "checked": "2026-12-26T20:17:36+00:00",
    "new": 0,
    "seen": 1
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-26T15:10:04+00:00",
+   "checked": "2026-12-26T20:17:43+00:00",
    "new": 0,
    "seen": 5
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-26T15:10:25+00:00",
+   "checked": "2026-12-26T20:17:50+00:00",
    "new": 0,
    "seen": 4
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-26T15:10:26+00:00",
+   "checked": "2026-12-26T20:17:52+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-26T15:10:26+00:00"
+ "updated": "2026-12-26T20:17:52+00:00"
 }
