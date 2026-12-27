@@ -38563,7 +38563,7 @@
     "Waqar Wadho",
     "Fazal Ali Khan"
    ],
-   "abstract": "",
+   "abstract": "We study how holding a leadership role in a women-only community-driven development (CDD) program affects women in rural Pakistan. The program organizes rural women into three-tiered local institutions and creates elected leadership positions at each tier. We randomized the treatment across 23 clusters of settlements and sampled 2,298 households from 148 settlements. Because the control group received the program after the midline, we observe leadership selection in both arms, and compare women leading in treatment communities with women who will hold the same positions later. We find that leadership raises women’s perceptions of their civic and political role by 0.57 standard deviations. Leaders are more likely to believe that it is appropriate for women to vote, vote for a candidate of their own choice, contest elections, discuss politics and voice preferences over public goods. We find no significant effects on civic engagement, economic well-being, intra-household decision-making, and social cohesion. The effects attach to the role rather than to selection into it: once control communities receive the program, their leaders converge to treatment levels.",
    "url": "https://doi.org/10.1016/j.jdeveco.2026.103995",
    "published": "2026-12-01",
    "id": "120f153a54f0",
@@ -38608,7 +38608,7 @@
    "authors": [
     "Diane Ackerman"
    ],
-   "abstract": "",
+   "abstract": "AI agents navigate the human world with affection, malice, and bewilderment in a new short story collection.",
    "url": "https://www.science.org/doi/abs/10.1126/science.aek9760?af=R",
    "published": "2026-12-24",
    "id": "dcfda128fe44",
@@ -38647,7 +38647,7 @@
     "Jie Shan",
     "Kin Fai Mak"
    ],
-   "abstract": "",
+   "abstract": "A Chern metal is a two-dimensional metallic state of matter carrying chiral edge states. We report the observation of a Chern metal at the onset of the magnetic Kondo breakdown in a frustrated moiré Kondo lattice-angle-aligned molybdenum ditelluride/tungsten diselenide (MoTe2/WSe2) bilayers. The state is compressible and is manifested by a nearly quantized Hall resistance and a finite longitudinal resistance arising from a bad metallic bulk. We demonstrate the presence of a chiral edge state by nonlocal transport measurements and current-induced quantum anomalous Hall breakdown. Magnetic circular dichroism measurements further reveal a magnetization plateau for the Chern metal before a metamagnetic transition at the Kondo breakdown. Our results open an opportunity for moiré engineering of exotic quantum phases through the interplay between band topology and Kondo interactions.",
    "url": "https://www.science.org/doi/abs/10.1126/science.adv9181?af=R",
    "published": "2026-10-29",
    "id": "f2f3b621a3a9",
@@ -38672,7 +38672,7 @@
     "Jay Lesny Drake",
     "Zixuan Lu"
    ],
-   "abstract": "",
+   "abstract": "Pelvic organ dysfunction is a major driver of disability after spinal cord injury (SCI). Loss of supraspinal communication prevents voluntary urination and defecation. Limited therapeutic options currently leave many patients dependent on lifelong management. Here, we present an implantable bioelectronic platform that interfaces with the pudendal nerve to monitor and control pelvic organ function. In anesthetized and freely moving rats, the implant recorded spatially distinct bladder- and bowel-related nerve signals, selectively modulated organ function, and supported machine-learning decoding of urination and pelvic skin-related activity. In rats with chronic SCI, these recording and stimulation capabilities were preserved, enabling proof-of-concept closed-loop control of bladder function. This bioelectronic technology represents a promising therapeutic avenue for restoring pelvic organ function after SCI.",
    "url": "https://www.science.org/doi/abs/10.1126/science.aee0655?af=R",
    "published": "2026-12-24",
    "id": "20e102215195",
@@ -38697,7 +38697,7 @@
     "Yulai Liu",
     "Dongsheng Li"
    ],
-   "abstract": "",
+   "abstract": "Bone formation involves the deposition of ordered hydroxyapatite (HAp) on collagen fibrils, but the underlying molecular mechanisms remain largely unresolved, limiting the design of protein-apatite hybrid materials. In this study, we show that de novo designed proteins can template and confine HAp mineralization. We designed trimeric assemblies with inner surfaces chemically complementary to the HAp {010} facet and assembled these through additional interfaces into D3 oligomers, one-dimensional nanotubes, and two-dimensional arrays. Electron microscopy revealed templated mineralization and confinement at each hierarchical level, with mineral shape guided by the underlying protein architecture. Kinetic characterization showed that the designed protein-mineral interface mediates the conversion of an initially formed amorphous phase to ordered HAp. Our results establish a framework for programmable protein-guided mineralization, providing a foundation for next-generation hybrid materials.",
    "url": "https://www.science.org/doi/abs/10.1126/science.aef2946?af=R",
    "published": "2026-12-24",
    "id": "e2689da87b40",
@@ -38722,7 +38722,7 @@
     "Wenzhao Dai",
     "Lukasz Goldschmidt"
    ],
-   "abstract": "",
+   "abstract": "We describe a coupled de novo design and screening approach to identify protein interfaces, which guide the mineralization of specific metal oxides, including technologically relevant materials that are not found in biological systems. We identified two interfaces promoting hematite growth in conditions typically yielding magnetite and three interfaces promoting heterogeneous zinc oxide (ZnO) nucleation under conditions in which traditional ZnO-binding peptides and control proteins are ineffective. Cryo-electron microscopy analysis of a designed nanocage with ZnO-nucleating interfaces lining interior cavities revealed atomic density, likely corresponding to growing ZnO, directly adjacent to the designed interfaces. Our findings suggest that designed proteins can template mineralization through modes beyond electrostatics, likely by ordering ions and water molecules, and provide a route to protein-metal oxide hybrid materials with tunable structure and function.",
    "url": "https://www.science.org/doi/abs/10.1126/science.aef4193?af=R",
    "published": "2026-12-24",
    "id": "3e5443ec559e",
@@ -39101,7 +39101,7 @@
     "Min Wang",
     "Meixia Guo"
    ],
-   "abstract": "",
+   "abstract": "Global climate change profoundly alters global biomes through rising temperatures, shifting phenological rhythms, and frequent extreme weather events, posing pervasive threats to all taxonomic groups (1). However, existing global conservation practices, academic research, public funding, and media exposure overwhelmingly favor charismatic species, including large mammals, ornamental birds, and iconic aquatic vertebrates (2). Diverse noncharismatic organisms such as soil invertebrates, microbes, fungi, and small cryptic species are chronically neglected. Under intensified climate stress, the population decline and habitat degradation of noncharismatic species warrant increased conservation attention.",
    "url": "https://www.science.org/doi/abs/10.1126/science.aen2439?af=R",
    "published": "2026-12-24",
    "id": "38ad4f0c1679",
@@ -39414,217 +39414,234 @@
    "source": "cepr",
    "group": "wp",
    "first_seen": "2026-12-26"
+  },
+  "0e4bd3c16460": {
+   "doi": "10.1016/j.jdeveco.2026.103998",
+   "title": "Scaling up financial education: A saturation experiment with micro-entrepreneurs",
+   "authors": [
+    "Jana S. Hamdan",
+    "Tim Kaiser",
+    "Lukas Menkhoff",
+    "Yuanwei Xu"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.103998",
+   "published": "2026-12-01",
+   "id": "0e4bd3c16460",
+   "source": "jde",
+   "group": "econ",
+   "first_seen": "2026-12-27"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-26T23:48:19+00:00",
+   "checked": "2026-12-27T06:03:56+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-26T23:48:33+00:00",
+   "checked": "2026-12-27T06:04:26+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-26T23:48:49+00:00",
+   "checked": "2026-12-27T06:04:41+00:00",
    "new": 0,
    "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-26T23:49:04+00:00",
+   "checked": "2026-12-27T06:04:53+00:00",
    "new": 0,
    "seen": 2
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-26T23:49:26+00:00",
+   "checked": "2026-12-27T06:05:12+00:00",
    "new": 0,
-   "seen": 2
+   "seen": 1
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-26T23:49:42+00:00",
+   "checked": "2026-12-27T06:05:44+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-26T23:49:55+00:00",
+   "checked": "2026-12-27T06:06:15+00:00",
    "new": 0,
    "seen": 2
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-26T23:50:07+00:00",
+   "checked": "2026-12-27T06:06:46+00:00",
    "new": 0,
-   "seen": 1
+   "seen": 0
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-26T23:50:18+00:00",
+   "checked": "2026-12-27T06:07:15+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-26T23:50:34+00:00",
+   "checked": "2026-12-27T06:07:37+00:00",
    "new": 0,
    "seen": 13
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-26T23:50:49+00:00",
+   "checked": "2026-12-27T06:07:50+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-26T23:51:08+00:00",
+   "checked": "2026-12-27T06:08:04+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-26T23:51:22+00:00",
+   "checked": "2026-12-27T06:08:19+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-26T23:51:38+00:00",
+   "checked": "2026-12-27T06:08:37+00:00",
    "new": 0,
    "seen": 30
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-26T23:51:58+00:00",
-   "new": 0,
-   "seen": 97
+   "checked": "2026-12-27T06:08:58+00:00",
+   "new": 1,
+   "seen": 98
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-26T23:52:14+00:00",
+   "checked": "2026-12-27T06:09:08+00:00",
    "new": 0,
    "seen": 1
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-26T23:52:33+00:00",
+   "checked": "2026-12-27T06:09:25+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-26T23:52:48+00:00",
+   "checked": "2026-12-27T06:09:39+00:00",
    "new": 0,
-   "seen": 6
+   "seen": 5
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-26T23:53:01+00:00",
+   "checked": "2026-12-27T06:09:58+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-26T23:53:03+00:00",
+   "checked": "2026-12-27T06:09:59+00:00",
    "new": 0,
    "seen": 20
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-26T23:53:04+00:00",
+   "checked": "2026-12-27T06:10:00+00:00",
    "new": 0,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-26T23:53:21+00:00",
+   "checked": "2026-12-27T06:10:11+00:00",
    "new": 0,
    "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-26T23:53:22+00:00",
+   "checked": "2026-12-27T06:10:13+00:00",
    "new": 0,
    "seen": 1
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-26T23:53:23+00:00",
+   "checked": "2026-12-27T06:10:13+00:00",
    "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-26T23:53:23+00:00",
+   "checked": "2026-12-27T06:10:14+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": false,
-   "checked": "2026-12-26T23:54:14+00:00",
+   "checked": "2026-12-27T06:11:04+00:00",
    "error": "HTTP Error 503: Backend is unhealthy"
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-26T23:54:14+00:00",
+   "checked": "2026-12-27T06:11:05+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-26T23:54:30+00:00",
+   "checked": "2026-12-27T06:11:31+00:00",
    "new": 0,
-   "seen": 27
+   "seen": 17
   },
   "ncomms": {
    "ok": false,
-   "checked": "2026-12-26T23:55:21+00:00",
+   "checked": "2026-12-27T06:12:23+00:00",
    "error": "HTTP Error 503: Backend is unhealthy"
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-26T23:55:38+00:00",
+   "checked": "2026-12-27T06:12:34+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-26T23:55:51+00:00",
+   "checked": "2026-12-27T06:12:45+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-26T23:56:09+00:00",
+   "checked": "2026-12-27T06:13:04+00:00",
    "new": 0,
    "seen": 1
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-26T23:56:29+00:00",
+   "checked": "2026-12-27T06:13:22+00:00",
    "new": 0,
    "seen": 5
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-26T23:56:43+00:00",
+   "checked": "2026-12-27T06:13:37+00:00",
    "new": 0,
-   "seen": 4
+   "seen": 3
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-26T23:56:44+00:00",
+   "checked": "2026-12-27T06:13:39+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-26T23:56:45+00:00"
+ "updated": "2026-12-27T06:13:39+00:00"
 }

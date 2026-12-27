@@ -1,0 +1,26 @@
+{
+ "id": "120f153a54f0",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1016/j.jdeveco.2026.103995",
+  "title": "Women leaders in community-driven development: Experimental evidence from Pakistan",
+  "authors": [
+   "Andreas Landmann",
+   "Muhammad Karim",
+   "Waqar Wadho",
+   "Fazal Ali Khan"
+  ],
+  "abstract": "We study how holding a leadership role in a women-only community-driven development (CDD) program affects women in rural Pakistan. The program organizes rural women into three-tiered local institutions and creates elected leadership positions at each tier. We randomized the treatment across 23 clusters of settlements and sampled 2,298 households from 148 settlements. Because the control group received the program after the midline, we observe leadership selection in both arms, and compare women leading in treatment communities with women who will hold the same positions later. We find that leadership raises women’s perceptions of their civic and political role by 0.57 standard deviations. Leaders are more likely to believe that it is appropriate for women to vote, vote for a candidate of their own choice, contest elections, discuss politics and voice preferences over public goods. We find no significant effects on civic engagement, economic well-being, intra-household decision-making, and social cohesion. The effects attach to the role rather than to selection into it: once control communities receive the program, their leaders converge to treatment levels.",
+  "url": "https://doi.org/10.1016/j.jdeveco.2026.103995",
+  "published": "2026-12-01",
+  "id": "120f153a54f0",
+  "source": "jde",
+  "group": "econ",
+  "first_seen": "2026-12-24"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-27",
+ "written_at": "2026-12-27T06:13:42+00:00"
+}
