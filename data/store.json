@@ -39431,217 +39431,709 @@
    "source": "jde",
    "group": "econ",
    "first_seen": "2026-12-27"
+  },
+  "f596bac8d4e0": {
+   "doi": "",
+   "title": "The Macroeconomic Effects of a Crypto Winter -- by Francesco Bianchi, Guillermo Ordoñez, David E. Rappoport",
+   "authors": [],
+   "abstract": "The cryptocurrency market reached $4.31 trillion in total market capitalization in October 2025, about 14 percent of US GDP, and by December 2026 Bitcoin had lost almost 70 percent of its peak value. We quantify the macroeconomic impact of a 70 percent decline in the price of Bitcoin and the accompanying crypto winter through three channels: direct wealth effects on household consumption and firms’ capital expenditures; financial spillovers that tighten credit supply and depress consumption and investment further; and a macroeconomic multiplier that amplifies the aggregate demand shortfall. Our baseline estimate is a GDP decline of $76 billion per year (0.25 percent of GDP). A two-tier reverse stress test finds that the ecosystem must reach approximately $17 trillion before the output cost of a 70 percent decline reaches 1 percent of GDP, and $33 trillion before it reaches 2 percent of GDP. Ownership diffusion of crypto assets amplifies the direct impact on consumption and reduces these thresholds, whereas Fed liquidity support to ease funding pressures from large crypto deposit withdrawals attenuates the financial spillover and raises them.",
+   "url": "https://www.nber.org/papers/w36167#fromrss",
+   "published": null,
+   "id": "f596bac8d4e0",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "50f61b0057a4": {
+   "doi": "",
+   "title": "In Search of Geoeconomic Payoffs -- by Andrei A. Levchenko, Nitya Pandalai-Nayar, Henry Young",
+   "authors": [],
+   "abstract": "We estimate and quantify the geoeconomic payoffs of foreign aid during the Cold War period (1962-1989). Using aid flows from 26 donor countries including newly digitized data for the Soviet Union and China, we find that higher bilateral aid significantly raises exports from the donor to the recipient, by 0.46 dollars per dollar of aid on impact, and by 1.37 dollars after five years. Aid also reduces recipient imports from the rival Cold War bloc and moves the recipient's UN voting closer to the donor. In a quantitative trade model calibrated to the Cold War period, we find that welfare gains to the donors from improved market access amount to 30% of the direct cost of disbursement. During this period, less than 1% of global aid fully paid for itself through the donor's improved market access. Aid at the Cold War scale also never changed a recipient's geopolitical camp, as measured by UN vote alignment. Thus, the geoeconomic payoffs we could quantify with our setting exist but fall short of justifying the full cost of aid during the Cold War.",
+   "url": "https://www.nber.org/papers/w36168#fromrss",
+   "published": null,
+   "id": "50f61b0057a4",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "2d785b8c675d": {
+   "doi": "",
+   "title": "The Limits of AI Trading -- by Winston Wei Dou, Itay Goldstein, Zigang Li, Liyan Yang",
+   "authors": [],
+   "abstract": "We study competitive financial markets in which AI traders learn from realized profits through Q-learning, while human traders use level-k reasoning to infer how prices form. We establish algorithmic herding among AI traders with different learning rates and exploration intensities. Although their realized trades may differ, the average demand schedule implied by their policies converges to the rational-expectations benchmark. Yet rational price inference does not guarantee superior profits. Without private signals, AI traders underperform even naive humans when supply volatility is high or human signal precision lies outside an intermediate range. Training with less sophisticated humans reduces AI traders’ sophistication.",
+   "url": "https://www.nber.org/papers/w36170#fromrss",
+   "published": null,
+   "id": "2d785b8c675d",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "190e97da9a9e": {
+   "doi": "",
+   "title": "When Does AI's Bitter Lesson Hold? -- by Joshua S. Gans",
+   "authors": [],
+   "abstract": "Sutton's bitter lesson holds that built-in knowledge helps AI at first but later hinders it. We ask when. Expert rules work in ordinary contexts but can err in rare ones; when a rare context changes which signals matter, dropping the rule and learning its decision fixes the errors. Keeping it caps performance and hides what learning would gain. Cheaper compute retires such rules, not knowledge applicable in every context. Because a firm sees what dropping a rule gains only by dropping it, its records never correct pessimism, and cheaper learning of one decision can delay the first drop.",
+   "url": "https://www.nber.org/papers/w36172#fromrss",
+   "published": null,
+   "id": "190e97da9a9e",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "40f2ddd3f371": {
+   "doi": "",
+   "title": "Human Decisions and Machine Predictions in Multistage Systems -- by E. Jason Baron, Will S. Dobbie, Richard Lombardo, Ashesh Rambachan, Joseph P. Ryan",
+   "authors": [],
+   "abstract": "We develop a framework to study how algorithms can improve decision-making in multistage systems, where cases pass through successive stages of human review before a final decision is made. We apply our framework to the child protective services (CPS) system, where hotline screeners decide whether an allegation warrants an investigation before investigators decide whether to open a case. We find that conventional single-stage comparisons substantially overstate the gains of deploying an algorithm trained to predict maltreatment from the information available at intake. Replacing hotline screeners with such an algorithm changes which calls reach investigators, and their response largely offsets the gain from algorithmic screening. Replacing the entire system with an algorithm circumvents this problem, but leads to smaller-than-expected gains because conventional comparisons miscount the benefits from deployment. We conclude by illustrating how to build a screening algorithm that draws on the relative strengths of algorithms and humans, reserving investigations for the calls where the information they uncover is most valuable.",
+   "url": "https://www.nber.org/papers/w36173#fromrss",
+   "published": null,
+   "id": "40f2ddd3f371",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "8bd9cdabaf3d": {
+   "doi": "",
+   "title": "Intergenerational Correlation in Mortality: The Role of Chronic Conditions -- by Dan Zeltzer, Liran Einav, Joseph Rashba, Nicholas Scott-Hearn, Ran D. Balicer",
+   "authors": [],
+   "abstract": "We study how the intergenerational transmission of chronic conditions contributes to the correlation in mortality between parents and children. Using comprehensive administrative claims data linked across generations from Israel’s largest healthcare system, we first estimate the elevation in morbidity hazard associated with family history of different chronic conditions, and the subsequent elevation in mortality hazard following the onset of each condition. We then embed these estimates into a model in order to quantify the life-expectancy reduction associated with family history of different conditions and the contribution of chronic conditions to the overall intergenerational correlation in mortality. Results show that family history of common chronic conditions decreases life expectancy by several months. The intergenerational transmission of these conditions accounts for 9–15% of the overall intergenerational correlation in mortality, and the correlation it generates is higher among women than among men.",
+   "url": "https://www.nber.org/papers/w36174#fromrss",
+   "published": null,
+   "id": "8bd9cdabaf3d",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "5a24144669e4": {
+   "doi": "",
+   "title": "International Currency Competition -- by Christopher Clayton, Amanda Dos Santos, Matteo Maggiori, Jesse Schreger",
+   "authors": [],
+   "abstract": "We study how countries compete to become an international safe asset provider. In our model, governments borrow from a common pool of investors and can build a reputation as safe issuers by forgoing ex post expropriation. Competition lowers the exorbitant privilege that high reputation earns and so weakens incentives to build it, leaving more countries stuck at low reputation levels. An established incumbent can exploit this effect, increasing its issuance to deter the emergence of competitors at the cost of part of its own privilege. The model delivers a measure of reputation that we estimate from investor portfolio holdings. We use it to rank countries by reputation and to track the evolution of their reputation over time.",
+   "url": "https://www.nber.org/papers/w36175#fromrss",
+   "published": null,
+   "id": "5a24144669e4",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "227efa55c86c": {
+   "doi": "",
+   "title": "The Missing Covariance: Perceived Consumption Risk and Household Portfolio Choice -- by Olivier Coibion, Yuriy Gorodnichenko, Kiyea Jin, Michael Weber",
+   "authors": [],
+   "abstract": "In standard portfolio-choice models, the perceived covariance between asset returns and consumption growth is key to investment decisions, but this perceived covariance is typically unobservable. We elicit it directly from 10,485 U.S. respondents, who report a joint probability distribution over future deposit rates and their own spending growth, together with how they would allocate funds across assets. Households’ perceived covariance is almost unrelated to demographics, macroeconomic expectations, and other observables. Pooled across all households, deposit choices are at odds with the theory, but among the financially sophisticated respondents, deposit shares rise with the expected deposit rate, fall with its variance, and fall with the perceived covariance, as predicted by theory. The implied coefficient of relative risk aversion is in line with estimates in the finance literature once one conditions on perceived covariances. The deposit decisions of other households primarily reflect consumer sentiment rather than beliefs about returns.",
+   "url": "https://www.nber.org/papers/w36176#fromrss",
+   "published": null,
+   "id": "227efa55c86c",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "9d580aa540db": {
+   "doi": "",
+   "title": "What Do Certifications Certify? -- by Mark L. Egan, Gregor Matvos, Amit Seru, Hanbin Yang",
+   "authors": [],
+   "abstract": "Professional certifications are often viewed as a way to reduce information asymmetries without restricting entry into a profession. We study what happens when the market for certifications is itself subject to information frictions. In the U.S. financial advisory industry, more than 200 professional designations coexist. Nearly all certifications emphasize ethics and professional conduct, and many focus almost exclusively on them, making adviser misconduct one natural measure of the information these credentials convey. Consistent with classic signaling models, we find that certifications that are more costly to obtain are associated with lower rates of adviser misconduct. Yet many certifications are associated with higher misconduct than having no certification at all, including credentials that require advisers to act in their clients’ best interests. We develop and estimate a model in which advisers choose credentials and certification agencies compete for members by setting standards. When households place little weight on differences in certification quality, agencies have weaker incentives to maintain rigorous standards. Competition can consequently induce agencies to lower standards. Counterfactual simulations suggest that requiring certifications to meet standards similar to existing regulator-approved credentials could reduce misconduct among certified advisers by roughly 40 percent, although the reduction in household exposure to misconduct is considerably smaller. Our findings illustrate how information frictions can undermine markets for institutions designed to alleviate those very frictions.",
+   "url": "https://www.nber.org/papers/w36177#fromrss",
+   "published": null,
+   "id": "9d580aa540db",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "5bcd0e26bedc": {
+   "doi": "",
+   "title": "Lottery-Based Estimates of the Effects of Denver Public Schools’ Preschool -- by Parag A. Pathak, Anand V. Shah",
+   "authors": [],
+   "abstract": "We use admissions lotteries in Denver Public Schools’ centralized enrollment system to estimate the effects of public preschool on early skills, later achievement, and behavior. Our sample includes over 12,000 randomized applicants to Denver’s 3-K and 4-K programs from 2012 to 2020. 3-K attendance raises 4-K fall math and literacy scores, but these gains fade by spring. Neither 3-K nor 4-K attendance has detectable effects on later achievement. In contrast, preschool significantly improves summary indices of disciplinary behavior, with gains concentrated among students eligible for subsidized school lunch. Preschool’s short- and medium-term benefits for applicants appear more in behavior than test scores.",
+   "url": "https://www.nber.org/papers/w36178#fromrss",
+   "published": null,
+   "id": "5bcd0e26bedc",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "817caee1b39a": {
+   "doi": "",
+   "title": "Double Duty: A Subsidy Design for Quality Promotion and Price Discipline -- by Colleen Carey, Ying Fan, Yiyi Zhou",
+   "authors": [],
+   "abstract": "This paper studies how the design of quality-linked subsidies shapes firm incentives in both quality choices and pricing decisions. We examine a major reform in Medicare Advantage that links subsidies to quality through two distinct policy parameters. We develop and estimate a structural model of demand and supply to evaluate the reform, decompose its effects, and compare alternative quality-linked subsidy designs. More generally, we show that a subsidy design that links product quality to both the subsidy level and the consumer sensitivity to firm prices can simultaneously raise quality and discipline prices.",
+   "url": "https://www.nber.org/papers/w36179#fromrss",
+   "published": null,
+   "id": "817caee1b39a",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "fc9fc4476092": {
+   "doi": "",
+   "title": "Data-Center Backlash and Political Risk to the AI Build-Out -- by Junho Choi, Harrison Hong",
+   "authors": [],
+   "abstract": "Community opposition to data centers poses political risk to the AI build-out. Where county boards decide land use, we compare members’ electoral prospects with other county officials’, in matched counties with and without 2024–2025 data-center proposals, across two election cycles using county-by-cycle fixed effects. Members of counties entertaining data centers were 24–38 percentage points less likely to seek re-election or lost primary votes in 2026. Consistent with these consequences, boards facing voters adopted moratoria that year eleven times as often as others. As moratorium counties hold significant shares of proposed capacity and the best remaining sites, stocks of developers building there underperform.",
+   "url": "https://www.nber.org/papers/w36180#fromrss",
+   "published": null,
+   "id": "fc9fc4476092",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "030ec2ce3e9b": {
+   "doi": "",
+   "title": "The Economics of Adolescence - A Changing Critical Period -- by Adriana Lleras-Muney, Tauhidur Rahman, Carson Zhang",
+   "authors": [],
+   "abstract": "Adolescence is a period of rapid biological, cognitive, and social changes, with important implications for human capital formation, intergenerational inequality, and public policy. We discuss our current understanding of the changes during this critical period, and provide some novel evidence on its evolution. Around the world, the onset of puberty is occurring at earlier ages, a trend strongly correlated with GDP. At the same time, entry into adulthood is occurring later. As a result, the duration from puberty to economic independence has increased by several years. Within countries, the onset of adolescence and the duration from puberty to economic independence are strongly correlated with parental socio-economic status. But the direction of the association between the onset of adolescence and socio-economic status changes sign depending on the level of GDP. The causes and consequences of these trends are poorly understood. We end by discussing directions for future research.",
+   "url": "https://www.nber.org/papers/w36181#fromrss",
+   "published": null,
+   "id": "030ec2ce3e9b",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "12ae86e28fa1": {
+   "doi": "",
+   "title": "Strategic Vulnerability and Optimal Tariffs: Theory and Evidence on De-risking -- by Ahmad Lashkaripour, Ina Simonovska",
+   "authors": [],
+   "abstract": "We develop a theory of optimal tariffs based on strategic risk, defined as the risk that a foreign supplier restricts exports in response to the importer’s dependence on it. Our framework rationalizes tariffs as a policy instrument for reducing excessive dependence on a single, potentially adversarial foreign supplier. Private import-sourcing decisions fail to internalize that an adversarial country’s export policy responds to aggregate import dependence. This generates a strategic-dependence externality: individual firms’ sourcing decisions collectively determine aggregate import dependence and exposure to policy-driven supply disruptions, such as export restrictions, imposing costs on other firms. We show that the optimal tariff comprises two components: a standard terms-of-trade term that is uniform across sectors, and a strategic-risk component that targets sectors with high aggregate import dependence. Calibrating the model to the U.S. and EU economies, we find that the strategic-risk component creates substantial cross-industry tariff variation. This variation explains the structure of the 2018 U.S. tariffs on China, which are difficult to explain using terms-of-trade considerations alone.",
+   "url": "https://www.nber.org/papers/w36182#fromrss",
+   "published": null,
+   "id": "12ae86e28fa1",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "575428276002": {
+   "doi": "",
+   "title": "Beyond Stars: A Bayesian Shapley Framework for Model Comparison with an Application to the Phillips Curve -- by David Rapach, Tao Zha",
+   "authors": [],
+   "abstract": "Within-model statistical significance marked by stars does not establish fit superiority across models. We develop a general Bayesian Shapley framework showing how models differ by evaluating utility at each posterior draw and decomposing it into a baseline and predictors' Shapley contributions. These draws quantify local uncertainty, and summing posterior mean components across observations recovers aggregate utility. Although leave-one-out comparisons of linear and kinked Phillips curves illustrate the framework, it applies across models and validation methods. In the application, a steeper slope in tight labor markets significantly improves out-of-sample fit in Sweden, while opposing contributions largely offset in the United States.",
+   "url": "https://www.nber.org/papers/w36183#fromrss",
+   "published": null,
+   "id": "575428276002",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "abd362354053": {
+   "doi": "",
+   "title": "AI for Scientific Discovery: How Researchers Use Claude -- by Johannes Hermle, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim N. Massenkoff, Peter McCrory",
+   "authors": [],
+   "abstract": "Artificial intelligence is reshaping scientific discovery. This paper studies how scientists use AI, drawing on 207,000 research sessions on Claude and Claude Code analyzed with privacy-preserving methods and supplemented with a survey of 528 scientists. We document heterogeneity in Claude usage across research fields and tasks: relative to the number of researchers, Claude is used more in the formal sciences, such as computer science, mathematics, and statistics, and less in health and lab-based physical sciences. Across tasks, scientists use Claude more for data analysis and writing, while they use it less to generate ideas and gather data. To explain the variation in usage, we build a new measure of how well AI can theoretically perform each research task and find that scientists' Claude usage follows estimated performance closely: the 20% of tasks that AI performs best receive two to four times as much usage as researchers' time on them predicts. Likewise, Claude usage is higher for tasks that are more suitable to improvements through reinforcement learning, less physical and interpersonal, and subject to fewer restrictions on AI use. Finally, we develop a simple model to assess AI's potential to accelerate scientific discovery. The acceleration potential is highest in computer science and statistics, while fields like chemistry and biology have lower acceleration potential as physical work remains a bottleneck. In our survey of researchers who actively use AI, about 40% expect AI models to carry out full research projects on their own by 2030.",
+   "url": "https://www.nber.org/papers/w36184#fromrss",
+   "published": null,
+   "id": "abd362354053",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "936d20bce22a": {
+   "doi": "",
+   "title": "When to Raise and What to Sell: Evidence and Disagreement in Venture Finance -- by Joshua S. Gans",
+   "authors": [],
+   "abstract": "When should a founder stop gathering evidence and raise money, and what should they sell? I study a founder who runs a pilot in front of investors and chooses when to seek funding and what shares to offer. If both sides agree on the venture's chances, the founder finishes the pilot and is indifferent among claims. When investors know the founder's beliefs, a founder who is more confident than investors finishes the pilot and sells preferred shares, which pay investors first. A less confident founder sells ordinary shares. If doubtful enough, they raise money early at a lower price to protect what they would keep if the venture turned out badly. When investors must infer the founder's beliefs, the shares on offer reveal them. If the doubtful founder disagrees only mildly with investors, the confident founder raises early to avoid being copied. When a failed pilot is easy to hide, even a doubtful founder may finish the pilot and give investors a senior claim. As concealment becomes riskier, sufficiently doubtful founders switch to an early sale of ordinary shares. Further increases in that risk delay the sale until it reaches the date they would choose if failures were public.",
+   "url": "https://www.nber.org/papers/w36185#fromrss",
+   "published": null,
+   "id": "936d20bce22a",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "c89b6772408f": {
+   "doi": "",
+   "title": "Production Networks as Risk-Allocation Technologies: Static Neutrality and Dynamic Non-Neutrality -- by Andre Victor D. Luduvice, Eugenio I. Rojas, Felipe Saffie",
+   "authors": [],
+   "abstract": "Production networks determine who receives business income and bears its risk. We study how this allocation affects precautionary saving, capital, and wealth. We show analytically that greater dispersion in entrepreneurs’ exposure to sectoral shocks raises average saving even when aggregate income is identical in every state. We then develop a dynamic economy with incomplete markets in which input-output linkages determine profits and entrepreneurs save subject to borrowing constraints. With three identical sectors, concentrating intermediate purchases on a common supplier raises average individual income variance by 22 percent and increases wealth inequality, while aggregate capital changes little. In a model calibrated to the U.S. economy, the same experiment reduces aggregate capital by 38 percent and lowers wealth inequality.",
+   "url": "https://www.nber.org/papers/w36186#fromrss",
+   "published": null,
+   "id": "c89b6772408f",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "ef83e639d802": {
+   "doi": "",
+   "title": "Financial Liberalizations, Booms, and Crashes -- by Maximilian Grimm, Moritz Schularick, Emil Verner",
+   "authors": [],
+   "abstract": "Financial liberalization can stimulate growth but also fuel credit booms that end in crisis. We construct a new database of banking regulation policies for 18 advanced economies since World War II and isolate liberalizations that directly relax credit-supply constraints. Credit-supply liberalizations expand private credit and real activity. These credit expansions are concentrated in non-tradable sectors and not accompanied by higher interest rates, consistent with an outward shift in credit supply. The real gains are temporary, and medium-term crisis risk rises. These boom-bust dynamics are confined to credit-supply liberalizations. We find that such liberalizations improve welfare unless risk aversion is high.",
+   "url": "https://www.nber.org/papers/w36187#fromrss",
+   "published": null,
+   "id": "ef83e639d802",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "46639fc5402e": {
+   "doi": "",
+   "title": "Pricing Off Accounting Costs -- by Michel Gutmann, Kunal Sangani",
+   "authors": [],
+   "abstract": "When costs change, firms often report waiting to update prices until inventory acquired at the old cost is exhausted. This behavior is at odds with standard models, in which historical purchase costs are sunk and desired prices follow current replacement costs. We propose that this behavior arises because (i) accounting costs are backward-looking measures that reflect prices actually paid for inputs and inventories, and (ii) firms often set prices with reference to these accounting measures of cost rather than current replacement costs. We present evidence of pricing off accounting costs using airlines as a case study and in a broader survey of firms. Accounting cost pricing means that cost fluctuations take time to propagate along supply chains, as firms work through materials and inventories purchased at pre-shock prices. The resulting price dynamics can resemble canonical sticky-price models, but where delays in price adjustment are governed by inventory turnover rates rather than frequencies of price adjustment. Consistent with this prediction, we document that prices for industries with lower inventory turnover respond more slowly to cost shocks and that accounting lags can account for these delays in adjustment. In a quantitative input–output model, accounting cost pricing can generate substantial lags in the response of consumer prices to shocks, even without sticky prices. The model reproduces the slow pass-through of the 2025 tariffs to consumer prices.",
+   "url": "https://www.nber.org/papers/w36188#fromrss",
+   "published": null,
+   "id": "46639fc5402e",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "cd5a4129b705": {
+   "doi": "",
+   "title": "Fertility and Growth: Past, Present, and Future -- by Minki Kim, Michèle Tertilt, Tom Vogl",
+   "authors": [],
+   "abstract": "Why did economists once see high birth rates as an obstacle to development and now worry that low birth rates threaten prosperity? The reversal tracks three themes that research on fertility and economic growth has emphasized over time. Early work focused on the demographic transition, in which fewer children mean more human capital and higher income per person. Attention then turned to women, as scholars and policymakers stressed their role in development and fertility decline. Most recently, the view that people produce ideas has turned population decline into a threat to growth, suggesting a move from family planning to pronatalism. This chapter reviews the three perspectives—human capital, gender, and ideas—in a common framework, documents the facts behind each, and shows how population policies have evolved around them.",
+   "url": "https://www.nber.org/papers/w36189#fromrss",
+   "published": null,
+   "id": "cd5a4129b705",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "984ee2a57d68": {
+   "doi": "",
+   "title": "Multinational Production and Trade Policy -- by Agustin Gutierrez, Sebastian Heise, Nicolo Rizzotti, Felix Tintelnot",
+   "authors": [],
+   "abstract": "Multinational enterprises (MNEs) can respond to tariffs in ways standard optimal-tariff theory ignores. We find that after the 2018–2019 tariffs, MNEs cut imports from affected countries more than other firms and lowered their related-party prices more than arm’s-length prices, suggesting transfer pricing. We develop a quantitative model that incorporates MNEs and derive sufficient-statistic formulas for optimal unilateral tariffs. MNEs attenuate terms-of-trade effects through production relocation, generate profit-repatriation motives, break Lerner symmetry, and erode the tariff base through transfer pricing. The optimal unilateral U.S. tariff is 10.0 percent, far below the 16.2 percent implied by the terms-of-trade motive alone.",
+   "url": "https://www.nber.org/papers/w36190#fromrss",
+   "published": null,
+   "id": "984ee2a57d68",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "d03f3c05f71c": {
+   "doi": "",
+   "title": "Challenging Core Assumptions of International Trade Modeling: Income and Substitution Elasticities, Choke Prices and Incomes -- by James R. Markusen",
+   "authors": [],
+   "abstract": "General-equilibrium models along with their numerical simulations often make strong assumptions in order offer analytical solutions and straightforward computation. But off-the-shelf assumptions may be significantly counter-empirical. The ones attacked in this paper are (1) unitary income elasticities of demand. (2) Elasticities of substitution between sectors in upper nests of preferences that are one (Cobb-Douglas) or greater than one. (3) Preferences that tie together income and substitution elasticities. (4) Inability to endogenize zeros in the matrix of trade flows. I circumvent these restrictions by introducing virtual goods which allow models to retain constant-returns CES functions only, permitting them to slot directly into high-dimension applied general-equilibrium models. A non-linear programming estimation of “CRIE” preferences (constant relative-income elasticities) using US time-series data gives the ratio of the income elasticities of demand for services to goods as 1.51, and the elasticity of substitution between goods and services as 0.4 - 0.5. Parameterizing a general-equilibrium model to estimated parameters, counter-factuals show substantial deviations in predicted consumption changes between a homothetic model and the CRIE model when per-capita income or world prices change. A subsequent section introduces virtual substitutes into a Stone-Geary type model to illustrate choke price and income levels for trade flows.",
+   "url": "https://www.nber.org/papers/w36191#fromrss",
+   "published": null,
+   "id": "d03f3c05f71c",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "0e2e964fb08a": {
+   "doi": "",
+   "title": "Dynamically Aligned Workforce Grant Aid for Postsecondary Education -- by Rajeev Darolia, Chuanyi Guo, Kangwook Noh, Emily Wilcox Walls, Ron Zimmer",
+   "authors": [],
+   "abstract": "Many states have introduced workforce aligned grant aid policies with an explicit focus on providing financial aid for postsecondary programs that prepare students for employment in fields that address state workforce needs. These policies seek to create close, explicit ties to specific local industries, and a subset of them are particularly notable for the ability to evolve dynamically along with changing labor market demands. As of July 2025, 30 states have offered at least one such policy, which we term dynamically aligned workforce grant (DAWG) aid, with most introduced in the past decade. We first document the growth and unique features of these state grant aid policies. We then use state administrative postsecondary and workforce data to examine the effects of Kentucky’s adoption of a DAWG policy on student enrollment, credentials awarded, financial aid receipt, labor market outcomes, and community college program offerings. We find that the policy increased enrollment and credential awards in aid-eligible programs relative to ineligible programs. While average labor market returns to enrollment in eligible fields were positive, the introduction of the policy did not appear to meaningfully alter the magnitude of these returns.",
+   "url": "https://www.nber.org/papers/w36192#fromrss",
+   "published": null,
+   "id": "0e2e964fb08a",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "9b1665b8e86a": {
+   "doi": "",
+   "title": "Financial Statement Analysis -- by Itzhak Ben-David, Alex Chinco",
+   "authors": [],
+   "abstract": "Sell-side analysts value stocks by capitalizing a short-term forecast at a reasonable recent multiple. We write down a formal model of both inputs, which reproduces the calculations printed in individual reports to the cent. Analysts build their short-term forecast using financial statement analysis. To make an EPS forecast, analysts start with sales and work down the income statement. At a 10% operating margin, a point of margin moves the EPS forecast about 10× as much as a point of sales growth. The resulting forecast can react to a sales beat even if the analyst chooses not to update his model. Standard tests of over-and under-reaction describe the forecast and not the analyst. Sales growth and margin expansion drive an analyst's beliefs about future returns. Price multiples (like P/E) and enterprise-value multiples (like EV/EBITDA) perform the same two operations in opposite orders, and the order only matters for firms with debt. 9 out of 10 reports do not print a DCF model. The remaining reports implement the approach in ways that do not line up with textbook theory. Analysts' mental model is economically interesting and worth understanding on its own terms.",
+   "url": "https://www.nber.org/papers/w36193#fromrss",
+   "published": null,
+   "id": "9b1665b8e86a",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "f359487cb081": {
+   "doi": "",
+   "title": "A Demand-side Theory of Debt Intolerance -- by Caio O. Dantas, Eugenio I. Rojas, Felipe Saffie, César Sosa-Padilla",
+   "authors": [],
+   "abstract": "We propose a demand-side theory of sovereign debt intolerance to explain why richer countries sustain higher debt-to-GDP ratios at lower spreads. We build a two-sector model of sovereign default in which rising income levels shift household spending towards non-tradable goods and raise their relative prices. As the default losses are incurred in tradables and scale with the size of the economy, they absorb a larger fraction of tradable income in high-income countries, strengthening their repayment incentives. We show that under homothetic preferences, proportional growth in both sectors leaves debt-to-GDP ratios and sovereign spreads unchanged, regardless of the degree of downward wage rigidity. With non-homothetic preferences, our calibrated model generates higher debt-to-GDP ratios and lower spreads in wealthier economies. Downward wage rigidity amplifies these effects. The model accounts for 37 percent of the observed rise in debt-to-GDP ratios with income and 21 percent of the decline in spreads, without targeting either relationship. Taken together, these cross-country patterns help distinguish between default cost specifications that are observationally equivalent at a fixed level of development.",
+   "url": "https://www.nber.org/papers/w36194#fromrss",
+   "published": null,
+   "id": "f359487cb081",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "1914b56f615f": {
+   "doi": "",
+   "title": "Investment Tournaments -- by Efraim Benmelech, Nicolas Crouzet, Janice C. Eberly",
+   "authors": [],
+   "abstract": "The infrastructure of transformational technologies, such as fiber-optic networks and AI computing capacity, tends to be built in waves. We model this investment as a tournament. Firms build capital to raise their chance of winning and to operate if they do. Moreover, the capital can be reallocated between winners and losers. Firms systematically build too much, because they do not internalize that their investment lowers the chances of their rivals. Quantitatively, firms build almost three times the efficient stock in both the fiber optic and AI races, largely owing to this business stealing incentive. However, excess investment is a poor proxy of welfare losses. Despite being sold in a fire sale, fiber, a highly durable asset, is eventually put to use, and each excess dollar of investment wastes only 23 cents. AI hardware depreciates about seven times faster and is less prone to fire sales. But more of it wears out before the race ends, and each excess dollar wastes 61 cents.",
+   "url": "https://www.nber.org/papers/w36195#fromrss",
+   "published": null,
+   "id": "1914b56f615f",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "07b3e24c2f85": {
+   "doi": "",
+   "title": "The Spatial Distribution of Markups -- by Jonathan Becker, Chris Edmond, Virgiliu Midrigan, Daniel Xu",
+   "authors": [],
+   "abstract": "How much does the geographic segmentation of the US economy matter for competition and market power? We answer this question using a quantitative spatial model with multi-establishment firms, oligopolistic competition, and endogenously variable markups, calibrated to match US manufacturing data across 170 Economic Areas. We find that spatial frictions have large effects on competition. The reduction in effective competition they create is equivalent to removing a randomly chosen 86% of firms from each sector of an otherwise identical economy without geography. The welfare costs of markups are correspondingly large, 6.8% on average, much higher than the 4.3% implied by that economy without geography. Moreover, the welfare costs are very unevenly distributed across locations, from 2.3% in greater New York to 12.5% in Honolulu. These differences in welfare costs are driven more by the markups a location’s producers charge, which reduce local labor demand and wages, than by the markups its consumers pay.",
+   "url": "https://www.nber.org/papers/w36196#fromrss",
+   "published": null,
+   "id": "07b3e24c2f85",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "0e0e3dc543bf": {
+   "doi": "",
+   "title": "Justifying Policies with Models: The Role of Fit -- by Chad W. Kendall, Pascal Nieder, Jakob Weber",
+   "authors": [],
+   "abstract": "Political candidates justify policies with different interpretations of public data (models). We generalize this setting to a game between two `advisors' with opposing interests, each of whom proposes a model and an action. When the available data cannot rule out either model, a decision-maker choosing between the advisors faces a trade-off between how well each model explains the data (fit) and each action's payoffs. In an experiment, we identify three key types of decision-makers: some weight models by fit, some neglect fit altogether, and others adopt the best-fitting model. Advisors’ models influence decision-makers even when they convey no additional information.",
+   "url": "https://www.nber.org/papers/w36197#fromrss",
+   "published": null,
+   "id": "0e0e3dc543bf",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "f1b105ef6bf3": {
+   "doi": "",
+   "title": "Age Sets, Accountability, and the Balance of Power: Evidence from Villages in Rural Congo -- by Sara Lowes, Eduardo Montero, Nathan Nunn, James A. Robinson",
+   "authors": [],
+   "abstract": "Across much of Africa, political authority rests with older chiefs. Age sets – groups of young men who are initiated together and remain bound as a cohort for life – traditionally provide a counterweight to this authority. We ask whether this social structure shapes the effects of governance interventions that aim to check the power of village chiefs. We implement a randomized intervention in 102 villages in the Democratic Republic of the Congo that gives chiefs grants to purchase and distribute health products and forms committees to oversee them. We randomly vary whether each committee is composed of young men or a diverse set of villagers. We find that young male committees perform better in villages with age sets: they are more cohesive, undertake more oversight, and shift the distribution of products away from chiefs and from wealthier households. In villages without age sets, young male committees provide no such benefits and can worsen elite capture. One key mechanism appears to be the social network structure: young male committees in age set villages are less embedded in the chief’s network.",
+   "url": "https://www.nber.org/papers/w36198#fromrss",
+   "published": null,
+   "id": "f1b105ef6bf3",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "65a40c82d52e": {
+   "doi": "",
+   "title": "Systemic Risk in Financial Networks Revisited: Debt Dilution as a Backdoor Bail-in -- by Jason R. Donaldson, Giorgia Piacentino, Xiaobo Yu",
+   "authors": [],
+   "abstract": "We develop a model of interbank networks with random liquidity shocks. Networks of dilutable debt—e.g., long-term, unsecured—facilitate efficient liquidity transfers: Shocked banks pledge interbank claims as collateral for new senior debt, diluting existing debt. Unlike with non-dilutable debt, indebtedness and connectedness are sources of stability, not fragility. Dilution is thus a “backdoor bail-in” that reallocates losses absent a resolution authority, trigger security, or ex post renegotiation. We uncover a class of networks, “exponential networks,” that implement optimal contingent transfers via plain debt. Yet exponential networks are not pairwise stable, whereas some core–periphery networks are, rationalizing observed interbank structures and their underinsurance against crises.",
+   "url": "https://www.nber.org/papers/w36199#fromrss",
+   "published": null,
+   "id": "65a40c82d52e",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "491db487289e": {
+   "doi": "",
+   "title": "Wealth Dynamics Without Stationarity: U.S. Inequality and the Racial Gap -- by Jess Benhabib, Alberto Bisin, Mi Luo",
+   "authors": [],
+   "abstract": "We estimate a macroeconomic model of wealth dynamics – driven by stochastic earnings, differential savings, and capital income risk – without imposing any stationarity assumption. Taking the 1962 U.S. wealth distribution as the initial condition, we match the model’s transitional dynamics to the observed 1962-2022 path from the SCF+. The estimated model fits the sharp rise in top wealth shares in this period. It also implies that the observed wealth distribution is far from stationary: the rise in inequality since the 1980s is the early phase of a long transition. We also estimate a substantial racial asymmetry in the return-to-wealth process, beyond differences in earnings, driving the dynamics of the racial wealth gap, which also widens under current policy. Tax reforms deliver only modest dampening, and a one-off reparation transfer to Blacks narrows the gap only temporarily. Durably closing it requires equalizing returns, though at the cost of greater within-Black inequality.",
+   "url": "https://www.nber.org/papers/w36200#fromrss",
+   "published": null,
+   "id": "491db487289e",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "545cf7710a3f": {
+   "doi": "",
+   "title": "When Speed Becomes a Target: Deadlines, Disclosure, and Outcomes in Judicial Foreclosure Auctions -- by Jane Yi Jiang, Ginger Zhe Jin, Qiyao Zhou",
+   "authors": [],
+   "abstract": "Performance targets can improve public-sector throughput while distorting less observable dimensions of quality. This paper studies this trade-off in China's civil and commercial judiciary, where the year-end case-closure rate creates incentives to resolve cases before December 31. Using online judicial foreclosure auctions, we examine how deadline pressure affects judicial timing, information disclosure, and market outcomes. Auction listings increase sharply in late December, consistent with evaluation-driven bunching. At the same cutoff, judges reduce disclosure of risk-related information such as occupancy, leases, and ownership certificate completeness while leaving standardized housing disclosures largely unchanged. This deterioration in risk-related information quality has real effects: post-auction default by winning bidders increases significantly, despite substantial deposit forfeiture. The patterns disappear in relisted auctions, where disclosure is mechanically carried over, and are weaker in courts facing less year-end pressure. The results show how measurable deadlines can undermine transparency and transaction reliability in markets.",
+   "url": "https://www.nber.org/papers/w36201#fromrss",
+   "published": null,
+   "id": "545cf7710a3f",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "c31b0051ed29": {
+   "doi": "",
+   "title": "Breaking with Shareholder Primacy: VC Investment in PBCs -- by Jun Chen, Filippo Mezzanotti",
+   "authors": [],
+   "abstract": "This paper studies venture capital (VC) investments in public benefit corporations (PBCs), a novel Delaware corporate form that formally embeds public-benefit objectives alongside shareholders' pecuniary interests. Using newly assembled data on all Delaware PBCs, we find that PBCs raise VC funding at twice the rate of traditional corporations. This pattern partly reflects investor preferences: PBC investment rises when VCs raise impact-oriented funds and falls after anti-ESG policies constrain LPs' pursuit of non-pecuniary objectives. These findings suggest that relaxing shareholder primacy need not impede financing and that PBC status can help match mission-driven entrepreneurs with investors who have non-pecuniary preferences.",
+   "url": "https://www.nber.org/papers/w36202#fromrss",
+   "published": null,
+   "id": "c31b0051ed29",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "717ebccba763": {
+   "doi": "",
+   "title": "Doing Regression Discontinuity Designs -- by Alberto Abadie, Joshua Angrist, Brigham Frandsen, Jörn-Steffen Pischke",
+   "authors": [],
+   "abstract": "Regression discontinuity (RD) research designs have blossomed since the turn of the century, while new methodological research answers theoretical questions raised by these designs. At their most compelling, RD designs have the awesome causality-revealing power of a randomized controlled trial. But RD is not always as simple as it looks. Pitfalls arise, for instance, when RD running variables are manipulated or discrete. Bandwidth selection remains a bugbear. And many RD designs are complicated by treatment assignment schemes that depend on multiple running variables and multiple cutoffs. This chapter discusses innovative solutions to these and other RD challenges, including estimation and inference, RD with covariates, and extrapolation of causal effects away from cutoffs. Key ideas are illustrated with applications.",
+   "url": "https://www.nber.org/papers/w36203#fromrss",
+   "published": null,
+   "id": "717ebccba763",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "379cf7913596": {
+   "doi": "",
+   "title": "Commodity Prices and Volatility in Response to Anticipated Climate Change -- by Roberto Zuniga, A. Nam Tran, Wolfram Schlenker, Michael J. Roberts",
+   "authors": [],
+   "abstract": "Climate change is projected to make crop yields more volatile, raising concerns about food price stability. To assess how much of this increased production volatility competitive storage can absorb, we combine global yield projections for four staple crops from 29 climate models with a storage model in which the yield distribution shifts over time and land supply responds to long-run prices. By 2100, average yields fall 10%and their coefficient of variation rises 75%. Storage more than doubles in response, yet price volatility still rises 42% and large price spikes become 12% more frequent. If storage rules remained at their historical baseline and did not adjust to a changing climate, price volatility would be twice as high as under optimal storage and price spikes three times as frequent. Most of the benefits of storage adaptation can be achieved by responding to realized climate impacts, with little additional benefit from anticipating future changes. Volatility is also far higher for a small country in autarky. Responsive storage markets and market integration are thus both central to containing food price volatility.",
+   "url": "https://www.nber.org/papers/w36204#fromrss",
+   "published": null,
+   "id": "379cf7913596",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "ce46835de6fe": {
+   "doi": "",
+   "title": "The Price of Luck: Cultural Superstitions and Price Setting -- by Yuriy Gorodnichenko, Oleksandr Talavera, Zhuangchen Wu",
+   "authors": [],
+   "abstract": "Using data from online shopping platforms in China, the United States, and the United Kingdom, we explore how price digits affect price-setting behavior. The estimates for the Chinese sample reveal novel evidence of superstitious price-setting. Chinese sellers frequently use the lucky number “8” in price endings. This pricing point introduces various frictions. Prices with the lucky “8” digits are about 1–4 percentage points less likely to be adjusted. The size of negative price changes to lucky prices is larger and adjustments are more likely to include “8”, indicating lucky prices are used to gain extra demand and higher margin. Depending on the price level, lucky pricing can generate profit gains of about 0.1% to 2.0%. We find no evidence of superstitious pricing or significant impacts of numerology on pricing patterns in the U.S. or U.K. Our findings document a novel source of behavioral frictions in price setting.",
+   "url": "https://www.nber.org/papers/w36205#fromrss",
+   "published": null,
+   "id": "ce46835de6fe",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "d3bd92cbca25": {
+   "doi": "",
+   "title": "Going for Broker? Intermediation in Health Insurance Markets -- by Anran Li, Tong Liu, Anthony T. Lo Sasso, Nicholas Tilipman",
+   "authors": [],
+   "abstract": "We study the welfare effects of intermediation, highlighting the trade-off between agency distortions and upstream competition. We compile a novel database of contracting relationships between employers, brokers, and health insurers in the New York State employer-sponsored insurance market. Exploiting variation in commission schedules, we document two market distortions. First, brokers introduce agency frictions by steering employers towards more financially lucrative products. Second, they engage in selective contracting with insurers, which softens competitive pressure for employer demand. We develop and estimate an equilibrium model of employer demand, insurer pricing, and broker network formation. We find that commission caps reduce steering but narrow broker-insurer networks and ultimately raise prices, making welfare effects non-monotonic. Regulating access delivers larger gains than regulating commissions or advice. Despite both distortions, brokers create value on net relative to a market without intermediation.",
+   "url": "https://www.nber.org/papers/w36206#fromrss",
+   "published": null,
+   "id": "d3bd92cbca25",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "65d99c79928e": {
+   "doi": "",
+   "title": "Firm Sourcing After a Border Closure: Evidence from Rwanda-Uganda -- by Andrew B. Bernard, Arnaud Dyevre, John Spray",
+   "authors": [],
+   "abstract": "The 2019–2022 Rwanda–Uganda border closure cut off a major sourcing origin for Rwandan importers. Using linked customs and VAT records, we find surviving exposed Rwandan firms show fast substitution toward Tanzania. For a fully exposed firm, one that sourced all its 2013–15 imports from Uganda, the probability of importing from Tanzania almost doubles. Almost half of the firms importing from Tanzania after the border closure had no recorded Tanzanian imports in 2016-18. Product-level records show the limits of this adjustment. Only one disrupted firm–product pair in ten is re-sourced within a year, so import baskets are reallocated rather than restored. There is a large increase in firm exit following the closure, the exit hazard for a fully exposed firm rises more than 50%.",
+   "url": "https://www.nber.org/papers/w36207#fromrss",
+   "published": null,
+   "id": "65d99c79928e",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "3169fd5b2d53": {
+   "doi": "",
+   "title": "Revisiting Results on Historical Immigrant Assimilation and Mobility with New Data and Linking Algorithms -- by Ran Abramitzky, Leah Platt Boustan, Katherine Eriksson, Mi Liu",
+   "authors": [],
+   "abstract": "We revisit two papers on immigrant assimilation and mobility (Abramitzky et al., 2014, 2021b) incorporating recently available full-count US census data, new linking algorithms, and improved income score measures. The conclusions in Abramitzky et al. (2014) hold: cross-sectional data overstate immigrant assimilation, linked panel data show less earnings catch-up between immigrant and US-born workers, later arrival cohorts hold lower-paying occupations, and return migrants appear negatively selected. Quantitatively, estimates of immigrants’ initial advantage and the degree of catch up vary with new data, income measure, and linking algorithm, although the qualitative conclusions remain unchanged. Abramitzky et al. (2021b) documented a mobility advantage for the sons of immigrants relative to the sons of US-born fathers raised at the same point in the income distribution. The income gap and its main source, childhood location, replicate qualitatively although estimated magnitudes vary across linking algorithms and after incorporating IPUMS’ occupation code revisions. In the process, we also document and correct a few inconsistencies in the original codes. We conclude with suggestions for future replications in economic history.",
+   "url": "https://www.nber.org/papers/w36208#fromrss",
+   "published": null,
+   "id": "3169fd5b2d53",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "5b7ef2cf994f": {
+   "doi": "",
+   "title": "Designing Electric Vehicle Subsidies for Equity and Efficiency -- by Hunt Allcott, Levi Kiefer, Hyuk-Soo Kwon, Tess Snyder",
+   "authors": [],
+   "abstract": "Electric vehicle (EV) subsidies have been a central part of global clean energy policy but have raised concerns about regressivity. We evaluate equity-focused EV subsidy designs—buyer income limits, price limits, and used EV subsidies—as implemented in many countries, including through the U.S. Inflation Reduction Act (IRA). We show that in a simple theoretical model, resale price changes can make new and used EV subsidies economically equivalent. Moreover, income-limited new EV subsidies have a higher welfare-weighted marginal value of public funds (MVPF) than used EV subsidies, because the latter benefit higher-income new EV buyers through resale price increases. Using a novel bunching estimator exploiting the IRA used EV tax credit’s transaction price limit, we estimate that the credit indeed raised EV resale prices—but only after the credits could be paid immediately at the dealership. Using a detailed structural model of U.S. new and used vehicle markets, we find that new EV subsidies meaningfully accelerate used EV scrappage instead of only diverting from gasoline vehicles, reducing environmental benefits. Partially for this reason, the modeled MVPF of the IRA EV tax credits is only 0.98.",
+   "url": "https://www.nber.org/papers/w36209#fromrss",
+   "published": null,
+   "id": "5b7ef2cf994f",
+   "source": "nber",
+   "group": "wp",
+   "first_seen": "2026-12-28"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-27T20:48:20+00:00",
+   "checked": "2026-12-28T07:01:24+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-27T20:48:26+00:00",
+   "checked": "2026-12-28T07:01:45+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-27T20:48:34+00:00",
+   "checked": "2026-12-28T07:02:15+00:00",
    "new": 0,
    "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-27T20:48:40+00:00",
+   "checked": "2026-12-28T07:02:44+00:00",
    "new": 0,
-   "seen": 2
+   "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-27T20:48:47+00:00",
+   "checked": "2026-12-28T07:03:10+00:00",
    "new": 0,
-   "seen": 1
+   "seen": 0
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-27T20:48:54+00:00",
+   "checked": "2026-12-28T07:05:05+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-27T20:49:03+00:00",
+   "checked": "2026-12-28T07:06:15+00:00",
    "new": 0,
-   "seen": 2
+   "seen": 1
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-27T20:49:10+00:00",
+   "checked": "2026-12-28T07:06:41+00:00",
    "new": 0,
    "seen": 0
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-27T20:49:19+00:00",
+   "checked": "2026-12-28T07:07:37+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-27T20:49:30+00:00",
+   "checked": "2026-12-28T07:08:08+00:00",
    "new": 0,
    "seen": 13
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-27T20:49:37+00:00",
+   "checked": "2026-12-28T07:08:21+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-27T20:49:45+00:00",
+   "checked": "2026-12-28T07:09:21+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-27T20:49:52+00:00",
+   "checked": "2026-12-28T07:10:20+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-27T20:50:00+00:00",
+   "checked": "2026-12-28T07:10:58+00:00",
    "new": 0,
    "seen": 30
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-27T20:50:10+00:00",
+   "checked": "2026-12-28T07:11:18+00:00",
    "new": 0,
-   "seen": 98
+   "seen": 96
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-27T20:50:18+00:00",
+   "checked": "2026-12-28T07:11:43+00:00",
    "new": 0,
-   "seen": 1
+   "seen": 0
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-27T20:50:24+00:00",
+   "checked": "2026-12-28T07:11:52+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-27T20:50:31+00:00",
+   "checked": "2026-12-28T07:12:57+00:00",
    "new": 0,
-   "seen": 5
+   "seen": 4
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-27T20:50:40+00:00",
+   "checked": "2026-12-28T07:13:24+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-27T20:50:42+00:00",
-   "new": 0,
-   "seen": 20
+   "checked": "2026-12-28T07:13:26+00:00",
+   "new": 41,
+   "seen": 41
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-27T20:50:42+00:00",
+   "checked": "2026-12-28T07:13:27+00:00",
    "new": 0,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-27T20:50:51+00:00",
+   "checked": "2026-12-28T07:13:50+00:00",
    "new": 0,
    "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-27T20:50:53+00:00",
+   "checked": "2026-12-28T07:13:52+00:00",
    "new": 0,
-   "seen": 1
+   "seen": 0
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-27T20:50:53+00:00",
+   "checked": "2026-12-28T07:13:52+00:00",
    "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-27T20:50:54+00:00",
+   "checked": "2026-12-28T07:13:53+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": false,
-   "checked": "2026-12-27T20:51:44+00:00",
+   "checked": "2026-12-28T07:14:44+00:00",
    "error": "HTTP Error 503: Backend is unhealthy"
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-27T20:51:45+00:00",
+   "checked": "2026-12-28T07:14:44+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-27T20:51:55+00:00",
+   "checked": "2026-12-28T07:15:45+00:00",
    "new": 0,
-   "seen": 17
+   "seen": 8
   },
   "ncomms": {
    "ok": false,
-   "checked": "2026-12-27T20:52:47+00:00",
+   "checked": "2026-12-28T07:16:36+00:00",
    "error": "HTTP Error 503: Backend is unhealthy"
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-27T20:52:54+00:00",
+   "checked": "2026-12-28T07:17:10+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-27T20:53:01+00:00",
+   "checked": "2026-12-28T07:17:38+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-27T20:53:08+00:00",
+   "checked": "2026-12-28T07:18:50+00:00",
    "new": 0,
    "seen": 1
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-27T20:53:16+00:00",
+   "checked": "2026-12-28T07:19:14+00:00",
    "new": 0,
-   "seen": 5
+   "seen": 4
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-27T20:53:25+00:00",
+   "checked": "2026-12-28T07:20:04+00:00",
    "new": 0,
    "seen": 3
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-27T20:53:27+00:00",
+   "checked": "2026-12-28T07:20:05+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-27T20:53:27+00:00"
+ "updated": "2026-12-28T07:20:06+00:00"
 }
