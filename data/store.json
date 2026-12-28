@@ -39923,217 +39923,369 @@
    "source": "nber",
    "group": "wp",
    "first_seen": "2026-12-28"
+  },
+  "052c3c620785": {
+   "doi": "",
+   "title": "DP22357 Immigration, Labor Markets, and the Scale of Economic Activity: Evidence from the Spanish Soccer League",
+   "authors": [
+    "Joan Monras"
+   ],
+   "abstract": "This chapter provides a framework and empirical evidence to study the effects of immigration on labor markets. It develops a two-type labor-demand model in which immigration increases output but redistributes income among native workers. Under CES production and perfect substitution between natives and immigrants within each type, immigration in one type lowers that type’s wage and raises the wage of the complementary type. The model characterizes the associated output and native-income changes, the allocation of immigrants when admissions are capped, and extensions with productivity externalities. I then use professional football as a descriptive application, comparing FC Barcelona’s recruitment of foreign-born players with Athletic Club’s Basque eligibility policy. Evidence on player positions, birthplaces, league wins, titles and urban population documents differences across the clubs that are in line with the model’s predictions.",
+   "url": "https://cepr.org/publications/dp22357",
+   "published": "2026-12-28",
+   "id": "052c3c620785",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-28"
+  },
+  "5f0daf642f0d": {
+   "doi": "",
+   "title": "Building a Single European Labour Market",
+   "authors": [],
+   "abstract": "Europeans have had the right to live and work anywhere in the EU for decades. Only about 4% live outside their country of birth. In comparison, more than a third of Americans live outside their state of birth. Nicola Fuchs-Schündeln (WZB Berlin, Goethe University Frankfurt, CEPR) finds three big hurdles: occupational licensing, social security rights that stall at the border, and a credit history that doesn't travel with you. Europe fixed problems like this when it created a common standard for university degrees. Can it do the same for plumbers? The fourth of five VoxTalks Economics episodes on Europe 2050, recorded at the CEPR Annual Symposium in Paris.",
+   "url": "https://cepr.org/multimedia/building-single-european-labour-market",
+   "published": "2026-12-28",
+   "id": "5f0daf642f0d",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-28"
+  },
+  "1a2365254c40": {
+   "doi": "10.1287/mnsc.2025.01867",
+   "title": "GSE Restrictions, Credit Supply, and Rental Market Spillovers",
+   "authors": [
+    "Natee Amornsiripanitch",
+    "Philip Strahan",
+    "Song Zhang",
+    "Xiang Zheng"
+   ],
+   "abstract": "In 2021, the U.S. Treasury capped the amount of second home and investment property mortgages that Fannie Mae and Freddie Mac can buy. The policy lowered credit supply of affected mortgages. Bank and nonbank lenders display a similar supply response, suggesting that deposits offer no advantage in mortgage lending. Lenders adjust credit supply at both the portfolio and market levels, suggesting that lenders manage credit provision market by market. Rental housing supply declines and rents increase, consistent with higher financing costs in supplying rental units. This paper was accepted by Tomasz Piskorski, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01867 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.01867",
+   "published": "2026-12-28",
+   "id": "1a2365254c40",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-28"
+  },
+  "7f6727513131": {
+   "doi": "10.1287/mnsc.2025.00881",
+   "title": "Designing Human-Automation Redundancy: Information, Incentives, and the Operator’s Dilemma",
+   "authors": [
+    "Doron Cohen",
+    "Yefim Roth",
+    "Jörg Rieskamp",
+    "Markus Schöbel"
+   ],
+   "abstract": "Operational control is increasingly shared between humans and redundant automated agents in domains such as process industries, trading, healthcare, and defense. Yet principles for designing and managing redundancy systems remain underdeveloped, and their impact on operator behavior remains poorly understood. In some cases, these systems can encourage automation shirking: suboptimal nonchecking under perceived automated redundancy that can increase accident risk. To study this phenomenon, we introduce the Operator’s Dilemma, a paradigm in which a human operator decides whether to perform or skip a safety check while backed up by a redundant automated operator. The paradigm minimizes cognitive and task demands while enabling systematic study across redundancy designs. We evaluate three systems: Serial (automation’s decision disclosed before the human decides), Parallel (disclosed afterward), and Serial-Reveal with verifiable case-level coverage. Across three studies (n = 967), Serial increased automation shirking and accident risk. Nevertheless, when given a choice between designs, most participants preferred and recommended the Serial system. In contrast, Parallel preserved independent engagement and reduced accident risk. When case-level coverage was made verifiable in Serial-Reveal, operators shifted effort to rounds with no automated checks, yielding the lowest accident risk observed. A simple opportunity-cost model explains these patterns: imperfect predecision safety signals lower the perceived marginal benefit of checking, shifting effort away, whereas postdecision or transparent designs sustain checking where it is most valuable. The findings show that opaque Serial designs can undermine redundancy. Serial-Reveal performed best with accurate, timely, and usable coverage disclosure. Without dependable disclosure, Parallel better preserves independent engagement. This paper was accepted by Elena Katok, operations management. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00881 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.00881",
+   "published": "2026-12-28",
+   "id": "7f6727513131",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-28"
+  },
+  "985660f723f1": {
+   "doi": "10.1287/mnsc.2024.05806",
+   "title": "Detecting Corporate Fraud with Noisy Labels",
+   "authors": [
+    "Min Zhu",
+    "Liu Yang",
+    "Daniel Ahfock",
+    "You-Gan Wang",
+    "Geoffrey McLachlan"
+   ],
+   "abstract": "Detecting accounting fraud in real time is challenging because regulatory enforcement actions are disclosed only after lengthy and variable delays, leaving many fraudulent financial statements temporarily unlabeled. We develop a two-process positive–unlabeled learning framework for Accounting and Auditing Enforcement Releases–based fraud detection that models fraud commission and regulatory detection separately, together with a direct marginal-likelihood estimator for joint estimation. Using U.S. public firms from 1990 to 2019, we show that the framework consistently outperforms conventional supervised models and heuristic label-cleaning approaches in out-of-sample prediction. It is particularly effective at identifying fraud involving core financial statement accounts, which is more difficult to detect and typically associated with longer disclosure delays. By explicitly accounting for partial observability created by regulatory disclosure lags, the model estimates ex ante fraud risk using only information available at the prediction date, providing a practical tool for investors, auditors, and regulators. This paper was accepted by D. J. Wu, information systems. Funding: This work was supported by the Australian Research Council [Grants DP240100277 and DP230101671]. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.05806 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.05806",
+   "published": "2026-12-28",
+   "id": "985660f723f1",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-28"
+  },
+  "579cd745a892": {
+   "doi": "10.1287/mnsc.2026.00195",
+   "title": "The Dissemination of Short-Sellers’ Information",
+   "authors": [
+    "Paolo Colla",
+    "Paolo Vitale"
+   ],
+   "abstract": "Why would a savvy investor give away her edge? This paper examines the paradox of informed traders who publicly disclose superior information about firms. We develop a dynamic model in which a short-sighted, risk-averse and atomistic raider strategically decides whether to reveal her private information about a firm’s fundamentals. Under these conditions, we show that disclosure is optimal when the information is either positive or sufficiently negative, as doing so allows the raider to steer prices in her favor. Our analysis further highlights the central role of trading constraints in shaping disclosure incentives. When short-selling constraints are tight, the raider is less likely to disclose negative information; when she does, disclosure typically signals exceptionally bad news. These insights align with an empirical analysis of damning reports issued by dedicated short-bias funds between 2010 and 2021: the worse the information they convey and the tighter the constraints, the sharper the market reaction. This paper was accepted by Xavier Vives, finance. Funding: P. Colla acknowledges financial support from the BAFFI research center. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2026.00195 .",
+   "url": "https://doi.org/10.1287/mnsc.2026.00195",
+   "published": "2026-12-28",
+   "id": "579cd745a892",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-28"
+  },
+  "e4a6331190a4": {
+   "doi": "10.1287/mnsc.2025.01358",
+   "title": "Goodbye My Friends and Goodbye My Career: Evidence from the Movie Industry",
+   "authors": [
+    "Xinlong Li",
+    "Andrew T. Ching"
+   ],
+   "abstract": "This study analyzes the causal impact of professional network connections on individual career trajectories in project-based labor markets. Using comprehensive filmography and performance data from the U.S. movie industry (1995–2014), we exploit the exogenous timing of director and producer deaths as a network-disrupting shock. This identification strategy isolates variation in network size that is independent of an actor’s intrinsic ability. We find that losing such a connection leads to a 38% decline in subsequent annual movie output per actor. Given their pre-shock mean output of 0.21 movies per year, this corresponds to an annual reduction of approximately 0.08 movies. This negative effect disproportionately harms less productive actors and grows in magnitude in the years after the death shock. Our analyses identify two mechanisms driving this decline: job referrals and career mentorship. This paper was accepted by Raphael Thomadsen, marketing. Funding: This work was supported by Nanyang Technological University (Start-up Grant). Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01358 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.01358",
+   "published": "2026-12-28",
+   "id": "e4a6331190a4",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-28"
+  },
+  "9c55e302a961": {
+   "doi": "10.1287/mnsc.2025.02851",
+   "title": "Mortgage Regulation in Segmented Housing Markets with Search Frictions",
+   "authors": [
+    "Yushi Peng"
+   ],
+   "abstract": "This paper investigates how mortgage regulation affects demand, house prices, and liquidity in segmented housing markets with search frictions. Using unique transaction data from China, I estimate a structural model of home listing, selling, and purchasing for heterogeneous housing products that captures the housing market microstructure. Through counterfactual experiments, I quantify the impact of changes in mortgage credit conditions on house prices and market liquidity. The results show that mortgage credit tightening has asymmetric effects across housing segments: demand shifts away from larger and urban properties toward smaller and suburban ones, and market frictions amplify these cross-segment spillovers. The findings suggest that policies designed to stabilize housing markets may also affect affordability at the lower end. This paper was accepted by Tomasz Piskorski, finance. Funding: This work was supported by the Swiss National Science Foundation [Grant P2ZHP1_199478]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02851 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.02851",
+   "published": "2026-12-28",
+   "id": "9c55e302a961",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-28"
+  },
+  "ed730bbdffc5": {
+   "doi": "10.1287/mnsc.2024.08118",
+   "title": "Gender Differences in Labor Outcomes: Evidence from Executives at Publicly Traded Companies",
+   "authors": [
+    "Grace E. Arnold",
+    "Meredith E. Rhodes"
+   ],
+   "abstract": "We examine gender differences in labor market outcomes for chief executive officers and chief financial officers (CFOs) following financial restatements at publicly traded U.S. companies from 2004 to 2022. Although fiduciary duties, public disclosure, and regulatory accountability should minimize gender-based disparities, we find that female executives experience more adverse outcomes. Female executives are 15 percentage points more likely to experience turnover around restatement announcements, with the effect concentrated among CFOs. Among the executives who remain, the noncash share of compensation falls by 7 percentage points for women, whereas men’s share increases slightly. These differences are not explained by firm restatement risk, firm visibility, restatement severity, or market expectations about future performance. Our findings extend evidence on gender punishment gaps to settings where institutional features create strong incentives for performance-based evaluation. This paper was accepted by Camelia Kuhnen, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.08118 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.08118",
+   "published": "2026-12-28",
+   "id": "ed730bbdffc5",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-28"
+  },
+  "1647b9f44e63": {
+   "doi": "10.1287/mnsc.2025.03443",
+   "title": "Homomorphic Encrypted Revenue Management",
+   "authors": [
+    "Mojtaba Abdolmaleki",
+    "Ruslan Momot"
+   ],
+   "abstract": "We develop a novel homomorphic-encryption approach to dynamic personalized pricing for Generalized Linear Demand Models. In each period, the firm learns demand from past interactions and computes a price for the incoming customer. Our fully encrypted algorithm computes the incoming customer’s price from encrypted features, so the firm need not receive those features in plaintext. This differs from statistics-based methods in the literature, which protect historical customers by perturbing their reports, learned statistics, or subsequent prices but ordinarily computes the incoming customer’s price from that customer’s plaintext features. After the transaction, the customer’s feature vector, price, quantity, and the sufficient statistics used later in demand learning are stored as ciphertexts (the price and quantity of the incoming customer remain informative outputs observed by the firm during the customer’s own transaction). The ciphertexts generated from the incoming feature input and historical transaction records, together with their homomorphic evaluations, satisfy computational [Formula: see text]-indistinguishable differential privacy for any [Formula: see text] and sufficiently large security parameter [Formula: see text]. The fully encrypted algorithm achieves near-optimal regret [Formula: see text], matching nonprivate algorithms up to logarithmic factors, but incurs substantial computational overhead. We therefore develop a hybrid method that combines homomorphic encryption with noisy aggregate statistics, reducing computation while retaining lower regret than the statistics-based benchmark in our theoretical and numerical comparisons. The linear Hybrid algorithm also provides computational [Formula: see text] joint differential privacy against the pooled observation of other customers. The main body presents the linear model; online appendices extend the framework to generalized linear demand models and sparse high-dimensional features. Numerical experiments on synthetic data illustrate the privacy-revenue-computation trade-off. This paper was accepted by Wolfram Wiesemann, data science. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.03443 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.03443",
+   "published": "2026-12-28",
+   "id": "1647b9f44e63",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-28"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-28T07:01:24+00:00",
+   "checked": "2026-12-28T19:15:15+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-28T07:01:45+00:00",
+   "checked": "2026-12-28T19:15:27+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-28T07:02:15+00:00",
+   "checked": "2026-12-28T19:15:37+00:00",
    "new": 0,
    "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-28T07:02:44+00:00",
+   "checked": "2026-12-28T19:15:46+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-28T07:03:10+00:00",
+   "checked": "2026-12-28T19:15:54+00:00",
    "new": 0,
    "seen": 0
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-28T07:05:05+00:00",
+   "checked": "2026-12-28T19:16:06+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-28T07:06:15+00:00",
+   "checked": "2026-12-28T19:16:15+00:00",
    "new": 0,
    "seen": 1
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-28T07:06:41+00:00",
+   "checked": "2026-12-28T19:16:24+00:00",
    "new": 0,
    "seen": 0
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-28T07:07:37+00:00",
+   "checked": "2026-12-28T19:16:31+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-28T07:08:08+00:00",
+   "checked": "2026-12-28T19:16:43+00:00",
    "new": 0,
    "seen": 13
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-28T07:08:21+00:00",
+   "checked": "2026-12-28T19:16:55+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-28T07:09:21+00:00",
+   "checked": "2026-12-28T19:17:09+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-28T07:10:20+00:00",
+   "checked": "2026-12-28T19:17:23+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-28T07:10:58+00:00",
+   "checked": "2026-12-28T19:17:37+00:00",
    "new": 0,
    "seen": 30
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-28T07:11:18+00:00",
+   "checked": "2026-12-28T19:17:51+00:00",
    "new": 0,
    "seen": 96
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-28T07:11:43+00:00",
+   "checked": "2026-12-28T19:18:00+00:00",
    "new": 0,
    "seen": 0
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-28T07:11:52+00:00",
+   "checked": "2026-12-28T19:18:10+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-28T07:12:57+00:00",
+   "checked": "2026-12-28T19:18:22+00:00",
    "new": 0,
-   "seen": 4
+   "seen": 5
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-28T07:13:24+00:00",
+   "checked": "2026-12-28T19:18:32+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-28T07:13:26+00:00",
-   "new": 41,
+   "checked": "2026-12-28T19:18:34+00:00",
+   "new": 0,
    "seen": 41
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-28T07:13:27+00:00",
-   "new": 0,
+   "checked": "2026-12-28T19:18:35+00:00",
+   "new": 1,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-28T07:13:50+00:00",
+   "checked": "2026-12-28T19:18:45+00:00",
    "new": 0,
    "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-28T07:13:52+00:00",
+   "checked": "2026-12-28T19:18:47+00:00",
    "new": 0,
    "seen": 0
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-28T07:13:52+00:00",
-   "new": 0,
+   "checked": "2026-12-28T19:18:47+00:00",
+   "new": 1,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-28T07:13:53+00:00",
+   "checked": "2026-12-28T19:18:47+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": false,
-   "checked": "2026-12-28T07:14:44+00:00",
+   "checked": "2026-12-28T19:19:38+00:00",
    "error": "HTTP Error 503: Backend is unhealthy"
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-28T07:14:44+00:00",
+   "checked": "2026-12-28T19:19:38+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-28T07:15:45+00:00",
+   "checked": "2026-12-28T19:19:48+00:00",
    "new": 0,
    "seen": 8
   },
   "ncomms": {
    "ok": false,
-   "checked": "2026-12-28T07:16:36+00:00",
+   "checked": "2026-12-28T19:20:39+00:00",
    "error": "HTTP Error 503: Backend is unhealthy"
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-28T07:17:10+00:00",
+   "checked": "2026-12-28T19:20:49+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-28T07:17:38+00:00",
+   "checked": "2026-12-28T19:21:01+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-28T07:18:50+00:00",
+   "checked": "2026-12-28T19:21:11+00:00",
    "new": 0,
-   "seen": 1
+   "seen": 2
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-28T07:19:14+00:00",
-   "new": 0,
-   "seen": 4
+   "checked": "2026-12-28T19:21:24+00:00",
+   "new": 8,
+   "seen": 12
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-28T07:20:04+00:00",
+   "checked": "2026-12-28T19:21:36+00:00",
    "new": 0,
    "seen": 3
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-28T07:20:05+00:00",
+   "checked": "2026-12-28T19:21:37+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-28T07:20:06+00:00"
+ "updated": "2026-12-28T19:21:37+00:00"
 }
