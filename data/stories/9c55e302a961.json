@@ -1,0 +1,23 @@
+{
+ "id": "9c55e302a961",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1287/mnsc.2025.02851",
+  "title": "Mortgage Regulation in Segmented Housing Markets with Search Frictions",
+  "authors": [
+   "Yushi Peng"
+  ],
+  "abstract": "This paper investigates how mortgage regulation affects demand, house prices, and liquidity in segmented housing markets with search frictions. Using unique transaction data from China, I estimate a structural model of home listing, selling, and purchasing for heterogeneous housing products that captures the housing market microstructure. Through counterfactual experiments, I quantify the impact of changes in mortgage credit conditions on house prices and market liquidity. The results show that mortgage credit tightening has asymmetric effects across housing segments: demand shifts away from larger and urban properties toward smaller and suburban ones, and market frictions amplify these cross-segment spillovers. The findings suggest that policies designed to stabilize housing markets may also affect affordability at the lower end. This paper was accepted by Tomasz Piskorski, finance. Funding: This work was supported by the Swiss National Science Foundation [Grant P2ZHP1_199478]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02851 .",
+  "url": "https://doi.org/10.1287/mnsc.2025.02851",
+  "published": "2026-12-28",
+  "id": "9c55e302a961",
+  "source": "mnsc",
+  "group": "math",
+  "first_seen": "2026-12-28"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-29",
+ "written_at": "2026-12-29T13:07:45+00:00"
+}

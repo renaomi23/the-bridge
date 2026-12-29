@@ -1,0 +1,23 @@
+{
+ "id": "052c3c620785",
+ "role": "flagship",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "",
+  "title": "DP22357 Immigration, Labor Markets, and the Scale of Economic Activity: Evidence from the Spanish Soccer League",
+  "authors": [
+   "Joan Monras"
+  ],
+  "abstract": "This chapter provides a framework and empirical evidence to study the effects of immigration on labor markets. It develops a two-type labor-demand model in which immigration increases output but redistributes income among native workers. Under CES production and perfect substitution between natives and immigrants within each type, immigration in one type lowers that type’s wage and raises the wage of the complementary type. The model characterizes the associated output and native-income changes, the allocation of immigrants when admissions are capped, and extensions with productivity externalities. I then use professional football as a descriptive application, comparing FC Barcelona’s recruitment of foreign-born players with Athletic Club’s Basque eligibility policy. Evidence on player positions, birthplaces, league wins, titles and urban population documents differences across the clubs that are in line with the model’s predictions.",
+  "url": "https://cepr.org/publications/dp22357",
+  "published": "2026-12-28",
+  "id": "052c3c620785",
+  "source": "cepr",
+  "group": "wp",
+  "first_seen": "2026-12-28"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-29",
+ "written_at": "2026-12-29T13:07:45+00:00"
+}

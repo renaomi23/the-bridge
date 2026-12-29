@@ -40886,212 +40886,212 @@
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-29T03:04:17+00:00",
+   "checked": "2026-12-29T12:50:32+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-29T03:04:43+00:00",
+   "checked": "2026-12-29T12:51:00+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-29T03:04:56+00:00",
+   "checked": "2026-12-29T12:51:54+00:00",
    "new": 0,
    "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-29T03:06:11+00:00",
+   "checked": "2026-12-29T12:52:18+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-29T03:07:13+00:00",
+   "checked": "2026-12-29T12:52:58+00:00",
    "new": 0,
    "seen": 0
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-29T03:07:25+00:00",
+   "checked": "2026-12-29T12:54:04+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-29T03:07:59+00:00",
+   "checked": "2026-12-29T12:54:51+00:00",
    "new": 0,
-   "seen": 1
+   "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-29T03:08:37+00:00",
+   "checked": "2026-12-29T12:55:00+00:00",
    "new": 0,
    "seen": 0
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-29T03:08:58+00:00",
+   "checked": "2026-12-29T12:55:22+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-29T03:09:32+00:00",
+   "checked": "2026-12-29T12:55:38+00:00",
    "new": 0,
    "seen": 13
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-29T03:09:52+00:00",
+   "checked": "2026-12-29T12:56:27+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-29T03:10:33+00:00",
+   "checked": "2026-12-29T12:57:16+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-29T03:10:45+00:00",
+   "checked": "2026-12-29T12:58:00+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-29T03:11:06+00:00",
-   "new": 1,
+   "checked": "2026-12-29T12:58:27+00:00",
+   "new": 0,
    "seen": 31
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-29T03:11:21+00:00",
+   "checked": "2026-12-29T12:59:04+00:00",
    "new": 0,
    "seen": 96
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-29T03:11:46+00:00",
+   "checked": "2026-12-29T12:59:43+00:00",
    "new": 0,
    "seen": 0
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-29T03:12:12+00:00",
+   "checked": "2026-12-29T13:00:14+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-29T03:12:26+00:00",
+   "checked": "2026-12-29T13:00:48+00:00",
    "new": 0,
    "seen": 5
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-29T03:12:37+00:00",
+   "checked": "2026-12-29T13:01:37+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-29T03:12:39+00:00",
+   "checked": "2026-12-29T13:01:39+00:00",
    "new": 0,
    "seen": 41
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-29T03:12:40+00:00",
+   "checked": "2026-12-29T13:01:40+00:00",
    "new": 0,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-29T03:12:56+00:00",
+   "checked": "2026-12-29T13:02:30+00:00",
    "new": 0,
    "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-29T03:12:57+00:00",
+   "checked": "2026-12-29T13:02:31+00:00",
    "new": 0,
    "seen": 0
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-29T03:12:58+00:00",
+   "checked": "2026-12-29T13:02:31+00:00",
    "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-29T03:12:58+00:00",
+   "checked": "2026-12-29T13:02:32+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": false,
-   "checked": "2026-12-29T03:13:49+00:00",
+   "checked": "2026-12-29T13:03:23+00:00",
    "error": "HTTP Error 503: Backend is unhealthy"
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-29T03:13:50+00:00",
+   "checked": "2026-12-29T13:03:23+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-29T03:14:21+00:00",
-   "new": 40,
-   "seen": 48
+   "checked": "2026-12-29T13:03:43+00:00",
+   "new": 0,
+   "seen": 40
   },
   "ncomms": {
    "ok": false,
-   "checked": "2026-12-29T03:15:13+00:00",
+   "checked": "2026-12-29T13:04:34+00:00",
    "error": "HTTP Error 503: Backend is unhealthy"
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-29T03:15:45+00:00",
+   "checked": "2026-12-29T13:04:55+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-29T03:15:59+00:00",
+   "checked": "2026-12-29T13:05:26+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-29T03:16:36+00:00",
+   "checked": "2026-12-29T13:06:41+00:00",
    "new": 0,
-   "seen": 2
+   "seen": 1
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-29T03:17:04+00:00",
+   "checked": "2026-12-29T13:07:19+00:00",
    "new": 0,
-   "seen": 12
+   "seen": 8
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-29T03:17:51+00:00",
+   "checked": "2026-12-29T13:07:43+00:00",
    "new": 0,
-   "seen": 3
+   "seen": 0
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-29T03:17:52+00:00",
+   "checked": "2026-12-29T13:07:44+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-29T03:17:53+00:00"
+ "updated": "2026-12-29T13:07:44+00:00"
 }
