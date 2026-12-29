@@ -40075,217 +40075,1023 @@
    "source": "mnsc",
    "group": "math",
    "first_seen": "2026-12-28"
+  },
+  "41d78cf54703": {
+   "doi": "10.1016/j.jmoneco.2026.104043",
+   "title": "The carbon-adjusted fiscal multiplier",
+   "authors": [
+    "Henrique S. Basso",
+    "Valerio Nispi Landi",
+    "Omar Rachedi"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jmoneco.2026.104043",
+   "published": "2026-12-01",
+   "id": "41d78cf54703",
+   "source": "jme",
+   "group": "econ",
+   "first_seen": "2026-12-28"
+  },
+  "b6b4ad21a267": {
+   "doi": "10.1073/pnas.2619422124",
+   "title": "Future soil NO x emissions partially offset the efforts on tropospheric O 3 control",
+   "authors": [
+    "Jinmu Luo",
+    "Peter G. Hess",
+    "Steven J. Hall",
+    "Danica L. Lombardozzi",
+    "Maria Val Martin",
+    "William R. Wieder",
+    "David Kanter"
+   ],
+   "abstract": "The global phase-down of fossil fuels is shifting the burden of future NO x (NO + NO 2 ) pollution toward rising agricultural soil emissions. We quantify and evaluate soil-derived NO x emissions by integrating measurements with simulations from an Earth System Model. Model results suggest a global agricultural soil NO x emission factor (EF-NO) of 0.9 ± 1.4%, independently supporting the 1.1% Intergovernmental Panel on Climate Change (IPCC) default derived from spatially and temporally limited field studies. While EF-NO robustly estimates fertilizer-induced NO x emissions, our results reveal that nonfertilizer background emissions contribute 41% of agricultural flux; meanwhile, unmanaged soils exhibit an emission factor (EF-NO-nat) of 1.7%. Currently, NO x emissions from agricultural (2.9 Tg N y −1 ) and unmanaged soils (1.9 Tg N y −1 ) are equivalent to 15% of fossil-fuel-derived NO x emissions, a proportion projected to rise to 22% and 30% by 2050 under Shared Socioeconomic Pathway (SSP2-4.5 and SSP1-2.6) scenarios. Under SSP2-4.5, global warming is anticipated to increase global soil NO x emissions by 8% in 2050. At present, soil NO x emissions enhance global mean surface O 3 by 0.9 ppb or 3%. Under an assumption of a 25 to 50% mitigation in future fossil-fuel NO x emissions, the relative contribution of soil NO x emissions to O 3 production increases. Seasonally, future soil NO x emissions increase O 3 by 3 to 5 ppb in key agricultural regions like the US Corn Belt and Western Europe, offsetting 15 to 27% of projected surface O 3 mitigation efforts by 2050 (SSP2-4.5). Thus, addressing agricultural NO x is an underappreciated but pressing public health challenge.",
+   "url": "https://doi.org/10.1073/pnas.2619422124",
+   "published": "2026-12-28",
+   "id": "b6b4ad21a267",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "3871653a682b": {
+   "doi": "10.1073/pnas.2622936123",
+   "title": "Concurrent risks of heat stress and multipollutant exposure",
+   "authors": [
+    "Yixin Li",
+    "Lijun Zhao",
+    "Yuhan Wang",
+    "Yuan Wang",
+    "Erik R. Nielsen",
+    "Bianca Aridjis-Olivos",
+    "Jiayun Zhao",
+    "Veronica Kowalewski",
+    "Maisha Kabir",
+    "Nadia Small",
+    "Jinjian Zhang",
+    "Canon Brackeen"
+   ],
+   "abstract": "Air pollution and global warming represent two interlinked threats confronting humankind in the 21st century, yet their synergistic environmental impacts remain highly uncertain. Here, we elucidate the interactions between extreme heat, air quality, and human health by assessing concurrent heat-stress risks and photochemical processes to produce multipollutants relevant to emission shifts and a warming climate. Extreme and high heat-stress threats, reflected by high wet bulb globe temperatures, consistently coincide with elevated levels of ozone and ultrafine particles (UFPs, < 100 nm). Heatwave conditions accelerate atmospheric photochemistry to simultaneously produce these secondary pollutants. We identify an exponential increase in biogenic isoprene emissions with rising temperatures (20 to 40 °C), which also drives an exponential ozone increase even at relatively low levels of nitrogen oxides. Despite their negligible contribution to fine aerosol masses, UFPs exhibit high number concentrations and acid-dominant composition, indicative of exacerbated nanotoxicity. Our measurements under biogenic dominated emissions demonstrate that stringent regulatory control in anthropogenic emissions of nitrogen oxides is essential to intervene the chemical production for ozone and UFPs. Collectively, our findings reveal that the formation of multipollutants is concurrently escalated during heatwaves, potentially posing cascading risks to human and ecosystem health and underscoring an urgent need to integrate air quality and climate strategies to protect the earth’s environments.",
+   "url": "https://doi.org/10.1073/pnas.2622936123",
+   "published": "2026-12-28",
+   "id": "3871653a682b",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "1e81dd51353b": {
+   "doi": "10.1073/pnas.2625344123",
+   "title": "Landscape-scale lidar reveals forest elephants increase aboveground carbon in Afrotropics",
+   "authors": [
+    "Jenna M. Keany",
+    "Patrick Burns",
+    "Andrew J. Abraham",
+    "Scott Goetz",
+    "Patrick Jantz",
+    "Fabio Berzaghi",
+    "Christopher E. Doughty"
+   ],
+   "abstract": "Forest elephants are hypothesized to increase aboveground carbon in Central Africa by dispersing seeds of large trees and browsing on understory vegetation, which may contribute to the broad structural differences between the Neotropics and Afrotropics. Here, we used data from the Global Ecosystem Dynamics Investigation, the first spaceborne lidar designed for forests, to compare canopy structure in protected areas with and without elephants. After controlling for environmental, edaphic, and human influences, we found forests with higher-elephant densities had taller forests with 27 ± 22.8% more aboveground carbon than forests with no- or low-densities of elephants after ~200 y of hunting. Further, elephants impacted forest architecture by decreasing understory vegetation and reducing canopy cover. Using an individual-based model, we simulated African tropical forests and elephant engineering roles to determine the impact of elephant losses. After elephants were lost, carbon stores decreased by an average of 24 ± 22.5% over ~250 y, mainly because elephants disperse seeds of tall, carbon-dense trees across large distances and forage on fast-growing vegetation. By increasing forest carbon content, African forest elephants could play a critical role in combating anthropogenic climate change.",
+   "url": "https://doi.org/10.1073/pnas.2625344123",
+   "published": "2026-12-28",
+   "id": "1e81dd51353b",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "a52a07ac96d6": {
+   "doi": "10.1073/pnas.2537050123",
+   "title": "Singular shocks and mass shedding in thin-film particle-laden flows",
+   "authors": [
+    "Evan P. Davis",
+    "Andrea L. Bertozzi"
+   ],
+   "abstract": "We propose a model for mass shedding events from a singular shock, known to occur in the equations of particle-laden flow. Using simplified physics and experimental observation, we derive a model that involves the release of i.i.d. mass clumps from the shock. This model regulates nonphysical mass accumulation that exists in previous models. Moreover, the mass shedding model leads to interesting dynamics. Statistical variation in the initial amounts of mass shed leads to dynamics that exhibits power law scaling of the mass distribution with respect to distance along the slope. Moreover this scaling is statistically stationary with respect to time. Such behavior is well-documented in classical models for avalanches and sandpiles but has not been observed or studied in slurry flow.",
+   "url": "https://doi.org/10.1073/pnas.2537050123",
+   "published": "2026-12-28",
+   "id": "a52a07ac96d6",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "0445efc91ccc": {
+   "doi": "10.1073/pnas.2602629124",
+   "title": "MEN1 loss promotes differentiation and a neuroendocrine phenotype in human intestinal organoids with RB1 and TP53 deficiencies",
+   "authors": [
+    "Adriana Martinez-Silgado",
+    "Jelmer J. Dijkstra",
+    "Roelof A. Wester",
+    "Joep Beumer",
+    "Sam Willemsen",
+    "Marie Bannier-Hélaouët",
+    "Harry Begthel",
+    "Jeroen Korving",
+    "Maarten H. Geurts",
+    "Amanda Andersson-Rolf",
+    "Talya L. Dayton",
+    "Martina Celotti"
+   ],
+   "abstract": "The MEN1 gene is mutated in ileal neuroendocrine neoplasms (NENs) and other types of neuroendocrine malignancies. The function of MEN1 in the small intestine remains unclear. In this study, we have established a MEN1 knockout human small intestine organoid line and combined this mutation with other gene mutations involved in NEN development. We show that MEN1 deletion results in profound changes in the differentiation trajectory of these organoids. In combination with RB1 and TP53 deletions, MEN1 knockout recapitulates features of NENs such as increased neuroendocrine differentiation and loss of neuroendocrine quiescence. We characterize the epigenetic consequences of menin loss and reveal changes in H3K4me3 and H3K27me3 primarily at loci not previously bound by menin, suggesting indirect regulatory mechanisms. This experimental organoid platform allows dissection of the effects of various oncogenic mutations on cell differentiation and division, providing insights into the genetic aberrations underlying NEN development.",
+   "url": "https://doi.org/10.1073/pnas.2602629124",
+   "published": "2026-12-28",
+   "id": "0445efc91ccc",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "f14649ddaae8": {
+   "doi": "10.1073/pnas.2603467124",
+   "title": "Myosin binding protein-C tunes force responses to rapid stretch in cardiac and skeletal muscles",
+   "authors": [
+    "Nichlas M. Engels",
+    "Rachel L. Sadler",
+    "Michel N. Kuehn",
+    "Devin L. Nissen",
+    "Alexey V. Dvornikov",
+    "Dylan Reichert",
+    "Marius Meinhold",
+    "Wolfgang A. Linke",
+    "Weikang Ma",
+    "Anthony L. Hessel",
+    "Samantha P. Harris"
+   ],
+   "abstract": "Myosin binding protein-C (MyBP-C) consists of a family of regulatory proteins expressed in sarcomeres of cardiac, fast, and slow twitch skeletal muscles. Three MyBP-C paralogs are expressed in different muscle types (cardiac, fast, and slow twitch skeletal muscles) and are encoded by separate genes, but the proteins share similar structures. Given the overall similarity in structure and localization of each paralog, it is assumed that MyBP-C expressed in different muscles have similar functional effects. We directly tested this assumption by using our cut-and-paste approach to remove and replace N′-terminal domains of MyBP-C in sarcomeres of different muscle types. We found that all MyBP-C paralogs slowed crossbridge cycling kinetics, increased Ca 2+ sensitivity of tension, and damped force oscillations. However, responses to a rapid stretch in actively contracting fibers, indices of crossbridge detachment and attachment kinetics, differed in each muscle type with responses dependent on the presence or absence of a given MyBP-C paralog. Altered responses to stretch were most evident for fast (f) MyBP-C where loss of fMyBP-C in psoas muscle resulted in transient responses to stretch that resembled those found in cardiomyocytes. Conversely, replacement of cardiac (c) MyBP-C with fast MyBP-C in cardiomyocytes led to responses similar to psoas muscle. In separate X-ray diffraction experiments, we found that loss of MyBP-C in Ca 2+ -activated psoas muscle increased lattice disorder, reduced the ordering of myosin heads, and decreased thin filament length. These results indicate that the different MyBP-C paralogs exert both common and unique effects on myosin crossbridge kinetics.",
+   "url": "https://doi.org/10.1073/pnas.2603467124",
+   "published": "2026-12-28",
+   "id": "f14649ddaae8",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "3770abcb31fb": {
+   "doi": "10.1073/pnas.2608073123",
+   "title": "The CloudSat radar showed rising tropical high clouds 2006–2019",
+   "authors": [
+    "Mark T. Richardson",
+    "Matthew D. Lebsock",
+    "Hanii Takahashi",
+    "Roger Marchand"
+   ],
+   "abstract": "As Earth’s climate warms, fundamental thermodynamic theory predicts that the level of deep convective outflow in the tropics must rise to maintain atmospheric energy balance. An upward shifting of deep convective cloud mass would modify Earth’s radiative balance and atmospheric circulation, but directly tracking changes inside cloud interiors remains challenging. Satellite passive sensors and lidars detect cloud-top boundaries but cannot profile internal structures, leaving a key observational gap in monitoring convective mass. Here, we address this gap using a 13-y (2006–2019) homogenized, constant-sensitivity cloud radar record from CloudSat’s W-band Cloud Profiling Radar to evaluate vertical shifts in tropical (30°S to 30°N) cloud mass. By fixing detection sensitivity at a constant −25 dBZ, our dataset eliminates artificial instrumental drift from sensor degradation and filters out optically thin, isolated cirrus, thereby isolating the core cloud mass directly associated with deep convective systems. We show that the tropical upper-tropospheric weighted cloud height, which represents the center of mass of radar-detected clouds, has risen significantly at +46 ± 29 m decade –1 (±2 σ ) after accounting for El Niño/Southern Oscillation variability. This upward shift displays a sensitivity to surface warming of 187 ± 28 m °C –1 that closely matches satellite radar simulator outputs from a global climate model (212 ± 26 m °C –1 ). By peering inside deep convective systems with an active radar record, these findings provide direct observational confirmation that Earth’s tropical convective engine is lifting in close alignment with thermodynamic expectations.",
+   "url": "https://doi.org/10.1073/pnas.2608073123",
+   "published": "2026-12-28",
+   "id": "3770abcb31fb",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "f53e83aad5ad": {
+   "doi": "10.1073/pnas.2609107123",
+   "title": "Low-noise flexible organic photodetector array based on an inhomogeneous hole interlayer for vein and pulse waveform imaging",
+   "authors": [
+    "Hongting Chen",
+    "Yusaku Tagawa",
+    "Hiroyuki Matsui",
+    "Hiroyuki Shimogawa",
+    "Shun Tsuchiya",
+    "Hiromichi Kato",
+    "Xiaoping Liang",
+    "Lulu Sun",
+    "Daishi Inoue",
+    "Ryota Fukuzawa",
+    "Chika Okuda",
+    "Takahito Takeda"
+   ],
+   "abstract": "Optical imaging technology, such as near-infrared vein or pulse waveform imaging, provides abundant hemodynamic information for cardiovascular diagnostics, therefore becomes indispensable for next-generation wearable health platforms. To realize accurate wearable health monitoring, both high contrast and portability are necessary. However, multifunctional, high-contrast and portable imaging remains challenging, primarily due to high noise level and stringent requirement on light sources. Here, we develop a low-noise wearable organic photodetector (OPD) array which can image both pulse waveforms and vein. Given the low noise to 10 −15 A Hz −1/2 level and high detectivity to 10 13 Jones level by introducing an inhomogeneous hole interlayer in the OPD array, the hand vein image can be taken in transmission mode under weak near-infrared light of 0.18 mW cm −2 . The high sensitivity to weak light allows the mapping of pulse waveform from deep tissue and hand vein imaging simultaneously even only utilizing weak ambient indoor near-infrared light, presenting a portable wearable imaging system with high quality and multifunctionality. Our work demonstrates a pathway to simultaneously obtain low noise and high photosensitivity of OPD and gives a quantitative influence of dark current in imaging.",
+   "url": "https://doi.org/10.1073/pnas.2609107123",
+   "published": "2026-12-28",
+   "id": "f53e83aad5ad",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "eb52a958e6d0": {
+   "doi": "10.1073/pnas.2611137123",
+   "title": "Tipping points and emergent phases of species diversity in mutualistic ecological networks under global warming",
+   "authors": [
+    "Yongzheng Sun",
+    "Jiayi Wang",
+    "Man Qi",
+    "Guanghui Wen",
+    "Wei Lin",
+    "Roberto Salguero-Gómez",
+    "Philip K. Maini"
+   ],
+   "abstract": "Global warming poses a severe threat to ecosystem resilience and biodiversity, potentially driving species loss and ecosystem collapse. Accurately predicting tipping points of ecological systems under global warming remains a fundamental challenge in resilience research. Here, we develop a theoretical framework to identify temperature-induced tipping points in mutualistic ecological networks, capturing critical transitions under warming scenarios. We show that rising temperatures, increasing intraspecific competition and deteriorating mutualistic interaction strength, can drive ecological networks with obligate mutualistic interactions through three distinct dynamical phases of species diversity: stable full coexistence, stable partial coexistence, and total extinction. Notably, we find that ecosystems with low initial effective abundance are particularly vulnerable to warming, facing heightened risks of diversity loss and extinction. Moreover, we show how the warming rate itself modulates these transitions, as slower warming grants endangered species a window of time within which to adjust and attenuate the loss of resilience. Applying this framework to assess various emission mitigation pathways, we find that “pollute first, clean up later” scenarios can cause irreversible biodiversity loss in ecological communities with obligate mutualistic interactions, even after subsequent emission reductions. Our findings offer critical insights into the timing and mechanisms of ecological tipping points under climate change and underscore the urgency of proactive mitigation strategies.",
+   "url": "https://doi.org/10.1073/pnas.2611137123",
+   "published": "2026-12-28",
+   "id": "eb52a958e6d0",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "ac30e65689ca": {
+   "doi": "10.1073/pnas.2616465123",
+   "title": "Compartment-resolved proteomics of the human insula reveals splicing, translational, and mitochondrial changes in alcohol use disorder",
+   "authors": [
+    "Yuan Li",
+    "Johanna S. Qvist",
+    "Po-Tao Chen",
+    "Jill R. Glausier",
+    "David A. Lewis",
+    "David C. McKinney",
+    "Markus Heilig",
+    "Fredrik Levander",
+    "Denise B. Kandel",
+    "Eric R. Kandel",
+    "Philippe A. Melas"
+   ],
+   "abstract": "Alcohol Use Disorder (AUD) is a chronic neuropsychiatric condition whose molecular pathology has been characterized primarily at the transcriptomic level, leaving the proteomic landscape of key addiction-related brain regions largely unexplored. Here, we combined subcellular fractionation with high-resolution mass spectrometry to profile synaptosomal, cytosolic, and nuclear-enriched fractions of anterior insula samples from individuals with AUD and unaffected comparison subjects (N = 72 fractions from 24 individuals). Nuclear-enriched analyses revealed upregulation of spliceosomal proteins in AUD, whereas cytosolic analyses identified mitochondrial metabolic alterations involving propanoate (propionate) metabolism and branched-chain amino acid degradation. In parallel, cytosolic downregulation but synaptosomal upregulation of ribosomal proteins suggested redistribution of translational machinery to synaptic compartments. Protein-redistribution analyses supported compartment-specific shifts across these pathways, indicating broad subcellular reorganization in AUD. Integration with genetic data revealed overlap between AUD-associated proteomic alterations and alcohol-related risk loci, including ACSS3 and HNRNPH1 , linking mitochondrial metabolism and RNA splicing to heritable risk. Across cellular compartments, univariate and integrative analyses also converged on upregulation of cyclic guanosine monophosphate-protein kinase G (cGMP-PKG) signaling. Cell-type enrichment analysis revealed reduced pyramidal-neuron and astrocyte marker enrichment in AUD. Sensitivity analyses supported that core pathway-level findings were not simply explained by AUD duration or differences in cell-type marker enrichment. Finally, complementary neuronal drug-repurposing analyses identified candidate compounds predicted to counteract AUD-associated proteomic states, with convergent support for the unannotated dopamine derivative BRD-M29370314. These results provide a subcellular-resolution proteomic map of the human insula in AUD, suggesting changes in RNA splicing, protein translation, and mitochondrial metabolism as central molecular features of AUD pathology.",
+   "url": "https://doi.org/10.1073/pnas.2616465123",
+   "published": "2026-12-28",
+   "id": "ac30e65689ca",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "d59c00a1806e": {
+   "doi": "10.1073/pnas.2616679124",
+   "title": "PA–PHOT–HSFA2 module couples blue-light and lipid signaling to mediate heat stress memory in plants",
+   "authors": [
+    "Shifeng Wu",
+    "Jing Li",
+    "Zhiyuan Tian",
+    "Kun Wang",
+    "Yang Xu",
+    "Xiaoyan Zhang",
+    "Shuhua Yang",
+    "Yanglin Ding"
+   ],
+   "abstract": "Increasing frequency of extreme heat events imposes severe pressure on plant growth and viability. Heat stress memory (HSM) represents an essential adaptive mechanism by which plants tolerate recurring extreme heat events. Plants can establish HSM through transcription and epigenetic regulation; however, it remains unclear how plants integrate additional signals to modulate HSM. Here, we show that plants integrate blue-light and lipid cues to strengthen HSM capacity. Specifically, under blue-light exposure, plants maintain heat-enhanced activity of the blue light receptor PHOT1 even after returning to normal temperatures. Moreover, the membrane lipid phosphatidic acid (PA) acts as a molecular “sustainer” required for this sustained activation of PHOT1 in plants during HSM. Furthermore, direct phosphorylation of HSFA2 by PHOT1/2 enhances its nuclear accumulation during recovery and drives the transcriptional memory of HSM genes. Together, this study uncovers a function of PHOTs in plant HSM and defines a PA–PHOT–HSFA2 module that converges lipid and blue-light signaling to govern HSM.",
+   "url": "https://doi.org/10.1073/pnas.2616679124",
+   "published": "2026-12-28",
+   "id": "d59c00a1806e",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "36492405506b": {
+   "doi": "10.1073/pnas.2616687124",
+   "title": "An integrative proxy for soil redox state predicts As mobilization and CH 4 emissions in rice agroecosystems",
+   "authors": [
+    "Angelia L. Seyfferth",
+    "Matt A. Limmer",
+    "Rebekah Hanrahan"
+   ],
+   "abstract": "Flooded soils dominate global rice production but also drive the mobilization of arsenic (As) and emission of methane (CH 4 ), linking food safety and climate impacts through redox-driven processes. While these outcomes arise under reducing conditions and are mitigated under oxidizing conditions, practical approaches to quantify and integrate redox dynamics across field systems remain limited. Such integrated approaches are critical for resolving tradeoffs between contaminant exposure, greenhouse gas emissions, and food security. We show that an integrative proxy of soil reduction based on the dissolution of iron and manganese oxide-coated films captures coupled processes governing As mobilization and CH 4 emissions through Fe reduction-mediated redox transitions in rice paddies and performs as well as or better than conventional measurements. Across diverse water management regimes, the film response of metal-oxide reduction tracked soil redox potential and porewater Fe(II) and quantitatively predicted dissolved and grain As concentrations, as well as cumulative CH 4 emissions. Iron oxide-coated films provided a robust predictor of these outcomes, with increasing film response indicating elevated risk. These results demonstrate that a single measurable expression of the soil redox state can integrate multiple microbially-mediated processes, linking contaminant mobility and greenhouse gas production. As a low-cost and field-deployable approach, this framework provides a pathway to scale monitoring of redox-driven processes across agroecosystems and other periodically reduced environments, with implications for mitigating both human exposure to toxic elements and greenhouse gas emissions, particularly in resource-limited agricultural systems.",
+   "url": "https://doi.org/10.1073/pnas.2616687124",
+   "published": "2026-12-28",
+   "id": "36492405506b",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "bf68a2c287f4": {
+   "doi": "10.1073/pnas.2617161124",
+   "title": "Not all charges are equal: Side-chain chemistry reshapes the disordered ensemble of α -synuclein",
+   "authors": [
+    "Gil Koren",
+    "Nuno P. Fernandes",
+    "Asaf Sivan",
+    "Rawan Aodeh",
+    "Dean Yona",
+    "Mathar Kravikass",
+    "Yuval Keidar",
+    "Kresten Lindorff-Larsen",
+    "Roy Beck"
+   ],
+   "abstract": "The conformational ensembles of intrinsically disordered proteins (IDPs) are governed by the sequence-encoded balance of electrostatic and hydrophobic interactions. Polymer-physics models of IDPs often rely on coarse-grained descriptions, and accurately capturing the contribution of subtle specific chemical differences remains an ongoing challenge. Analysis across an IDP database reveals that these sequences are sensitive to specific residue identities, where the substitution of aromatic, proline, or hydrophobic groups serves as a primary driver of chain dimensions. However, these data also highlight that chemical variations between similarly charged residues can consistently shift global compaction. Here, we explore the role of residue identity using small angle X-ray scattering (SAXS) of seven α -synuclein variants with progressively increasing numbers of lysine-to-arginine substitutions, two positively charged amino acids with different side-chain chemistry. We show that increasing arginine content drives a systematic compaction of the conformational ensemble, although variants with an identical number of substitutions but different positional arrangements suggest an influence of sequence context. Moreover, while increasing salt concentrations shift the structural ensemble from a Gaussian toward a self-avoiding-walk statistics, the arginine-dependent contraction trend is maintained under both conditions. Molecular-dynamics simulations combined with SAXS data suggest that arginine substitutions favor transient long-range contacts within the ensemble. Finally, aggregation assays reveal an association between increased arginine content and accelerated transition to amyloid fibrils. Our findings demonstrate that chemically subtle substitutions between similarly charged residues can measurably reshape the conformational ensemble of IDPs, highlighting how side-chain identity complements global charge and charge patterning as a determinant of protein disorder.",
+   "url": "https://doi.org/10.1073/pnas.2617161124",
+   "published": "2026-12-28",
+   "id": "bf68a2c287f4",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "15a1df4d80b5": {
+   "doi": "10.1073/pnas.2618042124",
+   "title": "A competition–protection balance explains the evolution of resistance within simple microbial communities",
+   "authors": [
+    "Massimo Amicone",
+    "Adriana Espinosa-Cantú",
+    "Gabriela Petrungaro",
+    "Tobias Bollenbach",
+    "Sara Mitri"
+   ],
+   "abstract": "Stressful environments can pose a threat to microbial populations, but resistant individuals can emerge, avoiding extinction. Adaptation to stress is classically studied in isolated microbial species, ignoring ecological interactions, a key component of natural ecosystems. A growing body of experimental work has shown that community context can affect resistance evolution due to various mechanisms. Here we set out to identify the minimal components needed to predict the likelihood of acquiring resistance in a focal species embedded within a simple community. To achieve this, we developed a mathematical model based on evolutionary rescue theory and validated it with two experimental systems: Escherichia coli evolving under the antibiotic nitrofurantoin alone or with one of 14 bacterial isolates from urinary tract infections, and Microbacterium liquefaciens evolving under ampicillin alone or with ampicillin-degrading Comamonas testosteroni . One key factor that emerged from our analyses—the relative strength of competition vs. protection—could explain whether the focal species was more or less likely to evolve resistance in the presence of a partner species. While competition always hinders the emergence of resistance, protection by the partner can rescue the focal species in two ways: i) ecological rescue, when antibiotic removal allows the susceptible population to survive, or ii) evolutionary rescue, when lowering the antibiotic concentration favors the emergence of resistant variants, a previously overlooked evolutionary consequence of detoxification. Overall, by integrating theory and experiments, we propose a framework that clarifies how ecological interactions favor or hinder the evolution of resistance to antibiotics or potentially other stressors.",
+   "url": "https://doi.org/10.1073/pnas.2618042124",
+   "published": "2026-12-28",
+   "id": "15a1df4d80b5",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "ee8a792e26fd": {
+   "doi": "10.1073/pnas.2618824124",
+   "title": "Antibody maturation increases rigidity in protein-contacting regions and flexibility at glycan interfaces",
+   "authors": [
+    "Shahlo O. Solieva",
+    "Joyce Park",
+    "Justin J. Miller",
+    "Austin Kriews",
+    "Amelia Escolano",
+    "Gregory R. Bowman"
+   ],
+   "abstract": "Antibody design is a challenging task that could be improved by understanding the conformational changes accompanying affinity maturation. Antibody maturation is a critical immune system process by which antibodies gain mutations that improve affinity and specificity for antigen targets. However, how these mutations change antibody dynamics, specifically whether antigen-free antibodies become more rigid as they mature, remains a contested topic. Using adaptive sampling molecular dynamics and over 9.7 ms of Folding@home simulations of seven lineages, we find that affinity maturation selectively tunes the dynamics of antibody paratope regions depending on whether they contact protein residues or glycans. Consistent with other studies, we find that antigen-contacting regions almost universally become more rigid through maturation. However, glycan-contacting residues often become more flexible. This pattern holds regardless of whether one includes the constant region in the simulations, indicating that the computational cost of all-atom antibody MD simulations can be reduced by half without sacrificing the accuracy of the variable region’s dynamics. The principles identified in this study have the potential to enable precise, dynamics-based engineering of high-affinity antibodies and to inform immunogen design against challenging, glycan-shielded viral targets such as HIV.",
+   "url": "https://doi.org/10.1073/pnas.2618824124",
+   "published": "2026-12-28",
+   "id": "ee8a792e26fd",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "a058b62e5d24": {
+   "doi": "10.1073/pnas.2619445124",
+   "title": "Identification of a dual-modality modulator that inhibits WDR5 and degrades RBM39 tailored for MYCN-driven neuroblastoma",
+   "authors": [
+    "Yu Cao",
+    "Qilei Han",
+    "Bin Zhang",
+    "Hao Yang",
+    "Lin Wang",
+    "Pengxuan Ren",
+    "Xianglei Zhang",
+    "Sanan Wu",
+    "Lianghe Mei",
+    "Kai Li",
+    "Fang Bai"
+   ],
+   "abstract": "Neuroblastoma, the deadliest pediatric solid tumor, is frequently driven by amplification of MYC family oncogenes ( MYC or MYCN ), yet effective targeted therapies remain lacking. Here, we investigate simultaneous targeting of WDR5 and RBM39 as a therapeutic strategy for MYCN -driven neuroblastoma. We employed an AI-enabled drug-discovery workflow integrating deep learning–based molecular generation, binding-affinity prediction, and experimental validation. This strategy led to the discovery of KMS01, a dual-function small molecule that inhibits WDR5/N-MYC-mediated transcriptional activity while simultaneously acting as a molecular glue to recruit RBM39 to the CRL4–DCAF15 E3 ligase for proteasomal degradation. WDR5 overexpression and DCAF15 knockout each conferred partial resistance to KMS01, with greater resistance when combined, supporting contributions from both mechanisms to its growth-inhibitory activity. Consistent with these findings, pharmacological cotargeting of WDR5 and RBM39 produced synergistic growth inhibition within specific concentration ranges, and combined genetic depletion more closely resembled the transcriptional response to KMS01 than depletion of either target alone. Used as both a mechanistic probe and a therapeutic candidate, KMS01 robustly and durably suppresses neuroblastoma in xenograft models with excellent tolerability. These findings establish the dual WDR5–RBM39 axis as a key liability in MYCN -driven neuroblastoma and position KMS01 as a near-clinical prototype that integrates mechanistic discovery with therapeutic development—a paradigm-shifting strategy for high-risk pediatric cancers. More broadly, our work reveals the feasibility of designing compact small molecules with dual modality—simultaneously inhibiting and enhancing distinct protein–protein interactions.",
+   "url": "https://doi.org/10.1073/pnas.2619445124",
+   "published": "2026-12-28",
+   "id": "a058b62e5d24",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "b94f9016d003": {
+   "doi": "10.1073/pnas.2619894124",
+   "title": "Geometric confinement regulates ERK signaling dynamics and collective migration through mechanochemical coupling",
+   "authors": [
+    "Marie Versaevel",
+    "Tsuyoshi Hirashima",
+    "Rémi Tranzer",
+    "Marine Luciano",
+    "Edouard Hannezo",
+    "Sylvain Gabriele"
+   ],
+   "abstract": "Collective cell migration is a fundamental process in morphogenesis, tissue repair, cancer invasion. In vivo, this process frequently occurs under geometric confinement. However, how confinement interfaces with signaling pathways that coordinate collective motion remains poorly understood. Here, we confine migrating epithelial monolayers within adhesive microstripes of defined width and observe a progressive slowdown of collective migration with increasing spatial confinement. Combining biophysical modeling, live imaging of extracellular signal-regulated kinase (ERK) activity, and pharmacological perturbations, we show that confinement increases tissue crowding while reducing cell and nuclear projected areas, thereby shifting epithelial tissues toward a mechanically compressed state associated with dampened ERK waves. Across conditions, migration speed scales with the amplitude of ERK signaling dynamics, while ERK activity correlates with epidermal growth factor receptor (EGFR) signaling and with cell and nuclear projected areas, the latter providing quantitative proxies for the confinement-imposed mechanical state. Pharmacological inhibition of Rho-associated coiled-coil-containing protein kinase (ROCK) restores cell spreading, ERK signaling, and migration under strong confinement, demonstrating that this state is reversible and governed by actomyosin contractility. Together, our results identify geometric confinement as a physical regulator of a contractility-dependent mechanochemical state that controls ERK signaling and collective migration in epithelial tissues.",
+   "url": "https://doi.org/10.1073/pnas.2619894124",
+   "published": "2026-12-28",
+   "id": "b94f9016d003",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "9c625541811c": {
+   "doi": "10.1073/pnas.2620105123",
+   "title": "Neural control of rapid systemic bone loss after fracture",
+   "authors": [
+    "Jie Huang",
+    "Xuanqi Zheng",
+    "Yundi Zhang",
+    "Hao Zhou",
+    "Huan Wang",
+    "Hao Liu",
+    "Tong Wu",
+    "Wanqiong Yuan",
+    "Yingsheng Xu",
+    "Chunli Song"
+   ],
+   "abstract": "A fracture in the elderly triggers rapid systemic bone loss, drastically increasing the secondary fracture risk, yet the underlying mechanisms remain unclear. Here, we show that femoral fracture in middle-aged mice increased systemic osteoclast activation and reduced trabecular and cortical bone mass within 4 wk. In a parabiosis-fracture model that shares circulation but not innervation, bone loss occurs exclusively in the fractured parabiont, supporting a predominant neural contribution. Propranolol and guanethidine attenuated fracture-associated bone loss. Osteocyte-specific deletion of the β2-adrenergic receptor (β2AR) also reduced RANKL upregulation, osteoclast activation, and systemic bone loss. These findings support a contribution of sympathetic signaling to osteocytic β2AR–RANKL signaling after fracture. At the central level, fracture increased c-Fos expression in the hypothalamic paraventricular nucleus (PVN), a key regulator of autonomic output. Analgesic treatment reduced fracture-induced PVN c-Fos expression, circulating norepinephrine, and systemic bone loss. These observations support a contribution of fracture-associated nociception and suggest that the PVN may participate in the accompanying central autonomic response. Together, these findings support a neuro-skeletal mechanism in which sympathetic signaling contributes to systemic bone loss through osteocytic β2AR–RANKL signaling, with fracture-associated nociception as a potential upstream contributor. This mechanism may help explain rapid skeletal deterioration after fracture and inform strategies to reduce subsequent fracture risk.",
+   "url": "https://doi.org/10.1073/pnas.2620105123",
+   "published": "2026-12-28",
+   "id": "9c625541811c",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "13cd2c7f1d6d": {
+   "doi": "10.1073/pnas.2620724123",
+   "title": "Accessory chromosome divergence and evolution within Fusarium oxysporum formae speciales reveal host adaptation and virulence",
+   "authors": [
+    "Catherine Danmaigona Godsent-Ogbe",
+    "Fausto Andres Ortiz-Morea",
+    "Haomin Lyu",
+    "Eun-Gyu No",
+    "Thomas Isakeit",
+    "Kaitlyn Bissonnette",
+    "Terry A. Wheeler",
+    "Jane K. Dever",
+    "Qingyi Yu",
+    "Ping He",
+    "Libo Shan"
+   ],
+   "abstract": "Fusarium oxysporum , a cross-kingdom pathogen infecting plants, animals, and humans, is classified into formae speciales based on host specificity. Yet, genetic diversity and evolution within a formae specialis remain unclear. We sequenced and assembled high-quality genomes of two historical California isolates and two recently collected Texas F. oxysporum f. sp. vasinfectum ( Fov ) isolates, causing Fusarium wilt in cotton. Each Fov genome contains 11 core chromosomes and variable accessory chromosomes. Despite belonging to the same formae specialis , Fov isolates exhibit markedly divergent accessory chromosomes, resembling different formae speciales . Whole-genome phylogenetic analysis suggests that different Fov races have evolved independently within the F. oxysporum species complex. In contrast, comparative genomics reveals extensive microsynteny among accessory chromosomes across F. oxysporum isolates, suggesting a shared evolutionary history of these genomic regions. Sequencing 27 additional Fov field isolates, most of which belong to the Fov 4 lineage, uncovers rapid structural and sequence evolution of accessory chromosomes within this lineage. Increased pathogenicity in newly evolved isolates correlates with expanded effector gene copies in accessory chromosomes. Our findings highlight the remarkable genome plasticity of F. oxysporum , even within the same formae specialis , and suggest that rapid accessory chromosome evolution drives pathogen aggressiveness and host adaptation.",
+   "url": "https://doi.org/10.1073/pnas.2620724123",
+   "published": "2026-12-28",
+   "id": "13cd2c7f1d6d",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "80dec736b603": {
+   "doi": "10.1073/pnas.2620754124",
+   "title": "ABCA7 deficiency compromises astrocytic lipid homeostasis and impairs neuronal support",
+   "authors": [
+    "Toshihiko Nambara",
+    "Ni Wang",
+    "Genesis Omana Suarez",
+    "Wenyan Lu",
+    "Samantha Baker",
+    "Angelica Gaona",
+    "Tammee M. Parsons",
+    "Bhaskar Roy",
+    "Yining Pan",
+    "Yingxue Ren",
+    "Hu Wang",
+    "Xianlin Han"
+   ],
+   "abstract": "Loss-of-function variants in ABCA7 are well-established genetic risk factors for Alzheimer’s disease (AD), yet its role in glial cells remains unclear. Single-cell transcriptomic analysis of glia-enriched cortical organoids from isogenic control and ABCA7 knockout induced pluripotent stem cells (iPSCs) revealed cell type–specific effects of ABCA7 deficiency, including mitochondrial metabolism- and stress-associated signatures in astrocyte populations. Lipidomic profiling revealed extensive remodeling in ABCA7 -deficient iPSC-derived astrocytes, characterized by reduced cholesteryl esters, cholesterol, sphingomyelin, phosphatidylcholine, lysophosphatidylethanolamine, and phosphatidylserine, and increased cardiolipin. These lipid alterations were accompanied by impaired cholesterol efflux and altered lipid droplet morphology. While mitochondrial respiration and glycolysis were heightened in ABCA7 -deficient iPSC-derived astrocytes compared to controls, we found the increased mitochondrial reactive oxygen species and exacerbated iron-associated stress. ABCA7 -deficient iPSC-derived astrocytes were functionally impaired in their ability to support neurite extension and neuronal activity, an effect partially rescued by treatment with the iron chelator deferoxamine mesylate. Our findings identified ABCA7 as a critical regulator of metabolic homeostasis in astrocytes, providing mechanistic insight into how ABCA7 dysfunction may contribute to AD pathogenesis.",
+   "url": "https://doi.org/10.1073/pnas.2620754124",
+   "published": "2026-12-28",
+   "id": "80dec736b603",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "805d47904a5a": {
+   "doi": "10.1073/pnas.2621426124",
+   "title": "Mettl16 stabilizes Rps6 to drive early acinar cell development in an m 6 A-independent manner",
+   "authors": [
+    "Yunqiao Han",
+    "Liyan Dai",
+    "Jiong Luo",
+    "Jiayan Wang",
+    "Hualei Hu",
+    "Rui Li",
+    "Fei Liu",
+    "Zhiwen Su",
+    "Mengmeng Ren",
+    "Pei Li",
+    "Yuejie Zhu",
+    "Ruojing Zhou"
+   ],
+   "abstract": "While N6-methyladenosine (m 6 A) regulators play critical roles in embryonic development, their functions in exocrine pancreas formation remain poorly understood. Here, through single-cell cross-species integration, we identify a highly conserved program of early acinar cell development between humans and zebrafish, coupled with elevated expression of METTL16 . We further uncover an m 6 A-independent role for Mettl16 in zebrafish exocrine pancreas development. Loss of Mettl16 leads to severe defects in digestive enzyme production and acinar cell expansion. Mechanistically, Mettl16 depletion destabilizes the ribosomal protein Rps6 by promoting its proteasomal degradation, leading to impaired translation of cell division related transcripts and consequent failure of acinar cell proliferation. Significantly, Rps6 overexpression fully rescues translational activity and restores defective acinar cell development in mettl16 mutants. Furthermore, cytoplasmic colocalization and co-IP validation confirmed Mettl16–Rps6 interaction. Our findings identify the Mettl16–Rps6 axis as a critical translational regulator essential for acinar cell expansion, revealing an m 6 A-independent role for Mettl16 in exocrine pancreas development and providing mechanistic insights into the pathogenesis of digestive disorders.",
+   "url": "https://doi.org/10.1073/pnas.2621426124",
+   "published": "2026-12-28",
+   "id": "805d47904a5a",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "32eef0a96086": {
+   "doi": "10.1073/pnas.2623609124",
+   "title": "From sporadic nesting to population establishment in sea turtles under global warming",
+   "authors": [
+    "Gisela Marín-Capuz",
+    "Astrid Luna-Ortiz",
+    "Marta Pascual",
+    "Jesús Tomás",
+    "Elena Abella",
+    "Eduardo Belda",
+    "Luis Cardona",
+    "Irene Álvarez de Quevedo",
+    "Mireia Aguilera",
+    "Guillem Félix",
+    "Fernando Escribano",
+    "Adolfo Marco"
+   ],
+   "abstract": "Global warming is reshaping species distributions. The loggerhead sea turtle ( Caretta caretta ), a long-lived and highly philopatric species, is expanding its nesting range into the Western Mediterranean, including Spain’s eastern coasts. This scenario provides a rare opportunity to document a colonization process as it unfolds. Here, we present a 23-y integrative analysis combining high-throughput genomic data and biometric information to assess the genetic origin, relatedness, and reproductive performance of this emerging colonization. From 2001 to 2023, we monitored 69 nests and collected samples from 330 hatchlings and 13 females. We identified renesting and remigrant nesting activities, revealing emerging site fidelity and the onset of a new nesting area. Parentage analysis and field observations estimated a minimum effective breeding population of 38 females and 43 males, with some males siring offspring across seasons. Most breeders originate from Eastern Mediterranean populations, particularly Greece, with only two nests showing Atlantic origin. We detected genetic admixture in 52.6% of nests, including six cases involving breeders from different ocean basins and 24 involving breeders from different Mediterranean subpopulations. Nest clutch size significantly increased with the proportion of assignment to Greece. This study provides valuable insights into demographic and genetic mechanisms driving real-time colonization in a philopatric species. By uncovering mechanisms that may mirror past colonization events, our results enhance our capacity to predict how long-lived, philopatric species will adjust to new environmental conditions.",
+   "url": "https://doi.org/10.1073/pnas.2623609124",
+   "published": "2026-12-28",
+   "id": "32eef0a96086",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "535803abe6a8": {
+   "doi": "10.1073/pnas.2624093124",
+   "title": "A structural basis for T cell costimulation by the CD7 immunoreceptor and stimulatory ligand K12",
+   "authors": [
+    "Uri Z. Miles",
+    "Tiit Lukk",
+    "Shreyas Gupta",
+    "Dustin J. E. Huard",
+    "Mykhailo Kopylov",
+    "Daija Bobe",
+    "Alexander Eletsky",
+    "Megan H. Andrews",
+    "Hongwei Wu",
+    "Raquel L. Lieberman",
+    "M. G. Finn",
+    "Andrew C. McShan"
+   ],
+   "abstract": "The CD7 immunoreceptor associates with K12 to generate a costimulatory signal that promotes T cell activation, yet the mechanism by which the CD7–K12 complex regulates the function of the immunological synapse remains unknown. We employed integrated structural and biophysical methods to characterize the CD7 ectodomain in its free and K12-bound states. The crystal structure of CD7 reveals an immunoglobulin-like fold with a noncanonical C-terminal β-strand which forms an intrachain disulfide bond and an interchain parallel β-sheet that support assembly of a symmetric homodimer. The CD7 and K12 ectodomains interact with nanomolar affinity and exhibit dissociation kinetics consistent with a long-lived complex. The crystal structure of the CD7–K12 complex uncovers a heterotetrameric species whereby K12 engages CD7 via conserved residues. Features of CD7 and the CD7–K12 complex are validated in solution by NMR spectroscopy. The species-dependent stalk region of CD7, which links the ectodomain and transmembrane domain, is dispensable for the formation of the CD7–K12 complex in vitro. These findings provide mechanistic insights into K12-mediated costimulation of CD7 in the immunological synapse and establish a molecular blueprint for engineering therapeutics targeting CD7 and K12 in disease.",
+   "url": "https://doi.org/10.1073/pnas.2624093124",
+   "published": "2026-12-28",
+   "id": "535803abe6a8",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "01179f0af2ec": {
+   "doi": "10.1073/pnas.2624784124",
+   "title": "Nr2f1–RORβ–Cux1 transcriptional hierarchy coordinates spiny stellate neuron differentiation and dendritic maturation",
+   "authors": [
+    "Paolo Piovani",
+    "Alessandro Simi",
+    "Wen-Hsin Hsu",
+    "Elia Magrinelli",
+    "Chiara Tocco",
+    "Boglarka Zambo",
+    "Hsiang-Wei Hsing",
+    "Gergo Gogl",
+    "Massimo Mantegazza",
+    "Shen-Ju Chou",
+    "Michèle Studer"
+   ],
+   "abstract": "Layer IV (LIV) spiny stellate neurons are the principal recipients of thalamocortical input in sensory cortices and are essential for sensory information processing. Although thalamic afferents and sensory activity contribute to their maturation, the intrinsic transcriptional programs driving the developmental transition from immature pyramidal-like neurons to spiny stellate cells remain poorly understood. This transformation involves apical dendrite retraction and the elaboration of a radially organized basal dendritic arbor. Here, we show that cortical loss of the transcriptional regulator Nr2f1 alters somatosensory (S1) thalamocortical connectivity. Although most thalamocortical afferents are misrouted to an ectopic caudal S1, a subset initially reaches S1 and remains transiently functional before progressively retracting during postnatal development. To investigate the cellular and molecular bases of this phenotype, we acutely deleted Nr2f1 in postmitotic LIV neurons. Cell-autonomous Nr2f1 loss impaired spiny stellate differentiation, causing neurons to retain an immature pyramidal-like morphology. Mechanistically, Nr2f1 loss downregulated the LIV-associated determinants RORβ and Cux1, both direct NR2F1 targets, without inducing alternative cortical layer identities. Reexpression of RORβ promoted apical dendrite retraction and restored stellate architecture, whereas Cux1 alone reinforced pyramidal features. Combined reexpression of RORβ and Cux1 enhanced basal dendritic complexity, revealing complementary roles in LIV neuronal maturation. Together, these findings identify Nr2f1 as a cell-autonomous regulator of stellate morphogenesis and uncover a downstream transcriptional program that coordinates neuronal differentiation and dendritic maturation, providing insight into the intrinsic mechanisms that shape the cellular architecture of thalamocortical circuits.",
+   "url": "https://doi.org/10.1073/pnas.2624784124",
+   "published": "2026-12-28",
+   "id": "01179f0af2ec",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "f4fa25ee8afb": {
+   "doi": "10.1073/pnas.2625657124",
+   "title": "The unintended consequences of large language models as a labor-augmenting technology in science",
+   "authors": [
+    "Eamon Duede",
+    "Kevin Gross",
+    "M. J. Crockett",
+    "Carl T. Bergstrom"
+   ],
+   "abstract": "As a labor-augmenting technology, large language models (LLMs) have the potential to accelerate scientific activity across the research pipeline. But even when performing on par with humans, LLMs bring unintended consequences by altering the balance of frictions and inducements that steer research effort. We develop a simple mathematical model to illustrate. Where LLMs are useful primarily as tools for discovering promising projects, researchers will become more selective about what they publish; where they facilitate the process of publishing existing data, researchers will become less selective. By allowing scientists to work more quickly, LLMs raise the opportunity cost of researcher time. Often this shift leads researchers to refine papers less thoroughly, depending on where in the research pipeline LLMs are most helpful. Enticing as it is to imagine that LLMs will save time on mundane tasks and thus create space for us to think deeply and develop projects completely, our results temper such hopes.",
+   "url": "https://doi.org/10.1073/pnas.2625657124",
+   "published": "2026-12-28",
+   "id": "f4fa25ee8afb",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "1bc629d0a7e8": {
+   "doi": "10.1073/pnas.2626798124",
+   "title": "The elite partisan politicization of medicine: Evidence from RFK Jr.’s attack on antidepressants",
+   "authors": [
+    "Bethany Albertson",
+    "Michael E. Shepherd"
+   ],
+   "abstract": "Partisan politics has become increasingly important for explaining attitudes toward medicine and health. Yet, we lack much causal evidence of how party politics comes to influence medical attitudes and decisions. Here, we exploit the sudden politicization of antidepressants by Health and Human Services (HHS) Secretary Robert F. Kennedy (RFK) Jr. and a preregistered survey experiment fielded immediately after to assess how partisans, including those with a personal connection to such medications, respond to partisan messaging. Using nationally representative survey data from National Opinion Research Center (NORC), we find that RFK’s politicization of antidepressants significantly polarized partisan opinion, doubling the gap between Democrats’ and Republicans’ attitudes toward antidepressant access, even among those with a close personal connection or personal use history of antidepressants. Our results suggest that this dynamic can emerge rapidly, even around medications with decades of clinical use widespread across the population. These results highlight the importance of elite partisan politicization in driving observed partisan differences in health outcomes and attitudes toward medicine.",
+   "url": "https://doi.org/10.1073/pnas.2626798124",
+   "published": "2026-12-28",
+   "id": "1bc629d0a7e8",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "72f86d77d805": {
+   "doi": "10.1073/pnas.2627047123",
+   "title": "Ribozymes as orthogonal tools for synthetic operon processing in plastids",
+   "authors": [
+    "Zachary Taylor",
+    "Xenia Kroop",
+    "Daniel Karcher",
+    "Stephanie Ruf",
+    "Ralph Bock"
+   ],
+   "abstract": "Most chloroplast genes are organized in operons and transcribed as large polycistronic precursor transcripts. Transcript maturation involves a complex series of RNA processing events, including intercistronic cleavage into oligocistronic or monocistronic mRNAs that then undergo efficient translation. Multigene expression from synthetic operons represents one of the key advantages of chloroplast genome engineering for biotechnology and synthetic biology. However, our limited understanding of the rules that govern intercistronic processing currently hampers the rational design of synthetic operons for efficient expression from transgenic chloroplast genomes. Here we show that the use of intergenic spacer sequences from endogenous chloroplast operons can impair plant growth, likely due to depletion of transcript specific RNA-binding proteins. To develop a general solution to this problem, we have explored ribozymes as RNA-only and transcript-intrinsic processing signals for synthetic polycistronic operon transcripts. We show that self-cleaving ribozymes act as completely orthogonal RNA processing elements that convert polycistronic precursor transcripts into monocistronic units at unparalleled efficiency. When using the best-performing ribozyme, the hepatitis delta virus ribozyme (HDVRz), to express a reporter protein from the downstream cistron, protein accumulation from the processed mRNA reached levels that surpassed even those achieved by expression from a monocistronic cassette. Our work provides an improved framework for the design and construction of complex synthetic operons for metabolic pathway engineering and synthetic biology applications in chloroplasts.",
+   "url": "https://doi.org/10.1073/pnas.2627047123",
+   "published": "2026-12-28",
+   "id": "72f86d77d805",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "6dab0237c3ca": {
+   "doi": "10.1073/pnas.2627916124",
+   "title": "Coevolution of codependent hosts and symbionts",
+   "authors": [
+    "Michael Lynch",
+    "Kunaal Joshi",
+    "Adrian González Casanova"
+   ],
+   "abstract": "Many endosymbioses in eukaryotes superficially appear beneficial to both participants. However, there is little direct evidence for this, and symbioses naturally induce conditions in which each member of the pair is selected to extract resources from the other. Ultimately, the endosymbiont evolves to either be in conflict or to act cooperatively with the host contrary to its own best interests. Focusing on obligate symbioses, we develop theory to clarify the population-genetic conditions favoring the alternative outcomes. The balance is usually tipped in favor of exploitation by the symbiont, particularly when the number of symbionts within host cells is high, selection is strong on symbionts relative to hosts, there is horizontal transfer of symbionts, and/or the symbionts have accelerated mutation rates or turnover times. If the symbiont conditions the host-cell biology to enhance within-host population sizes, selection for selfish symbionts will be further enhanced by the diminished level of within-host drift. Although the host evolves to exploit resources from the endosymbiont, the net result may often be a stalemate in which the host is no better off than prior to host-symbiont coevolution. Strict vertical inheritance can result in an evolutionary alignment of interests of the endosymbiont and the host, as this minimizes the possibility of within-host selection, but even here there is a critical host population size below which the symbiont evolves to exploit the host. These results suggest that the evolutionary enslavement of a symbiont to benefit a host species requires a narrow mix of population-biological features of both participants.",
+   "url": "https://doi.org/10.1073/pnas.2627916124",
+   "published": "2026-12-28",
+   "id": "6dab0237c3ca",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "2bb2a9f10f5a": {
+   "doi": "10.1073/pnas.2632447124",
+   "title": "BIL7 acts as a coactivator of the BIL1/BZR1 transcription factor to promote plant growth in brassinosteroid signaling",
+   "authors": [
+    "Kaisei Nishida",
+    "Asuma Kubono",
+    "Ayumi Yamagami",
+    "Mika Nomoto",
+    "Yasuomi Tada",
+    "Tadao Asami",
+    "Takuya Miyakawa",
+    "Takeshi Nakano"
+   ],
+   "abstract": "Brassinosteroids (BRs) are plant steroid hormones that regulate plant development and growth. Under the BR signaling, the master transcription factor BIL1/BZR1 orchestrates both transcriptional activation and repression, but the molecular mechanism by which BIL1/BZR1 regulates gene expression in opposite directions remains largely unresolved. We recently identified BIL7 as a BR signaling factor that interacts with BIL1/BZR1; however, the molecular function of BIL7 in regulating BIL1/BZR1 transcriptional activity has not been elucidated. Here, we show that BIL7 translocates from the plasma membrane to the nucleus, where it functions as a coactivator of BIL1/BZR1, and promotes plant growth. Higher-order mutants lacking BIL7 family genes exhibit short hypocotyls and severe dwarfism in mature plants. These dwarf phenotypes were only partially rescued by the bil1 / bzr1-1D mutation, suggesting that the BIL7 family contributes to BIL1/BZR1 function and BR signaling. Transcriptome analyses revealed that BIL7 preferentially promotes the expression of BIL1/BZR1-activated genes rather than repressed genes, based on high overlap of BIL1/BZR1 targets. Although BIL7 does not possess any known functional domains, BIL7 and its two 40-amino acid domains fused to the BIL1/BZR1-DNA binding domain show enhanced transcriptional activity. Genome wide chromatin immunoprecipitation analysis revealed that, unlike previously reported BIL1/BZR1 cofactors, BIL7 preferentially bound to promoters of BIL1/BZR1-activated genes with BIL1/BZR1, but not repressed targets. Together, these findings establish BIL7, a previously predicted but uncharacterized factor, as a coactivator of BIL1/BZR1 in BR signaling, and suggest that BIL7-enhanced biomass production may facilitate future molecular breeding.",
+   "url": "https://doi.org/10.1073/pnas.2632447124",
+   "published": "2026-12-28",
+   "id": "2bb2a9f10f5a",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "8f6dd66059c7": {
+   "doi": "10.1073/pnas.2632806124",
+   "title": "Testing Darwin’s conundrum and the assembly of urban faunal communities",
+   "authors": [
+    "James Richardson",
+    "Alexander C. Lees",
+    "Eliot T. Miller",
+    "Emma Coulthard",
+    "Stuart Marsden"
+   ],
+   "abstract": "Urbanization reshapes biotic communities. Although shifts in species abundance and composition are well documented, the ecological processes driving this restructuring remain unclear. Niche-based habitat filtering, competitive exclusion, and demographic stochasticity have all been proposed as potential nonmutually exclusive drivers of species assembly; however, their relative influence remains debated. These processes echo Darwin’s Naturalization Conundrum: do nonnative species thrive in new environments because they are closely related to native taxa (habitat filtering) or because they are ecologically distinct (competitive exclusion)? Here, we tested the influence of these processes on ecological communities across 308 cities. We focused on the Columbidae (pigeons and doves), a globally widespread bird family with varied responses to urbanization and several highly successful nonnative species. Our urban bird communities, derived from eBird data, were compared to community null models with equivalent richness built from regional species pools. We found strong evidence for both competitive exclusion and habitat filtering across cities, with significant variation in the detected signals across biogeographical realms and the presence of nonnative species. We showed that the variability in the regional pool from which urban species are drawn plays a major role in shaping the phylogenetic and functional structure of urban communities, thereby limiting our ability to generalize regional patterns to the global scale. Using Darwin’s Naturalization Conundrum as a conceptual lens, we show that community-level signatures associated with nonnative species are trait- and context-dependent, rather than consistently underpinned by a single mechanism.",
+   "url": "https://doi.org/10.1073/pnas.2632806124",
+   "published": "2026-12-28",
+   "id": "8f6dd66059c7",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "79d4e5c4aade": {
+   "doi": "10.1073/pnas.2632834124",
+   "title": "Ending the NIH embargo accelerated public access to funded research, but substantial delays remain",
+   "authors": [
+    "Haining Wang"
+   ],
+   "abstract": "NIH-funded articles accepted from 1 July 2025 must be public in PubMed Central (PMC), NIH’s free archive of biomedical articles, on publication day, ending an embargo of up to 12 mo in place since 2008. Whether ending the embargo has made articles available sooner has not been measured. Using 1,880 NIH-funded articles published January to April 2026 and 1,880 from 2025, each matched to a same-journal, same-month article that PubMed does not list as US government supported, we compare the change in availability, dated by the day each article went live in PMC. By four months, availability had risen 19.4 percentage points more among NIH-funded articles than among comparison articles. Within a week of publication, however, that difference was 0.3 percentage points, and 6 to 8% of articles in every group and year were available. Only 0.1% of 2026 NIH-funded articles were available by publication day. Articles reach PMC by the publisher route, where publishers deposit the final version, or the author route, where the author or the publisher submits the accepted manuscript and the author approves it. The author route carried two thirds of the four-month gain. Among NIH-funded articles live by mid-October 2026, the median wait from publication fell from 374 d in 2025 to 70 in 2026 on the author route, and from 44 to 36 on the publisher route. Of deposited 2026 NIH-funded manuscripts, 93% were submitted after publication. Agencies ending their embargoes should count days to public access and test publisher-triggered submission at acceptance.",
+   "url": "https://doi.org/10.1073/pnas.2632834124",
+   "published": "2026-12-28",
+   "id": "79d4e5c4aade",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "bcb17c6ed26f": {
+   "doi": "10.1073/pnas.2633582124",
+   "title": "A structural window into the guard cell CO 2 sensor of plants",
+   "authors": [
+    "Mritunjay Kasera",
+    "Xinying Shi",
+    "Daniel Quinnell",
+    "Ying-Chieh Kao",
+    "Yohei Takahashi",
+    "Julian I. Schroeder",
+    "Geoffrey Chang"
+   ],
+   "abstract": "Stomatal responses to CO 2 balance carbon uptake for photosynthesis with water loss, yet the molecular mechanism by which guard cells directly sense changes in CO 2 /HCO 3 – remains unresolved. The protein kinases HT1 and MPK4/12 form a central CO 2 -responsive signaling module, but how CO 2 and/or bicarbonate regulate HT1–MPK4/12 interaction and inhibit HT1 kinase activity is unknown. Here, we determine the x-ray crystal structure of the HT1–MPK4 complex at 2.2 Å resolution and interestingly resolve five bound bicarbonate ions organized into two distinct structural features. Four bicarbonates (BCT2-5) form an extended, hydrated network within an HT1 pocket, whereas a fifth identified bicarbonate (BCT1) directly bridges the HT1–MPK4 interface. HT1-Y166 and MPK4-Y203 form an aromatic latch that structurally couples the internal BCT2-5 network of four bicarbonates to the interprotein BCT1 bicarbonate. Biolayer interferometry shows that increasing added NaHCO 3 stabilizes the HT1–MPK4 complex primarily by slowing dissociation, whereas bicarbonate depletion rapidly promotes complex disassembly. Strikingly, BCT2-5 occupy the HT1 nucleotide-binding region and overlap with the adenosine 5′-triphosphate (ATP)-binding pocket. Bicarbonate occupancy is accompanied by noncanonical organization of the αC helix and an Asp-Phe-Gly motif, providing a structural basis for disfavoring ATP engagement and HT1 kinase activity. The high-resolution x-ray structure further reveals the basis for the dominant active mutants HT1-R102K and HT1-A109V and for recessive MPK4/12 stomatal CO 2 response mutants. Together, these findings reveal a reversible bicarbonate-dependent mechanism in which MPK4 functions as a noncatalytic structural component that stabilizes an inhibited HT1 state, providing an atomic framework for rapid CO 2 -dependent control of stomatal signaling.",
+   "url": "https://doi.org/10.1073/pnas.2633582124",
+   "published": "2026-12-28",
+   "id": "bcb17c6ed26f",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "ab09cf73f037": {
+   "doi": "10.1073/pnas.2634192124",
+   "title": "Nitrate-derived arginine turnover sustains early seedling establishment",
+   "authors": [
+    "Sebastián Moreno-Ramírez",
+    "Eleodoro Riveras",
+    "Javier Canales",
+    "Felix Juan Martinez Rivas",
+    "Anthony Artins",
+    "Tomás C. Moyano",
+    "Catalina Allende",
+    "Darlyn Tapia",
+    "Juan Francisco Jiménez-Bremont",
+    "Alisdair R. Fernie",
+    "Rodrigo A. Gutiérrez"
+   ],
+   "abstract": "Seedling establishment requires the coordination of developmental and metabolic transitions that enable plants to shift from reliance on seed reserves to the acquisition of external resources. While the transition from heterotrophic to autotrophic carbon metabolism during seedling establishment has been extensively studied, how plants transition from internal nitrogen reserves to external nitrogen sources remains poorly understood. Here, we combined time-resolved metabolite profiling, transcriptome analysis, and 15 N tracing to characterize early responses to nitrate availability during Arabidopsis seedling establishment. We observed pronounced organ-specific metabolic changes during early seedling establishment, including increased tricarboxylic acid cycle intermediates and activation of nitrogen assimilation pathways in cotyledons. Using isotope tracing, we found rapid incorporation of nitrate-derived nitrogen into arginine and identified arginine as an important metabolite within a dynamic metabolic hub modulated by external nitrate availability. Disruption of arginine metabolic turnover compromised nitrate-dependent seedling growth, further supporting a central role for arginine metabolism during this developmental transition. Together, our findings reveal metabolites and transcriptional responses connecting external nitrogen sources with arginine metabolism, providing insights into the coordination between nutrient availability and growth during early plant development.",
+   "url": "https://doi.org/10.1073/pnas.2634192124",
+   "published": "2026-12-28",
+   "id": "ab09cf73f037",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "33215913bad8": {
+   "doi": "10.1073/pnas.2637865124",
+   "title": "No breath of fresh air in Delhi’s backyard",
+   "authors": [
+    "V. Faye McNeill",
+    "Sandhya Sethuraman"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2637865124",
+   "published": "2026-12-28",
+   "id": "33215913bad8",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "a80b7ab3465d": {
+   "doi": "10.1073/pnas.2637866124",
+   "title": "From vessel density to network connectivity: OCT angiography reveals capillary remodeling in diabetic retinopathy",
+   "authors": [
+    "Maciej Wojtkowski"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2637866124",
+   "published": "2026-12-28",
+   "id": "a80b7ab3465d",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "882e92aa211c": {
+   "doi": "10.1073/pnas.2638726123",
+   "title": "Cousin marriage in diaspora communities in higher-income countries",
+   "authors": [
+    "Neil Small"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2638726123",
+   "published": "2026-12-28",
+   "id": "882e92aa211c",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "d35e4634fde5": {
+   "doi": "10.1073/pnas.2639335124",
+   "title": "Nutritional homeostasis beyond the individual: How fungus-farming ants cope with ecological resource variability",
+   "authors": [
+    "David Raubenheimer",
+    "Stephen J. Simpson"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2639335124",
+   "published": "2026-12-28",
+   "id": "d35e4634fde5",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "90a392e14aff": {
+   "doi": "10.1073/pnas.2639337124",
+   "title": "Finally, it’s fixed! The first crystal structure of a plant CDPK has been released—A cornerstone is laid after more than 35 years",
+   "authors": [
+    "Sarah Lederer",
+    "Tina Romeis"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2639337124",
+   "published": "2026-12-28",
+   "id": "90a392e14aff",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "b1bd6bddea43": {
+   "doi": "10.1073/pnas.2640182123",
+   "title": "Reply to Small: Family support as cousin marriage preferences change",
+   "authors": [
+    "Olympia L. K. Campbell"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2640182123",
+   "published": "2026-12-28",
+   "id": "b1bd6bddea43",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
+  },
+  "5ba1a2848470": {
+   "doi": "10.1073/pnas.2640189124",
+   "title": "SLAMing cellular senescence in organismal aging",
+   "authors": [
+    "Manish Mishra",
+    "Vishwa Deep Dixit"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1073/pnas.2640189124",
+   "published": "2026-12-28",
+   "id": "5ba1a2848470",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-28"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-28T19:15:15+00:00",
+   "checked": "2026-12-29T03:04:17+00:00",
    "new": 0,
    "seen": 0
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-28T19:15:27+00:00",
+   "checked": "2026-12-29T03:04:43+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-28T19:15:37+00:00",
+   "checked": "2026-12-29T03:04:56+00:00",
    "new": 0,
    "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-28T19:15:46+00:00",
+   "checked": "2026-12-29T03:06:11+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-28T19:15:54+00:00",
+   "checked": "2026-12-29T03:07:13+00:00",
    "new": 0,
    "seen": 0
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-28T19:16:06+00:00",
+   "checked": "2026-12-29T03:07:25+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-28T19:16:15+00:00",
+   "checked": "2026-12-29T03:07:59+00:00",
    "new": 0,
    "seen": 1
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-28T19:16:24+00:00",
+   "checked": "2026-12-29T03:08:37+00:00",
    "new": 0,
    "seen": 0
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-28T19:16:31+00:00",
+   "checked": "2026-12-29T03:08:58+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-28T19:16:43+00:00",
+   "checked": "2026-12-29T03:09:32+00:00",
    "new": 0,
    "seen": 13
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-28T19:16:55+00:00",
+   "checked": "2026-12-29T03:09:52+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-28T19:17:09+00:00",
+   "checked": "2026-12-29T03:10:33+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-28T19:17:23+00:00",
+   "checked": "2026-12-29T03:10:45+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-28T19:17:37+00:00",
-   "new": 0,
-   "seen": 30
+   "checked": "2026-12-29T03:11:06+00:00",
+   "new": 1,
+   "seen": 31
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-28T19:17:51+00:00",
+   "checked": "2026-12-29T03:11:21+00:00",
    "new": 0,
    "seen": 96
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-28T19:18:00+00:00",
+   "checked": "2026-12-29T03:11:46+00:00",
    "new": 0,
    "seen": 0
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-28T19:18:10+00:00",
+   "checked": "2026-12-29T03:12:12+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-28T19:18:22+00:00",
+   "checked": "2026-12-29T03:12:26+00:00",
    "new": 0,
    "seen": 5
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-28T19:18:32+00:00",
+   "checked": "2026-12-29T03:12:37+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-28T19:18:34+00:00",
+   "checked": "2026-12-29T03:12:39+00:00",
    "new": 0,
    "seen": 41
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-28T19:18:35+00:00",
-   "new": 1,
+   "checked": "2026-12-29T03:12:40+00:00",
+   "new": 0,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-28T19:18:45+00:00",
+   "checked": "2026-12-29T03:12:56+00:00",
    "new": 0,
    "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-28T19:18:47+00:00",
+   "checked": "2026-12-29T03:12:57+00:00",
    "new": 0,
    "seen": 0
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-28T19:18:47+00:00",
-   "new": 1,
+   "checked": "2026-12-29T03:12:58+00:00",
+   "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-28T19:18:47+00:00",
+   "checked": "2026-12-29T03:12:58+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": false,
-   "checked": "2026-12-28T19:19:38+00:00",
+   "checked": "2026-12-29T03:13:49+00:00",
    "error": "HTTP Error 503: Backend is unhealthy"
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-28T19:19:38+00:00",
+   "checked": "2026-12-29T03:13:50+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-28T19:19:48+00:00",
-   "new": 0,
-   "seen": 8
+   "checked": "2026-12-29T03:14:21+00:00",
+   "new": 40,
+   "seen": 48
   },
   "ncomms": {
    "ok": false,
-   "checked": "2026-12-28T19:20:39+00:00",
+   "checked": "2026-12-29T03:15:13+00:00",
    "error": "HTTP Error 503: Backend is unhealthy"
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-28T19:20:49+00:00",
+   "checked": "2026-12-29T03:15:45+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-28T19:21:01+00:00",
+   "checked": "2026-12-29T03:15:59+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-28T19:21:11+00:00",
+   "checked": "2026-12-29T03:16:36+00:00",
    "new": 0,
    "seen": 2
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-28T19:21:24+00:00",
-   "new": 8,
+   "checked": "2026-12-29T03:17:04+00:00",
+   "new": 0,
    "seen": 12
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-28T19:21:36+00:00",
+   "checked": "2026-12-29T03:17:51+00:00",
    "new": 0,
    "seen": 3
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-28T19:21:37+00:00",
+   "checked": "2026-12-29T03:17:52+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-28T19:21:37+00:00"
+ "updated": "2026-12-29T03:17:53+00:00"
 }
