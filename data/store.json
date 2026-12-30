@@ -42259,219 +42259,998 @@
    "source": "opre",
    "group": "math",
    "first_seen": "2026-12-30"
+  },
+  "ad9872b94eed": {
+   "doi": "10.1016/j.jmoneco.2026.104042",
+   "title": "Nonbanks, banks, and monetary policy: Real effects across three major U.S. credit markets from granular data",
+   "authors": [
+    "David Elliott",
+    "Ralf R. Meisenzahl",
+    "José-Luis Peydró",
+    "Bryce C. Turner"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jmoneco.2026.104042",
+   "published": "2026-12-01",
+   "id": "ad9872b94eed",
+   "source": "jme",
+   "group": "econ",
+   "first_seen": "2026-12-30"
+  },
+  "10d18d6e5b62": {
+   "doi": "10.1073/pnas.2529895124",
+   "title": "Upd-like/JAK–STAT signaling promotes regeneration and tolerance to bacterial infection in the Aedes aegypti midgut",
+   "authors": [
+    "Priscila H. Vieira",
+    "Bretta Hixson",
+    "Jeffrey Hodgson",
+    "George-Rafael Samantsidis",
+    "Peter Nagy",
+    "Robin Y. Chen",
+    "Xuerong Jin",
+    "Nicolas Buchon"
+   ],
+   "abstract": "The mosquito midgut must control ingested microbes while maintaining a functional epithelium, yet the signals coordinating these responses remain incompletely understood. We characterized transcriptional responses of the Aedes aegypti midgut to enteric bacterial infection and identified JAK–STAT among the infection-responsive pathways. Infection increased STAT phosphorylation, while JAK–STAT pathway knockdown impaired infection-induced epithelial proliferation and reduced host survival without detectably increasing bacterial burden, consistent with a contribution to infection tolerance. We identified an infection-responsive cytokine candidate, Upd-like, that stimulates Domeless-dependent JAK–STAT-responsive transcription and increases phospho-STAT immunoreactivity in cultured Aag2 cells and mosquito midguts. Upd-like depletion reduced epithelial proliferation and survival following bacterial challenge, whereas treatment with Upd-like-conditioned medium partially restored proliferation in mosquitoes following Upd-like knockdown. Expression analyses implicated intestinal progenitor-associated populations and hemocytes as potential sources of Upd-like transcripts, while RNAi experiments identified contributions of JNK and a Snail-family transcription factor to its regulation. Together, our findings link infection-responsive cytokine signaling to epithelial proliferation and host survival, highlighting tissue resilience as an important component of mosquito defense during enteric bacterial infection.",
+   "url": "https://doi.org/10.1073/pnas.2529895124",
+   "published": "2026-12-30",
+   "id": "10d18d6e5b62",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "c54afb0c02b2": {
+   "doi": "10.1073/pnas.2530706124",
+   "title": "A three-factor model can explain symmetry breaking and the n – 1 rule during X chromosome inactivation",
+   "authors": [
+    "Kaiyun Guan",
+    "Jerry M. Liu",
+    "J. Mauro Calabrese",
+    "Timothy C. Elston"
+   ],
+   "abstract": "X chromosome inactivation (XCI) is a mammalian gene regulatory process that via chromosome-scale transcriptional silencing, leaves active a single X chromosome per diploid genome complement. The mechanisms that enable cells to select the appropriate number of X chromosomes to inactivate while leaving others active remain unclear. We demonstrate that all known chromosomal counting scenarios during XCI can be accounted for by a three-factor mathematical model that includes 1) Xist , the long noncoding RNA (lncRNA) responsible for gene silencing during XCI in eutherians, 2) an X-linked transcriptional activator of Xist , and 3) the autosomally-encoded SPEN, an Xist RNA-binding protein that is essential for gene silencing during XCI. In our model, symmetry between active X chromosomes is broken by stochastic differences in the number of Xist molecules that associate with the X chromosomes at the onset of XCI. Subsequently, integrated positive and negative feedback loops amplify then propagate superstoichiometric assemblies of SPEN complexed with Xist on the inactive chromosome(s), and select for levels of X-linked activator that enable only one X chromosome per diploid genome complement to remain active. Thus, asymmetric propagation of the SPEN- Xist ribonucleoprotein complex may play an essential role in symmetry breaking and chromosomal counting during XCI, independently of or in concert with cis-acting networks of DNA regulatory elements. Our results also have conceptual implications for gene regulatory circuits on autosomes.",
+   "url": "https://doi.org/10.1073/pnas.2530706124",
+   "published": "2026-12-30",
+   "id": "c54afb0c02b2",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "fbc6584f0a6d": {
+   "doi": "10.1073/pnas.2601823124",
+   "title": "Incomplete developmental silencing of cancer–testis antigen BORIS in humanized mouse model promotes cancer susceptibility",
+   "authors": [
+    "Emma Price",
+    "Elena M. Pugacheva",
+    "Dharmendra Nath Bhatt",
+    "Yon J. Ji",
+    "Sheila Yeboah",
+    "Arielle Scott",
+    "Dmitri Loukinov",
+    "Victor V. Lobanenkov"
+   ],
+   "abstract": "Cancer–testis antigens are genes normally restricted to the germline but aberrantly activated in many cancers, where their role in tumorigenesis remains unclear. BORIS, a testis-specific paralog of the chromatin organizer CTCF, is one such antigen that shows limited conservation between humans and mice, complicating in vivo functional studies. Here, we generated humanized mice in which both alleles of endogenous mouse Boris were replaced with full-length human BORIS , including its highly diverged cis -regulatory elements. These fully humanized mice maintain normal fertility, indicating accurate germline expression and conserved BORIS function despite evolutionary divergence. However, unlike the strictly testis-specific expression of mouse Boris , human BORIS escapes complete somatic silencing, producing mosaic expression in a minority of mouse somatic cells. This ectopic human BORIS expression is associated with reduced survival, increased tumor incidence, and a shift of tumor spectrum toward aggressive lymphomas. Transcriptomic and chromatin profiling revealed that ectopic human BORIS reactivates testis-specific genes in the soma, including regulators of meiosis and DNA repair, through direct chromatin binding. This transcriptional reprogramming was consistent across tissues and clonal cell lines, revealing a dominant tissue-independent gene activation program. These findings demonstrate that when human BORIS escapes epigenetic silencing in somatic cells, it connects aberrant germline gene activation with increased cancer susceptibility in vivo.",
+   "url": "https://doi.org/10.1073/pnas.2601823124",
+   "published": "2026-12-30",
+   "id": "fbc6584f0a6d",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "ce6bac2ec210": {
+   "doi": "10.1073/pnas.2602965124",
+   "title": "Androgen deprivation drives stepwise neuroendocrine lineage reprogramming that requires BCL11A in prostate cancer",
+   "authors": [
+    "Meng Wu",
+    "Fatemeh Seilani",
+    "Mansoureh Nouri",
+    "Daheng He",
+    "Ruixin Wang",
+    "Zhiguo Li",
+    "Derek B. Allison",
+    "Jinge Liu",
+    "Faming Zhao",
+    "Xinyi Wang",
+    "Jia Peng",
+    "Hamed Maasoumyhaghighi"
+   ],
+   "abstract": "Therapy-induced lineage plasticity drives neuroendocrine prostate cancer (NEPC), a lethal consequence of prolonged androgen suppression. Although loss of androgen receptor (AR) signaling is a hallmark of NEPC, how hormonal context shapes lineage evolution remains unclear. Here, we developed an androgen-tunable prostate lineage plasticity model using Rb1 fl/fl ; Trp53 fl/fl ; Myc LSL/LSL mouse prostate cells. Manipulating androgen levels generated distinct tumor states: Supraphysiologic androgen sustained AR-positive prostate cancer (ARPC), physiological androgen produced heterogeneous tumors containing double-negative prostate cancer (DNPC) and neuroendocrine (NE) features, and castration yielded predominantly NEPC. Spatial transcriptomics further resolved five major states: ARPC, ASCL1-dominant NEPC, NEUROD1-dominant NEPC, basal-like DNPC, and ionocyte-like DNPC. Longitudinal analyses revealed stepwise reprogramming in which androgen deprivation induced AR inactivation and an early stem-like plasticity program, followed by ASCL1 induction, progressive loss of luminal identity, and consolidation of NE fate. Epithelial subset transplantation suggested subtype-biased lineage potential. Luminal-enriched grafts predominantly generated ASCL1-positive NEPC, whereas NEUROD1-positive NEPC was detected only in basal-enriched grafts. BCL11A depletion impaired NE reprogramming, whereas BCL11A overexpression suppressed luminal features but was insufficient to induce NEPC. Together, these findings define androgen-regulated routes of prostate cancer lineage evolution and establish a tractable model for dissecting NEPC progression.",
+   "url": "https://doi.org/10.1073/pnas.2602965124",
+   "published": "2026-12-30",
+   "id": "ce6bac2ec210",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "c4f50ca9c1db": {
+   "doi": "10.1073/pnas.2605016123",
+   "title": "Can social capital remedy structural inequality? Economic mobility in a longitudinal population-scale social network",
+   "authors": [
+    "Yuliia Kazmina",
+    "Eszter Bokányi",
+    "Eelke M. Heemskerk",
+    "Emilia van der Kooij",
+    "Frank W. Takes"
+   ],
+   "abstract": "The promise of equal opportunity is a cornerstone of modern societies, yet upward economic mobility remains out of reach for many. Using a decade of population-scale social network data from the Netherlands, encompassing more than a billion family, school, workplace, and neighborhood ties, we examine how structural inequality and social capital jointly shape economic trajectories. We find that inherited advantage strongly predicts economic outcomes early on, but its predictive power diminishes over time. In contrast, the contribution of social capital, conditional on inherited advantage, increases over time. Exposure to affluence is particularly important for the long-term mobility of individuals from disadvantaged backgrounds. Structural cohesion within social networks is also positively associated with improved economic outcomes, but this association is more pronounced among individuals from middle- and higher-socioeconomic backgrounds. A complementary data-driven analysis of social capital identifies exposure to affluence as its dominant dimension, alongside socioeconomic diversity. Together, these findings suggest that inherited advantage shapes the starting point of economic trajectories, but social capital can alter their subsequent course, especially for the economically disadvantaged.",
+   "url": "https://doi.org/10.1073/pnas.2605016123",
+   "published": "2026-12-30",
+   "id": "c4f50ca9c1db",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "9267086c7ef3": {
+   "doi": "10.1073/pnas.2608204124",
+   "title": "Pathogenic DRP1 variants reveal a role for biomolecular condensation in mitochondrial fission",
+   "authors": [
+    "Kyle A. Ross",
+    "Amanda M. Travis",
+    "Megan C. Harwig",
+    "Micaela S. Young",
+    "Erica H. Rodas Montejo",
+    "Matthew J. Farah",
+    "Michael J. Donohue",
+    "Robert W. Taylor",
+    "Monika Oláhová",
+    "R. Blake Hill"
+   ],
+   "abstract": "Mitochondrial fission is essential for proper organelle function and for cellular homeostasis. Excessive fission is associated with several neurological disorders, whereas impaired fission leads to the lethal encephalopathy EMPF1, which is caused by heterozygous mutations in DNM1L . DNM1L encodes the mitochondrial fission mechanoenzyme dynamin-related protein 1 (DRP1), which self-assembles to drive membrane scission. Wild-type DRP1 appear as punctate structures thought to be pre-scission complexes of well-ordered oligomeric assemblies. Immunofluorescence imaging of patient-derived EMPF1 fibroblasts carrying assembly-deficient DNM1L variants reveals elongated mitochondrial networks consistent with impaired fission. Despite this loss-of-function phenotype, these cells unexpectedly retain wild-type numbers of DRP1 puncta. We confirmed the previously reported inability of purified pathogenic DRP1 variants p.Gly363Asp and p.Gly401Ser to assemble under conditions in which WT DRP1 forms helical polymers. Under macromolecular crowding conditions, however, both wild-type and mutant DRP1 access condensed states whose formation depends on protein concentration and solution conditions. Acute treatment of EMPF1 fibroblasts with 1,6-hexanediol decreases mitochondrial DRP1 puncta intensity in mutant cells relative to wild type, indicating genotype-dependent differences in puncta. The magnitude of these differences supports a dominant-negative phenotype of the pathogenic variants. Together, these findings support a model in which DRP1 puncta occupy a continuum of states, from liquid-like condensates to ordered, fission-competent assemblies, revealing biomolecular condensation as a distinct layer of DRP1 regulation. Biasing DRP1 along this continuum may provide a mechanistic basis for impaired fission in EMPF1 and suggest opportunities to restore productive assembly in select pathogenic contexts.",
+   "url": "https://doi.org/10.1073/pnas.2608204124",
+   "published": "2026-12-30",
+   "id": "9267086c7ef3",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "20e3a394ad83": {
+   "doi": "10.1073/pnas.2609957124",
+   "title": "Low-rank structures make forgetting adversarial, hence catastrophic",
+   "authors": [
+    "Ze Peng",
+    "Jian Zhang",
+    "Jintao Guo",
+    "Lei Qi",
+    "Yang Gao",
+    "Yinghuan Shi"
+   ],
+   "abstract": "To understand catastrophic forgetting, both biological and artificial intelligence researchers have focused on shallow networks. Yet, how forgetting in stacked neurons differs from the shallow ones remains largely unexplored. Here, we use deep artificial neural networks as model systems to investigate forgetting geometry. We find that forgetting is adversarial, especially in deep networks: new learning spontaneously concentrates its disruption on the most vulnerable components of previously acquired memories. We trace this adversarial alignment to the low-rank structure of deep networks, which confines both old-task vulnerabilities and new-task gradient updates to a shared low-dimensional subspace, leading to memory interference and forgetting. This adversarial interference can be decomposed into two distinct pathways: one corrupts how representations are read out and one corrupts how inputs are represented. Critically, blocking either pathway alone alleviates forgetting but leaves substantial residual forgetting, while joint protection fully stabilizes memory. We conjecture the above phenomena are not limited to artificial networks but also pose fundamental risks to biological networks that are deep, local, low-rank, and energy-efficient. The two pathways can be interpreted as corresponding to presynaptic and postsynaptic sites. This provides a conjectural computational rationale for why dual-site metaplasticity may be advantageous in biological synapses.",
+   "url": "https://doi.org/10.1073/pnas.2609957124",
+   "published": "2026-12-30",
+   "id": "20e3a394ad83",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "d925460507ba": {
+   "doi": "10.1073/pnas.2611043124",
+   "title": "S100A8 inhibits Aβ42 secondary nucleation by targeting fibril surfaces altered by familial Alzheimer’s disease mutations",
+   "authors": [
+    "António J. Figueira",
+    "Inês de S. Henriques",
+    "Mariana A. Romão",
+    "Joana Saavedra",
+    "Isabel Cardoso",
+    "Nikolaos N. Louros",
+    "Cláudio M. Gomes"
+   ],
+   "abstract": "Amyloid-β aggregation in Alzheimer’s disease (AD) is amplified by fibril surface-catalyzed secondary nucleation, a self-replication process that generates toxic oligomeric intermediates. How endogenous extracellular proteins regulate this step remains poorly understood. Here we show that the alarmin S100A8, which is upregulated in AD, potently delays Aβ42 fibrillation at substoichiometric ratios. Quantitative kinetic analysis indicates preferential suppression of fibril-dependent pathways, consistent with predominant inhibition of secondary nucleation. Supporting a fibril-surface mode of action, S100A8 binds fibrillar Aβ42 with higher apparent affinity than monomeric Aβ42, and fibrils preincubated with S100A8 show strongly reduced seeding competence. Docking across multiple Aβ42 fibril polymorphs suggests a recurring engagement mode near the K16-K28 region, with electrostatic contributions involving solvent-exposed E22 and D23. In line with this model, increased ionic strength attenuates inhibition, and familial AD substitutions at positions 22 and 23 reduce apparent fibril binding and diminish suppression of secondary nucleation. Together, these findings identify S100A8 as a candidate extracellular modulator of Aβ42 self-assembly and support a mechanism in which S100A8 interferes with fibril-catalyzed nucleation through electrostatically guided binding to Aβ42 fibril surfaces.",
+   "url": "https://doi.org/10.1073/pnas.2611043124",
+   "published": "2026-12-30",
+   "id": "d925460507ba",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "83868bfca6c5": {
+   "doi": "10.1073/pnas.2613739124",
+   "title": "Limb state accounts for differences between motor imagery and action in the motor cortex",
+   "authors": [
+    "Samantha N. Johnson",
+    "Milan Rybář",
+    "Charles M. Greenspon",
+    "Dalton D. Moore",
+    "John E. Downey",
+    "Brian M. Dekleva",
+    "Nicholas G. Hatsopoulos"
+   ],
+   "abstract": "The motor cortex is involved not only in movement execution but also in motor imagery, a process leveraged by decoding algorithms for brain–computer interface (BCI) applications in individuals with severe motor impairments. Previous work has shown that population activity during execution and imagery occupies partially overlapping regions of neural state space while also engaging distinct subspaces unique to each motor state, suggesting that decoders trained in one condition may not generalize to the other. In this study, we directly test whether limb state can account for representational differences between action and motor imagery. We studied two individuals with incomplete spinal-cord injuries and partial residual proximal arm function performing a center-out reaching task in three conditions: motor imagery, active execution, and passive movement. We found that decoders trained on neural activity from motor imagery failed to generalize to either active or passive movements. In contrast, decoders trained on active or passive movement activity generalized reciprocally. Population analysis revealed distinct dynamics depending on limb state, which could explain this lack of generalization. This demonstrates that motor imagery engages motor cortical representations distinct from those recruited during actual movements, either actively or passively generated, and that the limb state representation contributes to those differences. These results provide important insights for BCI decoders, showing that BCI control is fundamentally different than native limb control.",
+   "url": "https://doi.org/10.1073/pnas.2613739124",
+   "published": "2026-12-30",
+   "id": "83868bfca6c5",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "9fd068496b85": {
+   "doi": "10.1073/pnas.2613792124",
+   "title": "ApTag: Aptamer-driven ultraspecific tagging for deciphering membrane receptors in living cells",
+   "authors": [
+    "Liyan Zheng",
+    "Panmin Lei",
+    "Yunyan Gong",
+    "Jingchen Zhang",
+    "Yuting Dai",
+    "Jin Li",
+    "Fengli Qu"
+   ],
+   "abstract": "Ultraspecific labeling of native membrane receptors in living cells is essential for gain-of-dynamic-function studies, yet it remains technically challenging and lacks universal strategies. Herein, we introduce ApTag, an affinity-gated, structure-switching aptamer nanodevice that ensures covalent labeling of endogenous membrane receptors with 98% specificity under complex biological conditions. Its sequence-programmable design allows DNA-templated control of receptor homo- and heterodimerization, establishing a modular platform for in situ gain-of-dynamic-function perturbations. The nucleic acid tag further enables the time-resolved capture of receptor-associated proteins via biotinylated complementary strands, facilitating the in situ interactome decoding of target-specific downstream partners. As proof of concept, ApTag was applied to the oncogenic receptor tyrosine kinase c-Met, whose ligand-independent activation and dynamic signaling crosstalk hinder precise interrogation under native conditions. By minimizing off-target noise, ApTag facilitated the in situ interactome decoding of c-Met by converting transient protein–protein interactions into reliable, capture-ready signals. This approach enabled the characterization of downstream interacting proteins and mapped the interactome shifts associated with c-Met-driven cancer progression. These results demonstrated ApTag as a preferred platform for precise perturbation and kinetic mapping of membrane signaling dynamics across receptors such as Epidermal Growth Factor Receptor (EGFR) and Human Epidermal Growth Factor Receptor 2 (HER2)—capabilities that were previously inaccessible.",
+   "url": "https://doi.org/10.1073/pnas.2613792124",
+   "published": "2026-12-30",
+   "id": "9fd068496b85",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "c6b8172c5203": {
+   "doi": "10.1073/pnas.2617707123",
+   "title": "Inferring temporal transmission regime shifts in infectious disease systems from population-level mortality data",
+   "authors": [
+    "Bornali Das",
+    "Carlo Trombino",
+    "Einar Wigen",
+    "Jason D. Whittington",
+    "Aklilu Tilahun Tadesse",
+    "Simon Plakolb",
+    "Florent Sebbane",
+    "Ulf Büntgen",
+    "Nils Chr. Stenseth"
+   ],
+   "abstract": "Infectious disease dynamics are shaped by interactions between transmission pathways, host behavior, and ecological conditions, yet a later, qualitatively distinct transition in transmission is difficult to identify when only limited data are available. Here, we show that population-level mortality trajectories can reveal such a transition even in the absence of case-level clinical data. Using a spatially explicit metapopulation framework for seven settlements during the 1878–1879 plague outbreak in the Lower Volga region, we test competing transmission hypotheses against the exceptionally detailed mortality record from Vetlyanka. The observed epidemic trajectories cannot be reproduced by models in which transmission rises toward and remains at a single sustained level; instead, they require an early amplification phase, an order-of-magnitude increase in effective transmission, followed by a later, distinct decline. This decline cannot be reproduced by behavioral suppression acting on transmission alone, and is consistent with a reorganization of the host–pathogen transmission system toward more efficient human-to-human spread, although the underlying mechanism cannot be uniquely identified from mortality data alone. More broadly, our results show that sparse mortality data can contain sufficient dynamical structure to identify hidden transmission-regime transitions in historical and contemporary outbreaks.",
+   "url": "https://doi.org/10.1073/pnas.2617707123",
+   "published": "2026-12-30",
+   "id": "c6b8172c5203",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "d22572f6cc6e": {
+   "doi": "10.1073/pnas.2618968124",
+   "title": "Structure and inhibition of the sperm TMEM95–FIMP complex in mammalian fertilization",
+   "authors": [
+    "Pulan Liu",
+    "Rithik E. Castelino",
+    "Taylor R. Gierke",
+    "Anna J. Wood",
+    "Yonggang Lu",
+    "Shaogeng Tang"
+   ],
+   "abstract": "Transmembrane protein 95 (TMEM95) is a sperm acrosomal membrane protein essential for mammalian fertilization. How TMEM95 facilitates sperm–egg interaction has largely remained unknown. Analogous sperm fertilization proteins function as complexes, leading us to hypothesize that TMEM95 may have a binding partner on sperm. Here, using AlphaFold3, we survey interactions between TMEM95 and individual proteins in a curated library of testis-expressed proteins. We identify fertilization influencing membrane protein (FIMP), a fertilization-essential acrosomal membrane protein, as a high-confidence interaction partner of TMEM95. These two proteins form a high-affinity complex through their ectodomains. Using single-particle cryo-EM, we determine the structure of the human TMEM95–FIMP ectodomain complex at high resolution. An aromatic motif of FIMP binds to a conserved surface of TMEM95, and amino acid substitutions within this motif ablate the TMEM95-binding activity of FIMP. We isolate an anti-TMEM95 antibody, termed 3A02, that binds to human and murine TMEM95 and disrupts the interaction between TMEM95 and FIMP. By determining the cryo-EM structure of human TMEM95 bound to the antigen-binding fragment of 3A02, we find that 3A02 recognizes the FIMP-binding site on TMEM95. 3A02 reduces fusion of murine sperm with eggs, suggesting that the identified surface of TMEM95 that interacts with FIMP contributes to sperm–egg interaction. Together, these results establish the human sperm TMEM95–FIMP complex and suggest that a FIMP-mediated interaction of TMEM95 plays a role in membrane fusion during mammalian fertilization.",
+   "url": "https://doi.org/10.1073/pnas.2618968124",
+   "published": "2026-12-30",
+   "id": "d22572f6cc6e",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "6e7f048a5636": {
+   "doi": "10.1073/pnas.2619788124",
+   "title": "HIV-1 integration site determines the transcriptional fate and persistence of integrated proviruses",
+   "authors": [
+    "Virender Kumar Pal",
+    "Ali Danesh",
+    "Marie Canis",
+    "Thomas R. Dilling",
+    "Itzayana G. Miller",
+    "Tan Thinh Huynh",
+    "Dennis C. Copertino",
+    "Douglas Barrows",
+    "Thomas Carroll",
+    "Theodora Hatziioannou",
+    "R. Brad Jones",
+    "Guinevere Q. Lee"
+   ],
+   "abstract": "The mechanisms by which HIV-1 reservoirs persist during antiretroviral therapy are incompletely understood. Here, we derive a model system to investigate mechanisms of viral transcriptional silencing in which populations of human memory CD4 + T cells, each bearing a single transcriptionally active HIV-1 provirus, are engrafted into immunodeficient mice. Over ~2 mo in vivo, clonal expansion and the establishment of transcriptional inactivity occurred in subsets of engrafted infected cells. Clonal expansion of provirus-bearing human cells in the mice was driven by T cell receptor identity, not by proviral insertional mutagenesis. The integration sites of proviruses that became transcriptionally inactive were enriched on chromosome 19, in intergenic and centromeric satellite regions, and in genes whose expression is atypically low. Distinct, preexisting repressive epigenetic features such as H3K9me3 histone modification and CpG methylation were associated with a transcriptionally inactive state for subsets of proviruses. We recovered single human CD4 + T cell clones from HIV-1 latency mouse; those containing transcriptionally inactive proviruses exhibited resistance to reactivation, as has been described for HIV-1 reservoir CD4 + T cell clones recovered from individuals receiving antiviral therapy. Our findings suggest a confluency of genomic and epigenomic factors predispose certain genomic locations, including zinc finger genes, to host transcriptionally inactive proviruses, and establish a model system for the study of HIV-1 transcriptional regulation.",
+   "url": "https://doi.org/10.1073/pnas.2619788124",
+   "published": "2026-12-30",
+   "id": "6e7f048a5636",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "2483553a8cb3": {
+   "doi": "10.1073/pnas.2619979124",
+   "title": "ASIC1b contributes to hair cell maturation and cochlear function",
+   "authors": [
+    "Shinya Ugawa",
+    "Terri P. Roberts",
+    "Yasuhiro Shibata",
+    "Nerissa K. Kirkwood",
+    "Yoshihiro Noguchi",
+    "Yusuke Ishida",
+    "Natsuko Kumamoto",
+    "Takashi Ueda",
+    "Shingo Murakami",
+    "Ken Kitamura",
+    "Shoichi Shimada",
+    "Corné J. Kros"
+   ],
+   "abstract": "The proton-gated, putatively mechano-gated acid-sensing ion channel 1b (ASIC1b) is expressed in mouse cochlear hair cells (CHCs) and spiral ganglion neurons, but its role in hearing remains unknown. Here, we show that ASIC1b contributes to normal postnatal maturation of inner and outer hair cells (IHCs and OHCs) and to normal hearing. ASIC1 immunoreactivity was observed in the lateral membrane of neonatal CHCs. Upon extracellular acidification, immature CHCs from wild-type mice generated peak inward currents, which were reduced by approximately 50 to 75% in ASIC1b knockout (ASIC1b –/– ) mice and abolished in ASIC1 knockout (ASIC1 –/– ) mice. In ASIC1b –/– mice, development of BK-type I K,f in IHCs and KCNQ4-type I K,n in OHCs was impaired, with mature OHCs exhibiting smaller membrane capacitance, whereas mechanoelectrical transduction remained normal in neonatal OHCs. In addition, afferent ribbon synapse organization was abnormal in mature ASIC1b –/– IHCs. These mice also exhibited reduced distortion product otoacoustic emission levels, indicating impaired OHC function, and elevated auditory brainstem response thresholds, indicating mild hearing loss with no evidence of progression between 4 and 12 wk of age. Together, these findings reveal the presence of acid-activated currents in vertebrate CHCs and suggest that extracellular protons contribute to CHC growth and functional maturation, at least in part via ASIC1b.",
+   "url": "https://doi.org/10.1073/pnas.2619979124",
+   "published": "2026-12-30",
+   "id": "2483553a8cb3",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "de0843cd88df": {
+   "doi": "10.1073/pnas.2621510124",
+   "title": "Quantum-guided ensemble generation for accurate drug-binding pocket prediction: Application to KRAS",
+   "authors": [
+    "Yuqi Zhang",
+    "Yunguang Qiu",
+    "William Martin",
+    "Yuxin Yang",
+    "Sixu Chen",
+    "Bo Fang",
+    "Jieyang Chen",
+    "Zixu Wang",
+    "Sherry Fang",
+    "Siwei Chen",
+    "Junhan Zhao",
+    "Junzhou Huang"
+   ],
+   "abstract": "Global protein structure prediction has advanced rapidly, but local drug-binding pocket geometry remains challenging. We developed Qpocket, a quantum sampling algorithm that generates local pocket ensembles within a hybrid structural workflow. Qpocket encodes short pocket fragments as discrete Cα-trace bond-vector systems and uses receptor, anchor, and ligand information to construct prior-guided quantum circuits. Execution on physical IBM superconducting processors produces measured bitstrings, which then undergo automated classical filtering, refinement, and conversion into structural outputs. Across 101 benchmark fragments, the complete workflow achieved a mean Cα RMSD of 2.55 Å. Across the 35 evaluable KRAS fragments, Qpocket yielded a median Cα RMSD of 1.29 Å. Sequence-window structure-prediction baselines provide comparisons under distinct input conditions. Docking of reconstructed KRAS pockets yielded a pose-mean score–affinity correlation of 0.893 across nine systems, supporting their downstream computational usability. Beyond structural recovery, the generated ensembles exhibited larger ligand-associated responses in selected Switch-II fragments than in the P-loop fragment. Pool-sensitivity and length-matched background analyses characterized this regional pattern, which is consistent with existing KRAS structural studies. Qpocket connects hardware-executed quantum sampling with molecular geometry constraints and structural reconstruction, providing an implemented method for constrained local pocket-ensemble generation and analysis.",
+   "url": "https://doi.org/10.1073/pnas.2621510124",
+   "published": "2026-12-30",
+   "id": "de0843cd88df",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "46b84282922c": {
+   "doi": "10.1073/pnas.2621824124",
+   "title": "Predicting nonlinear response to strong perturbations in nonequilibrium kinetic schemes",
+   "authors": [
+    "Ruicheng Bao",
+    "Shiling Liang"
+   ],
+   "abstract": "How a system responds to external perturbations is a central question in statistical physics, yet far from equilibrium, a general theory of response, particularly in the nonlinear regime of finite perturbations, has been lacking. Here we develop a comprehensive theory of nonlinear response to arbitrarily strong perturbations of nonequilibrium steady states for any kinetic scheme, built on a connection between steady-state response and mean first-passage times. We establish an exact identity that links the nonlinear response of any observable to its linear counterpart through a single scaling factor, so that the entire response curve can be reconstructed from the linear response together with a single finite-perturbation measurement, without any microscopic kinetic detail. This identity yields a hierarchy of universal bounds: on the magnitude of the nonlinear response, on its localization across the network, and on its resolution—an inequality limiting an observable’s change by its intrinsic fluctuations, and hence the attainable signal-to-noise ratio arbitrarily far from equilibrium. We illustrate the framework with applications to transcriptional regulation and biochemical sensing, where the bounds translate into concrete limits on signal detection and into the inference of metabolic cost.",
+   "url": "https://doi.org/10.1073/pnas.2621824124",
+   "published": "2026-12-30",
+   "id": "46b84282922c",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "70e644446b0f": {
+   "doi": "10.1073/pnas.2624715124",
+   "title": "Cryo-EM structures of human Orai1 reveal a hexameric CRAC channel and unexpected assembly heterogeneity",
+   "authors": [
+    "Bailey M. Kujawa",
+    "Kawsar Hossain",
+    "Sheng Zhong",
+    "Rachel J. Ruslavage",
+    "Xiaowei Hou"
+   ],
+   "abstract": "Calcium (Ca 2+ ) release-activated Ca 2+ (CRAC) channels mediate store-operated Ca 2+ entry and are essential for T cell activation and diverse physiological processes. CRAC channels are plasma membrane Ca 2+ channels formed by Orai proteins and activated by the stromal interaction molecule (STIM) following endoplasmic reticulum Ca 2+ depletion. Although structures of Drosophila Orai have been resolved in multiple conformations, high-resolution structural information for mammalian Orai channels has remained unavailable. Here, we report single-particle cryoelectron microscopy structures of human Orai1, revealing the coexistence of hexameric and pentameric assemblies in the purified protein. Functional reconstitution in liposomes demonstrates that purified human Orai1 is activated by STIM1 fragments and recapitulates key properties of CRAC channels, confirming that Orai1 and STIM1 are sufficient for channel function. The 3.56 Å structure of the hexameric assembly reveals a closed, latched conformation. Sequence divergence from Drosophila Orai is concentrated at the channel periphery, which may contribute to the observed differences in channel function. Notably, we also resolve a distinct pentameric assembly at 3.90 Å resolution, whose presence is independently supported by biochemical analyses. Compared with the hexamer, the pentameric assembly exhibits a similar single-subunit fold but distinct intersubunit packing. When reconstituted into liposomes and subsequently re-extracted, isolated pentamers in the membrane environment yield a mixture of pentameric and hexameric assemblies. Together, these findings define the molecular architecture of human Orai1, reveal heterogeneity in its oligomeric assembly, and establish a structural framework for understanding human CRAC channel regulation and disease-associated mutations.",
+   "url": "https://doi.org/10.1073/pnas.2624715124",
+   "published": "2026-12-30",
+   "id": "70e644446b0f",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "0f3d282fe32d": {
+   "doi": "10.1073/pnas.2625699124",
+   "title": "Pressure-driven defect tolerance as a kinetic switch for crystal growth in complex silicates",
+   "authors": [
+    "Junwei Hu",
+    "Shiwei Zhang",
+    "Haiyang Niu"
+   ],
+   "abstract": "Crystallization in chemically complex materials requires the simultaneous development of structural and chemical order at an advancing interface, imposing a kinetic bottleneck that is absent in simple systems. This constraint is central to multicomponent crystallization, including the solidification of dense silicate melts in planetary interiors, yet whether external thermodynamic variables can relax chemical-ordering constraints and reshape growth kinetics remains unresolved. Here we show that extreme compression switches silicate crystal growth from an intermittent to a continuous mode. Using molecular dynamics driven by a machine-learning potential with ab initio accuracy, we investigate the growth of MgSiO 3 bridgmanite, the dominant mineral of Earth’s lower mantle, across 25 to 140 GPa. At comparable normalized temperatures ( T / T m ), the growth velocity increases by over an order of magnitude between 25 and 75 GPa and saturates near 5 m s −1 . We identify a pressure-driven kinetic crossover near 75 GPa. At low pressure, stochastic Mg-Si antisite defects formed at the crystal–melt interface pin interface propagation, producing intermittent, stagnation-burst growth until cation disorder anneals. At higher pressure, the same antisite disorder becomes thermodynamically tolerated, allowing the interface to advance continuously despite substantial cation disorder. Pressure thus converts chemical disorder from a kinetic bottleneck into a tolerated fluctuation, establishing defect tolerance as a governing principle for complex crystallization.",
+   "url": "https://doi.org/10.1073/pnas.2625699124",
+   "published": "2026-12-30",
+   "id": "0f3d282fe32d",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "40a25f05a282": {
+   "doi": "10.1073/pnas.2627313124",
+   "title": "SmdA controls division-site placement in Staphylococcus aureus by inhibiting FtsZ",
+   "authors": [
+    "Aaron Mychack",
+    "Julia E. Page",
+    "Pak-Ming Fong",
+    "Simon Schäper",
+    "Anthony Hushka",
+    "Anna P. Brogan",
+    "Anna Weaver",
+    "David Z. Rudner",
+    "Mariana G. Pinho",
+    "Suzanne Walker"
+   ],
+   "abstract": "Staphylococcus aureus , a leading cause of lethal infections, divides in alternating perpendicular planes. The mechanisms underlying this mode of cell division are only partially understood. The membrane protein Staphylococcal morphology determinant A (SmdA) was previously shown to be crucial for S. aureus to divide properly, but its molecular mechanism was unknown [I. S. Myrbraten et al. , mBio 13 , e0340421 (2022)]. We show here that SmdA is a direct negative regulator of FtsZ, the core subunit of the cytokinetic Z-ring. First, we found through a transposon screen that SmdA’s synthetic lethal partners are other cell division factors that regulate Z-ring positioning throughout cytokinesis, suggesting that SmdA also regulates FtsZ. Second, we isolated a spontaneous suppressor with a mutation in ftsZ that rescued Δ smdA growth under nonpermissive conditions and found that the encoded FtsZ* variant has a polymerization defect in vitro and a filament treadmilling defect in vivo. These results suggested that SmdA negatively regulates FtsZ. Third, we showed biochemically and genetically that SmdA’s cytoplasmic domain binds the growing (+) end of FtsZ and blocks its polymerization. We propose a model in which SmdA, by binding to the (+) end of FtsZ, spatially regulates FtsZ filaments so that Z-ring placement and constriction are maintained in a single plane at midcell, which is necessary to achieve orthogonal cell division.",
+   "url": "https://doi.org/10.1073/pnas.2627313124",
+   "published": "2026-12-30",
+   "id": "40a25f05a282",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "8d87f69e9faf": {
+   "doi": "10.1073/pnas.2628897124",
+   "title": "Ribonucleotide-regulated Cas12a activation enables programmable DNAzyme-CRISPR sensing of extracellular vesicle microRNAs",
+   "authors": [
+    "Xiang-Lan He",
+    "Le Wang",
+    "Cong Zhang",
+    "Meng-Meng Pan",
+    "Ying Ma",
+    "Jia-Qi Du",
+    "Lin-Jiao Yang",
+    "Ming Wang",
+    "Ming Jiang",
+    "Xu Yu",
+    "Li Xu"
+   ],
+   "abstract": "CRISPR/Cas12a activation is central to collateral-cleavage-based molecular sensing, yet how the chemical composition of nucleic acid activators influences this process remains incompletely understood. Here, we identify a previously unrecognized feature of Cas12a in which incorporation of ribonucleotides into single-stranded DNA activators markedly alters Cas12a activation and increases its sensitivity to sequence mismatch and activator fragmentation. We exploit this property to establish a DNAzyme-mediated, programmable CRISPR sensing strategy in which target recognition triggers sequential cleavage of a DNA/RNA activator, thereby regulating Cas12a trans-cleavage. The resulting DNAzyme-CRISPR system enabled amplification-free without additional enzymes, femtomolar detection of multiple miRNAs with high sequence selectivity. To demonstrate its utility in complex biological samples, we integrated the sensing system with a peptide-functionalized concave TiO 2 nanosphere for rapid enrichment and thermal release of extracellular-vesicle miRNAs. Profiling four EV-associated miRNAs in 65 clinical serum samples enabled discrimination of breast cancer (BC) from healthy donors and molecular stratification of BC subtypes. This study establishes nucleic acid composition as an additional dimension for controlling Cas12a activation and provides a mechanism-guided framework for programmable CRISPR-based molecular sensing.",
+   "url": "https://doi.org/10.1073/pnas.2628897124",
+   "published": "2026-12-30",
+   "id": "8d87f69e9faf",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "ff15fab8fd7f": {
+   "doi": "10.1073/pnas.2629364124",
+   "title": "Evolutionary implications of phenotype switching for growth and survival of tumors in stochastic environments",
+   "authors": [
+    "Sanasar G. Babajanyan",
+    "Yuri I. Wolf",
+    "Rafael R. Canevarolo",
+    "Praneeth R. Sudalagunta",
+    "Ariosto S. Silva",
+    "Eugene V. Koonin",
+    "Erez Persi"
+   ],
+   "abstract": "Tumors evolve under constantly changing microenvironmental conditions, and a key major mechanism by which cancer cells adapt to fluctuating environments is stochastic phenotypic switch via epithelial–mesenchymal plasticity (EMP). Here we demonstrate the existence of EMP in human breast epithelial cell lines and assess the fitness of E and M cells in environments that fluctuate between favorable and harsh conditions. We then develop a theoretical framework for analysis of tumor evolution with E − M stochastic phenotypic switch that integrates the behaviors of E and M cells. We characterize the outcomes of tumor evolution via three characteristic times describing i) tumor growth, ii) phenotypic adaptation, and iii) fluctuations of the environment. We identify a tradeoff between tumor growth and survival, with different phenotype switching rates maximizing each of these objectives. An anticancer therapeutic strategy is proposed based on tumor survival analysis, revealing that blocking mesenchymal to epithelial transition, rather than epithelial to mesenchymal transition, is critical under fluctuating conditions. Thus, this study elucidates fundamental evolutionary mechanisms of tumor phenotypic adaptation in fluctuating environments with potentially important clinical implications.",
+   "url": "https://doi.org/10.1073/pnas.2629364124",
+   "published": "2026-12-30",
+   "id": "ff15fab8fd7f",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "6070be6eecf0": {
+   "doi": "10.1073/pnas.2630118124",
+   "title": "Hierarchical electrostatic regulation underlies acid-triggered uncoating of enterovirus D68",
+   "authors": [
+    "Mahmoud Sharawy",
+    "Eric R. May"
+   ],
+   "abstract": "Acid-triggered uncoating of enterovirus D68 (EV-D68) is essential for viral entry, yet the residue-level protonation events that initiate capsid destabilization remain unknown. Here, we employ explicit-solvent particle-mesh-Ewald constant pH molecular dynamics to perform residue-resolved titrations of a 1.1-million-atom partial capsid model across 48 pH replicas. The capsid electrostatic environment substantially perturbs protonation equilibria, shifting the pK a values of buried and interfacial residues by up to several units from their model-compound values. Rather than producing uniform protonation changes, these perturbations generate a tiered protonation response in which histidines, glutamates, and aspartates respond over distinct regions of the endosomal pH range. Collective protonation redistributes electrostatic potential throughout the capsid, producing localized molecular switches at the fivefold and twofold symmetry axes. At the fivefold vertex, protonation of Glu75 reorganizes an alternating electrostatic network linking neighboring VP1 subunits. At the twofold interface, protonation of His98 together with partial neutralization of Asp61 and Glu238 preferentially destabilizes the VP2–VP2 interface associated with acid-induced pore formation. Complementary counterion redistribution supports the predicted electrostatic reorganization of the capsid interior. Together, these results establish a residue-level mechanism by which endosomal acidification primes EV-D68 for uncoating and suggest that hierarchical electrostatic regulation may represent a general principle of acid-triggered uncoating among picornaviruses.",
+   "url": "https://doi.org/10.1073/pnas.2630118124",
+   "published": "2026-12-30",
+   "id": "6070be6eecf0",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "df90b2839ea3": {
+   "doi": "10.1073/pnas.2632413124",
+   "title": "Molecular basis of human UGCG–mediated glucosylceramide synthesis revealed by protein design and cryo-EM",
+   "authors": [
+    "Dongyu Li",
+    "Alex C. Pan",
+    "Indhumathy Subramaniyan",
+    "Nadia Elghobashi-Meinhardt",
+    "Goncalo Vale",
+    "Yingyuan Sun",
+    "Jeffrey G. McDonald",
+    "Xiaochun Li"
+   ],
+   "abstract": "UDP-glucose ceramide glucosyltransferase (UGCG), a Golgi-resident enzyme, catalyzes the first committed step of glycosphingolipid biosynthesis by generating glucosylceramide. UGCG inhibition is a therapeutic strategy for Gaucher disease, Parkinson’s disease, cancer, and inflammatory disorders. Here, we identify cornichon homolog 4 (CNIH4) as a potential UGCG trafficking chaperone and determine cryoelectron microscopy structures of human UGCG in the apo state and in complexes with CNIH4, eliglustat/UDP-glucose, venglustat/UDP-glucose, TP-060, and glucosylceramide using a designed protein binder. UGCG comprises three transmembrane-helices (TMs) and a Rossmann-fold catalytic domain. CNIH4 and UGCG interact via their TMs and disruption of the UGCG–CNIH4 interface abolishes CNIH4 binding and affects the trafficking of UGCG. The TMs of UGCG form a lateral membrane-entry pathway that channels ceramide from the membrane into the catalytic center while the cytosolic domain coordinates UDP-glucose. The structures further reveal distinct inhibitor-binding modes, providing a molecular framework for glycosphingolipid biosynthesis and structure-guided therapeutic development.",
+   "url": "https://doi.org/10.1073/pnas.2632413124",
+   "published": "2026-12-30",
+   "id": "df90b2839ea3",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "5ce336566eb8": {
+   "doi": "10.1073/pnas.2632830124",
+   "title": "Nucleus accumbens transcriptional networks converge on a shared program associated with stress resilience in male and female mice",
+   "authors": [
+    "Trevonn M. Gyles",
+    "Leanne M. Holt",
+    "Lyonna F. Parise",
+    "Rachel L. Fisher-Foye",
+    "Arthur Godino",
+    "Caleb J. Browne",
+    "Brian T. Kipp",
+    "Angelica M. Minier-Toribio",
+    "Tamara Markovic",
+    "Teagan Daly",
+    "Romain Durand-de Cuttoli",
+    "Long Li"
+   ],
+   "abstract": "Chronic stress is the strongest known risk factor for major depressive disorder, yet only a subset of individuals develop depression in response to stress, whereas most exhibit resilience. Prior work has demonstrated vast transcriptomic differences between males and females in depressed humans and in chronically stressed susceptible mice across brain regions, but there has not yet been an assessment of sex differences in resilience. Here, we applied chronic social defeat stress in female mice and compared transcriptomic profiles in four stress-responsive brain regions with previously characterized male datasets. Resilient and susceptible female mice exhibited mostly distinct transcriptional states, with minimal overlap in differentially expressed genes and opposing regulation of shared biological pathways. Within females, interregional analyses revealed distinct patterns of transcriptional concordance associated with resilience and susceptibility, particularly between the basolateral amygdala and prefrontal cortex and between the ventral hippocampus and prefrontal cortex, respectively. Between-sex comparisons revealed substantially greater convergence of resilience-associated than susceptibility-associated transcriptional programs, with the strongest and most consistent convergence occurring in the nucleus accumbens. Coexpression network analysis further demonstrated that resilience-associated genes were organized into coordinated transcriptional modules in both sexes. Although independently identified male and female resilience-associated modules differed in their gene composition and network organization, they shared a transcriptional core and exhibited preservation in human depression-associated coexpression networks. The identification of convergent transcriptional programs associated with stress resilience in males and females provides a framework for developing therapeutic strategies that promote resilience-associated adaptive mechanisms in addition to opposing susceptibility-associated abnormalities.",
+   "url": "https://doi.org/10.1073/pnas.2632830124",
+   "published": "2026-12-30",
+   "id": "5ce336566eb8",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "0acd9ba7f3b2": {
+   "doi": "10.1073/pnas.2633277124",
+   "title": "Ability to mediate essential dynamics and resilience to mechanical stress define the selection of interfaces",
+   "authors": [
+    "Isabelle Kwan",
+    "Ivet Bahar"
+   ],
+   "abstract": "Protein–protein interactions (PPIs) play pivotal roles in the cell, including catalysis, signaling and regulation. To investigate whether protein–protein interfaces play an “active” role in shaping the conformational dynamics of complexes or multimers in favor of their function, we analyzed the collective dynamics of a set of proteins before and after complex formation using methods based on elastic network models. We assessed the effect of the changes in local packing, including those resulting from complex formation, on the soft/global modes of motions or essential dynamics that are often relevant to function. The analysis repeated for various systems showed that the interfacial site and contacts facilitate not only the formation of stable complexes/multimers but also the deployment of soft motions or modulation of essential dynamics. Their role is manifested by 1) gain of global hinge-like properties mediating the coupled movements of the components; 2) enhanced resistance to mechanical stress; 3) high propensity to transmit allosteric signals; and 4) recruitment of the essential residues of the constituents to retain required function. These findings deepen our understanding of the active role of interfaces in multiprotein dynamics and shed light on evolutionarily optimized principles that enable function or allostery, thus providing guidance for dynamics-aware strategies for multiprotein engineering.",
+   "url": "https://doi.org/10.1073/pnas.2633277124",
+   "published": "2026-12-30",
+   "id": "0acd9ba7f3b2",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "08e035b41250": {
+   "doi": "10.1073/pnas.2635593124",
+   "title": "Evidence for superconductivity at 190 K in a pressure-overdoped cuprate",
+   "authors": [
+    "Alexander C. Mark",
+    "Huu T. Do",
+    "David Rodriguez",
+    "D. Gonzalez Arevalo",
+    "Adam Denchfield",
+    "Eduardo H. T. Poldi",
+    "Daniel P. Phelan",
+    "N. K. Man",
+    "Russell J. Hemley"
+   ],
+   "abstract": "It is well established that the critical temperature ( T c ) of cuprate superconductors can be tuned by pressure. For example, compression decouples the hole doping from chemical doping allowing for overdoped samples far beyond what is possible at ambient pressure. In this work, multiple techniques are used to probe the onset of the Meissner effect at T c as a function of pressure in Pb 0.4 Bi 1.6 Sr 2 Ca 2 Cu 3 O 10 + δ (Bi-2223) to 60 GPa in different compression environments. Samples compressed under quasihydrostatic conditions exhibit a distinctive nonmonotonic pressure dependence of T c below 25 GPa, in agreement with previous reports. With further increase in pressure Tc climbs continuously to 190 K at 60 GPa, exceeding critical temperatures reported to date for cuprates at ambient and high pressures. These results depart from the canonical phase behavior of cuprates, raise important questions about their more general electronic phase behavior, and suggest these very high T c values may be realized at ambient pressure.",
+   "url": "https://doi.org/10.1073/pnas.2635593124",
+   "published": "2026-12-30",
+   "id": "08e035b41250",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "817f2bb12e14": {
+   "doi": "10.1073/pnas.2636080124",
+   "title": "Stochastic Pcdhγ isoforms cooperate with γC4 to prevent neuronal apoptosis",
+   "authors": [
+    "Hiroaki Kobayashi",
+    "Ryuon Higuchi",
+    "Natsumi Hoshino",
+    "Takeshi Yagi"
+   ],
+   "abstract": "Clustered protocadherins (cPcdhs) generate diverse cell-surface identities through stochastic and combinatorial expression and are essential for neuronal circuit assembly. Among the 58 cPcdh isoforms in mice, the γC4 isoform is uniquely required for neuronal survival: Its deletion alone causes widespread neuronal apoptosis and neonatal lethality. However, γC4 is not sufficient by itself, and the mechanism by which it supports neuronal survival remains unclear. Using an in vitro culture system that recapitulates apoptosis in cPcdh-deficient neurons, we show that expression of a single stochastic Pcdhγ isoform is sufficient to prevent apoptosis in neurons retaining γC4. Stochastic Pcdhγ isoforms promote the cell-surface expression of γC4, but cell-surface delivery alone is insufficient for neuronal survival. Rescue of apoptosis requires cis -association between γC4 and a stochastic Pcdhγ isoform, together with extracellular trans- interactions. Furthermore, although the intracellular domain of the stochastic Pcdhγ partner is dispensable, both the variable cytoplasmic domain and constant region of γC4 are required for neuronal survival. These findings reveal a cooperative mechanism in which γC4 and stochastic Pcdhγ isoforms establish functional cell-surface recognition complexes, thereby linking neuronal survival to the molecular diversity of cell-surface identities generated by cPcdh.",
+   "url": "https://doi.org/10.1073/pnas.2636080124",
+   "published": "2026-12-30",
+   "id": "817f2bb12e14",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "2ce36f3b2ce0": {
+   "doi": "10.1073/pnas.2636385124",
+   "title": "The analytical solution to multiscale geographically weighted regression",
+   "authors": [
+    "Hanchen Yu",
+    "A. Stewart Fotheringham"
+   ],
+   "abstract": "Multiscale geographically weighted regression (MGWR) is a widely used framework for modeling spatially varying relationships, but its calibration relies on an iterative back-fitting algorithm with uncertain convergence, nonunique solutions, and limited interpretability of bandwidth parameters. Here we show that MGWR calibration is a Gauss–Seidel iteration on a system of equations and develop a direct solver for that system, which computes the same estimator exactly and thereby eliminates convergence concerns. We characterize the bias and variance of MGWR estimates in closed form, identify positive spatial autocorrelation of parameter surfaces as a fundamental, hitherto unstated, assumption of MGWR, and clarify how bandwidths regulate the bias–variance trade-off. Building on our analytical solution, we develop a fast algorithm based on the Woodbury matrix identity that reduces computational complexity and memory usage by orders of magnitude. Experiments on simulated data and voting behavior across 3,108 US counties in the 2020 presidential election demonstrate that the analytical solution yields nearly identical estimates to back-fitting while reducing genetic-algorithm bandwidth optimization from months to hours. This work establishes a rigorous algebraic foundation for multiscale local spatial modeling across disciplines.",
+   "url": "https://doi.org/10.1073/pnas.2636385124",
+   "published": "2026-12-30",
+   "id": "2ce36f3b2ce0",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-30"
+  },
+  "b9e82422a974": {
+   "doi": "10.1287/opre.2025.2299",
+   "title": "Restaurant Density and Delivery Speed in Food Delivery Platforms",
+   "authors": [
+    "Wenchang Zhang",
+    "Zhanzhi Zheng",
+    "Ruomeng Cui"
+   ],
+   "abstract": "Food delivery platforms grow by signing up as many restaurants as they can, which raises the restaurant density that incumbent partners face. Do incumbents gain or lose? In “Restaurant Density and Delivery Speed in Food Delivery Platforms,” Zhang, Zheng, and Cui compare three externalities of density: customer expansion, cannibalization, and delivery pooling, whereby couriers cluster near dense restaurant areas and bundle orders. A queueing model yields a sign pattern that lets the authors tell the externalities apart in data from a major Chinese platform. Higher density shortens quoted wait times and raises incumbents’ sales while reducing order size, a pattern consistent with delivery pooling as the dominant channel. Structural estimation shows driver arrival speed rising with density along an inverted U, and a data-driven simulation recovers restaurant-specific optimal densities, most of which lie above current levels. Platforms should prioritize expansion in low- to moderate-density regions and tailor support by restaurant type.",
+   "url": "https://doi.org/10.1287/opre.2025.2299",
+   "published": "2026-12-30",
+   "id": "b9e82422a974",
+   "source": "opre",
+   "group": "math",
+   "first_seen": "2026-12-30"
+  },
+  "9371c06f7864": {
+   "doi": "10.1287/opre.2025.2412",
+   "title": "Democratizing Optimization with Generative AI",
+   "authors": [
+    "David Simchi-Levi",
+    "Tinglong Dai",
+    "Ishai Menache",
+    "Michelle Xiao Wu"
+   ],
+   "abstract": "Putting Optimization Within Every Decision Maker’s Reach Mathematical optimization guides decisions in manufacturing, healthcare, and finance, yet few managers can use it without a specialist at their side. In this context and challenge paper, David Simchi-Levi, Tinglong Dai, Ishai Menache, and Michelle Xiao Wu argue that generative AI can close this gap. Language models translate a planner’s question into model edits and explain the results in business terms; the solver checks feasibility and certifies the quality of the solution. The authors propose four design principles for such systems, the 4I framework: Insight, Interpretability, Interactivity, and Improvisation. A deployment in Microsoft’s cloud supply chain illustrates the idea: AI assistants built on an existing optimization model cut the average time to answer planners’ questions from 2.5 days to near real time. The paper also examines the risks, including hallucination, skill erosion, and accountability, and sets out a research agenda on benchmarks, verification, and human-AI collaboration for the operations research community.",
+   "url": "https://doi.org/10.1287/opre.2025.2412",
+   "published": "2026-12-30",
+   "id": "9371c06f7864",
+   "source": "opre",
+   "group": "math",
+   "first_seen": "2026-12-30"
+  },
+  "f3025f2e25f8": {
+   "doi": "10.1287/mnsc.2025.05068",
+   "title": "A Computational Method for Solving the Stochastic Joint Replenishment Problem in High Dimensions",
+   "authors": [
+    "Barış Ata",
+    "Wouter J. E. C. van Eekelen",
+    "Yuan Zhong"
+   ],
+   "abstract": "We consider a discrete-time formulation for a class of high-dimensional stochastic joint replenishment problems. First, we approximate the problem by a continuous-time impulse control problem. Exploiting connections among the impulse control problem, backward stochastic differential equations with jumps, and the stochastic target problem, we develop a novel, simulation-based computational method that relies on deep neural networks to solve the impulse control problem. Based on that solution, we propose an implementable inventory control policy for the original (discrete-time) stochastic joint replenishment problem and test it against the best available benchmarks in a series of test problems. For the problems studied thus far, our method matches or outperforms the best benchmark we could find. In high-dimensional test problems, it significantly outperforms that benchmark, especially when the penalty parameter or the demand variability is moderate to large. The method is computationally feasible up to at least 50 dimensions, that is, 50 stockkeeping units. This paper was accepted by Christoph Loch, stochastic models and simulation. Supplemental Material: The e-companion and data files are available at https://doi.org/10.1287/mnsc.2025.05068 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.05068",
+   "published": "2026-12-30",
+   "id": "f3025f2e25f8",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-30"
+  },
+  "e35f48da021b": {
+   "doi": "10.1287/mnsc.2025.00836",
+   "title": "A Tale of Two Anomalies: The Implications of Investor Attention for Price and Earnings Momentum",
+   "authors": [
+    "Kewei Hou",
+    "Roger K. Loh",
+    "Lin Peng",
+    "Wei Xiong"
+   ],
+   "abstract": "We study how investor attention affects two well-known stock market anomalies: price momentum and earnings momentum. Using a comprehensive set of investor attention measures, we find a striking contrast. Stocks that attract more attention show stronger price momentum but weaker earnings momentum. This suggests attention plays two opposing roles: when investors pay less attention and ignore earnings news, stock prices underreact, leading to stronger earnings momentum; but when attention is high, behavioral biases intensify and fuel overreaction-driven price momentum. We also find that different types of attention—from institutions versus retail investors, and active versus passive attention—have distinct effects. This paper was accepted by Bo Becker, finance. Funded: The authors thank the Institute for Quantitative Research in Finance (Q-Group) for a research grant supporting this project. K. Hou thanks the Dice Center for Research in Financial Economics for financial support. L. Peng thanks the Eugene Lang Junior Faculty Research Fellowship and the PSC-CUNY Research Award for financial support. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2025.00836 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.00836",
+   "published": "2026-12-30",
+   "id": "e35f48da021b",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-30"
+  },
+  "0fd453f4e6ea": {
+   "doi": "10.1287/mnsc.2024.07459",
+   "title": "Bargaining Power in the Market for Ideas",
+   "authors": [
+    "Li Guo",
+    "Yang Yu"
+   ],
+   "abstract": "We study the division of total surplus between buyers and sellers in patent transactions and its impact on the development of ideas. Using comprehensive data on U.S. patent transactions from 1975 to 2012, we estimate gains from trade for both parties based on how their stock prices react to patent transaction news. Additionally, we quantify bargaining shares as the proportion of their gains from trade within the total surplus. We find that firms’ bargaining shares are heterogeneous and proportional to their size relative to their counterparties, starkly contrasting to the conventional assumption of homogeneous and fixed bargaining shares in the literature. We further show that the relationship between relative size and bargaining share is stronger among firms with weaker corporate governance. To study the implications of these findings, we develop a model with size-dependent bargaining power in the patent market. Our analysis shows that the substantial bargaining power of large firms diminishes the incentive for innovation among smaller firms. This paper was accepted by Stylianos Kavadias, entrepreneurship and innovation. Funding: Y. Yu gratefully acknowledges financial support from the National Natural Science Foundation of China [Grant 72495153 and 72522013]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07459 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.07459",
+   "published": "2026-12-30",
+   "id": "0fd453f4e6ea",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-30"
+  },
+  "3b574c25dc1f": {
+   "doi": "10.1287/mnsc.2023.00717",
+   "title": "Nonstationary Bandit Learning via Predictive Sampling",
+   "authors": [
+    "Yueyang Liu",
+    "Xu Kuang",
+    "Benjamin Van Roy"
+   ],
+   "abstract": "Thompson sampling has proven effective across a wide range of stationary bandit environments. However, as we demonstrate in this paper, it can perform poorly when applied to nonstationary environments. We show that such failures are attributed to the fact that, when exploring, the algorithm does not differentiate actions based on how quickly the information acquired loses its usefulness because of nonstationarity. Building upon this insight, we propose predictive sampling, an algorithm that deprioritizes acquiring information that quickly loses usefulness. Theoretical guarantee on the performance of predictive sampling is established through a Bayesian regret bound. We provide versions of predictive sampling for which computations tractably scale to complex bandit environments of practical interest. Through numerical simulations, we demonstrate that predictive sampling outperforms Thompson sampling in all nonstationary environments examined. This paper was accepted by Wolfram Wiesemann, data science. Funding: This work was supported by Facebook (Statistics for Improving Insights, Models, and Decisions). Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.00717 .",
+   "url": "https://doi.org/10.1287/mnsc.2023.00717",
+   "published": "2026-12-30",
+   "id": "3b574c25dc1f",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-30"
+  },
+  "bfb062bc79f2": {
+   "doi": "10.1287/mnsc.2024.05550",
+   "title": "The Impact of Information-Granularity and Prioritization on Patients’ Care Modality Choices",
+   "authors": [
+    "Lin Zang",
+    "Yue Hu",
+    "Ricky Roet-Green",
+    "Shujing Sun"
+   ],
+   "abstract": "The past few years have witnessed a significant expansion in telemedicine adoption by healthcare providers. On the one hand, telemedicine has the potential to increase patients’ access to medical appointments. On the other hand, due to the limitations of remote diagnostic and treatment methods, telemedicine may be insufficient for patients’ treatment needs and may necessitate subsequent in-person follow-up visits. To better understand this tradeoff, we model the healthcare system as a queueing network providing two types of service: telemedicine and in-person consultations. We assume that an in-person visit guarantees successful treatment, whereas a telemedicine visit may fail to meet the patient’s treatment needs with a probability that is contingent on individual patient characteristics. We formulate patients’ strategic choices between these care modalities as a queueing-game, and characterize the game-theoretic equilibrium and the socially optimal patients’ choices. We further examine how improving patients’ understanding of their suitability for telemedicine through predictive analytics during the online triage stage affects system performance. We find that increasing information granularity maximizes the stability region of the system but may not always be optimal in reducing the average waiting time. This limitation, however, can be overcome by simultaneously deploying a priority rule that induces the social optimum under specific conditions. Finally, leveraging real-world data from a large academic hospital in the United States, we perform a comprehensive case study that encompasses both the development of a prediction model for in-person follow-up needs and the implementation of effective information provision and prioritization strategies. This paper was accepted by Nicos Savva, healthcare management. Funding: R. Roet-Green was supported by the United States–Israel Binational Science Foundation (BSF) [Grant 2024038]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05550 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.05550",
+   "published": "2026-12-30",
+   "id": "bfb062bc79f2",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-30"
+  },
+  "7cddfe905e42": {
+   "doi": "10.1287/mnsc.2026.00578",
+   "title": "When Perceived Empathy Sells: Multimodal Evidence from TikTok Influencers",
+   "authors": [
+    "Xueming Luo",
+    "Jonah Berger",
+    "Zheng Fang",
+    "Ziyao Huang"
+   ],
+   "abstract": "Influencer marketing has become an important part of marketing strategy. But what makes some influencer content more likely to drive sales? This paper examines the role of perceived empathy. Although empathy is often assumed to boost sales, a multimethod investigation examines whether that is actually the case. First, we analyze purchases from almost 4,000 influencer livestreaming TikTok videos. To do so, we train an interpretable multimodal graph deep-learning model that integrates interactions among audio, linguistic, and visual information to most accurately predict perceived empathy. Second, to directly test causality, we conduct preregistered experiments, including a randomized field experiment among 6,000 customers. Results consistently find an inverted U. Although some perceived empathy can boost sales, too much can backfire (because it suggests that the influencer may just be pretending to be empathetic to push products). Overall, this work offers insights to improve influencer marketing, provides a tool for managers to benchmark and select influencers, and empowers researchers with an interpretable multimodal deep-learning method to concurrently examine audio, textual, and visual cues from video data and how they interact to shape marketing outcomes. This paper was accepted by Duncan Simester, marketing. Funding: Z. Fang acknowledges support received from the National Natural Science Foundation of China [Grant 71925003] and the Double First-Class Initiative of Sichuan University [Grant sgjh-202521]. Z. Huang acknowledges support received from the National Natural Science Foundation of China [Grant 72502160]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2026.00578 .",
+   "url": "https://doi.org/10.1287/mnsc.2026.00578",
+   "published": "2026-12-30",
+   "id": "7cddfe905e42",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-30"
+  },
+  "ed70ada67912": {
+   "doi": "10.1287/mnsc.2025.00340",
+   "title": "The Role of Top Managers in the Public Sector: Evidence from the English NHS",
+   "authors": [
+    "Katharina Janke",
+    "Carol Propper",
+    "Raffaella Sadun"
+   ],
+   "abstract": "Governments have reformed public services by adopting private sector governance models that grant top directors greater autonomy, responsibility for meeting key targets, and performance-based rewards. We examine a central plank of this approach—that directors can impact the organizations they run—in the context of English public hospitals, which are complex organizations with multimillion turnover. Our findings reveal that top directors have, at most, modest effects on hospital production. In contrast, pay varies systematically between directors but is not correlated with their effect on performance. These findings suggest that transplanting private sector governance arrangements to large public hospitals may yield limited performance gains. This paper was accepted by Stefan Scholtes, healthcare management. Funding: Financial support for C. Propper was from HealthcareLabour [ERC Advanced Investigator Grant 788529]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00340 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.00340",
+   "published": "2026-12-30",
+   "id": "ed70ada67912",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-30"
+  },
+  "356cdffaf9d1": {
+   "doi": "10.1287/mnsc.2025.00490",
+   "title": "Pricing and Informality: Evidence from Energy Theft in Brazil",
+   "authors": [
+    "Davi Resende",
+    "Gabriel Richter",
+    "Marcelo Sant’Anna",
+    "André Trindade"
+   ],
+   "abstract": "In certain settings, goods can be consumed outside of formal markets (e.g., theft, counterfeiting, or illegal sharing of subscriptions). When the share of informality is large, firms’ pricing decisions can be substantially affected, because the extensive margin—customers migrating to informal consumption—makes demand more elastic. We study this question in the context of electricity theft in Brazil, where stolen energy can represent more than 50% of the total formal market. We use detailed micro data from a major electric utility to estimate a structural model where consumers choose if they want to be formal or informal and, then, how much to consume. For identification, we leverage a natural experiment where prices increased permanently to a set of consumers. We use the model to simulate counterfactual scenarios where: (i) theft is not possible, and (ii) the firm uses different pricing strategies. We find that the presence of informality increases the elasticity of demand from 0.25 to 0.41 and reduces monopoly optimal prices by 9.7%. Eliminating theft altogether would allow the firm to reduce prices by 18.7%, while keeping profits constant. We also find that price discrimination is an effective tool to reduce informality rates. This paper was accepted by Jean-Pierre Dubé, marketing. Funding: Financial support from Fundação para a Ciência e a Tecnologia [Grants UIDB/00124/2020 and UIDP/00124/2020 and Social Sciences DataLab Grant PINFRA/22209/2016], POR Lisboa and POR Norte [Social Sciences DataLab Grant PINFRA/22209/2016], and Aperfeiçoamento de Pessoal de Nível Superior–Brasil (CAPES) [Finance Code 001] is gratefully acknowledged. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00490 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.00490",
+   "published": "2026-12-30",
+   "id": "356cdffaf9d1",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-30"
+  },
+  "d2170dfc014e": {
+   "doi": "10.1287/mnsc.2025.00442",
+   "title": "Market Efficiency When Machines Access Information",
+   "authors": [
+    "Leonidas G. Barbopoulos",
+    "Rui Dai",
+    "Tālis J. Putniņš",
+    "Anthony Saunders"
+   ],
+   "abstract": "As machines become more prevalent in financial markets, how is informational efficiency impacted? Using 2003–2016 U.S. Securities and Exchange Commission (SEC) Electronic Data Gathering, Analysis, and Retrieval (EDGAR) 8-K logs, we distinguish cloud-based automated viewership from both human access and noncloud machine facilities. We find that automation’s efficiency gains concentrate in cloud-originated machine access, which significantly reduces the magnitude of delayed price adjustments following informational events. We use unplanned cloud outages to estimate the effect of cloud availability on postdisclosure price efficiency. These outages are best interpreted as bundled disruptions to cloud-based information infrastructure, encompassing direct EDGAR access, as well as downstream dissemination, analytics, and trading-related channels. Complementary mechanism tests link cloud-based access to informed trading and patterns consistent with sophisticated market participants. Finally, these gains are most pronounced for quantitative and negative disclosures but attenuate for narrative filings that require more human interpretation. This paper was accepted by Bo Becker, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00442 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.00442",
+   "published": "2026-12-30",
+   "id": "d2170dfc014e",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-30"
+  },
+  "8e36f4f4c5c6": {
+   "doi": "10.1287/trsc.2025.0492",
+   "title": "Column Parking for Trucks: Optimizing Space Utilization in Highway Service Areas",
+   "authors": [
+    "Christian Leimbach",
+    "Nils Boysen"
+   ],
+   "abstract": "Column parking is a novel parking system designed to enhance space efficiency in highway service areas by organizing resting trucks in close-packed queues, termed “columns,” without direct driving lane access for each single parking space. Upon entering a service area, drivers register at a gate, provide their intended break durations, and have their vehicles measured. A light signal then directs them to the appropriate column, where drivers must park their trucks in the foremost available position (either at the start of the column or directly behind the preceding vehicle). The truck-to-column assignment must account for the break durations to prevent a departing truck from being blocked by another vehicle still on break. As a result, trucks parked at the rear can block the entire column, even if all preceding trucks have left. This paper investigates whether advanced optimization techniques can improve truck-to-column assignments in a dynamic and stochastic environment compared to the rules of thumb typically applied in practice. Using our algorithms, we quantify the operational capacity loss of column parking during daily operations. Our findings highlight efficiency losses influenced by the choice of column lengths, offering insights for evaluating reconstruction projects aimed at implementing column parking in service areas. Supplemental Material: The online appendix is available at https://doi.org/10.1287/trsc.2025.0492 .",
+   "url": "https://doi.org/10.1287/trsc.2025.0492",
+   "published": "2026-12-30",
+   "id": "8e36f4f4c5c6",
+   "source": "trsc",
+   "group": "math",
+   "first_seen": "2026-12-30"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-30T16:18:45+00:00",
-   "new": 10,
+   "checked": "2026-12-30T22:16:32+00:00",
+   "new": 0,
    "seen": 10
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-30T16:18:55+00:00",
+   "checked": "2026-12-30T22:16:41+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-30T16:19:08+00:00",
+   "checked": "2026-12-30T22:16:49+00:00",
    "new": 0,
    "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-30T16:19:24+00:00",
+   "checked": "2026-12-30T22:16:56+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-30T16:19:36+00:00",
+   "checked": "2026-12-30T22:17:05+00:00",
    "new": 0,
    "seen": 0
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-30T16:19:45+00:00",
+   "checked": "2026-12-30T22:17:16+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-30T16:19:55+00:00",
+   "checked": "2026-12-30T22:17:26+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-30T16:20:14+00:00",
+   "checked": "2026-12-30T22:17:34+00:00",
    "new": 0,
    "seen": 0
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-30T16:20:27+00:00",
+   "checked": "2026-12-30T22:17:43+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-30T16:20:47+00:00",
+   "checked": "2026-12-30T22:17:54+00:00",
    "new": 0,
    "seen": 13
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-30T16:21:03+00:00",
+   "checked": "2026-12-30T22:18:07+00:00",
    "new": 0,
    "seen": 15
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-30T16:21:20+00:00",
+   "checked": "2026-12-30T22:18:17+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-30T16:21:33+00:00",
+   "checked": "2026-12-30T22:18:25+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-30T16:21:44+00:00",
-   "new": 0,
-   "seen": 31
+   "checked": "2026-12-30T22:18:32+00:00",
+   "new": 1,
+   "seen": 32
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-30T16:22:04+00:00",
+   "checked": "2026-12-30T22:18:41+00:00",
    "new": 0,
    "seen": 96
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-30T16:22:14+00:00",
+   "checked": "2026-12-30T22:18:50+00:00",
    "new": 0,
    "seen": 0
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-30T16:22:27+00:00",
+   "checked": "2026-12-30T22:18:59+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-30T16:22:41+00:00",
+   "checked": "2026-12-30T22:19:07+00:00",
    "new": 0,
    "seen": 6
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-30T16:22:52+00:00",
+   "checked": "2026-12-30T22:19:16+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-30T16:22:54+00:00",
+   "checked": "2026-12-30T22:19:18+00:00",
    "new": 0,
    "seen": 41
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-30T16:22:55+00:00",
-   "new": 5,
+   "checked": "2026-12-30T22:19:18+00:00",
+   "new": 0,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-30T16:23:10+00:00",
+   "checked": "2026-12-30T22:19:27+00:00",
    "new": 0,
    "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-30T16:23:12+00:00",
+   "checked": "2026-12-30T22:19:28+00:00",
    "new": 0,
    "seen": 0
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-30T16:23:12+00:00",
-   "new": 1,
+   "checked": "2026-12-30T22:19:28+00:00",
+   "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-30T16:23:13+00:00",
+   "checked": "2026-12-30T22:19:29+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-30T16:23:13+00:00",
+   "checked": "2026-12-30T22:19:31+00:00",
    "new": 0,
    "seen": 21
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-30T16:23:13+00:00",
+   "checked": "2026-12-30T22:19:31+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-30T16:23:39+00:00",
-   "new": 0,
-   "seen": 72
+   "checked": "2026-12-30T22:19:52+00:00",
+   "new": 28,
+   "seen": 100
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-30T16:23:40+00:00",
+   "checked": "2026-12-30T22:19:54+00:00",
    "new": 0,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-30T16:23:54+00:00",
+   "checked": "2026-12-30T22:20:03+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-30T16:24:07+00:00",
+   "checked": "2026-12-30T22:20:13+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-30T16:24:18+00:00",
-   "new": 1,
-   "seen": 5
+   "checked": "2026-12-30T22:20:21+00:00",
+   "new": 2,
+   "seen": 7
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-30T16:24:33+00:00",
-   "new": 0,
-   "seen": 13
+   "checked": "2026-12-30T22:20:32+00:00",
+   "new": 9,
+   "seen": 22
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-30T16:24:47+00:00",
-   "new": 0,
-   "seen": 1
+   "checked": "2026-12-30T22:20:38+00:00",
+   "new": 1,
+   "seen": 2
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-30T16:24:48+00:00",
+   "checked": "2026-12-30T22:20:39+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-30T16:24:48+00:00"
+ "updated": "2026-12-30T22:20:40+00:00"
 }
