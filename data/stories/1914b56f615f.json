@@ -1,0 +1,21 @@
+{
+ "id": "1914b56f615f",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "",
+  "title": "Investment Tournaments -- by Efraim Benmelech, Nicolas Crouzet, Janice C. Eberly",
+  "authors": [],
+  "abstract": "The infrastructure of transformational technologies, such as fiber-optic networks and AI computing capacity, tends to be built in waves. We model this investment as a tournament. Firms build capital to raise their chance of winning and to operate if they do. Moreover, the capital can be reallocated between winners and losers. Firms systematically build too much, because they do not internalize that their investment lowers the chances of their rivals. Quantitatively, firms build almost three times the efficient stock in both the fiber optic and AI races, largely owing to this business stealing incentive. However, excess investment is a poor proxy of welfare losses. Despite being sold in a fire sale, fiber, a highly durable asset, is eventually put to use, and each excess dollar of investment wastes only 23 cents. AI hardware depreciates about seven times faster and is less prone to fire sales. But more of it wears out before the race ends, and each excess dollar wastes 61 cents.",
+  "url": "https://www.nber.org/papers/w36195#fromrss",
+  "published": null,
+  "id": "1914b56f615f",
+  "source": "nber",
+  "group": "wp",
+  "first_seen": "2026-12-28"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-30",
+ "written_at": "2026-12-30T07:03:47+00:00"
+}

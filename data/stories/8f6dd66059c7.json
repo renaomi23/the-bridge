@@ -1,0 +1,27 @@
+{
+ "id": "8f6dd66059c7",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1073/pnas.2632806124",
+  "title": "Testing Darwin’s conundrum and the assembly of urban faunal communities",
+  "authors": [
+   "James Richardson",
+   "Alexander C. Lees",
+   "Eliot T. Miller",
+   "Emma Coulthard",
+   "Stuart Marsden"
+  ],
+  "abstract": "Urbanization reshapes biotic communities. Although shifts in species abundance and composition are well documented, the ecological processes driving this restructuring remain unclear. Niche-based habitat filtering, competitive exclusion, and demographic stochasticity have all been proposed as potential nonmutually exclusive drivers of species assembly; however, their relative influence remains debated. These processes echo Darwin’s Naturalization Conundrum: do nonnative species thrive in new environments because they are closely related to native taxa (habitat filtering) or because they are ecologically distinct (competitive exclusion)? Here, we tested the influence of these processes on ecological communities across 308 cities. We focused on the Columbidae (pigeons and doves), a globally widespread bird family with varied responses to urbanization and several highly successful nonnative species. Our urban bird communities, derived from eBird data, were compared to community null models with equivalent richness built from regional species pools. We found strong evidence for both competitive exclusion and habitat filtering across cities, with significant variation in the detected signals across biogeographical realms and the presence of nonnative species. We showed that the variability in the regional pool from which urban species are drawn plays a major role in shaping the phylogenetic and functional structure of urban communities, thereby limiting our ability to generalize regional patterns to the global scale. Using Darwin’s Naturalization Conundrum as a conceptual lens, we show that community-level signatures associated with nonnative species are trait- and context-dependent, rather than consistently underpinned by a single mechanism.",
+  "url": "https://doi.org/10.1073/pnas.2632806124",
+  "published": "2026-12-28",
+  "id": "8f6dd66059c7",
+  "source": "pnas",
+  "group": "sci",
+  "first_seen": "2026-12-28"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-30",
+ "written_at": "2026-12-30T07:03:47+00:00"
+}
