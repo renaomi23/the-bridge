@@ -41994,219 +41994,484 @@
    "source": "trsc",
    "group": "math",
    "first_seen": "2026-12-29"
+  },
+  "8a423323f77c": {
+   "doi": "10.1257/aer.20221434",
+   "title": "Refugee Return and Conflict: Evidence from a Natural Experiment",
+   "authors": [
+    "Christopher W. Blair",
+    "David Van Dijcke",
+    "Austin L. Wright"
+   ],
+   "abstract": "We estimate the causal effect of a large-scale cash assistance program for refugee returnees on conflict in Afghanistan. Leveraging historical returnee settlement patterns and novel combat records, we find that policy-induced return had cross-cutting effects, reducing insurgent violence but increasing social conflict. Cash assistance may have raised reservation wages in returnee-receiving communities, reducing labor-intensive combat, increasing lethality of capital-intensive attacks, and reducing counterinsurgent effectiveness. Social capital and local institutions significantly offset risks of communal violence after repatriation. Together, these results highlight unintended consequences of repatriation assistance programs and clarify conditions under which refugee return affects conflict. (JEL D74, I38, O15, O17, R23, Z13)",
+   "url": "https://doi.org/10.1257/aer.20221434",
+   "published": "2027-01-01",
+   "id": "8a423323f77c",
+   "source": "aer",
+   "group": "econ",
+   "first_seen": "2026-12-30"
+  },
+  "4e1e25fa3cc2": {
+   "doi": "10.1257/aer.20221562",
+   "title": "Quota Adjustment Process",
+   "authors": [
+    "Taro Kumano",
+    "Morimitsu Kurino"
+   ],
+   "abstract": "In designing priority-based matching problems such as school choice, the quota of each school is, to some extent, a design variable. We define an ex post student-optimal stable matching (ESOSM) as a matching that is stable at some implementable quota distribution and not Pareto dominated by any other stable matching among all implementable quota distributions. We propose a novel mechanism called a quota adjustment process (QAP) that improves existing stable mechanisms by endogenously finding an ESOSM and the corresponding optimal quota distribution for any preference relation. This method has been successfully implemented at the University of Tsukuba in Japan since 2021. (JEL C78, D47, I23, I28)",
+   "url": "https://doi.org/10.1257/aer.20221562",
+   "published": "2027-01-01",
+   "id": "4e1e25fa3cc2",
+   "source": "aer",
+   "group": "econ",
+   "first_seen": "2026-12-30"
+  },
+  "a21c41e47bbd": {
+   "doi": "10.1257/aer.20230421",
+   "title": "The Contribution of High-Skilled Immigrants to Innovation in the United States",
+   "authors": [
+    "Shai Bernstein",
+    "Rebecca Diamond",
+    "Abhisit Jiranaphawiboon",
+    "Timothy McQuade",
+    "Beatriz Pousada"
+   ],
+   "abstract": "We characterize the contribution of immigrants to US innovation. Leveraging new data, we use age of SSN assignment to identify immigrant status. Immigrants represent 16 percent of inventors, but authored 23 percent of patents. Immigrant inventors contribute to knowledge diffusion across borders. They disproportionately rely on foreign technologies and inventor collaborations. Using variation from premature inventor deaths, we find immigrant inventors create stronger innovation productivity spillovers on their collaborators, as compared to US-born inventors. A simple model implies immigrants are responsible for 32 percent of aggregate innovation, over half of which is due to human capital externalities on US-born collaborators. (JEL J15, J24, J82, O31, O33, O34)",
+   "url": "https://doi.org/10.1257/aer.20230421",
+   "published": "2027-01-01",
+   "id": "a21c41e47bbd",
+   "source": "aer",
+   "group": "econ",
+   "first_seen": "2026-12-30"
+  },
+  "714ad66aef6c": {
+   "doi": "10.1257/aer.20230557",
+   "title": "Sophisticated Consumers with Inertia: Long-Term Implications from a Large-Scale Field Experiment",
+   "authors": [
+    "Klaus M. Miller",
+    "Navdeep S. Sahni",
+    "Avner Strulov-Shlain"
+   ],
+   "abstract": "Are consumers aware of their future inertia? We run a field experiment that offers over a million readers of a European newspaper autorenewing or autocanceling contracts. Many consumers are inert, yet most anticipate and account for their inertia: Though offering autorenewing contracts benefits the firm in the short term, it lowers subscriptions take-up by 35 percent and total subscribers by 23 percent over 20 months. Inertia’s impact on market outcomes depends on consumers’ overall awareness of it, which is often ignored by the literature, firms, and policymakers. In our context, consumer sophistication limits the firm from exploiting their behavioral limitations. (JEL C93, D12, D91, L82)",
+   "url": "https://doi.org/10.1257/aer.20230557",
+   "published": "2027-01-01",
+   "id": "714ad66aef6c",
+   "source": "aer",
+   "group": "econ",
+   "first_seen": "2026-12-30"
+  },
+  "4657faec8ddc": {
+   "doi": "10.1257/aer.20231640",
+   "title": "Eclipse of Rent Sharing: The Effects of Managers’ Business Education on Wages and the Labor Share in the United States and Denmark",
+   "authors": [
+    "Daron Acemoglu",
+    "Alex Xi He",
+    "Daniel le Maire"
+   ],
+   "abstract": "We provide evidence that CEOs with a business degree reduce wages and the labor share in the United States and Denmark. Firms appointing business managers are not on differential trends and do not enjoy higher output, investment, or employment growth thereafter. An IV strategy based on the composition of the board of directors at the time of new appointments indicates that these are causal effects. Exploiting exogenous export shocks, we establish that a key mechanism for these wage effects is changes in rent-sharing practices and provide evidence suggesting that these effects are driven by business managers prioritizing shareholder value. (JEL D22, D33, E25, G31, G32, G34, J31)",
+   "url": "https://doi.org/10.1257/aer.20231640",
+   "published": "2027-01-01",
+   "id": "4657faec8ddc",
+   "source": "aer",
+   "group": "econ",
+   "first_seen": "2026-12-30"
+  },
+  "102f8c9f7591": {
+   "doi": "10.1257/aer.20240108",
+   "title": "Buy Big or Buy Small? Procurement Policies, Firms’ Financing, and the Macroeconomy",
+   "authors": [
+    "Julian di Giovanni",
+    "Manuel García-Santana",
+    "Priit Jeenas",
+    "Enrique Moral-Benito",
+    "Josep Pijoan-Mas"
+   ],
+   "abstract": "This paper examines the macroeconomic effects of public procurement. We exploit novel data to show that procurement eases firms’ borrowing constraints and has persistent effects on firm growth. Using a macroeconomic model with heterogeneous firms, asset- and earnings-based borrowing frictions, and government purchasing, we simulate expenditure-neutral reforms that increase the share of small firms in procurement. We find that, despite helping financially constrained firms grow, these policies lead to non-trivial unintended negative effects. On net, the policies lead to a modest decline in GDP. The findings highlight how procurement design influences aggregate outcomes through firm-level financial frictions and reallocation dynamics. (JEL D22, E22, E23, G32, H57, L25)",
+   "url": "https://doi.org/10.1257/aer.20240108",
+   "published": "2027-01-01",
+   "id": "102f8c9f7591",
+   "source": "aer",
+   "group": "econ",
+   "first_seen": "2026-12-30"
+  },
+  "5cbf9956f444": {
+   "doi": "10.1257/aer.20240410",
+   "title": "Myths, Morals, and Movies",
+   "authors": [
+    "Stelios Michalopoulos",
+    "Christopher Rauh"
+   ],
+   "abstract": "Why are certain movies more successful in some markets than others? Are the entertainment products we consume reflective of our core beliefs? To answer these questions, we analyze international movie data and local tales using machine learning to measure a plot’s similarity to traditional motifs. Globally, films mirroring local folklore get wider screenings and earn more. Across US markets, movies matching ancestral stories attract more interest. Films endorsing risk taking, vengeance seeking, and traditional gender roles outperform across markets holding similar norms. Choosing to watch modern adaptations of stories passed down from our ancestors on the big screen reinforces cultural identity. (JEL C45, D91, L82, Z11, Z13)",
+   "url": "https://doi.org/10.1257/aer.20240410",
+   "published": "2027-01-01",
+   "id": "5cbf9956f444",
+   "source": "aer",
+   "group": "econ",
+   "first_seen": "2026-12-30"
+  },
+  "f74abfd80b70": {
+   "doi": "10.1257/aer.20240584",
+   "title": "The Long-Run Effect of Air Pollution on Survival",
+   "authors": [
+    "Tatyana Deryugina",
+    "Julian Reif"
+   ],
+   "abstract": "Many environmental hazards have long-run health effects, but quasi-experimental studies typically measure outcomes and treatment over short time periods. We develop a new framework for quantifying the effect of air pollution exposure on life expectancy. Using daily changes in wind direction as an instrument for air pollution, we first characterize the dynamic mortality effects of short-run exposure. We then incorporate these estimates into a demographic model to quantify the lifelong effects of a permanent reduction in air pollution exposure. Ninety percent of the survival benefits accrue after the first 50 years of life. (JEL I12, Q51, Q53, Q54)",
+   "url": "https://doi.org/10.1257/aer.20240584",
+   "published": "2027-01-01",
+   "id": "f74abfd80b70",
+   "source": "aer",
+   "group": "econ",
+   "first_seen": "2026-12-30"
+  },
+  "549005c699cb": {
+   "doi": "10.1257/aer.20241592",
+   "title": "Self-Selection and the Diminishing Returns of Research",
+   "authors": [
+    "Lorenz K.F. Ekerdt",
+    "Kai-Jie Wu"
+   ],
+   "abstract": "We argue that a substantial portion of the downward historical trend in US research productivity is a composition effect resulting from self-selection in researcher ability and the dramatic expansion of the research sector. Estimating a Roy-like model of researcher supply using 1960 – 2021 US microdata, we find that this composition effect has lowered average researcher ability by between 37 and 53 percent, depending on specification. Adjusting for efficiency units attenuates the decline in researcher productivity by the same proportion, implying significant upward revisions in long-run growth predicted by a broad class of growth models. (JEL I23, J22, J24, O31, O47)",
+   "url": "https://doi.org/10.1257/aer.20241592",
+   "published": "2027-01-01",
+   "id": "549005c699cb",
+   "source": "aer",
+   "group": "econ",
+   "first_seen": "2026-12-30"
+  },
+  "a091caa74be7": {
+   "doi": "10.1257/aer.20250578",
+   "title": "Associative Networks in Decision-Making",
+   "authors": [
+    "Jiangtao Li",
+    "Rui Tang",
+    "Mu Zhang"
+   ],
+   "abstract": "We present a model of associative networks that captures how decision-makers expand their consideration set through mental associations between alternatives. Our model provides a tractable approach to study how associations shape choice when some alternatives are available and others are merely observable but unavailable. We characterize the model within a random attention framework and demonstrate unique identification of all parameters. This framework delivers a unified account of several prominent choice anomalies, including classic menu effects and their “phantom” counterparts. We illustrate how associative links serve as a strategic variable in applications such as branding, imitation, and platform design. (JEL D11, D21, D85, D91, M31, M37)",
+   "url": "https://doi.org/10.1257/aer.20250578",
+   "published": "2027-01-01",
+   "id": "a091caa74be7",
+   "source": "aer",
+   "group": "econ",
+   "first_seen": "2026-12-30"
+  },
+  "a1d8105ed8f3": {
+   "doi": "",
+   "title": "DP22366 The Reach of AI at Work: Evidence From Large-Scale US Worker Interviews",
+   "authors": [
+    "Dita Eckardt",
+    "Friedrich Geiecke"
+   ],
+   "abstract": "To understand how AI is changing the nature of work, it is essential to measure whether and why workers use AI for the key tasks in their jobs. This reach of AI is difficult to assess across the labor market. Predefined survey questions cannot cover the full range of tasks that each worker performs, and chatbot usage logs capture only workers who already use AI. We use AI-led qualitative interviews at scale to learn about US workers’ tasks and AI use in all major occupational groups. First, AI use is widespread, but most workers currently use AI for only a small share of their key tasks. More than half of US workers use AI for at most one tenth of their key tasks. Second, AI mostly works alongside workers. Full automation is rare, and workers use AI to improve quality and overcome knowledge gaps, not only to save time or effort. Third, the reasons for doing tasks without AI are diverse. Across a wide range of occupations, workers point to capability limits, physical tasks, the need for human interaction, and institutional access restrictions.",
+   "url": "https://cepr.org/publications/dp22366",
+   "published": "2026-12-30",
+   "id": "a1d8105ed8f3",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-30"
+  },
+  "79ee2e7822fb": {
+   "doi": "",
+   "title": "DP22368 Is Destruction Creative? Evidence from 20 Years of Finnish Job Displacements",
+   "authors": [
+    "Olof Ejermo",
+    "Ari Hyytinen",
+    "Otto Toivanen",
+    "Joakim Wikström"
+   ],
+   "abstract": "Displacement due to plant closure is a grave part of creative destruction, affecting some 3% of the workforce annually. Using a conditional difference-in-differences design and Finnish employer-employee data for 1987–2018, we find that destruction is uncreative: displacement decreases the propensity to patent by 18% and the probability of working in R&D by 4%. These effects imply a 1.6% reduction in the rate of invention and a 0.6% decrease in the R&D workforce. Destruction is also creative: it moves displaced individuals into workplaces with 2% more STEMM MSc co-workers. We find some heterogeneity in the effects of displacement. Larger displacement-induced moves in technology space are associated with more negative displacement effects on working in R&D and on workplace creativity, while the orresponding relationship for individual inventiveness is an imprecisely estimated null. These results are consistent with limited skill transferability across technologies, while the destruction of plant-specfic match value may be first order for patenting.",
+   "url": "https://cepr.org/publications/dp22368",
+   "published": "2026-12-30",
+   "id": "79ee2e7822fb",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-30"
+  },
+  "6d20d54e20b2": {
+   "doi": "",
+   "title": "DP22367 Returns to the Duration of Vocational Training",
+   "authors": [
+    "Livia Alfonsi",
+    "Vittorio Bassi",
+    "Imran Rasul",
+    "Elena Spadini"
+   ],
+   "abstract": "Vocational training is a key route through which workers acquire human capital in Sub-Saharan Africa, yet many design aspects of such programs remain poorly understood, including their duration. Surveying training institutes in Uganda, we establish that 80% of vocational training courses last two years, while the majority of training programs evaluated in the academic literature last six months or less. We study the returns to training duration by tracking graduates of six-month (Short-VT) and two-year training programs (Long-VT). Longer programs build more human capital but have higher tuition costs and higher opportunity costs from delayed labor market entry. We compare returns to training duration from 2013 to 2019, while the Ugandan economy grew, and from 2020 to 2022, when the pandemic downturn impacted employment prospects across training sectors. Using a matching design to evaluate Long-VT relative to Short-VT, we document that, in good economic times, there are strong impacts of training duration on wage employment and attachment to the sector of training. Earnings gains of Long- over Short-VT, however, fade. Over the downturn, Long-VT graduates maintain higher rates of wage employment and attachment to their training sector, and the earnings premium to Long-VT re-emerges. Calculating the IRR to training duration in a baseline scenario of a decade of good economic times, we find that the return to Long- relative to Short-VT is negative (−6%). Taking into account good times and bad, the differential IRR to Long- over Short-VT becomes positive (6%), driven by the protective effects of longer training on earnings during the downturn. While shorter training has higher returns in good times, longer training can be more effective when accounting for economic downturns, despite its higher upfront costs.",
+   "url": "https://cepr.org/publications/dp22367",
+   "published": "2026-12-30",
+   "id": "6d20d54e20b2",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-30"
+  },
+  "2572ebf61033": {
+   "doi": "",
+   "title": "DP22364 Finance Stays Home, Pressure Moves Abroad: The Environmental Footprints of the U.S. and Euro-Area Financial Systems",
+   "authors": [
+    "Eric Jondeau",
+    "Thuong Phan"
+   ],
+   "abstract": "In this paper, we measure the environmental pressures financed by the U.S. and Euro-area financial systems and identify the drivers of their change over the last two decades. We combine national financial accounts with an environmentally extended multi-regional input-output model and compute the greenhouse gas (GHG) emissions and the other environmental pressures exerted by the domestic and foreign real-economy agents that each system finances. Between 2001 and 2023, the emissions financed by the U.S. financial system decreased from 4,122 to 3,309 Mt CO2e, and those financed by the Euro-area system from 2,579 to 2,550 Mt CO2e. These two systems are responsible for lower environmental pressures than those they would have generated under a passive portfolio. We further break down each change into an emissions impact and a holding impact. The decline in domestic emissions reduced the financed emissions of both systems, and the increase in foreign emissions, concentrated in China and India, offset less than half of the domestic decline. The U.S. decline is mainly due to the fact that the U.S. system finances a smaller share of U.S. borrowers, with foreign investors holding an increasing share and the chains of intermediation having shortened. In the Euro area, financed emissions barely changed, as the system's larger holdings abroad offset most of the decline in domestic emissions. In both systems, the holding impact moves land use, water consumption and the extraction of materials in the same direction as emissions in virtually all cases.",
+   "url": "https://cepr.org/publications/dp22364",
+   "published": "2026-12-30",
+   "id": "2572ebf61033",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-30"
+  },
+  "e714cb326c94": {
+   "doi": "",
+   "title": "DP22365 A Model of Models: Watersheds and Paradigm Shifts in Financial Markets",
+   "authors": [
+    "Ian Martin"
+   ],
+   "abstract": "We study equilibrium in a complete, frictionless financial market whose investors think about the world in different ways. When events fit a particular worldview, investors who hold it---and who have positioned themselves according to it---get rich, and the market's view of every outcome moves toward theirs. If, say, investors who expect high inflation also expect recessions, then the market prices inflation and recessions as positively correlated even if no individual thinks they are related. Although investors' views form a continuum, some ways of thinking are prone to watershed moments, at which rival views fit the observed history equally well, so that a small amount of news can tip the market into a new paradigm. We show that watersheds emerge if investors simplify by explaining events via hidden drivers, as in stories about \"demand\" or \"supply\"; or if they hold different views with high conviction.",
+   "url": "https://cepr.org/publications/dp22365",
+   "published": "2026-12-30",
+   "id": "e714cb326c94",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-30"
+  },
+  "dd46cf2dac47": {
+   "doi": "",
+   "title": "Europe in the African Century",
+   "authors": [],
+   "abstract": "By 2050 there will be about one billion more Africans. Over the same period, without migration, the EU's working-age population will shrink by about 55 million. The two continents are near neighbours, but with opposite problems. In this week's VoxTalk, Abe (Blavatnik School of Government, Oxford, formerly of the IMF) thinks they should solve these problems together. Instead, he says, Europe is turning its back. African governments have other partners to choose from. So what does Europe lose if they choose them? The last of five VoxTalks Economics episodes on Europe 2050, recorded at the CEPR Annual Symposium in Paris. More from Paris in 2027.",
+   "url": "https://cepr.org/multimedia/europe-african-century",
+   "published": "2026-12-30",
+   "id": "dd46cf2dac47",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2026-12-30"
+  },
+  "c735e7d86c45": {
+   "doi": "10.1287/opre.2025.1871",
+   "title": "Achieving Coordination in Non-Cooperative Joint Replenishment Games",
+   "authors": [
+    "Junjie Luo",
+    "Changjun Wang"
+   ],
+   "abstract": "We analyze an infinite-horizon deterministic joint replenishment model from a non-cooperative game-theoretical approach. In this model, a group of retailers can choose to jointly place an order, which incurs a major setup cost independent of the group, and a minor setup cost for each retailer. Additionally, each retailer is associated with a holding cost. Our objective is to design cost allocation rules that minimize the long-run average system cost while accounting for the fact that each retailer independently selects its replenishment interval to minimize its own cost. We introduce a class of cost allocation rules that distribute the major setup cost among the associated retailers in proportion to their predefined weights. For these rules, we show that the induced game admits a payoff dominant Nash equilibrium, which can be computed efficiently via a local better-response algorithm. We then analyze the efficiency of these equilibria by examining the price of stability (PoS), the ratio of the best Nash equilibrium’s system cost to the social optimum, across different information settings. In particular, our analysis reveals that one rule, which leverages retailers’ own holding cost rates, achieves a PoS of at most approximately $1.162$, while another rule that does not require access to retailers’ private information also yields a favorable PoS.",
+   "url": "https://doi.org/10.1287/opre.2025.1871",
+   "published": "2026-12-30",
+   "id": "c735e7d86c45",
+   "source": "opre",
+   "group": "math",
+   "first_seen": "2026-12-30"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-30T06:52:59+00:00",
-   "new": 0,
-   "seen": 0
+   "checked": "2026-12-30T16:18:45+00:00",
+   "new": 10,
+   "seen": 10
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-30T06:53:19+00:00",
+   "checked": "2026-12-30T16:18:55+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-30T06:53:40+00:00",
+   "checked": "2026-12-30T16:19:08+00:00",
    "new": 0,
    "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-30T06:53:58+00:00",
+   "checked": "2026-12-30T16:19:24+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-30T06:54:29+00:00",
+   "checked": "2026-12-30T16:19:36+00:00",
    "new": 0,
    "seen": 0
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-30T06:54:56+00:00",
+   "checked": "2026-12-30T16:19:45+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-30T06:55:20+00:00",
+   "checked": "2026-12-30T16:19:55+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-30T06:55:41+00:00",
+   "checked": "2026-12-30T16:20:14+00:00",
    "new": 0,
    "seen": 0
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-30T06:56:08+00:00",
+   "checked": "2026-12-30T16:20:27+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-30T06:56:41+00:00",
+   "checked": "2026-12-30T16:20:47+00:00",
    "new": 0,
    "seen": 13
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-30T06:57:08+00:00",
+   "checked": "2026-12-30T16:21:03+00:00",
    "new": 0,
    "seen": 15
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-30T06:57:20+00:00",
+   "checked": "2026-12-30T16:21:20+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-30T06:57:41+00:00",
+   "checked": "2026-12-30T16:21:33+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-30T06:58:02+00:00",
+   "checked": "2026-12-30T16:21:44+00:00",
    "new": 0,
    "seen": 31
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-30T06:58:40+00:00",
+   "checked": "2026-12-30T16:22:04+00:00",
    "new": 0,
    "seen": 96
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-30T06:58:59+00:00",
+   "checked": "2026-12-30T16:22:14+00:00",
    "new": 0,
    "seen": 0
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-30T06:59:29+00:00",
+   "checked": "2026-12-30T16:22:27+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-30T06:59:59+00:00",
+   "checked": "2026-12-30T16:22:41+00:00",
    "new": 0,
-   "seen": 5
+   "seen": 6
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-30T07:00:38+00:00",
+   "checked": "2026-12-30T16:22:52+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-30T07:00:40+00:00",
+   "checked": "2026-12-30T16:22:54+00:00",
    "new": 0,
    "seen": 41
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-30T07:00:40+00:00",
-   "new": 0,
+   "checked": "2026-12-30T16:22:55+00:00",
+   "new": 5,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-30T07:01:15+00:00",
+   "checked": "2026-12-30T16:23:10+00:00",
    "new": 0,
    "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-30T07:01:17+00:00",
+   "checked": "2026-12-30T16:23:12+00:00",
    "new": 0,
    "seen": 0
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-30T07:01:17+00:00",
-   "new": 0,
+   "checked": "2026-12-30T16:23:12+00:00",
+   "new": 1,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-30T07:01:17+00:00",
+   "checked": "2026-12-30T16:23:13+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-30T07:01:18+00:00",
+   "checked": "2026-12-30T16:23:13+00:00",
    "new": 0,
    "seen": 21
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-30T07:01:18+00:00",
+   "checked": "2026-12-30T16:23:13+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-30T07:01:59+00:00",
+   "checked": "2026-12-30T16:23:39+00:00",
    "new": 0,
    "seen": 72
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-30T07:02:00+00:00",
+   "checked": "2026-12-30T16:23:40+00:00",
    "new": 0,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-30T07:02:20+00:00",
+   "checked": "2026-12-30T16:23:54+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-30T07:02:45+00:00",
+   "checked": "2026-12-30T16:24:07+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-30T07:03:09+00:00",
-   "new": 0,
-   "seen": 4
+   "checked": "2026-12-30T16:24:18+00:00",
+   "new": 1,
+   "seen": 5
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-30T07:03:30+00:00",
+   "checked": "2026-12-30T16:24:33+00:00",
    "new": 0,
    "seen": 13
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-30T07:03:45+00:00",
+   "checked": "2026-12-30T16:24:47+00:00",
    "new": 0,
    "seen": 1
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-30T07:03:47+00:00",
+   "checked": "2026-12-30T16:24:48+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-30T07:03:47+00:00"
+ "updated": "2026-12-30T16:24:48+00:00"
 }
