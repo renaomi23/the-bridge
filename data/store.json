@@ -43054,219 +43054,297 @@
    "source": "jde",
    "group": "econ",
    "first_seen": "2026-12-31"
+  },
+  "3057c1356e84": {
+   "doi": "",
+   "title": "DP22369 From Connectivity to Convergence: Broadband Internet and the Geography of Inventors",
+   "authors": [
+    "Carlo Cambini",
+    "Pierluigi Murro",
+    "Lorien Sabatino",
+    "Fabiano Schivardi",
+    "Francesco Sobbrio"
+   ],
+   "abstract": "We estimate the causal effect of broadband on inventors, using geo-referenced patent data and the roll-out of ADSL across 7,848 Italian municipalities from 1997 to 2014. We instrument municipal coverage with distance to the nearest node of the legacy telephone network, interacted with a post-roll-out indicator. Access to broadband substantially raises both the number of inventors per capita and the probability that a municipality has any inventor. Broadband acts as a force for spatial convergence: effects are larger in municipalities that were initially less innovative, more remote, and more geographically isolated. Inventors become measurably less concentrated: the share of municipalities with no inventors falls from 72 to 58 percent, and the Gini coefficient of inventors across municipalities from 0.92 to 0.89. Our estimates attribute most of both changes to broadband. Finally, we find no evidence that the inventors brought into inventive activity by broadband are less collaborative, less cited or less connected beyond their local area, nor that the inventors already active patent more: the gains stem primarily from the entry of new inventors. Speed matters too: ultra-broadband, rolled out from 2015, further raises the probability that a municipality has any inventor.",
+   "url": "https://cepr.org/publications/dp22369",
+   "published": "2026-12-31",
+   "id": "3057c1356e84",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-31"
+  },
+  "e689bfd4bcb9": {
+   "doi": "",
+   "title": "DP22370 Matching disadvantaged children to day care: Evidence from a centralized platform",
+   "authors": [
+    "Olivier De Groote",
+    "Minyoung Rho"
+   ],
+   "abstract": "We study how to improve the matching of children with day care (ages 0-2.5), particularly for socio-economically disadvantaged families. We use data on parents' rank-ordered lists and nurseries' acceptance decisions in an uncoordinated matching system. We then simulate and evaluate rule-based centralized matching policies, as well as changes in capacities and prices. We find that affirmative action, rather than lower prices, is key to further increasing participation of disadvantaged children if capacities are fixed. It also reduces segregation under a deferred acceptance algorithm, but not under top trading cycles, due to strong differences in preferences between socio-economic groups.",
+   "url": "https://cepr.org/publications/dp22370",
+   "published": "2026-12-31",
+   "id": "e689bfd4bcb9",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2026-12-31"
+  },
+  "611544fcb7c4": {
+   "doi": "10.1287/mnsc.2025.02205",
+   "title": "Chatbot Adoption and Startup Employment: Evidence from High-Tech Firms",
+   "authors": [
+    "Stephen Michael Impink",
+    "Manav Raj"
+   ],
+   "abstract": "We examine when and how the adoption of AI chatbot technologies correlates with startup employment. Using data on high-tech software startups, we find that chatbot adoption correlates with an increase in startup employment. This relationship is positive across functions, including customer service, the function most directly exposed to the technology, with the largest point estimates in sales. Furthermore, the positive relationship between chatbot adoption and employment is larger for postproduct startups, startups with greater technological complementarities, less well-funded startups, and startups serving business customers. While our evidence is descriptive, these patterns are difficult to reconcile with the displacement of existing workers and are more consistent with adoption accompanying growth-oriented reorganization, whether through an expansion of what existing employees can accomplish, through the redeployment of savings from support hiring the firm forgoes, or through some combination of the two. Our research generates insights into the relationship between the adoption of AI technologies that automate tasks and firm employment, thus contributing to ongoing debates about the labor implications of these novel technologies. This paper was accepted by Sameer Srivastava, organizations. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02205 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.02205",
+   "published": "2026-12-31",
+   "id": "611544fcb7c4",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-31"
+  },
+  "d650474ab48a": {
+   "doi": "10.1287/mnsc.2024.08575",
+   "title": "Politicians’ Green Incentives and External Auditing",
+   "authors": [
+    "Ole-Kristian Hope",
+    "Heng Yue",
+    "Qinlin Zhong"
+   ],
+   "abstract": "This paper examines whether and how politicians’ green incentives affect external auditing. Specifically, we investigate the effects of China’s Green Audit of Outgoing Officials (GAOO) policy, which directly links environmental performance to public officials’ promotions. Employing a DID approach, we observe a significant reduction in audit fees for high-polluting firms after the implementation of GAOO. The decrease is stronger when firms are located in regions with departing officials, contribute less to the local economy, or have lower levels of state ownership. We explore two channels driving this trend: (1) auditors rely on environmental information generated from intensified governmental efforts, thereby economizing on their efforts (i.e., a substitution effect), and (2) high-polluting firms improve their environmental performance, thus reducing client risk. Additional analyses show that GAOO is not associated with a deterioration in audit quality or a switch to lower-ranked audit firms. This paper was accepted by Ranjani Krishnan, accounting. Funding: This work was supported by the National Natural Science Foundation of China [Grant 72422008]. Supplemental Material: The data files are available at https://doi.org/10.1287/mnsc.2024.08575 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.08575",
+   "published": "2026-12-31",
+   "id": "d650474ab48a",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-31"
+  },
+  "a434a24fe43d": {
+   "doi": "10.1287/mnsc.2023.04205",
+   "title": "Charted Territory: Mapping the Cancer Genome and R&D Decisions in the Pharmaceutical Industry",
+   "authors": [
+    "Jennifer Kao"
+   ],
+   "abstract": "Public scientific data can uncover unexpected adjacencies across product markets, enabling firms to redefine the value and expand the use of their existing technologies. This paper examines the impact on private sector investment of large-scale public cancer genome mapping studies, which systematically identify the genetic abnormalities in cancer and reveal connections between previously unrelated diseases. Using newly constructed data from such studies and clinical trials, I find that public disclosure of mapping data from 2004 to 2016 increased clinical trial investments in mapped gene-cancer pairs by 66%. These increases were largest for trials repurposing existing technologies for newly linked product markets and among firms with technology-specific expertise. The effects of mapping data vary across product markets and drug development stages, showing that cancer maps are also associated with improvements in firms’ decision making as firms advance trials with a higher likelihood of clinical success. Through revealing new uses for firms’ existing technologies and expertise, public scientific data serve as a complement to private capability, raising its value rather than substituting for it. This paper was accepted by Toby Stuart, entrepreneurship and innovation. Funding: This research was supported by the National Institute on Aging [Grants T32-AG000186 and R24AG048059]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.04205 .",
+   "url": "https://doi.org/10.1287/mnsc.2023.04205",
+   "published": "2026-12-31",
+   "id": "a434a24fe43d",
+   "source": "mnsc",
+   "group": "math",
+   "first_seen": "2026-12-31"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-31T06:54:32+00:00",
+   "checked": "2026-12-31T16:32:33+00:00",
    "new": 0,
    "seen": 10
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-31T06:54:43+00:00",
+   "checked": "2026-12-31T16:32:41+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-31T06:54:55+00:00",
+   "checked": "2026-12-31T16:32:49+00:00",
    "new": 0,
    "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-31T06:55:11+00:00",
+   "checked": "2026-12-31T16:32:56+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-31T06:55:21+00:00",
+   "checked": "2026-12-31T16:33:06+00:00",
    "new": 0,
    "seen": 0
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-31T06:55:32+00:00",
+   "checked": "2026-12-31T16:33:15+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-31T06:55:45+00:00",
+   "checked": "2026-12-31T16:33:24+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-31T06:55:57+00:00",
+   "checked": "2026-12-31T16:33:37+00:00",
    "new": 0,
    "seen": 0
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-31T06:56:10+00:00",
+   "checked": "2026-12-31T16:33:46+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-31T06:56:26+00:00",
+   "checked": "2026-12-31T16:33:54+00:00",
    "new": 0,
    "seen": 13
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-31T06:56:39+00:00",
+   "checked": "2026-12-31T16:34:05+00:00",
    "new": 0,
    "seen": 15
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-31T06:56:47+00:00",
+   "checked": "2026-12-31T16:34:14+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-31T06:57:01+00:00",
+   "checked": "2026-12-31T16:34:22+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-31T06:57:13+00:00",
+   "checked": "2026-12-31T16:34:30+00:00",
    "new": 0,
    "seen": 32
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-31T06:57:26+00:00",
-   "new": 1,
-   "seen": 96
+   "checked": "2026-12-31T16:34:41+00:00",
+   "new": 0,
+   "seen": 97
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-31T06:57:38+00:00",
+   "checked": "2026-12-31T16:34:48+00:00",
    "new": 0,
    "seen": 0
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-31T06:57:48+00:00",
+   "checked": "2026-12-31T16:34:58+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-31T06:58:05+00:00",
+   "checked": "2026-12-31T16:35:09+00:00",
    "new": 0,
    "seen": 6
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-31T06:58:13+00:00",
+   "checked": "2026-12-31T16:35:16+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-31T06:58:15+00:00",
+   "checked": "2026-12-31T16:35:18+00:00",
    "new": 0,
    "seen": 41
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-31T06:58:15+00:00",
-   "new": 0,
+   "checked": "2026-12-31T16:35:19+00:00",
+   "new": 2,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-31T06:58:27+00:00",
+   "checked": "2026-12-31T16:35:24+00:00",
    "new": 0,
    "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-31T06:58:28+00:00",
+   "checked": "2026-12-31T16:35:26+00:00",
    "new": 0,
    "seen": 0
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-31T06:58:29+00:00",
+   "checked": "2026-12-31T16:35:26+00:00",
    "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-31T06:58:29+00:00",
+   "checked": "2026-12-31T16:35:27+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-31T06:58:30+00:00",
+   "checked": "2026-12-31T16:35:27+00:00",
    "new": 0,
    "seen": 21
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-31T06:58:31+00:00",
+   "checked": "2026-12-31T16:35:27+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-31T06:59:02+00:00",
+   "checked": "2026-12-31T16:35:44+00:00",
    "new": 0,
    "seen": 100
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-31T06:59:03+00:00",
+   "checked": "2026-12-31T16:35:45+00:00",
    "new": 0,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-31T06:59:16+00:00",
+   "checked": "2026-12-31T16:35:52+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-31T06:59:26+00:00",
+   "checked": "2026-12-31T16:35:59+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-31T06:59:40+00:00",
+   "checked": "2026-12-31T16:36:11+00:00",
    "new": 0,
    "seen": 7
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-31T06:59:52+00:00",
-   "new": 0,
-   "seen": 22
+   "checked": "2026-12-31T16:36:18+00:00",
+   "new": 3,
+   "seen": 25
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-31T07:00:08+00:00",
+   "checked": "2026-12-31T16:36:29+00:00",
    "new": 0,
    "seen": 2
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-31T07:00:09+00:00",
+   "checked": "2026-12-31T16:36:30+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-31T07:00:10+00:00"
+ "updated": "2026-12-31T16:36:31+00:00"
 }
