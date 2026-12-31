@@ -43038,219 +43038,235 @@
    "source": "trsc",
    "group": "math",
    "first_seen": "2026-12-30"
+  },
+  "ef8cd32e57ac": {
+   "doi": "10.1016/j.jdeveco.2026.103994",
+   "title": "National road upgrading and structural transformation: Evidence from Ugandan households",
+   "authors": [
+    "Ian Herzog",
+    "Siyuan Liu",
+    "Yue Yu"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.103994",
+   "published": "2026-12-01",
+   "id": "ef8cd32e57ac",
+   "source": "jde",
+   "group": "econ",
+   "first_seen": "2026-12-31"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-30T22:16:32+00:00",
+   "checked": "2026-12-31T06:54:32+00:00",
    "new": 0,
    "seen": 10
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-30T22:16:41+00:00",
+   "checked": "2026-12-31T06:54:43+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-30T22:16:49+00:00",
+   "checked": "2026-12-31T06:54:55+00:00",
    "new": 0,
    "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-30T22:16:56+00:00",
+   "checked": "2026-12-31T06:55:11+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-30T22:17:05+00:00",
+   "checked": "2026-12-31T06:55:21+00:00",
    "new": 0,
    "seen": 0
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-30T22:17:16+00:00",
+   "checked": "2026-12-31T06:55:32+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-30T22:17:26+00:00",
+   "checked": "2026-12-31T06:55:45+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-30T22:17:34+00:00",
+   "checked": "2026-12-31T06:55:57+00:00",
    "new": 0,
    "seen": 0
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-30T22:17:43+00:00",
+   "checked": "2026-12-31T06:56:10+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-30T22:17:54+00:00",
+   "checked": "2026-12-31T06:56:26+00:00",
    "new": 0,
    "seen": 13
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-30T22:18:07+00:00",
+   "checked": "2026-12-31T06:56:39+00:00",
    "new": 0,
    "seen": 15
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-30T22:18:17+00:00",
+   "checked": "2026-12-31T06:56:47+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-30T22:18:25+00:00",
+   "checked": "2026-12-31T06:57:01+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-30T22:18:32+00:00",
-   "new": 1,
+   "checked": "2026-12-31T06:57:13+00:00",
+   "new": 0,
    "seen": 32
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-30T22:18:41+00:00",
-   "new": 0,
+   "checked": "2026-12-31T06:57:26+00:00",
+   "new": 1,
    "seen": 96
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-30T22:18:50+00:00",
+   "checked": "2026-12-31T06:57:38+00:00",
    "new": 0,
    "seen": 0
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-30T22:18:59+00:00",
+   "checked": "2026-12-31T06:57:48+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-30T22:19:07+00:00",
+   "checked": "2026-12-31T06:58:05+00:00",
    "new": 0,
    "seen": 6
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-30T22:19:16+00:00",
+   "checked": "2026-12-31T06:58:13+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-30T22:19:18+00:00",
+   "checked": "2026-12-31T06:58:15+00:00",
    "new": 0,
    "seen": 41
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-30T22:19:18+00:00",
+   "checked": "2026-12-31T06:58:15+00:00",
    "new": 0,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-30T22:19:27+00:00",
+   "checked": "2026-12-31T06:58:27+00:00",
    "new": 0,
    "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-30T22:19:28+00:00",
+   "checked": "2026-12-31T06:58:28+00:00",
    "new": 0,
    "seen": 0
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-30T22:19:28+00:00",
+   "checked": "2026-12-31T06:58:29+00:00",
    "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-30T22:19:29+00:00",
+   "checked": "2026-12-31T06:58:29+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-30T22:19:31+00:00",
+   "checked": "2026-12-31T06:58:30+00:00",
    "new": 0,
    "seen": 21
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-30T22:19:31+00:00",
+   "checked": "2026-12-31T06:58:31+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-30T22:19:52+00:00",
-   "new": 28,
+   "checked": "2026-12-31T06:59:02+00:00",
+   "new": 0,
    "seen": 100
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-30T22:19:54+00:00",
+   "checked": "2026-12-31T06:59:03+00:00",
    "new": 0,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-30T22:20:03+00:00",
+   "checked": "2026-12-31T06:59:16+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-30T22:20:13+00:00",
+   "checked": "2026-12-31T06:59:26+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-30T22:20:21+00:00",
-   "new": 2,
+   "checked": "2026-12-31T06:59:40+00:00",
+   "new": 0,
    "seen": 7
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-30T22:20:32+00:00",
-   "new": 9,
+   "checked": "2026-12-31T06:59:52+00:00",
+   "new": 0,
    "seen": 22
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-30T22:20:38+00:00",
-   "new": 1,
+   "checked": "2026-12-31T07:00:08+00:00",
+   "new": 0,
    "seen": 2
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-30T22:20:39+00:00",
+   "checked": "2026-12-31T07:00:09+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-30T22:20:40+00:00"
+ "updated": "2026-12-31T07:00:10+00:00"
 }

@@ -1,0 +1,24 @@
+{
+ "id": "2572ebf61033",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "",
+  "title": "DP22364 Finance Stays Home, Pressure Moves Abroad: The Environmental Footprints of the U.S. and Euro-Area Financial Systems",
+  "authors": [
+   "Eric Jondeau",
+   "Thuong Phan"
+  ],
+  "abstract": "In this paper, we measure the environmental pressures financed by the U.S. and Euro-area financial systems and identify the drivers of their change over the last two decades. We combine national financial accounts with an environmentally extended multi-regional input-output model and compute the greenhouse gas (GHG) emissions and the other environmental pressures exerted by the domestic and foreign real-economy agents that each system finances. Between 2001 and 2023, the emissions financed by the U.S. financial system decreased from 4,122 to 3,309 Mt CO2e, and those financed by the Euro-area system from 2,579 to 2,550 Mt CO2e. These two systems are responsible for lower environmental pressures than those they would have generated under a passive portfolio. We further break down each change into an emissions impact and a holding impact. The decline in domestic emissions reduced the financed emissions of both systems, and the increase in foreign emissions, concentrated in China and India, offset less than half of the domestic decline. The U.S. decline is mainly due to the fact that the U.S. system finances a smaller share of U.S. borrowers, with foreign investors holding an increasing share and the chains of intermediation having shortened. In the Euro area, financed emissions barely changed, as the system's larger holdings abroad offset most of the decline in domestic emissions. In both systems, the holding impact moves land use, water consumption and the extraction of materials in the same direction as emissions in virtually all cases.",
+  "url": "https://cepr.org/publications/dp22364",
+  "published": "2026-12-30",
+  "id": "2572ebf61033",
+  "source": "cepr",
+  "group": "wp",
+  "first_seen": "2026-12-30"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-31",
+ "written_at": "2026-12-31T07:00:10+00:00"
+}

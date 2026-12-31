@@ -1,0 +1,27 @@
+{
+ "id": "c4f50ca9c1db",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1073/pnas.2605016123",
+  "title": "Can social capital remedy structural inequality? Economic mobility in a longitudinal population-scale social network",
+  "authors": [
+   "Yuliia Kazmina",
+   "Eszter Bokányi",
+   "Eelke M. Heemskerk",
+   "Emilia van der Kooij",
+   "Frank W. Takes"
+  ],
+  "abstract": "The promise of equal opportunity is a cornerstone of modern societies, yet upward economic mobility remains out of reach for many. Using a decade of population-scale social network data from the Netherlands, encompassing more than a billion family, school, workplace, and neighborhood ties, we examine how structural inequality and social capital jointly shape economic trajectories. We find that inherited advantage strongly predicts economic outcomes early on, but its predictive power diminishes over time. In contrast, the contribution of social capital, conditional on inherited advantage, increases over time. Exposure to affluence is particularly important for the long-term mobility of individuals from disadvantaged backgrounds. Structural cohesion within social networks is also positively associated with improved economic outcomes, but this association is more pronounced among individuals from middle- and higher-socioeconomic backgrounds. A complementary data-driven analysis of social capital identifies exposure to affluence as its dominant dimension, alongside socioeconomic diversity. Together, these findings suggest that inherited advantage shapes the starting point of economic trajectories, but social capital can alter their subsequent course, especially for the economically disadvantaged.",
+  "url": "https://doi.org/10.1073/pnas.2605016123",
+  "published": "2026-12-30",
+  "id": "c4f50ca9c1db",
+  "source": "pnas",
+  "group": "sci",
+  "first_seen": "2026-12-30"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-31",
+ "written_at": "2026-12-31T07:00:10+00:00"
+}

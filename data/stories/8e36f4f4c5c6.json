@@ -1,0 +1,24 @@
+{
+ "id": "8e36f4f4c5c6",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1287/trsc.2025.0492",
+  "title": "Column Parking for Trucks: Optimizing Space Utilization in Highway Service Areas",
+  "authors": [
+   "Christian Leimbach",
+   "Nils Boysen"
+  ],
+  "abstract": "Column parking is a novel parking system designed to enhance space efficiency in highway service areas by organizing resting trucks in close-packed queues, termed “columns,” without direct driving lane access for each single parking space. Upon entering a service area, drivers register at a gate, provide their intended break durations, and have their vehicles measured. A light signal then directs them to the appropriate column, where drivers must park their trucks in the foremost available position (either at the start of the column or directly behind the preceding vehicle). The truck-to-column assignment must account for the break durations to prevent a departing truck from being blocked by another vehicle still on break. As a result, trucks parked at the rear can block the entire column, even if all preceding trucks have left. This paper investigates whether advanced optimization techniques can improve truck-to-column assignments in a dynamic and stochastic environment compared to the rules of thumb typically applied in practice. Using our algorithms, we quantify the operational capacity loss of column parking during daily operations. Our findings highlight efficiency losses influenced by the choice of column lengths, offering insights for evaluating reconstruction projects aimed at implementing column parking in service areas. Supplemental Material: The online appendix is available at https://doi.org/10.1287/trsc.2025.0492 .",
+  "url": "https://doi.org/10.1287/trsc.2025.0492",
+  "published": "2026-12-30",
+  "id": "8e36f4f4c5c6",
+  "source": "trsc",
+  "group": "math",
+  "first_seen": "2026-12-30"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2026-12-31",
+ "written_at": "2026-12-31T07:00:10+00:00"
+}
