@@ -1,0 +1,25 @@
+{
+ "id": "7be6c25267d8",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1257/mac.20230055",
+  "title": "Diversion Risk, Markups, and the Financing Cost Advantage of Trade Credit",
+  "authors": [
+   "Alvaro Garcia-Marin",
+   "Santiago Justel",
+   "Tim Schmidt-Eisenlohr"
+  ],
+  "abstract": "Trade credit is a key source of short-term finance. This paper develops a model where trade credit reduces borrowing from banks, giving rise to a financing cost advantage of trade credit that increases in the product of markups and borrowing costs. Chilean export data confirm this prediction. A one standard deviation rise in upstream markups increases trade credit by nine days. The intensive margin is responsible for about 60 percent of this effect, which strengthens with destination-country borrowing costs. We estimate that trade credit allows US firms to reduce formal borrowing by $1.4 trillion, generating annual savings of $39 billion. (JEL D22, F14, G21, G32, O19)",
+  "url": "https://doi.org/10.1257/mac.20230055",
+  "published": "2027-01-01",
+  "id": "7be6c25267d8",
+  "source": "aej-mac",
+  "group": "econ",
+  "first_seen": "2026-12-29"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2027-01-01",
+ "written_at": "2027-01-01T13:01:50+00:00"
+}

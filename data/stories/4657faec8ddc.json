@@ -1,0 +1,25 @@
+{
+ "id": "4657faec8ddc",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1257/aer.20231640",
+  "title": "Eclipse of Rent Sharing: The Effects of Managers’ Business Education on Wages and the Labor Share in the United States and Denmark",
+  "authors": [
+   "Daron Acemoglu",
+   "Alex Xi He",
+   "Daniel le Maire"
+  ],
+  "abstract": "We provide evidence that CEOs with a business degree reduce wages and the labor share in the United States and Denmark. Firms appointing business managers are not on differential trends and do not enjoy higher output, investment, or employment growth thereafter. An IV strategy based on the composition of the board of directors at the time of new appointments indicates that these are causal effects. Exploiting exogenous export shocks, we establish that a key mechanism for these wage effects is changes in rent-sharing practices and provide evidence suggesting that these effects are driven by business managers prioritizing shareholder value. (JEL D22, D33, E25, G31, G32, G34, J31)",
+  "url": "https://doi.org/10.1257/aer.20231640",
+  "published": "2027-01-01",
+  "id": "4657faec8ddc",
+  "source": "aer",
+  "group": "econ",
+  "first_seen": "2026-12-30"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2027-01-01",
+ "written_at": "2027-01-01T13:01:50+00:00"
+}

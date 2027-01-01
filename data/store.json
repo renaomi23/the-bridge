@@ -43047,7 +43047,7 @@
     "Siyuan Liu",
     "Yue Yu"
    ],
-   "abstract": "",
+   "abstract": "Sub-Saharan Africa is urbanizing, but a significant portion of the urban population still works in agriculture. We argue that this is because smaller cities are isolated from national markets and trade. We test this claim using individual panel data and Uganda’s doubling of paved roads, which improved remote areas’ market access. We find that market access causes workers to quit family farms for paid employment outside of agriculture. Effects concentrate in peripheral areas, households with comparative advantage in off-farm work, and reflect off-farm opportunities rather than a reduced demand for farm output. We also find that market access leads remote households to simplify farming techniques and scale back farming. Findings are consistent with reliable transport enabling trade with major markets, creating opportunities to specialize according to comparative advantage.",
    "url": "https://doi.org/10.1016/j.jdeveco.2026.103994",
    "published": "2026-12-01",
    "id": "ef8cd32e57ac",
@@ -43172,219 +43172,362 @@
    "source": "pnas",
    "group": "sci",
    "first_seen": "2026-12-31"
+  },
+  "f5755f2f762d": {
+   "doi": "10.1038/s41467-026-79973-w",
+   "title": "Fine-tuning eat-me signal by phosphatidylserine unsaturation safeguards murine erythroid differentiation",
+   "authors": [
+    "Jumpei Omi",
+    "Yoshitaka Taketomi",
+    "Akifumi Shiomi",
+    "Kuniyuki Kano",
+    "Hisashi Yoshida",
+    "Hiroyasu Sato",
+    "Sho Takatori",
+    "Taisuke Tomita",
+    "Takuma Tsuji",
+    "Nobuo N. Noda",
+    "Osamu Nakajima",
+    "Hideaki Isago"
+   ],
+   "abstract": "Nature Communications, Published online: 31 December 2026; doi:10.1038/s41467-026-79973-w Omi and colleagues show that phosphatidylserine fatty acid composition tunes the strength of the eat-me signal on developing red blood cells, helping protect them from premature clearance by macrophages and supporting their maturation.",
+   "url": "https://www.nature.com/articles/s41467-026-79973-w",
+   "published": "2026-12-31",
+   "id": "f5755f2f762d",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2027-01-01"
+  },
+  "6236b0c2a922": {
+   "doi": "10.1038/s41467-026-80162-y",
+   "title": "Observing stratospheric residence time from opposing transport timescales",
+   "authors": [
+    "Johannes Pletzer",
+    "Volker Grewe",
+    "Hella Garny",
+    "Matthias Nützel",
+    "Anja Schmidt"
+   ],
+   "abstract": "Nature Communications, Published online: 30 December 2026; doi:10.1038/s41467-026-80162-y The time air has spent in the stratosphere is linked to the time it has left before exiting. This enables satellite-based estimates of residence times that could inform assessments of solar radiation management, volcanic eruptions, civil high-speed aircraft, rocket and satellite re-entry emission.",
+   "url": "https://www.nature.com/articles/s41467-026-80162-y",
+   "published": "2026-12-30",
+   "id": "6236b0c2a922",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2027-01-01"
+  },
+  "c809d3b4a804": {
+   "doi": "10.1038/s41467-026-80450-7",
+   "title": "Photoactivated chemical sensing payload for drone-enabled remote environmental monitoring",
+   "authors": [
+    "Gye Hyeon Lee",
+    "Youngoh Kim",
+    "Junhwa Oh",
+    "Yun-Haeng Cho",
+    "Sunwoo Lee",
+    "Jewook Kim",
+    "Minhyeok An",
+    "Dong Gyun Hong",
+    "Hwanseok Chang",
+    "Seung Yol Jeong",
+    "Matthew T. Flavin",
+    "Jeong-O Lee"
+   ],
+   "abstract": "Nature Communications, Published online: 28 December 2026; doi:10.1038/s41467-026-80450-7 The authors develop a photoactivated 3D ZnO@ZnS gas-sensing payload that enables low-power, selective NO2 detection and wireless drone-based monitoring in remote environments.",
+   "url": "https://www.nature.com/articles/s41467-026-80450-7",
+   "published": "2026-12-28",
+   "id": "c809d3b4a804",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2027-01-01"
+  },
+  "f4f188651bc7": {
+   "doi": "10.1038/s41467-026-80206-3",
+   "title": "Infrared spectroscopy of the CN and CD stretches of substituted polycyclic aromatic hydrocarbons",
+   "authors": [
+    "Vincent J. Esposito",
+    "Piero Ferrari",
+    "Alexandros Maragkoudakis",
+    "Gabi Wenzel",
+    "Benjamin S. Smith",
+    "Siyuan Gong",
+    "Lina J. Posma",
+    "Alessandra Candian",
+    "Pasquale Temi",
+    "Jesse D. Bregman",
+    "Alison E. Wendlandt",
+    "Brett A. McGuire"
+   ],
+   "abstract": "Nature Communications, Published online: 28 December 2026; doi:10.1038/s41467-026-80206-3 Cyano-substituted and deuterated polycyclic aromatic hydrocarbons have been detected in space, but separating their infrared signatures is challenging. Here the authors, using infrared absorption experiments and computations, report a spectral separation between the CN and the aromatic CD stretch vibrations that allows their unambiguous identification.",
+   "url": "https://www.nature.com/articles/s41467-026-80206-3",
+   "published": "2026-12-28",
+   "id": "f4f188651bc7",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2027-01-01"
+  },
+  "24f48debec1a": {
+   "doi": "10.1038/s41467-026-80706-2",
+   "title": "Effect of organised prostate cancer testing in men on diagnostic waiting times, testing frequency, and tests performance: A mixed-methods study",
+   "authors": [
+    "Ahmad Abbadi",
+    "Amanda van der Westhuizen",
+    "Markus Arvendell",
+    "Alessio Crippa",
+    "Lottie Phillips",
+    "Jan Chandra Engel",
+    "Joel Andersson",
+    "Mariano Salazar",
+    "Ugo Giovanni Falagario",
+    "Fredrik Jäderling",
+    "Ola Bratt",
+    "Henrik Grönberg"
+   ],
+   "abstract": "Nature Communications, Published online: 28 December 2026; doi:10.1038/s41467-026-80706-2 There is a need for further evidence on the effectiveness of Organised Prostate Cancer (PCa) Testing programme in improving health system performance and its advantage over Opportunist prostate cancer testing. Here the authors show that organised and structurally coherent PCa testing can accelerate diagnosis, improve adherence to diagnostic investigations and provide psychological benefits by reducing waiting times compared to opportunistic testing.",
+   "url": "https://www.nature.com/articles/s41467-026-80706-2",
+   "published": "2026-12-28",
+   "id": "24f48debec1a",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2027-01-01"
+  },
+  "9778d690e73d": {
+   "doi": "10.1038/s41467-026-80957-z",
+   "title": "Ultrasound-driven mini propellers",
+   "authors": [
+    "Liang Shen",
+    "Zhide Wang",
+    "Huan Jiang",
+    "Anurisha Dunuwila",
+    "Chongpeng Qiu",
+    "Wenhao Zhang",
+    "Jiali Li",
+    "Luyu Bo",
+    "Teng Li",
+    "Hongye Liu",
+    "Jiangtao Cheng",
+    "Kai Yu"
+   ],
+   "abstract": "Nature Communications, Published online: 28 December 2026; doi:10.1038/s41467-026-80957-z Wireless power and control of tiny machines remains challenging, especially in environments affected by electromagnetic interference. Here, the authors show that ultrasound can drive miniature propellers to spin, hover and fly, enabling wireless robotic actuation and diverse tasks from centrifugation to contactless manipulation.",
+   "url": "https://www.nature.com/articles/s41467-026-80957-z",
+   "published": "2026-12-28",
+   "id": "9778d690e73d",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2027-01-01"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2027-01-01T01:28:39+00:00",
+   "checked": "2027-01-01T12:58:34+00:00",
    "new": 0,
    "seen": 10
   },
   "ecma": {
    "ok": true,
-   "checked": "2027-01-01T01:28:44+00:00",
+   "checked": "2027-01-01T12:58:41+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2027-01-01T01:28:48+00:00",
+   "checked": "2027-01-01T12:58:50+00:00",
    "new": 0,
    "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2027-01-01T01:28:53+00:00",
+   "checked": "2027-01-01T12:58:56+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2027-01-01T01:28:58+00:00",
+   "checked": "2027-01-01T12:59:02+00:00",
    "new": 0,
    "seen": 0
   },
   "restat": {
    "ok": true,
-   "checked": "2027-01-01T01:29:02+00:00",
+   "checked": "2027-01-01T12:59:08+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2027-01-01T01:29:08+00:00",
+   "checked": "2027-01-01T12:59:14+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2027-01-01T01:29:12+00:00",
+   "checked": "2027-01-01T12:59:21+00:00",
    "new": 0,
    "seen": 0
   },
   "jep": {
    "ok": true,
-   "checked": "2027-01-01T01:29:16+00:00",
+   "checked": "2027-01-01T12:59:27+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2027-01-01T01:29:21+00:00",
+   "checked": "2027-01-01T12:59:35+00:00",
    "new": 0,
    "seen": 13
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2027-01-01T01:29:26+00:00",
+   "checked": "2027-01-01T12:59:43+00:00",
    "new": 0,
    "seen": 15
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2027-01-01T01:29:30+00:00",
+   "checked": "2027-01-01T12:59:48+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2027-01-01T01:29:35+00:00",
+   "checked": "2027-01-01T12:59:56+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2027-01-01T01:29:39+00:00",
+   "checked": "2027-01-01T13:00:07+00:00",
    "new": 0,
    "seen": 32
   },
   "jde": {
    "ok": true,
-   "checked": "2027-01-01T01:29:44+00:00",
+   "checked": "2027-01-01T13:00:15+00:00",
    "new": 0,
    "seen": 97
   },
   "wber": {
    "ok": true,
-   "checked": "2027-01-01T01:29:48+00:00",
+   "checked": "2027-01-01T13:00:21+00:00",
    "new": 0,
    "seen": 0
   },
   "imfer": {
    "ok": true,
-   "checked": "2027-01-01T01:29:52+00:00",
+   "checked": "2027-01-01T13:00:26+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2027-01-01T01:29:57+00:00",
-   "new": 1,
+   "checked": "2027-01-01T13:00:34+00:00",
+   "new": 0,
    "seen": 7
   },
   "jue": {
    "ok": true,
-   "checked": "2027-01-01T01:30:01+00:00",
+   "checked": "2027-01-01T13:00:43+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2027-01-01T01:30:03+00:00",
+   "checked": "2027-01-01T13:00:45+00:00",
    "new": 0,
    "seen": 41
   },
   "cepr": {
    "ok": true,
-   "checked": "2027-01-01T01:30:04+00:00",
+   "checked": "2027-01-01T13:00:45+00:00",
    "new": 0,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2027-01-01T01:30:08+00:00",
+   "checked": "2027-01-01T13:00:51+00:00",
    "new": 0,
    "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2027-01-01T01:30:09+00:00",
+   "checked": "2027-01-01T13:00:53+00:00",
    "new": 0,
    "seen": 0
   },
   "voxeu": {
    "ok": true,
-   "checked": "2027-01-01T01:30:10+00:00",
+   "checked": "2027-01-01T13:00:53+00:00",
    "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2027-01-01T01:30:10+00:00",
+   "checked": "2027-01-01T13:00:53+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2027-01-01T01:30:11+00:00",
+   "checked": "2027-01-01T13:00:54+00:00",
    "new": 0,
    "seen": 21
   },
   "science": {
    "ok": true,
-   "checked": "2027-01-01T01:30:11+00:00",
+   "checked": "2027-01-01T13:00:54+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2027-01-01T01:30:22+00:00",
-   "new": 1,
+   "checked": "2027-01-01T13:01:12+00:00",
+   "new": 0,
    "seen": 101
   },
   "ncomms": {
    "ok": true,
-   "checked": "2027-01-01T01:30:25+00:00",
-   "new": 0,
+   "checked": "2027-01-01T13:01:14+00:00",
+   "new": 6,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2027-01-01T01:30:28+00:00",
+   "checked": "2027-01-01T13:01:20+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2027-01-01T01:30:33+00:00",
+   "checked": "2027-01-01T13:01:26+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2027-01-01T01:30:37+00:00",
+   "checked": "2027-01-01T13:01:33+00:00",
    "new": 0,
    "seen": 7
   },
   "mnsc": {
    "ok": true,
-   "checked": "2027-01-01T01:30:41+00:00",
+   "checked": "2027-01-01T13:01:41+00:00",
    "new": 0,
    "seen": 25
   },
   "trsc": {
    "ok": true,
-   "checked": "2027-01-01T01:30:47+00:00",
+   "checked": "2027-01-01T13:01:48+00:00",
    "new": 0,
    "seen": 2
   },
   "quanta": {
    "ok": true,
-   "checked": "2027-01-01T01:30:48+00:00",
+   "checked": "2027-01-01T13:01:49+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2027-01-01T01:30:48+00:00"
+ "updated": "2027-01-01T13:01:49+00:00"
 }
