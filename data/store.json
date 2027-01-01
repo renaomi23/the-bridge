@@ -43132,219 +43132,259 @@
    "source": "mnsc",
    "group": "math",
    "first_seen": "2026-12-31"
+  },
+  "5b37de185973": {
+   "doi": "10.1016/j.jinteco.2026.104366",
+   "title": "Drivers of dollar share in foreign exchange reserves",
+   "authors": [
+    "Linda S. Goldberg",
+    "Oliver Hannaoui"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jinteco.2026.104366",
+   "published": "2026-12-01",
+   "id": "5b37de185973",
+   "source": "jie",
+   "group": "econ",
+   "first_seen": "2026-12-31"
+  },
+  "5aaaa6df19a7": {
+   "doi": "10.1073/pnas.2622536124",
+   "title": "Spatiotemporal control of molecular delivery in the brain using photoactivable polymersomes",
+   "authors": [
+    "Camille Ruffier",
+    "Emmanuel Ibarboure",
+    "Benjamin Chauvineau",
+    "Noël Pairault",
+    "Jean-Christophe Helbling",
+    "Maria-Florencia Angelo",
+    "Rémi Kinet",
+    "Benjamin Dehay",
+    "Sébastien Marais",
+    "Aryan Mohanani",
+    "Jean-Charles Nicolas",
+    "Baptiste Texier"
+   ],
+   "abstract": "Neurological diseases remain a leading cause of disability and mortality, in part because systemically administered therapies poorly access diseased brain regions and lack spatiotemporal control. While innovative nanotechnologies offer stable and versatile carriers for drug delivery, they do not inherently enable localized, on-demand release. In parallel, optical neurotechnologies provide precise control of brain activity but cannot deliver bioactive molecules. Here, we bridge these approaches by employing photoactivable vesicles based on polymeric amphiphiles (polymersomes) that enable light-triggered, spatially confined release of encapsulated compounds injected in brain tissue. First, we assessed their biosafety with MTT quantification in primary neuronal cell cultures. Second, we confirmed its biocompatibility in vivo with the absence of gliosis (astrocytes and microglia) up to 3 wk after mouse brain infusion. Then, through the photorelease in mouse brain slices of 6-cyano-7-nitroquinoxaline-2,3-dione (CNQX), a competitive α-amino-3-hydroxy-5-méthylisoxazol-4-propionate (AMPA)/kainate receptor antagonist, we demonstrated with electrophysiological recordings the ability of polymersomes to stay stable in solid brain tissue environment, until photostimulation is triggered. Photostimulation was efficient at low power intensity (6.3 mW) and amount of CNQX photoreleased was controllable with increasing light intensities. Furthermore, we established the reservoir ability of the system, with spatiotemporal control of molecular delivery. This work establishes a platform for optically-guided chemical modulation of brain networks. Beyond applications in basic and preclinical neuroscience, this strategy may open long-term avenues for targeted therapies in localized brain disorders, including glioblastoma.",
+   "url": "https://doi.org/10.1073/pnas.2622536124",
+   "published": "2026-12-31",
+   "id": "5aaaa6df19a7",
+   "source": "pnas",
+   "group": "sci",
+   "first_seen": "2026-12-31"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2026-12-31T16:32:33+00:00",
+   "checked": "2027-01-01T01:28:39+00:00",
    "new": 0,
    "seen": 10
   },
   "ecma": {
    "ok": true,
-   "checked": "2026-12-31T16:32:41+00:00",
+   "checked": "2027-01-01T01:28:44+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2026-12-31T16:32:49+00:00",
+   "checked": "2027-01-01T01:28:48+00:00",
    "new": 0,
    "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2026-12-31T16:32:56+00:00",
+   "checked": "2027-01-01T01:28:53+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2026-12-31T16:33:06+00:00",
+   "checked": "2027-01-01T01:28:58+00:00",
    "new": 0,
    "seen": 0
   },
   "restat": {
    "ok": true,
-   "checked": "2026-12-31T16:33:15+00:00",
+   "checked": "2027-01-01T01:29:02+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2026-12-31T16:33:24+00:00",
+   "checked": "2027-01-01T01:29:08+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2026-12-31T16:33:37+00:00",
+   "checked": "2027-01-01T01:29:12+00:00",
    "new": 0,
    "seen": 0
   },
   "jep": {
    "ok": true,
-   "checked": "2026-12-31T16:33:46+00:00",
+   "checked": "2027-01-01T01:29:16+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2026-12-31T16:33:54+00:00",
+   "checked": "2027-01-01T01:29:21+00:00",
    "new": 0,
    "seen": 13
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2026-12-31T16:34:05+00:00",
+   "checked": "2027-01-01T01:29:26+00:00",
    "new": 0,
    "seen": 15
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2026-12-31T16:34:14+00:00",
+   "checked": "2027-01-01T01:29:30+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2026-12-31T16:34:22+00:00",
+   "checked": "2027-01-01T01:29:35+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2026-12-31T16:34:30+00:00",
+   "checked": "2027-01-01T01:29:39+00:00",
    "new": 0,
    "seen": 32
   },
   "jde": {
    "ok": true,
-   "checked": "2026-12-31T16:34:41+00:00",
+   "checked": "2027-01-01T01:29:44+00:00",
    "new": 0,
    "seen": 97
   },
   "wber": {
    "ok": true,
-   "checked": "2026-12-31T16:34:48+00:00",
+   "checked": "2027-01-01T01:29:48+00:00",
    "new": 0,
    "seen": 0
   },
   "imfer": {
    "ok": true,
-   "checked": "2026-12-31T16:34:58+00:00",
+   "checked": "2027-01-01T01:29:52+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2026-12-31T16:35:09+00:00",
-   "new": 0,
-   "seen": 6
+   "checked": "2027-01-01T01:29:57+00:00",
+   "new": 1,
+   "seen": 7
   },
   "jue": {
    "ok": true,
-   "checked": "2026-12-31T16:35:16+00:00",
+   "checked": "2027-01-01T01:30:01+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-31T16:35:18+00:00",
+   "checked": "2027-01-01T01:30:03+00:00",
    "new": 0,
    "seen": 41
   },
   "cepr": {
    "ok": true,
-   "checked": "2026-12-31T16:35:19+00:00",
-   "new": 2,
+   "checked": "2027-01-01T01:30:04+00:00",
+   "new": 0,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2026-12-31T16:35:24+00:00",
+   "checked": "2027-01-01T01:30:08+00:00",
    "new": 0,
    "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2026-12-31T16:35:26+00:00",
+   "checked": "2027-01-01T01:30:09+00:00",
    "new": 0,
    "seen": 0
   },
   "voxeu": {
    "ok": true,
-   "checked": "2026-12-31T16:35:26+00:00",
+   "checked": "2027-01-01T01:30:10+00:00",
    "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2026-12-31T16:35:27+00:00",
+   "checked": "2027-01-01T01:30:10+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2026-12-31T16:35:27+00:00",
+   "checked": "2027-01-01T01:30:11+00:00",
    "new": 0,
    "seen": 21
   },
   "science": {
    "ok": true,
-   "checked": "2026-12-31T16:35:27+00:00",
+   "checked": "2027-01-01T01:30:11+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2026-12-31T16:35:44+00:00",
-   "new": 0,
-   "seen": 100
+   "checked": "2027-01-01T01:30:22+00:00",
+   "new": 1,
+   "seen": 101
   },
   "ncomms": {
    "ok": true,
-   "checked": "2026-12-31T16:35:45+00:00",
+   "checked": "2027-01-01T01:30:25+00:00",
    "new": 0,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2026-12-31T16:35:52+00:00",
+   "checked": "2027-01-01T01:30:28+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2026-12-31T16:35:59+00:00",
+   "checked": "2027-01-01T01:30:33+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2026-12-31T16:36:11+00:00",
+   "checked": "2027-01-01T01:30:37+00:00",
    "new": 0,
    "seen": 7
   },
   "mnsc": {
    "ok": true,
-   "checked": "2026-12-31T16:36:18+00:00",
-   "new": 3,
+   "checked": "2027-01-01T01:30:41+00:00",
+   "new": 0,
    "seen": 25
   },
   "trsc": {
    "ok": true,
-   "checked": "2026-12-31T16:36:29+00:00",
+   "checked": "2027-01-01T01:30:47+00:00",
    "new": 0,
    "seen": 2
   },
   "quanta": {
    "ok": true,
-   "checked": "2026-12-31T16:36:30+00:00",
+   "checked": "2027-01-01T01:30:48+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2026-12-31T16:36:31+00:00"
+ "updated": "2027-01-01T01:30:48+00:00"
 }
