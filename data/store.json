@@ -43315,219 +43315,335 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2027-01-01"
+  },
+  "640e57a1ae31": {
+   "doi": "10.1016/j.jdeveco.2026.104003",
+   "title": "Violence against Women, Media Reports, and Deterioration of Female Autonomy *",
+   "authors": [
+    "Masahiro Shoji",
+    "Md. Sanaul Haque Mondal"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.104003",
+   "published": "2027-01-01",
+   "id": "640e57a1ae31",
+   "source": "jde",
+   "group": "econ",
+   "first_seen": "2027-01-01"
+  },
+  "ce9c8c1e4694": {
+   "doi": "10.1016/j.jinteco.2026.104368",
+   "title": "From dirty to green: How input liberalization shapes firms’ emissions in imports",
+   "authors": [
+    "Serena Chellini",
+    "Hylke Vandenbussche"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jinteco.2026.104368",
+   "published": "2027-01-01",
+   "id": "ce9c8c1e4694",
+   "source": "jie",
+   "group": "econ",
+   "first_seen": "2027-01-01"
+  },
+  "942f6b9ff298": {
+   "doi": "",
+   "title": "DP22371 Financing Business Dynamism: Leverage, Default, and Reallocation",
+   "authors": [
+    "Ufuk Akcigit",
+    "Harun Alp",
+    "Ege Ercan"
+   ],
+   "abstract": "Finance both fuels and follows business dynamism. Firms borrow to innovate, and their innovation potential shapes how much they borrow. In a Schumpeterian growth model calibrated to U.S. supervisory loan data, high-potential firms borrow more and account for three-quarters of crisis-induced defaults. Their displacement depresses productivity growth long after credit conditions normalize, as high-potential firms take time to enter and expand. Yet low-potential firms account for 70 percent of defaults prevented by a large, untargeted interest subsidy. The subsidy cushions the initial productivity loss but slows reallocation toward more innovative owners, eventually leaving productivity below its no-intervention path. A temporary government credit line covering refinancing shortfalls disproportionately protects high-potential firms without requiring policymakers to identify them in advance.",
+   "url": "https://cepr.org/publications/dp22371",
+   "published": "2027-01-01",
+   "id": "942f6b9ff298",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2027-01-01"
+  },
+  "7d523481c35d": {
+   "doi": "10.1038/s41467-026-79793-y",
+   "title": "Circadian clocks time targets of disease in human brain organoids",
+   "authors": [
+    "Magdalena A. Sutcliffe",
+    "Andrei Mihut",
+    "Koby Baranes",
+    "Nuzli Karam",
+    "Daniel J. Lloyd-Davies Sánchez",
+    "Sew Y. Peak-Chew",
+    "Jack Munns",
+    "Steven W. Wingett",
+    "Aiwei Zeng",
+    "Noah Poulin",
+    "Estere Seinkmane",
+    "Kaiser Karim"
+   ],
+   "abstract": "Nature Communications, Published online: 29 December 2026; doi:10.1038/s41467-026-79793-y The authors show that human brain cells and tissues contain autonomous circadian clocks, with daily rhythms in functional activity and many disease-linked molecules, providing a platform to study how biological time shapes brain function and disease.",
+   "url": "https://www.nature.com/articles/s41467-026-79793-y",
+   "published": "2026-12-29",
+   "id": "7d523481c35d",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2027-01-01"
+  },
+  "6840445064b9": {
+   "doi": "10.1038/s41467-026-80646-x",
+   "title": "Reconfigurable valley-locked waveguide modes in mass-modulated Dirac superlattices",
+   "authors": [
+    "Shuqian Yin",
+    "Hai-Xiao Wang",
+    "Kailun Wang",
+    "Yuping Shi",
+    "Shiwei Tang",
+    "Ying Wu",
+    "Jian-Hua Jiang"
+   ],
+   "abstract": "Nature Communications, Published online: 29 December 2026; doi:10.1038/s41467-026-80646-x Valley-locked modes offer robust wave transport but are usually confined to fixed interfaces. Here, the authors show that in-plane Dirac-mass modulation reconfigures acoustic modes between opposite boundaries and extended bulk-like states, enabling spatial transfer and routing.",
+   "url": "https://www.nature.com/articles/s41467-026-80646-x",
+   "published": "2026-12-29",
+   "id": "6840445064b9",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2027-01-01"
+  },
+  "7277ceef8352": {
+   "doi": "10.1038/s41467-026-80779-z",
+   "title": "Health and economic impacts of Health Japan 21 Third Term cardiovascular risk targets through 2040",
+   "authors": [
+    "Soshiro Ogata",
+    "Eri Kiyoshige",
+    "Yusuke Yoshikawa",
+    "Koji Iihara",
+    "Hitoshi Fukuda",
+    "Masanobu Ishii",
+    "Kenichi Tsujita",
+    "Brendan Collins",
+    "Martin O’Flaherty",
+    "Tomonori Okamura",
+    "Kunihiro Nishimura",
+    "Chris Kypridemos"
+   ],
+   "abstract": "Nature Communications, Published online: 28 December 2026; doi:10.1038/s41467-026-80779-z This study projects that achieving Japan’s national cardiovascular health targets would prevent hundreds of thousands of heart disease and stroke cases and deaths by 2040 while offsetting healthcare and societal costs.",
+   "url": "https://www.nature.com/articles/s41467-026-80779-z",
+   "published": "2026-12-28",
+   "id": "7277ceef8352",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2027-01-01"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2027-01-01T12:58:34+00:00",
+   "checked": "2027-01-01T22:21:15+00:00",
    "new": 0,
    "seen": 10
   },
   "ecma": {
    "ok": true,
-   "checked": "2027-01-01T12:58:41+00:00",
+   "checked": "2027-01-01T22:21:24+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2027-01-01T12:58:50+00:00",
+   "checked": "2027-01-01T22:21:30+00:00",
    "new": 0,
    "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2027-01-01T12:58:56+00:00",
+   "checked": "2027-01-01T22:21:36+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2027-01-01T12:59:02+00:00",
+   "checked": "2027-01-01T22:21:42+00:00",
    "new": 0,
    "seen": 0
   },
   "restat": {
    "ok": true,
-   "checked": "2027-01-01T12:59:08+00:00",
+   "checked": "2027-01-01T22:21:51+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2027-01-01T12:59:14+00:00",
+   "checked": "2027-01-01T22:21:58+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2027-01-01T12:59:21+00:00",
+   "checked": "2027-01-01T22:22:04+00:00",
    "new": 0,
    "seen": 0
   },
   "jep": {
    "ok": true,
-   "checked": "2027-01-01T12:59:27+00:00",
+   "checked": "2027-01-01T22:22:12+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2027-01-01T12:59:35+00:00",
+   "checked": "2027-01-01T22:22:18+00:00",
    "new": 0,
    "seen": 13
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2027-01-01T12:59:43+00:00",
+   "checked": "2027-01-01T22:22:24+00:00",
    "new": 0,
    "seen": 15
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2027-01-01T12:59:48+00:00",
+   "checked": "2027-01-01T22:22:30+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2027-01-01T12:59:56+00:00",
+   "checked": "2027-01-01T22:22:37+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2027-01-01T13:00:07+00:00",
+   "checked": "2027-01-01T22:22:43+00:00",
    "new": 0,
    "seen": 32
   },
   "jde": {
    "ok": true,
-   "checked": "2027-01-01T13:00:15+00:00",
-   "new": 0,
-   "seen": 97
+   "checked": "2027-01-01T22:22:52+00:00",
+   "new": 1,
+   "seen": 98
   },
   "wber": {
    "ok": true,
-   "checked": "2027-01-01T13:00:21+00:00",
+   "checked": "2027-01-01T22:22:59+00:00",
    "new": 0,
    "seen": 0
   },
   "imfer": {
    "ok": true,
-   "checked": "2027-01-01T13:00:26+00:00",
+   "checked": "2027-01-01T22:23:07+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2027-01-01T13:00:34+00:00",
-   "new": 0,
-   "seen": 7
+   "checked": "2027-01-01T22:23:15+00:00",
+   "new": 1,
+   "seen": 8
   },
   "jue": {
    "ok": true,
-   "checked": "2027-01-01T13:00:43+00:00",
+   "checked": "2027-01-01T22:23:21+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2027-01-01T13:00:45+00:00",
+   "checked": "2027-01-01T22:23:23+00:00",
    "new": 0,
    "seen": 41
   },
   "cepr": {
    "ok": true,
-   "checked": "2027-01-01T13:00:45+00:00",
-   "new": 0,
+   "checked": "2027-01-01T22:23:23+00:00",
+   "new": 1,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2027-01-01T13:00:51+00:00",
+   "checked": "2027-01-01T22:23:29+00:00",
    "new": 0,
    "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2027-01-01T13:00:53+00:00",
+   "checked": "2027-01-01T22:23:30+00:00",
    "new": 0,
    "seen": 0
   },
   "voxeu": {
    "ok": true,
-   "checked": "2027-01-01T13:00:53+00:00",
+   "checked": "2027-01-01T22:23:31+00:00",
    "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2027-01-01T13:00:53+00:00",
+   "checked": "2027-01-01T22:23:31+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2027-01-01T13:00:54+00:00",
+   "checked": "2027-01-01T22:23:31+00:00",
    "new": 0,
    "seen": 21
   },
   "science": {
    "ok": true,
-   "checked": "2027-01-01T13:00:54+00:00",
+   "checked": "2027-01-01T22:23:32+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2027-01-01T13:01:12+00:00",
+   "checked": "2027-01-01T22:23:45+00:00",
    "new": 0,
    "seen": 101
   },
   "ncomms": {
    "ok": true,
-   "checked": "2027-01-01T13:01:14+00:00",
-   "new": 6,
+   "checked": "2027-01-01T22:23:46+00:00",
+   "new": 3,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2027-01-01T13:01:20+00:00",
+   "checked": "2027-01-01T22:23:51+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2027-01-01T13:01:26+00:00",
+   "checked": "2027-01-01T22:23:59+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2027-01-01T13:01:33+00:00",
+   "checked": "2027-01-01T22:24:06+00:00",
    "new": 0,
    "seen": 7
   },
   "mnsc": {
    "ok": true,
-   "checked": "2027-01-01T13:01:41+00:00",
+   "checked": "2027-01-01T22:24:12+00:00",
    "new": 0,
    "seen": 25
   },
   "trsc": {
    "ok": true,
-   "checked": "2027-01-01T13:01:48+00:00",
+   "checked": "2027-01-01T22:24:19+00:00",
    "new": 0,
    "seen": 2
   },
   "quanta": {
    "ok": true,
-   "checked": "2027-01-01T13:01:49+00:00",
+   "checked": "2027-01-01T22:24:21+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2027-01-01T13:01:49+00:00"
+ "updated": "2027-01-01T22:24:21+00:00"
 }
