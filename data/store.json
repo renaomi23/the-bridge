@@ -43480,219 +43480,311 @@
    "source": "voxeu",
    "group": "comm",
    "first_seen": "2027-01-02"
+  },
+  "9f8b01f94a3b": {
+   "doi": "",
+   "title": "DP22372 Creating New Businesses in America: The Determinants of and Returns to Entrepreneurship",
+   "authors": [
+    "John Van Reenen",
+    "Raj Chetty",
+    "Gaia Dossi",
+    "Matthew Smith",
+    "Owen Zidar",
+    "Eric Zwick"
+   ],
+   "abstract": "We study the determinants of and returns to entrepreneurship using anonymized data on 10 million business founders constructed by linking individual and corporate tax returns. Individuals’ propensities to start businesses—especially high-growth firms—vary sharply by parental background and childhood location. We investigate the sources of these differences by analyzing three key components of the pipeline to entrepreneurship: financial capital at startup, early-career labor market experience, and prelabor- market childhood environment. We identify the causal effect of financial capital using variation in windfalls from IPOs; the effect of labor market experience using fluctuations in local sector-specific hiring rates across cohorts; and the effect of childhood environment by comparing children who move across neighborhoods at different ages. Among the three factors, early-career labor market experience in entrepreneurial sectors emerges as the most important determinant of entrepreneurship, and is comparable in importance to pre-labor-market factors in other occupations. Marginal entrepreneurs induced to start firms by shocks to early-career labor market experience obtain similar returns to the average entrepreneur. A model of sectoral choice disciplined by our partial equilibrium estimates suggests that interventions to increase entrepreneurship would continue to have substantial effects in general equilibrium. We conclude that there are many missing entrepreneurs who could start successful firms if provided entrepreneurial experience early in their careers.",
+   "url": "https://cepr.org/publications/dp22372",
+   "published": "2027-01-02",
+   "id": "9f8b01f94a3b",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2027-01-02"
+  },
+  "6e054e43cc2b": {
+   "doi": "",
+   "title": "DP22373 Disruptive Politics and Policy Change: The Political Economics of Party Entry",
+   "authors": [
+    "Tim Besley",
+    "Torsten Persson"
+   ],
+   "abstract": "This paper studies party entry in a model combining economic redistribution with cultural conflicts over migration and the environment. European data document the growing entry of Green and Radical-right parties and their participation in governing coalitions. Our model characterizes strategic entry in terms of policy-surplus sharing and electoral probabilities, alongside backlash entry aimed at reversing previous policy changes. It links party entry, coalition formation, and policy choices within a unified framework. We confront two predictions with European evidence: that shifts in issue salience encourage party entry, and that entry subsequently influences policy choices through changes in political competition and coalition formation.",
+   "url": "https://cepr.org/publications/dp22373",
+   "published": "2027-01-02",
+   "id": "6e054e43cc2b",
+   "source": "cepr",
+   "group": "wp",
+   "first_seen": "2027-01-02"
+  },
+  "73b4ba3deb5b": {
+   "doi": "10.1038/s41467-026-79901-y",
+   "title": "Enantioselective radical vinylation of silyl α -C( sp 3 )–H bonds enabled by a recyclable chiral ketone template",
+   "authors": [
+    "Jige Liu",
+    "Jiangshan Ma",
+    "Tongkun Wang",
+    "Xinxin Wu",
+    "Chen Zhu"
+   ],
+   "abstract": "Nature Communications, Published online: 30 December 2026; doi:10.1038/s41467-026-79901-y Asymmetric C(sp³)–H functionalization of sterically congested silyl sites remains challenging, particularly over more accessible β-sites. Here, the authors report an enantioselective radical vinylation that selectively transforms silyl α-C(sp³)–H bonds into valuable, enantioenriched allyl silanols under mild photocatalytic conditions.",
+   "url": "https://www.nature.com/articles/s41467-026-79901-y",
+   "published": "2026-12-30",
+   "id": "73b4ba3deb5b",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2027-01-02"
+  },
+  "0b9ed8db2162": {
+   "doi": "10.1038/s41467-026-79704-1",
+   "title": "Photocatalytic radical hydrogenation of unactivated alkenes via an intermolecular hydrogen-atom-transfer relay",
+   "authors": [
+    "Weiqiao Lan",
+    "Ziyuan Wei",
+    "Zhao Wu"
+   ],
+   "abstract": "Nature Communications, Published online: 30 December 2026; doi:10.1038/s41467-026-79704-1 Cross-electrophile coupling between unactivated alkyl halides and alkynyl halides has long been challenged by reactivity mismatch and poor chemoselectivity. Here the authors report nickel-catalyzed crosselectrophile coupling enabled by a tridentate ligand that controls the sequence of electrophile activation, allowing direct construction of alkynyl–alkyl bonds.",
+   "url": "https://www.nature.com/articles/s41467-026-79704-1",
+   "published": "2026-12-30",
+   "id": "0b9ed8db2162",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2027-01-02"
+  },
+  "4ea478e7bad8": {
+   "doi": "10.1038/s41467-026-80153-z",
+   "title": "A native atomic-photonic interface in silicon nitride circuits",
+   "authors": [
+    "Peng Liu",
+    "Mingxiao Li",
+    "Jinhao Ge",
+    "Wei Zhang",
+    "Qing-Xin Ji",
+    "Shuman Sun",
+    "Yiting Wang",
+    "Yi-Fei Zhang",
+    "Andrey B. Matsko",
+    "John E. Bowers",
+    "Kerry J. Vahala"
+   ],
+   "abstract": "Nature Communications, Published online: 30 December 2026; doi:10.1038/s41467-026-80153-z Silicon nitride (Si3N4) platforms are gaining popularity for cold atom applications due to their practical advantage, yet direct access to atomic transitions in the visible is challenging. Here, the authors demonstrate an atomic-photonic interface based on a thin-film Si3N4 chip, achieving broadband tunable frequency doubling to Rb transitions via the photogalvanic effect.",
+   "url": "https://www.nature.com/articles/s41467-026-80153-z",
+   "published": "2026-12-30",
+   "id": "4ea478e7bad8",
+   "source": "ncomms",
+   "group": "sci",
+   "first_seen": "2027-01-02"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2027-01-02T06:49:40+00:00",
+   "checked": "2027-01-02T15:32:09+00:00",
    "new": 0,
    "seen": 10
   },
   "ecma": {
    "ok": true,
-   "checked": "2027-01-02T06:49:49+00:00",
+   "checked": "2027-01-02T15:32:18+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2027-01-02T06:49:58+00:00",
+   "checked": "2027-01-02T15:32:28+00:00",
    "new": 0,
    "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2027-01-02T06:50:08+00:00",
+   "checked": "2027-01-02T15:32:36+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2027-01-02T06:50:15+00:00",
+   "checked": "2027-01-02T15:32:44+00:00",
    "new": 0,
    "seen": 0
   },
   "restat": {
    "ok": true,
-   "checked": "2027-01-02T06:50:23+00:00",
+   "checked": "2027-01-02T15:32:51+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2027-01-02T06:50:32+00:00",
+   "checked": "2027-01-02T15:32:59+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2027-01-02T06:50:41+00:00",
+   "checked": "2027-01-02T15:33:09+00:00",
    "new": 0,
    "seen": 0
   },
   "jep": {
    "ok": true,
-   "checked": "2027-01-02T06:50:50+00:00",
+   "checked": "2027-01-02T15:33:19+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2027-01-02T06:50:58+00:00",
+   "checked": "2027-01-02T15:33:28+00:00",
    "new": 0,
    "seen": 13
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2027-01-02T06:51:11+00:00",
+   "checked": "2027-01-02T15:33:38+00:00",
    "new": 0,
    "seen": 15
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2027-01-02T06:51:18+00:00",
+   "checked": "2027-01-02T15:33:46+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2027-01-02T06:51:28+00:00",
+   "checked": "2027-01-02T15:33:56+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2027-01-02T06:51:36+00:00",
+   "checked": "2027-01-02T15:34:09+00:00",
    "new": 0,
    "seen": 32
   },
   "jde": {
    "ok": true,
-   "checked": "2027-01-02T06:51:46+00:00",
-   "new": 1,
-   "seen": 99
+   "checked": "2027-01-02T15:34:23+00:00",
+   "new": 0,
+   "seen": 100
   },
   "wber": {
    "ok": true,
-   "checked": "2027-01-02T06:51:54+00:00",
+   "checked": "2027-01-02T15:34:31+00:00",
    "new": 0,
    "seen": 0
   },
   "imfer": {
    "ok": true,
-   "checked": "2027-01-02T06:52:01+00:00",
+   "checked": "2027-01-02T15:34:40+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2027-01-02T06:52:08+00:00",
+   "checked": "2027-01-02T15:34:48+00:00",
    "new": 0,
    "seen": 8
   },
   "jue": {
    "ok": true,
-   "checked": "2027-01-02T06:52:14+00:00",
+   "checked": "2027-01-02T15:34:58+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2027-01-02T06:52:16+00:00",
+   "checked": "2027-01-02T15:35:00+00:00",
    "new": 0,
    "seen": 41
   },
   "cepr": {
    "ok": true,
-   "checked": "2027-01-02T06:52:16+00:00",
-   "new": 0,
+   "checked": "2027-01-02T15:35:00+00:00",
+   "new": 2,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2027-01-02T06:52:23+00:00",
+   "checked": "2027-01-02T15:35:11+00:00",
    "new": 0,
    "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2027-01-02T06:52:24+00:00",
+   "checked": "2027-01-02T15:35:12+00:00",
    "new": 0,
    "seen": 0
   },
   "voxeu": {
    "ok": true,
-   "checked": "2027-01-02T06:52:25+00:00",
-   "new": 2,
+   "checked": "2027-01-02T15:35:12+00:00",
+   "new": 0,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2027-01-02T06:52:25+00:00",
+   "checked": "2027-01-02T15:35:13+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2027-01-02T06:52:25+00:00",
+   "checked": "2027-01-02T15:35:13+00:00",
    "new": 0,
    "seen": 21
   },
   "science": {
    "ok": true,
-   "checked": "2027-01-02T06:52:26+00:00",
+   "checked": "2027-01-02T15:35:14+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2027-01-02T06:52:35+00:00",
+   "checked": "2027-01-02T15:35:26+00:00",
    "new": 0,
    "seen": 61
   },
   "ncomms": {
    "ok": true,
-   "checked": "2027-01-02T06:52:37+00:00",
-   "new": 0,
+   "checked": "2027-01-02T15:35:28+00:00",
+   "new": 3,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2027-01-02T06:52:42+00:00",
+   "checked": "2027-01-02T15:35:34+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2027-01-02T06:52:49+00:00",
+   "checked": "2027-01-02T15:35:45+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2027-01-02T06:52:59+00:00",
+   "checked": "2027-01-02T15:35:53+00:00",
    "new": 0,
    "seen": 6
   },
   "mnsc": {
    "ok": true,
-   "checked": "2027-01-02T06:53:08+00:00",
+   "checked": "2027-01-02T15:36:06+00:00",
    "new": 0,
    "seen": 17
   },
   "trsc": {
    "ok": true,
-   "checked": "2027-01-02T06:53:15+00:00",
+   "checked": "2027-01-02T15:36:19+00:00",
    "new": 0,
    "seen": 2
   },
   "quanta": {
    "ok": true,
-   "checked": "2027-01-02T06:53:17+00:00",
+   "checked": "2027-01-02T15:36:20+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2027-01-02T06:53:17+00:00"
+ "updated": "2027-01-02T15:36:21+00:00"
 }
