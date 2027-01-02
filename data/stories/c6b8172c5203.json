@@ -1,0 +1,31 @@
+{
+ "id": "c6b8172c5203",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1073/pnas.2617707123",
+  "title": "Inferring temporal transmission regime shifts in infectious disease systems from population-level mortality data",
+  "authors": [
+   "Bornali Das",
+   "Carlo Trombino",
+   "Einar Wigen",
+   "Jason D. Whittington",
+   "Aklilu Tilahun Tadesse",
+   "Simon Plakolb",
+   "Florent Sebbane",
+   "Ulf Büntgen",
+   "Nils Chr. Stenseth"
+  ],
+  "abstract": "Infectious disease dynamics are shaped by interactions between transmission pathways, host behavior, and ecological conditions, yet a later, qualitatively distinct transition in transmission is difficult to identify when only limited data are available. Here, we show that population-level mortality trajectories can reveal such a transition even in the absence of case-level clinical data. Using a spatially explicit metapopulation framework for seven settlements during the 1878–1879 plague outbreak in the Lower Volga region, we test competing transmission hypotheses against the exceptionally detailed mortality record from Vetlyanka. The observed epidemic trajectories cannot be reproduced by models in which transmission rises toward and remains at a single sustained level; instead, they require an early amplification phase, an order-of-magnitude increase in effective transmission, followed by a later, distinct decline. This decline cannot be reproduced by behavioral suppression acting on transmission alone, and is consistent with a reorganization of the host–pathogen transmission system toward more efficient human-to-human spread, although the underlying mechanism cannot be uniquely identified from mortality data alone. More broadly, our results show that sparse mortality data can contain sufficient dynamical structure to identify hidden transmission-regime transitions in historical and contemporary outbreaks.",
+  "url": "https://doi.org/10.1073/pnas.2617707123",
+  "published": "2026-12-30",
+  "id": "c6b8172c5203",
+  "source": "pnas",
+  "group": "sci",
+  "first_seen": "2026-12-30"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2027-01-02",
+ "written_at": "2027-01-02T06:53:17+00:00"
+}

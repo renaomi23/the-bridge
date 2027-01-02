@@ -43431,219 +43431,268 @@
    "source": "ncomms",
    "group": "sci",
    "first_seen": "2027-01-01"
+  },
+  "4451952f5fca": {
+   "doi": "10.1016/j.jdeveco.2026.103997",
+   "title": "The demand for digital identification among small enterprise owners in Uganda",
+   "authors": [
+    "Isabelle Cohen",
+    "Emma Riley"
+   ],
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.103997",
+   "published": "2027-01-01",
+   "id": "4451952f5fca",
+   "source": "jde",
+   "group": "econ",
+   "first_seen": "2027-01-02"
+  },
+  "d38f3d8e7dd0": {
+   "doi": "",
+   "title": "In the Fed’s mind: What monetary policy surprises reveal",
+   "authors": [
+    "Ali Kakhbod",
+    "Amir Kermani",
+    "Bernardo Maciel"
+   ],
+   "abstract": "High-frequency surprises around central bank announcements are the workhorse for measuring the effects of monetary policy, yet what they capture remains debated. This column reads the Federal Reserve’s own records to measure, meeting by meeting, whether it attributed inflation to demand or to supply, and studies what happens to yields after a monetary policy surprise. The response fades over the following three weeks when the Fed sees neither pressure as high, but lasts or grows when it sees high demand or supply pressure. Surprises are mostly news about how long the Fed expects inflation pressures to last, and noise, rather than monetary policy shocks.",
+   "url": "https://cepr.org/voxeu/columns/feds-mind-what-monetary-policy-surprises-reveal",
+   "published": "2027-01-02",
+   "id": "d38f3d8e7dd0",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2027-01-02"
+  },
+  "c92da49639a7": {
+   "doi": "",
+   "title": "AI at work: Perceived productivity gains and expectations in the euro area",
+   "authors": [
+    "Ana Maria Borlescu",
+    "Dimitris Georgarakos",
+    "Geoff Kenny",
+    "Justus Meyer",
+    "Trixi Pairan"
+   ],
+   "abstract": "Artificial intelligence has rapidly made inroads into workers’ lives, raising questions about its implications for the labour market. Using the ECB Consumer Expectations Survey, this column finds that workers perceive sizeable gains from AI in their productivity and in the quality of their output across the euro area. However, these perceived gains are far from universal. Moreover, workers do not currently expect greater reliance on AI to bring proportional productivity improvements going forward or to lead to higher wages in their sector over the next five years.",
+   "url": "https://cepr.org/voxeu/columns/ai-work-perceived-productivity-gains-and-expectations-euro-area",
+   "published": "2027-01-02",
+   "id": "c92da49639a7",
+   "source": "voxeu",
+   "group": "comm",
+   "first_seen": "2027-01-02"
   }
  },
  "source_status": {
   "aer": {
    "ok": true,
-   "checked": "2027-01-01T22:21:15+00:00",
+   "checked": "2027-01-02T06:49:40+00:00",
    "new": 0,
    "seen": 10
   },
   "ecma": {
    "ok": true,
-   "checked": "2027-01-01T22:21:24+00:00",
+   "checked": "2027-01-02T06:49:49+00:00",
    "new": 0,
    "seen": 0
   },
   "jpe": {
    "ok": true,
-   "checked": "2027-01-01T22:21:30+00:00",
+   "checked": "2027-01-02T06:49:58+00:00",
    "new": 0,
    "seen": 0
   },
   "qje": {
    "ok": true,
-   "checked": "2027-01-01T22:21:36+00:00",
+   "checked": "2027-01-02T06:50:08+00:00",
    "new": 0,
    "seen": 0
   },
   "restud": {
    "ok": true,
-   "checked": "2027-01-01T22:21:42+00:00",
+   "checked": "2027-01-02T06:50:15+00:00",
    "new": 0,
    "seen": 0
   },
   "restat": {
    "ok": true,
-   "checked": "2027-01-01T22:21:51+00:00",
+   "checked": "2027-01-02T06:50:23+00:00",
    "new": 0,
    "seen": 0
   },
   "jeea": {
    "ok": true,
-   "checked": "2027-01-01T22:21:58+00:00",
+   "checked": "2027-01-02T06:50:32+00:00",
    "new": 0,
    "seen": 0
   },
   "ej": {
    "ok": true,
-   "checked": "2027-01-01T22:22:04+00:00",
+   "checked": "2027-01-02T06:50:41+00:00",
    "new": 0,
    "seen": 0
   },
   "jep": {
    "ok": true,
-   "checked": "2027-01-01T22:22:12+00:00",
+   "checked": "2027-01-02T06:50:50+00:00",
    "new": 0,
    "seen": 0
   },
   "aej-app": {
    "ok": true,
-   "checked": "2027-01-01T22:22:18+00:00",
+   "checked": "2027-01-02T06:50:58+00:00",
    "new": 0,
    "seen": 13
   },
   "aej-mac": {
    "ok": true,
-   "checked": "2027-01-01T22:22:24+00:00",
+   "checked": "2027-01-02T06:51:11+00:00",
    "new": 0,
    "seen": 15
   },
   "aej-pol": {
    "ok": true,
-   "checked": "2027-01-01T22:22:30+00:00",
+   "checked": "2027-01-02T06:51:18+00:00",
    "new": 0,
    "seen": 0
   },
   "jeg": {
    "ok": true,
-   "checked": "2027-01-01T22:22:37+00:00",
+   "checked": "2027-01-02T06:51:28+00:00",
    "new": 0,
    "seen": 0
   },
   "jme": {
    "ok": true,
-   "checked": "2027-01-01T22:22:43+00:00",
+   "checked": "2027-01-02T06:51:36+00:00",
    "new": 0,
    "seen": 32
   },
   "jde": {
    "ok": true,
-   "checked": "2027-01-01T22:22:52+00:00",
+   "checked": "2027-01-02T06:51:46+00:00",
    "new": 1,
-   "seen": 98
+   "seen": 99
   },
   "wber": {
    "ok": true,
-   "checked": "2027-01-01T22:22:59+00:00",
+   "checked": "2027-01-02T06:51:54+00:00",
    "new": 0,
    "seen": 0
   },
   "imfer": {
    "ok": true,
-   "checked": "2027-01-01T22:23:07+00:00",
+   "checked": "2027-01-02T06:52:01+00:00",
    "new": 0,
    "seen": 0
   },
   "jie": {
    "ok": true,
-   "checked": "2027-01-01T22:23:15+00:00",
-   "new": 1,
+   "checked": "2027-01-02T06:52:08+00:00",
+   "new": 0,
    "seen": 8
   },
   "jue": {
    "ok": true,
-   "checked": "2027-01-01T22:23:21+00:00",
+   "checked": "2027-01-02T06:52:14+00:00",
    "new": 0,
    "seen": 1
   },
   "nber": {
    "ok": true,
-   "checked": "2027-01-01T22:23:23+00:00",
+   "checked": "2027-01-02T06:52:16+00:00",
    "new": 0,
    "seen": 41
   },
   "cepr": {
    "ok": true,
-   "checked": "2027-01-01T22:23:23+00:00",
-   "new": 1,
+   "checked": "2027-01-02T06:52:16+00:00",
+   "new": 0,
    "seen": 50
   },
   "imfwp": {
    "ok": true,
-   "checked": "2027-01-01T22:23:29+00:00",
+   "checked": "2027-01-02T06:52:23+00:00",
    "new": 0,
    "seen": 0
   },
   "wbprwp": {
    "ok": true,
-   "checked": "2027-01-01T22:23:30+00:00",
+   "checked": "2027-01-02T06:52:24+00:00",
    "new": 0,
    "seen": 0
   },
   "voxeu": {
    "ok": true,
-   "checked": "2027-01-01T22:23:31+00:00",
-   "new": 0,
+   "checked": "2027-01-02T06:52:25+00:00",
+   "new": 2,
    "seen": 50
   },
   "voxdev": {
    "ok": true,
-   "checked": "2027-01-01T22:23:31+00:00",
+   "checked": "2027-01-02T06:52:25+00:00",
    "new": 0,
    "seen": 17
   },
   "nature": {
    "ok": true,
-   "checked": "2027-01-01T22:23:31+00:00",
+   "checked": "2027-01-02T06:52:25+00:00",
    "new": 0,
    "seen": 21
   },
   "science": {
    "ok": true,
-   "checked": "2027-01-01T22:23:32+00:00",
+   "checked": "2027-01-02T06:52:26+00:00",
    "new": 0,
    "seen": 39
   },
   "pnas": {
    "ok": true,
-   "checked": "2027-01-01T22:23:45+00:00",
+   "checked": "2027-01-02T06:52:35+00:00",
    "new": 0,
-   "seen": 101
+   "seen": 61
   },
   "ncomms": {
    "ok": true,
-   "checked": "2027-01-01T22:23:46+00:00",
-   "new": 3,
+   "checked": "2027-01-02T06:52:37+00:00",
+   "new": 0,
    "seen": 8
   },
   "annals": {
    "ok": true,
-   "checked": "2027-01-01T22:23:51+00:00",
+   "checked": "2027-01-02T06:52:42+00:00",
    "new": 0,
    "seen": 0
   },
   "siamrev": {
    "ok": true,
-   "checked": "2027-01-01T22:23:59+00:00",
+   "checked": "2027-01-02T06:52:49+00:00",
    "new": 0,
    "seen": 0
   },
   "opre": {
    "ok": true,
-   "checked": "2027-01-01T22:24:06+00:00",
+   "checked": "2027-01-02T06:52:59+00:00",
    "new": 0,
-   "seen": 7
+   "seen": 6
   },
   "mnsc": {
    "ok": true,
-   "checked": "2027-01-01T22:24:12+00:00",
+   "checked": "2027-01-02T06:53:08+00:00",
    "new": 0,
-   "seen": 25
+   "seen": 17
   },
   "trsc": {
    "ok": true,
-   "checked": "2027-01-01T22:24:19+00:00",
+   "checked": "2027-01-02T06:53:15+00:00",
    "new": 0,
    "seen": 2
   },
   "quanta": {
    "ok": true,
-   "checked": "2027-01-01T22:24:21+00:00",
+   "checked": "2027-01-02T06:53:17+00:00",
    "new": 0,
    "seen": 5
   }
  },
- "updated": "2027-01-01T22:24:21+00:00"
+ "updated": "2027-01-02T06:53:17+00:00"
 }

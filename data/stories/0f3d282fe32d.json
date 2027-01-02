@@ -1,0 +1,25 @@
+{
+ "id": "0f3d282fe32d",
+ "role": "featured",
+ "why": "Top match for your interests",
+ "paper": {
+  "doi": "10.1073/pnas.2625699124",
+  "title": "Pressure-driven defect tolerance as a kinetic switch for crystal growth in complex silicates",
+  "authors": [
+   "Junwei Hu",
+   "Shiwei Zhang",
+   "Haiyang Niu"
+  ],
+  "abstract": "Crystallization in chemically complex materials requires the simultaneous development of structural and chemical order at an advancing interface, imposing a kinetic bottleneck that is absent in simple systems. This constraint is central to multicomponent crystallization, including the solidification of dense silicate melts in planetary interiors, yet whether external thermodynamic variables can relax chemical-ordering constraints and reshape growth kinetics remains unresolved. Here we show that extreme compression switches silicate crystal growth from an intermittent to a continuous mode. Using molecular dynamics driven by a machine-learning potential with ab initio accuracy, we investigate the growth of MgSiO 3 bridgmanite, the dominant mineral of Earth’s lower mantle, across 25 to 140 GPa. At comparable normalized temperatures ( T / T m ), the growth velocity increases by over an order of magnitude between 25 and 75 GPa and saturates near 5 m s −1 . We identify a pressure-driven kinetic crossover near 75 GPa. At low pressure, stochastic Mg-Si antisite defects formed at the crystal–melt interface pin interface propagation, producing intermittent, stagnation-burst growth until cation disorder anneals. At higher pressure, the same antisite disorder becomes thermodynamically tolerated, allowing the interface to advance continuously despite substantial cation disorder. Pressure thus converts chemical disorder from a kinetic bottleneck into a tolerated fluctuation, establishing defect tolerance as a governing principle for complex crystallization.",
+  "url": "https://doi.org/10.1073/pnas.2625699124",
+  "published": "2026-12-30",
+  "id": "0f3d282fe32d",
+  "source": "pnas",
+  "group": "sci",
+  "first_seen": "2026-12-30"
+ },
+ "story": null,
+ "model": null,
+ "edition": "2027-01-02",
+ "written_at": "2027-01-02T06:53:17+00:00"
+}
